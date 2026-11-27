@@ -1,0 +1,32 @@
+Continent:
+North America
+Country:
+Mexico
+State/Province:
+Chiapas
+dwc:highergeographyID:
+http://vocab.getty.edu/tgn/7005580
+Specimens with same Higher Geography
+Specimens from the same Locality
+Specimens from the same Collecting Event
+Specific Locality:
+Laguna Ocotal
+Verbatim Locality:
+Mexico, Chiapas, Laguna Ocotal / c. 16 [degrees] 50" N, 91 [degrees] 27" W
+Georeference:
+16.8333333°, -91.450000°
+(Error radius: Unknown)
+By: [no agent data] on 2009-06-20 (Source: unknown)
+Datum:
+unknown
+Coordinates Entered As:
+deg. min. sec.
+(16° 50′ 0″ N  91° 27′ 0″ W)
+Collecting Source:
+wild caught
+Collected On:
+1954-08-09
+Verbatim Date:
+9 Aug. 1954
+Collector:
+Raymond A. Paynter, Jr.

@@ -1,0 +1,272 @@
+{
+  "key": 6181874871,
+  "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+  "publishingOrgKey": "b4640710-8e03-11d8-b956-b8a03c50a862",
+  "networkKeys": [
+    "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+    "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+  ],
+  "installationKey": "b0f5183c-5ed0-47f4-b75f-65e0c1036cb5",
+  "hostingOrganizationKey": "b4640710-8e03-11d8-b956-b8a03c50a862",
+  "publishingCountry": "US",
+  "protocol": "EML",
+  "lastCrawled": "2026-10-31T18:54:24.430+00:00",
+  "lastParsed": "2026-11-05T14:16:05.499+00:00",
+  "crawlId": 745,
+  "extensions": {
+    "http://rs.tdwg.org/dwc/terms/Identification": [
+      {
+        "http://rs.tdwg.org/dwc/terms/scientificName": "Monomorium",
+        "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "legacy",
+        "http://rs.tdwg.org/dwc/terms/identificationID": "4055239",
+        "http://rs.tdwg.org/dwc/terms/dateIdentified": "2026-01-06"
+      }
+    ]
+  },
+  "basisOfRecord": "PRESERVED_SPECIMEN",
+  "individualCount": 3,
+  "occurrenceStatus": "DETECTED",
+  "lifeStage": "Adult",
+  "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+      "usage": {
+        "key": "63CSW",
+        "name": "Monomorium Mayr, 1855",
+        "rank": "GENUS",
+        "code": "ZOOLOGICAL",
+        "authorship": "Mayr, 1855",
+        "formattedName": "<i>Monomorium</i> Mayr, 1855"
+      },
+      "acceptedUsage": {
+        "key": "63CSW",
+        "name": "Monomorium Mayr, 1855",
+        "rank": "GENUS",
+        "code": "ZOOLOGICAL",
+        "authorship": "Mayr, 1855",
+        "formattedName": "<i>Monomorium</i> Mayr, 1855"
+      },
+      "taxonomicStatus": "ACCEPTED",
+      "classification": [
+        {
+          "key": "CS5HF",
+          "name": "Eukaryota",
+          "rank": "DOMAIN"
+        },
+        {
+          "key": "N",
+          "name": "Animalia",
+          "rank": "KINGDOM"
+        },
+        {
+          "key": "RT",
+          "name": "Arthropoda",
+          "rank": "PHYLUM"
+        },
+        {
+          "key": "L2655",
+          "name": "Hexapoda",
+          "rank": "SUBPHYLUM"
+        },
+        {
+          "key": "H6",
+          "name": "Insecta",
+          "rank": "CLASS"
+        },
+        {
+          "key": "HYM",
+          "name": "Hymenoptera",
+          "rank": "ORDER"
+        },
+        {
+          "key": "KZPW7",
+          "name": "Apocrita",
+          "rank": "SUBORDER"
+        },
+        {
+          "key": "KZMNP",
+          "name": "Aculeata",
+          "rank": "INFRAORDER"
+        },
+        {
+          "key": "VGRS7",
+          "name": "Formicoidea",
+          "rank": "SUPERFAMILY"
+        },
+        {
+          "key": "CLRKP",
+          "name": "Formicidae",
+          "rank": "FAMILY"
+        },
+        {
+          "key": "CMD7Z",
+          "name": "Myrmicinae",
+          "rank": "SUBFAMILY"
+        },
+        {
+          "key": "CMS44",
+          "name": "Solenopsidini",
+          "rank": "TRIBE"
+        },
+        {
+          "key": "63CSW",
+          "name": "Monomorium",
+          "rank": "GENUS"
+        }
+      ],
+      "iucnRedListCategoryCode": "NE",
+      "issues": []
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+      "usage": {
+        "key": "1314419",
+        "name": "Monomorium Mayr, 1855",
+        "rank": "GENUS",
+        "code": "ZOOLOGICAL",
+        "authorship": "Mayr, 1855",
+        "formattedName": "<i>Monomorium</i> Mayr, 1855"
+      },
+      "acceptedUsage": {
+        "key": "1314419",
+        "name": "Monomorium Mayr, 1855",
+        "rank": "GENUS",
+        "code": "ZOOLOGICAL",
+        "authorship": "Mayr, 1855",
+        "formattedName": "<i>Monomorium</i> Mayr, 1855"
+      },
+      "taxonomicStatus": "ACCEPTED",
+      "classification": [
+        {
+          "key": "1",
+          "name": "Animalia",
+          "rank": "KINGDOM"
+        },
+        {
+          "key": "54",
+          "name": "Arthropoda",
+          "rank": "PHYLUM"
+        },
+        {
+          "key": "216",
+          "name": "Insecta",
+          "rank": "CLASS"
+        },
+        {
+          "key": "1457",
+          "name": "Hymenoptera",
+          "rank": "ORDER"
+        },
+        {
+          "key": "4342",
+          "name": "Formicidae",
+          "rank": "FAMILY"
+        },
+        {
+          "key": "1314419",
+          "name": "Monomorium",
+          "rank": "GENUS"
+        }
+      ],
+      "iucnRedListCategoryCode": "NE",
+      "issues": []
+    }
+  },
+  "taxonKey": 1314419,
+  "kingdomKey": 1,
+  "phylumKey": 54,
+  "classKey": 216,
+  "orderKey": 1457,
+  "familyKey": 4342,
+  "genusKey": 1314419,
+  "acceptedTaxonKey": 1314419,
+  "scientificName": "Monomorium Mayr, 1855",
+  "scientificNameAuthorship": "Mayr, 1855",
+  "acceptedScientificName": "Monomorium Mayr, 1855",
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "order": "Hymenoptera",
+  "family": "Formicidae",
+  "genus": "Monomorium",
+  "taxonRank": "GENUS",
+  "taxonomicStatus": "ACCEPTED",
+  "iucnRedListCategory": "NE",
+  "dateIdentified": "2026-01-06T00:00:00",
+  "decimalLatitude": 35.0,
+  "decimalLongitude": 38.0,
+  "coordinatePrecision": 1e-05,
+  "coordinateUncertaintyInMeters": 462859.0,
+  "continent": "ASIA",
+  "gadm": {
+    "level0": {
+      "gid": "SYR",
+      "name": "Syria"
+    },
+    "level1": {
+      "gid": "SYR.8_1",
+      "name": "Hamah"
+    },
+    "level2": {
+      "gid": "SYR.8.5_1",
+      "name": "Salamiyah"
+    }
+  },
+  "distanceFromCentroidInMeters": 0.0,
+  "higherGeography": "Asia: Syria",
+  "georeferencedBy": "Jeremy Kisala",
+  "issues": [
+    "INSTITUTION_MATCH_FUZZY",
+    "COLLECTION_MATCH_FUZZY"
+  ],
+  "modified": "2026-03-24T15:47:28.000+00:00",
+  "lastInterpreted": "2026-11-05T14:16:05.499+00:00",
+  "references": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843623",
+  "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+  "isSequenced": false,
+  "identifiers": [
+    {
+      "identifier": "MCZ:Ent:843623"
+    }
+  ],
+  "media": [],
+  "facts": [],
+  "relations": [],
+  "institutionKey": "1cfca87c-083e-4d67-8e60-cb7d311f6058",
+  "collectionKey": "42844cb6-421e-4bcf-bdeb-c56039bee08c",
+  "isInCluster": false,
+  "recordedBy": "Keith Christianson",
+  "preparations": "whole animal (pointed)",
+  "dnaSequenceID": [],
+  "nucleotideSequence": [],
+  "geodeticDatum": "WGS84",
+  "class": "Insecta",
+  "countryCode": "SY",
+  "recordedByIDs": [],
+  "identifiedByIDs": [],
+  "gbifRegion": "ASIA",
+  "country": "Syrian Arab Republic",
+  "publishedByGbifRegion": "NORTH_AMERICA",
+  "rightsHolder": "President and Fellows of Harvard College",
+  "institutionID": "b4640710-8e03-11d8-b956-b8a03c50a862",
+  "subfamily": "Myrmicinae",
+  "dynamicProperties": "{\"age class\":\"adult\"}",
+  "gbifID": "6181874871",
+  "catalogNumber": "843623",
+  "locationRemarks": "Bahrat-el-Atēbe near Dimashk is sugggested as a possible interpretation",
+  "institutionCode": "MCZ",
+  "identifier": "MCZ:Ent:843623",
+  "nomenclaturalCode": "ICZN",
+  "verbatimEventDate": "[no verbatim date data]",
+  "http://unknown.org/crawl_attempt": "746",
+  "georeferenceProtocol": "GEOLocate",
+  "georeferenceVerificationStatus": "verified by MCZ collection",
+  "locality": "Bahr Ataibe",
+  "verbatimCoordinateSystem": "decimal degrees",
+  "http://unknown.org/allowCoordinatesFlipping": "true",
+  "verbatimLocality": "Bahr Ataibe 135-c; Christiansen leg. Syria",
+  "collectionCode": "Ent",
+  "occurrenceID": "MCZ:Ent:843623",
+  "disposition": "in collection",
+  "ownerInstitutionCode": "Museum of Comparative Zoology, Harvard University",
+  "occurrenceRemarks": "age class: adult",
+  "higherClassification": "Animalia Arthropoda Hexapoda Insecta Pterygota Hymenoptera Apocrita Aculeata Formicoidea Formicidae Myrmicinae Solenopsidini Monomorium",
+  "georeferenceSources": "GEOLocate"
+}

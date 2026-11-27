@@ -1,0 +1,35 @@
+{
+  "created_utc": "2026-11-26T06:31:25.301557+00:00",
+  "hex_cells": 2289,
+  "unique_cell_ids": 2289,
+  "record_sum": 78047,
+  "worldcover_rows_with_class_data": 2288,
+  "worldcover_class_share_rows_sum_to_100": 2288,
+  "dem_rows_with_data": 2288,
+  "dem_rows_without_data": 1,
+  "worldcover_raster": {
+    "shape": [
+      5271,
+      6420
+    ],
+    "crs": "EPSG:6933",
+    "nodata": 0.0,
+    "dtype": "uint8"
+  },
+  "dem_raster": {
+    "shape": [
+      5271,
+      6420
+    ],
+    "crs": "EPSG:6933",
+    "nodata": -9999.0,
+    "dtype": "float32"
+  },
+  "phase01_baseline_files": 13,
+  "phase01_modified": 0,
+  "phase01_missing": 0,
+  "phase06_manifest_files": 22,
+  "phase06_modified_or_missing": 0,
+  "phase06_issues": [],
+  "overall": "PASS"
+}

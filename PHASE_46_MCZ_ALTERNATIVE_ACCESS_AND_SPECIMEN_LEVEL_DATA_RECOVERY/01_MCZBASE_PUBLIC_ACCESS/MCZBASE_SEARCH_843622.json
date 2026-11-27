@@ -1,0 +1,19 @@
+{
+  "catalog_number": "843622",
+  "endpoint": "https://mczbase.mcz.harvard.edu/specimens/component/search.cfc",
+  "params": {
+    "method": "executeFixedSearch",
+    "returnformat": "json",
+    "result_id": "f33a3521-7c43-41bb-9d2d-53eafd0fda82",
+    "collection": "MCZ:Ent",
+    "cat_num": "843622",
+    "pagesize": "25",
+    "recordstartindex": "0",
+    "recordendindex": "24"
+  },
+  "http_status": 200,
+  "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/search.cfc?method=executeFixedSearch&returnformat=json&result_id=f33a3521-7c43-41bb-9d2d-53eafd0fda82&collection=MCZ%3AEnt&cat_num=843622&pagesize=25&recordstartindex=0&recordendindex=24",
+  "content_type": "text/html;charset=UTF-8",
+  "body_preview": "[]",
+  "json": []
+}

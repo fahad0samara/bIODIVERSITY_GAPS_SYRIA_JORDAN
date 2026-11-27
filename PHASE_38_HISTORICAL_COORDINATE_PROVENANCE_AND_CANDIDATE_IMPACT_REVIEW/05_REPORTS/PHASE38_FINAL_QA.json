@@ -1,0 +1,30 @@
+{
+  "phase": 38,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "checks": {
+    "upstream_hashes_valid": true,
+    "all_57_sites_reviewed": true,
+    "ntnu_uncertainty_preserved": true,
+    "rbins_coordinates_not_invented": true,
+    "harvard_403_not_treated_as_absence": true,
+    "only_explicit_phase37_403_checks_labelled": true,
+    "bahr_lead_context_only": true,
+    "four_unreturned_ids_preserved": true,
+    "no_coordinate_changes": true,
+    "no_candidate_reassignments": true,
+    "no_priority_changes": true,
+    "no_field_approvals": true,
+    "output_hashes_valid": true
+  },
+  "counts": {
+    "upstream_manifests": 9,
+    "upstream_files": 727,
+    "upstream_hash_failures": 0,
+    "output_files": 9,
+    "output_hash_failures": 0,
+    "sites": 57,
+    "source_rows": 144,
+    "unreturned_ids": 4
+  },
+  "output_hash_failures": []
+}

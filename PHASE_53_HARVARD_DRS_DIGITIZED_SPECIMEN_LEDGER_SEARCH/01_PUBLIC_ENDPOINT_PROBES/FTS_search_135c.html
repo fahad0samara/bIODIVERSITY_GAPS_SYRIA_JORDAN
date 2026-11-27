@@ -1,0 +1,597 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='"135-c"' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 1 - 10 of 871</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=%22135-c%22&page=2'>2</a></li>
+      <li><a href='/fts/search?query=%22135-c%22&page=3'>3</a></li>
+      <li><a href='/fts/search?query=%22135-c%22&page=4'>4</a></li>
+      <li><a href='/fts/search?query=%22135-c%22&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=%22135-c%22&page=88'>88</a></li>
+      <li class='next'><a href='/fts/search?query=%22135-c%22&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 1 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:18761807?n=488' target='_blank'>Annalen des Wiener Museums der Naturgeschichte. Bd.2 (1840).  488</a></h3>
+        <!-- Score 5.133290767669678 -->
+        <div class='result_context' style='clear:both'>Loureirii G. j?on. 136. — C. mollis 
+
+W. et Arn. 136. — C. monodon E. Mey. <b>135. — C</b>. 
+
+obtusifolia DC. <b>135. — C</b>. paranensis Hook, et Arn. 
+
+<b>135. — C</b>. piota Marl. <b>135. — C</b>. pubescenä Hook, 
+
+et Arn. 136. — C. rostrata Benth. <b>135. — C</b>. villosa 
+
+Benth. <b>135. — C</b>. virosa W. et Am. 136. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 2 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41233531?n=53' target='_blank'>Bainbridge  William Seaman  1870-1947. Report on medical and surgical developments of the war. (1919).  53</a></h3>
+        <!-- Score 4.539646625518799 -->
+        <div class='result_context' style='clear:both'>In smaller quantities, eusol is advanta- 
+geously prepared, at a moment's notice, by diluting and mixing two 
+stable stock solutions, as follows: 
+
+Preparation of eusol. — Take <b>135 c</b>. c. of liquor calcis chlorinatae 
+(a 10 per cent solution of bleaching powder in water) ; dilute with 
+water to 1 liter; add 10 grams of boric acid, and shake until dis- 
+solved. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 3 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HLS.LIBR:4513282?n=847' target='_blank'>1979 [SECOND AND THIRD YEAR]. [SECOND AND THIRD YEAR ELECTIVE COURSES]. page 676. 847</a></h3>
+        <!-- Score 4.4613118171691895 -->
+        <div class='result_context' style='clear:both'>(b) would violate §5 of the 1933 Act unless it 
+complied with Rule <b>135. 
+(c</b>) would not have to comply with either the proxy 
+rules or §5. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 4 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HUL.ARCH:30013439?n=135' target='_blank'>1898-1899. The Graduate School. page 135. 135</a></h3>
+        <!-- Score 4.438802719116211 -->
+        <div class='result_context' style='clear:both'>
+COLLEGES AND UNIVERSITIES REPRESENTED.                                                          <b>135
+c</b>     r o-4 -- l    C( l  C(    C   C4 00  Cml 1-4 W  1 COl    N -       C    -4   4  -4r_  C0       1-.  1  -- I - -  _
+Cq
+..............
+..... ~..............
+..........................
+........................
+...................................
+............................
+**.*     * *************.*...........................
+....................
+..   </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 5 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:913720?n=20' target='_blank'>Encke, Johann Franz. Über die Störungen der Vesta durch Jupiter, Saturn und Mars :nach den Berechnungen der Herrn Dr. Wolfers und Galle. Berlin : K. Akademie der Wissenschaften, 1841. page 12. 20</a></h3>
+        <!-- Score 4.422708511352539 -->
+        <div class='result_context' style='clear:both'>(o) = (oy 
+
+(15) •+■ (345) = (15)< 
+(30) -+- (330) == (30) c 
+(45) -+- (315) = (45) c 
+(60) -+■ (300) = (60) c 
+(75) -H (285) = (75) c 
+(90) -+■ (270) = (90) c 
+
+(105) -f- (255) = (105) c 
+(120) ■+■ (240) = (120) c 
+(135) -f- (225) = (<b>135) c</b> 
+(150) -+- (210) = (150) c 
+(165) + (195) = (165) c 
+(180) = (18O) C 
+
+(0) c -+- (180)' = (0) c 
+
+(0) c — (I80) c = (0) c 
+
+(15) c -+- (165)° = (Ibf 
+
+(15)«- (165) c = (15)« 
+(30) c — (150) c = (30) c 
+(45) c — (135)«= (45) c 
+(60)'— (120) c = (60)«= 
+(75) c — (105) c = (75) c 
+
+(30) c -+- (150) c = (30) c 
+
+(45) c -+- (<b>135) c</b> = (45) c 
+
+(60) c -f- (120) c = (60) c 
+(75) c + (105) c = (75) c 
+
+(90) c — (90) c 
+-4- 
+
+(0) c -f- (90) c = (0) c 
+-+- 4- -+- + 
+
+(0)< - (90)-= = (0)' 
+.4. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 6 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:37991683?n=81' target='_blank'>American Entomological Society. Memoirs of the American Entomological Society. no.49 (2013).  81</a></h3>
+        <!-- Score 4.3839616775512695 -->
+        <div class='result_context' style='clear:both'>acuminata. 130, C. capsularis. 131, C. cupiformis. 132, C. celtiphyllia. 133, C. expulsa. 134, C. conica. <b>135, C</b>. connata. 
+136, C. cornuata, 137, C. globosa. 
+
+
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 7 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:40559899?n=426' target='_blank'>Gerlach  Joseph von  1820-1896. Handbuch der allgemeinen und speciellen Gewebelehre des menschlichen Kˆrpers f¸r Aerzte und Studirende.  426</a></h3>
+        <!-- Score 4.377982139587402 -->
+        <div class='result_context' style='clear:both'>An ihrem vorderen Ende besitzt diese Membran 
+gegen siebzig Fortsätze, Processus ciliares, Fig. <b>135 c</b>, 
+welche sich in die Falten der Zonula Zinnii hineinle- 
+gen. Nach aussen hängt sie an der den Ciliarfortsätzen 
+entsprechenden Stelle durch das Ligamentum ciliar, Fig. 
+135 h mit der Sclerotica zusammen, und zwar mit jenem 
+Theile der letzteren, welcher sich mit der Hornhaut ver- 
+bindet. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 8 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:15948471?n=165' target='_blank'>Paleontological Research Institution. Bulletins of American paleontology. no.283-286. (1974-1975).  165</a></h3>
+        <!-- Score 4.372890472412109 -->
+        <div class='result_context' style='clear:both'>Gastropoda, Cretaceous, North Dakota: Erickson <b>135 
+
+
+
+
+
+c</b> 
+
+
+
+111 
+
+
+
+a 
+
+
+
+Z 
+
+
+
+3 
+
+
+
+z 
+
+
+
+z 
+
+
+
+o 
+
+
+
+
+
+
+(0 
+
+
+
+(0 
+
+t- 
+
+
+111 
+
+o 
+
+
+o 
+
+< 
+
+
+o 
+
+1- 
+
+
+< 
+
+z 
+
+z 
+
+
+o 
+
+o 
+
+>• 
+
+o 
+
+
+t- 
+
+
+t- 
+
+^ 
+
+UJ 
+
+»- 
+
+< 
+
+-1 
+< 
+
+< 
+
+cc 
+
+o 
+
+z 
+
+o 
+
+-1 
+
+-~ 
+
+u. 
+
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 9 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:16911182?n=278' target='_blank'>Société linnéenne de Bordeaux. Actes de la Société linnéenne de Bordeaux. t.46 (1893).  278</a></h3>
+        <!-- Score 4.328029632568359 -->
+        <div class='result_context' style='clear:both'>260 CAM 
+
+helenicus (C. M.) Jaeg. I, p. <b>135. 
+
+C</b>. Sanctae Helenœ W. P. Sch. in sched. 
+Dicranum helenicum C. M. Syn. II, p. 599, 
+
+Filicic. — Afr. : Ins. S, Helena. 
+
+Hellerianus {Hpe.) </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 10 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14322539?n=506' target='_blank'>Harvard University. Museum of Comparative Zoology. Bulletin of the Museum of Comparative Zoology at Harvard College. v.118 (1958).  506</a></h3>
+        <!-- Score 4.3189544677734375 -->
+        <div class='result_context' style='clear:both'>.- 
+
+
+
+
+
+137 
+
+
+
+139 
+
+
+
+138 
+
+
+
+
+
+140 
+
+
+
+142 
+
+
+
+
+
+
+')■ 
+
+
+
+
+
+143 
+
+
+
+
+
+145 
+
+
+
+
+
+
+#% "' 
+
+
+
+Views of epiygna. Fig. 134. Clubiona janae, new species. <b>135. C</b>. pygmatu 
+Banks. 136. C. praematura Emerton. 137. C. bryantae Gertsch. 138. C. 
+mimvla Chamberlin. 139. C. maritima L. Koch. 140. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=%22135-c%22&page=2'>2</a></li>
+      <li><a href='/fts/search?query=%22135-c%22&page=3'>3</a></li>
+      <li><a href='/fts/search?query=%22135-c%22&page=4'>4</a></li>
+      <li><a href='/fts/search?query=%22135-c%22&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=%22135-c%22&page=88'>88</a></li>
+      <li class='next'><a href='/fts/search?query=%22135-c%22&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

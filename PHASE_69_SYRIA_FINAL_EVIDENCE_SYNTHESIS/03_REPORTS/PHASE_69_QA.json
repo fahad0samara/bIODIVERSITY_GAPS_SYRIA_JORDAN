@@ -1,0 +1,15 @@
+{
+  "phase": 69,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "candidate_rows_57": true,
+  "primary_30": true,
+  "reserve_27": true,
+  "all_field_not_approved": true,
+  "all_permissions_unknown": true,
+  "all_safety_unknown": true,
+  "phase18_qa_pass": true,
+  "source_inputs_present_and_hashed": true,
+  "upstream_files_modified": false,
+  "jordan_analysis_missing": true,
+  "pass": true
+}

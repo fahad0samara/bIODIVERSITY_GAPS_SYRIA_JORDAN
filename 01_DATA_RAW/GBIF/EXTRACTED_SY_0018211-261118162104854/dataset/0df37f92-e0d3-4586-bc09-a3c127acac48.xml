@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="0df37f92-e0d3-4586-bc09-a3c127acac48"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/a33ezr</alternateIdentifier>
+        <alternateIdentifier>1ecef238-ce19-4596-9977-19a3e6959fdc</alternateIdentifier>
+        <alternateIdentifier>8f806c1a-c94a-475c-ac4b-2768503da318</alternateIdentifier>
+        <alternateIdentifier>0dfb7865-98dc-4ace-9208-138a5e8bbcda</alternateIdentifier>
+        <alternateIdentifier>7258ce6e-b360-4f4f-b2ee-2334376f4001</alternateIdentifier>
+        <alternateIdentifier>4a553c3c-ea12-447b-bf5f-26e80c5259ac</alternateIdentifier>
+        <alternateIdentifier>69d5e039-95e8-407b-9a49-de84b35fa22b</alternateIdentifier>
+        <alternateIdentifier>f28f266e-7bbd-4d76-b3ca-9be52700eb18</alternateIdentifier>
+        <alternateIdentifier>ca98e295-4ab9-4454-93d3-3b453cae3c5f</alternateIdentifier>
+        <alternateIdentifier>397336e1-38f4-4049-8736-08ac23733e8c</alternateIdentifier>
+        <alternateIdentifier>71f29e31-2b06-4eb6-b4b1-e16668a01193</alternateIdentifier>
+        <alternateIdentifier>cdcaf916-510e-45ef-97dc-66fa3200b0fa</alternateIdentifier>
+        <alternateIdentifier>6914e931-857c-418f-bafe-05088c39bc0d</alternateIdentifier>
+        <alternateIdentifier>75b35b1d-aaf5-4ceb-9cbe-4f5a1dd3be6f</alternateIdentifier>
+        <alternateIdentifier>48f94f91-d1a3-4a33-9c1d-78bd3f7d1ecd</alternateIdentifier>
+        <alternateIdentifier>6b4be9bf-202d-4ff6-a2bd-ce23d0ecf69b</alternateIdentifier>
+        <alternateIdentifier>ad8b81bd-e9b5-4aa8-b3cd-e292552d9d90</alternateIdentifier>
+        <alternateIdentifier>2496dd50-8469-43ae-b5eb-7e6c1756b805</alternateIdentifier>
+        <alternateIdentifier>b4ef7013-f20e-4346-97ee-c2b7ba4de352</alternateIdentifier>
+        <alternateIdentifier>008ce919-827b-46e2-9c58-890b9c765520</alternateIdentifier>
+        <alternateIdentifier>c458d744-1efb-4a16-b180-d1df8fd11009</alternateIdentifier>
+        <alternateIdentifier>d33feeb9-9ba3-4f7f-960b-bc4676b499b5</alternateIdentifier>
+        <alternateIdentifier>38731d21-d267-4469-a780-31dec1d3c651</alternateIdentifier>
+        <alternateIdentifier>ae97ff9e-fd6f-4916-8b37-fafc9cc20d74</alternateIdentifier>
+        <alternateIdentifier>d2b6098c-c77f-40e3-9929-65dec48239c1</alternateIdentifier>
+        <alternateIdentifier>b5983a7c-6c5b-4c81-89ce-59646951bd83</alternateIdentifier>
+        <alternateIdentifier>286fe84d-37f9-48f7-9f6f-71821f05dd1a</alternateIdentifier>
+        <alternateIdentifier>cb74f463-02c1-40f6-bfcb-a58ae7a594fc</alternateIdentifier>
+        <alternateIdentifier>ded39728-19c3-4c8e-95b0-579d87942507</alternateIdentifier>
+        <alternateIdentifier>1d1e513e-c97f-45b2-8390-d6197c05d396</alternateIdentifier>
+        <alternateIdentifier>24279a96-955b-44c5-90eb-a9636b87d945</alternateIdentifier>
+        <alternateIdentifier>372bc511-ccea-4bfb-825d-45c008abee5e</alternateIdentifier>
+        <alternateIdentifier>80c5bbbb-78ec-4d2e-b3be-953ab4145770</alternateIdentifier>
+        <alternateIdentifier>1b7ce125-908c-485e-837a-4ad5939cf08c</alternateIdentifier>
+        <alternateIdentifier>d8c68816-dc84-4732-9d50-26d8af82100f</alternateIdentifier>
+        <alternateIdentifier>b2b136a0-56cc-4cf6-9a9e-c31e2e1806c4</alternateIdentifier>
+        <alternateIdentifier>ed3a4228-9865-4078-b7c9-cb36fa1e261f</alternateIdentifier>
+        <alternateIdentifier>30f85612-f732-4922-b93d-9bb3941646cc</alternateIdentifier>
+        <alternateIdentifier>a87613cf-0898-4a66-ac39-d6e214bc689a</alternateIdentifier>
+        <alternateIdentifier>92a49e82-2791-47fd-96d1-252197fb44b3</alternateIdentifier>
+        <alternateIdentifier>211341b5-f276-4d17-8ba2-ef7e4dcd1c50</alternateIdentifier>
+        <alternateIdentifier>f0a70870-b4b3-4a04-9aca-adc3c6d95980</alternateIdentifier>
+        <alternateIdentifier>24110882-b961-4392-979f-ea10cdb6d78b</alternateIdentifier>
+        <alternateIdentifier>6a7976b5-600b-4b12-bbb6-a301ff3384f1</alternateIdentifier>
+        <alternateIdentifier>704b1641-9783-468a-987f-df53048c11e6</alternateIdentifier>
+        <alternateIdentifier>53a1b9dd-c3c1-49dd-8194-9b775aabd890</alternateIdentifier>
+        <alternateIdentifier>04ad1646-e4c9-4a87-95d0-630a654c5096</alternateIdentifier>
+        <title>World Auchenorrhyncha Database</title>
+        <creator>
+            <individualName>
+                <givenName>Dmitry</givenName>
+                <surName>Dmitriev</surName>
+            </individualName>
+            <organizationName>University of Illinois at Urbana-Champaign, Illinois Natural History Survey</organizationName>
+            <positionName>Insect Systematist</positionName>
+            <address>
+                <deliveryPoint>1816 S. Oak St.</deliveryPoint>
+                <city>Champaign</city>
+                <administrativeArea>Illinois</administrativeArea>
+                <postalCode>61820</postalCode>
+                <country>UNITED_STATES</country>
+            </address>
+            <electronicMailAddress>arboridia@gmail.com</electronicMailAddress>
+            <onlineUrl>https://hoppers.speciesfile.org/</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Dmitry</givenName>
+                <surName>Dmitriev</surName>
+            </individualName>
+            <organizationName>University of Illinois at Urbana-Champaign, Illinois Natural History Survey</organizationName>
+            <positionName>Insect Systematist</positionName>
+            <address>
+                <deliveryPoint>1816 S. Oak St.</deliveryPoint>
+                <city>Champaign</city>
+                <administrativeArea>Illinois</administrativeArea>
+                <postalCode>61820</postalCode>
+                <country>UNITED_STATES</country>
+            </address>
+            <electronicMailAddress>arboridia@gmail.com</electronicMailAddress>
+            <onlineUrl>https://hoppers.speciesfile.org/</onlineUrl>
+        </metadataProvider>
+        <pubDate>
+                2026-11-11
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>World Auchenorrhyncha Database</para>
+        </abstract>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://hoppers.speciesfile.org/</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://sfg.taxonworks.org/api/v1/downloads/dwc_archive_complete?project_token=ZEJhFp9sq8kBfks15qAbAg</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Geographic Coverage</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Taxonomic Coverage</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Suborder</taxonRankName>
+                    <taxonRankValue>Auchenorrhyncha</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <contact>
+            <individualName>
+                <givenName>Dmitry</givenName>
+                <surName>Dmitriev</surName>
+            </individualName>
+            <organizationName>University of Illinois at Urbana-Champaign, Illinois Natural History Survey</organizationName>
+            <positionName>Insect Systematist</positionName>
+            <address>
+                <deliveryPoint>1816 S. Oak St.</deliveryPoint>
+                <city>Champaign</city>
+                <administrativeArea>Illinois</administrativeArea>
+                <postalCode>61820</postalCode>
+                <country>UNITED_STATES</country>
+            </address>
+            <electronicMailAddress>arboridia@gmail.com</electronicMailAddress>
+            <onlineUrl>https://hoppers.speciesfile.org/</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:15Z</dateStamp>
+                <citation identifier="https://hoppers.speciesfile.org/">Dmitriev D (2026). World Auchenorrhyncha Database. Species File Group. Occurrence dataset https://doi.org/10.15468/a33ezr accessed via GBIF.org on 2026-11-26.</citation>
+                <resourceLogoUrl>https://hoppers.speciesfile.org/images/insect_logo_rounded_clean.svg</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

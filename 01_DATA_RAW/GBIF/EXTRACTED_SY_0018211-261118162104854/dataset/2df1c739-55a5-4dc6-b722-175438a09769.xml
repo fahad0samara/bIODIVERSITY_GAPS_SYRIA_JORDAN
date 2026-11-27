@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="2df1c739-55a5-4dc6-b722-175438a09769"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.11646/zootaxa.4161.3.5</alternateIdentifier>
+        <alternateIdentifier>38245</alternateIdentifier>
+        <alternateIdentifier>2df1c739-55a5-4dc6-b722-175438a09769</alternateIdentifier>
+        <alternateIdentifier>10.15468/x3yoj7</alternateIdentifier>
+        <alternateIdentifier>6CB6DB5C-1243-4D10-AC97-4B5CA1F31802</alternateIdentifier>
+        <alternateIdentifier>083E6C46FFF32846FFF8FFC9FFA9143F</alternateIdentifier>
+        <title>The bees of the genus Colletes Latreille (Hymenoptera: Colletidae) of the Caucasus region</title>
+        <creator>
+            <individualName>
+                <givenName>Michael</givenName>
+                <surName>Kuhlmann</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Maxim Yu.</givenName>
+                <surName>Proshchalykin</surName>
+            </individualName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>plazi</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Magnolia Press</organizationName>
+            <address>
+                <deliveryPoint>St. Lukes 1346</deliveryPoint>
+                <city>Auckland</city>
+                <country>NEW_ZEALAND</country>
+            </address>
+            <electronicMailAddress>magnolia@mapress.com</electronicMailAddress>
+            <onlineUrl>https://www.mapress.com/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2016-12-31
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Kuhlmann, Michael, Proshchalykin, Maxim Yu. (2016): The bees of the genus Colletes Latreille (Hymenoptera: Colletidae) of the Caucasus region. Zootaxa 4161 (3): 367-385, DOI: 10.11646/zootaxa.4161.3.5</para><para>Abstract</para><para>Information about bees of the genus Colletes in the Caucasus region is summarized. Two new species are described from Azerbaijan: Colletes jovel Kuhlmann &amp; Proshchalykin, sp. nov. and C. longimala Kuhlmann &amp; Proshchalykin, sp. nov. Nine species are newly recorded from Caucasus: C. asiaticus Kuhlmann 1999, C. brevigena Noskiewicz 1936, C. cariniger Pérez 1903, C. glaber Warncke 1978, C. idoneus Cockerell 1922, C. inexpectatus Noskiewicz 1936, C. meyeri Noskiewicz 1936, C. schwarzi Kuhlmann 2002, and C. wahrmani Noskiewicz 1959. A total of 50 species are currently known from this area.</para><para>Key words: Apiformes, melittofauna, new species, Palaearctic Region, taxonomy</para>
+        </abstract>
+        <keywordSet>
+            <keyword>new species</keyword>
+            <keyword>melittofauna</keyword>
+            <keyword>taxonomy</keyword>
+            <keyword>Palaearctic Region</keyword>
+            <keyword>Apiformes</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/083E6C46FFF32846FFF8FFC9FFA9143F</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/083E6C46FFF32846FFF8FFC9FFA9143F.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:13Z</dateStamp>
+                <citation>Kuhlmann M, Proshchalykin M Y, plazi (2016). The bees of the genus Colletes Latreille (Hymenoptera: Colletidae) of the Caucasus region. Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.11646/zootaxa.4161.3.5 accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

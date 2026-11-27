@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="06f01240-3595-441f-9067-a72133e5e4ab"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/tczpum</alternateIdentifier>
+        <alternateIdentifier>315064</alternateIdentifier>
+        <alternateIdentifier>0CD983BDB57E531C8FDC65BDB142A442</alternateIdentifier>
+        <title>The genus Andrena Fabricius, 1775 in the southern Balkans (Hymenoptera, Andrenidae)</title>
+        <creator>
+            <individualName>
+                <givenName>Thomas J.</givenName>
+                <surName>Wood</surName>
+            </individualName>
+            <userId directory="https://orcid.org/">0000-0001-5653-224X</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>pensoft</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Pensoft Publishers</organizationName>
+            <address>
+                <deliveryPoint>Prof. Georgi Zlatarski Street 12</deliveryPoint>
+                <city>Sofia</city>
+                <postalCode>1700</postalCode>
+                <country>BULGARIA</country>
+            </address>
+            <electronicMailAddress>info@pensoft.net</electronicMailAddress>
+            <onlineUrl>https://www.pensoft.net</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2026-04-29
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Wood, Thomas J. (2026): The genus Andrena Fabricius, 1775 in the southern Balkans (Hymenoptera, Andrenidae). Journal of Hymenoptera Research 99: 249-604, DOI: 10.3897/jhr.99.179503</para><para>Abstract</para><para>The southern Balkans (here comprising the countries of Albania, North Macedonia, Bulgaria, and Greece including the Greek islands) are known for their large bee faunas due to their mixture of Mediterranean, sub-Mediterranean, temperate, and montane habitats. The bee genus Andrena is particularly species-rich in this region, but has lacked a comprehensive modern revision. Here the fauna is comprehensively revised, producing a total of 273 species, with national totals of 243 (Greece), 186 (Bulgaria), 153 (North Macedonia), and 116 (Albania). A full identification key is presented to stimulate further work. The following taxonomic changes are necessary after genetic investigation and inspection of type material: Andrena (Graecandrena) repressa Warncke, 1975, stat. nov.; Andrena (Limbandrena) toelgiana Friese, 1921, sp. resurr.; Andrena (Holandrena) decipiens Schenck, 1861 &amp;#61; Andrena (Holandrena) flavilabris Schenck, 1874, syn. nov., Andrena (Holandrena) forsterella Osytshnjuk, 1978 &amp;#61; Andrena (Holandrena) wilhelmi Schuberth, 1995, syn. nov.; Andrena (Lepidandrena) caprimulga Warncke, 1975 &amp;#61; Andrena (Lepidandrena) statusa Gusenleitner, 1998, syn. nov.; Andrena (Melandrena) creticola stat. rev.; Andrena (Notandrena) meridionalis Dalla Torre &amp; Friese, 1895, sp. resurr. &amp;#61; A. (Notandrena) langadensis Warncke, 1965, syn. nov.; Andrena (Notandrena) albipila Warncke, 1967, stat. nov.; Andrena (Notandrena) clanga Warncke, 1965, stat. nov.; Andrena (Notandrena) oblonga Warncke, 1967, stat. nov.; Andrena (Ulandrena) subglobosa Dours, 1873, sp. resurr. &amp;#61; A. (Ulandrena) kriechbaumeri Schmiedeknecht, 1883, syn. nov.; and Andrena (Campylogaster) erberi Morawitz, 1871 &amp;#61; Andrena kozarovi Nedialkov, 1914, syn. nov. Six new species are described: Andrena (Cryptandrena) testudo sp. nov. (Greece: Crete), Andrena (Euandrena) bulgarica sp. nov. (Bulgaria and Greece), Andrena (Euandrena) obscuricrus sp. nov. (Greece: Crete), Andrena (Graecandrena) cretica sp. nov. (Greece: Crete), Andrena (Lepidandrena) haladai sp. nov. (Greece), and Andrena (incertae sedis) lasithi sp. nov. (Greece: Crete). Finally, Leucandrena Haeckel, 1872, a name for a group of sponges, is considered to be a nomen oblitum and Andrena Subgenus Leucandrena Hedicke, 1933 is considered to be a nomen protectum. The final regional species total includes 28 endemic species (10.3 %), giving the southern Balkans a comparable but slightly lower endemism rate than the Iberian Peninsula (15.7 %) and Morocco (12.2 %), but with a meaningfully higher species density per unit area, highlighting the southern Balkans as a global hotspot for the genus Andrena.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Balkan endemic species</keyword>
+            <keyword>DNA barcoding</keyword>
+            <keyword>solitary bees</keyword>
+            <keyword>Cryptic species</keyword>
+            <keyword>taxonomy</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/0CD983BDB57E531C8FDC65BDB142A442</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/0CD983BDB57E531C8FDC65BDB142A442.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:40Z</dateStamp>
+                <citation>Wood T J, pensoft (2026). The genus Andrena Fabricius, 1775 in the southern Balkans (Hymenoptera, Andrenidae). Journal of Hymenoptera Research. Checklist dataset https://doi.org/10.15468/tczpum accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

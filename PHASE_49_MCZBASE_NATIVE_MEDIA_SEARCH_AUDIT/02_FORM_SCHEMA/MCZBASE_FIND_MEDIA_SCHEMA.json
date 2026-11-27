@@ -1,0 +1,726 @@
+{
+  "forms": [
+    {
+      "action": "/login.cfm",
+      "method": "post",
+      "id": null,
+      "inputs": [
+        {
+          "tag": "input",
+          "name": "action",
+          "id": null,
+          "type": "hidden",
+          "value": "signIn"
+        },
+        {
+          "tag": "input",
+          "name": "username",
+          "id": "username",
+          "type": "text",
+          "value": null
+        },
+        {
+          "tag": "input",
+          "name": "password",
+          "id": "password",
+          "type": "password",
+          "value": null
+        },
+        {
+          "tag": "input",
+          "name": null,
+          "id": "login",
+          "type": "submit",
+          "value": "Log In"
+        }
+      ]
+    },
+    {
+      "action": "/login.cfm",
+      "method": "post",
+      "id": null,
+      "inputs": [
+        {
+          "tag": "input",
+          "name": "action",
+          "id": null,
+          "type": "hidden",
+          "value": "signIn"
+        },
+        {
+          "tag": "input",
+          "name": "mode",
+          "id": null,
+          "type": "hidden",
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "name": "gotopage",
+          "id": null,
+          "type": "hidden",
+          "value": "/media/findMedia.cfm"
+        },
+        {
+          "tag": "input",
+          "name": "username",
+          "id": "username",
+          "type": "text",
+          "value": null
+        },
+        {
+          "tag": "input",
+          "name": "password",
+          "id": "password",
+          "type": "password",
+          "value": null
+        },
+        {
+          "tag": "input",
+          "name": null,
+          "id": "login",
+          "type": "submit",
+          "value": "Log In"
+        },
+        {
+          "tag": "input",
+          "name": null,
+          "id": "create_account",
+          "type": "submit",
+          "value": "Register"
+        }
+      ]
+    },
+    {
+      "action": null,
+      "method": null,
+      "id": "searchForm",
+      "inputs": [
+        {
+          "tag": "input",
+          "name": "method",
+          "id": null,
+          "type": "hidden",
+          "value": "getMedia"
+        },
+        {
+          "tag": "input",
+          "name": "media_uri",
+          "id": "media_uri",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "name": "media_id",
+          "id": "media_id",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "select",
+          "name": "media_type",
+          "id": "media_type",
+          "type": null,
+          "value": null
+        },
+        {
+          "tag": "select",
+          "name": "mime_type",
+          "id": "mime_type",
+          "type": null,
+          "value": null
+        },
+        {
+          "tag": "select",
+          "name": "protocol",
+          "id": "protocol",
+          "type": null,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "name": "hostname",
+          "id": "hostname",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "name": "path",
+          "id": "path",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "name": "filename",
+          "id": "filename",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "select",
+          "name": "extension",
+          "id": "extension",
+          "type": null,
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "input",
+          "name": "original_filename",
+          "id": "original_filename",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "input",
+          "name": "description",
+          "id": "description",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "name": "keywords",
+          "id": "keywords",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "input",
+          "name": "subject",
+          "id": "subject",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "input",
+          "name": "aspect",
+          "id": "aspect",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "input",
+          "name": "height",
+          "id": "height",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "input",
+          "name": "width",
+          "id": "width",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "input",
+          "name": "light_source",
+          "id": "light_source",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "name": "preview_uri",
+          "id": "preview_uri",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "input",
+          "name": "remarks",
+          "id": "remarks",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "select",
+          "name": "media_label_type",
+          "id": "media_label_type",
+          "type": null,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "name": "media_label_value",
+          "id": "media_label_value",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "input",
+          "name": "md5hash",
+          "id": "md5hash",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "name": "created_by_agent_name",
+          "id": "created_by_agent_name",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "name": "created_by_agent_id",
+          "id": "created_by_agent_id",
+          "type": "hidden",
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "name": "made_date",
+          "id": "made_date",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "name": "to_made_date",
+          "id": "to_made_date",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "name": "collection_object_id",
+          "id": "collection_object_id",
+          "type": "hidden",
+          "value": ""
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "input",
+          "name": "related_cataloged_item",
+          "id": "related_cataloged_item",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "select",
+          "name": "media_relationship_type",
+          "id": "media_relationship_type",
+          "type": null,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "name": "media_relationship_value",
+          "id": "media_relationship_value",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "name": "media_relationship_id",
+          "id": "media_relationship_id",
+          "type": "hidden",
+          "value": ""
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        },
+        {
+          "tag": "select",
+          "name": "media_relationship_type_1",
+          "id": "media_relationship_type_1",
+          "type": null,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "name": "media_relationship_value_1",
+          "id": "media_relationship_value_1",
+          "type": "text",
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "name": "media_relationship_id_1",
+          "id": "media_relationship_id_1",
+          "type": "hidden",
+          "value": ""
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": "searchButton",
+          "type": "submit",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "reset",
+          "value": null
+        },
+        {
+          "tag": "button",
+          "name": null,
+          "id": null,
+          "type": "button",
+          "value": null
+        }
+      ]
+    }
+  ],
+  "scripts": [
+    "https://www.googletagmanager.com/gtag/js?id=UA-11397952-1",
+    "/lib/jquery/jquery-3.7.1.min.js",
+    "/lib/jquery-ui-1.14.1/jquery-ui.js",
+    "/lib/bootstrap/bootstrap-4.6.2-dist/js/bootstrap.bundle.min.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxcore.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxdata.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxbuttons.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxscrollbar.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxmenu.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxdata.export.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.filter.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.edit.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.sort.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.selection.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.export.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.storage.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxcombobox.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.pager.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.grouping.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.aggregates.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.columnsresize.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.columnsreorder.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxwindow.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/globalization/globalize.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxlistbox.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxdropdownlist.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxdraw.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxchart.core.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxdatetimeinput.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxdate.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxslider.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxpanel.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxinput.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxdragdrop.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxcalendar.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxtree.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxinput.js",
+    "/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxexport.js",
+    "/shared/js/shared-scripts.js?v=20261123214933",
+    "/shared/js/media-zoom.js?v=20261023213734",
+    "/media/js/media.js?v=20261022180839",
+    "/shared/js/wikiDrawer.js"
+  ],
+  "links": [
+    "#content",
+    "http://www.harvard.edu/",
+    "https://www.mcz.harvard.edu",
+    "/",
+    "https://www.mcz.harvard.edu",
+    "/SpecimensHTML.cfm",
+    "/specimens/browseSpecimens.cfm?target=noscript",
+    "https://mcz.harvard.edu/database",
+    "/info/HowToCite.cfm",
+    "#",
+    "/Specimens.cfm",
+    "/SpecimenSearch.cfm",
+    "/Taxa.cfm",
+    "/media/findMedia.cfm",
+    "/MediaSearch.cfm",
+    "/showLocality.cfm",
+    "/Agents.cfm",
+    "/Publications.cfm",
+    "/Projects.cfm",
+    "#",
+    "/specimens/browseSpecimens.cfm",
+    "/grouping/index.cfm",
+    "/collections/index.cfm",
+    "#",
+    "https://mcz.harvard.edu/database",
+    "/info/HowToCite.cfm",
+    "/vocabularies/ControlledVocabulary.cfm",
+    "/specimens/viewSpecimenSearchMetadata.cfm?action=search&execute=true&method=getcf_spec_search_cols&access_role=PUBLIC",
+    "/collections/index.cfm",
+    "/info/api.cfm",
+    "https://mcz.harvard.edu/acknowledgment-harmful-content",
+    "/info/HowToCite.cfm",
+    "/info/bugs.cfm",
+    "https://mcz.harvard.edu/privacy-policy",
+    "https://mcz.harvard.edu/user-agreement",
+    "http://accessibility.harvard.edu/",
+    "http://www.harvard.edu/reporting-copyright-infringements",
+    "#"
+  ],
+  "endpoint_like_strings": [
+    "&#x2f;media&#x2f;findMedia.cfm",
+    ".cfm",
+    "/Agents.cfm",
+    "/MediaSearch.cfm",
+    "/Projects.cfm",
+    "/Publications.cfm",
+    "/SpecimenSearch.cfm",
+    "/Specimens.cfm",
+    "/SpecimensHTML.cfm",
+    "/Taxa.cfm",
+    "/collections/index.cfm",
+    "/grouping/index.cfm",
+    "/info/HowToCite.cfm",
+    "/info/api.cfm",
+    "/info/bugs.cfm",
+    "/login.cfm",
+    "/media/findMedia.cfm",
+    "/media/findMedia.cfm?execute=true&",
+    "/showLocality.cfm",
+    "/specimens/browseSpecimens.cfm",
+    "/specimens/browseSpecimens.cfm?target=noscript",
+    "/specimens/viewSpecimenSearchMetadata.cfm?action=search&execute=true&method=getcf_spec_search_cols&access_role=PUBLIC",
+    "/vocabularies/ControlledVocabulary.cfm",
+    "https://mczbase.mcz.harvard.edu/media/findMedia.cfm"
+  ],
+  "mentions_catalog": true,
+  "mentions_search": true
+}

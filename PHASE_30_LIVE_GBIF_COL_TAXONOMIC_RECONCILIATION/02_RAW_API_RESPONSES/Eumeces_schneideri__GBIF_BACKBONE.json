@@ -1,0 +1,234 @@
+{
+  "name": "Eumeces schneideri",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Eumeces+schneideri&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:38:02.587266+00:00",
+  "response": {
+    "usage": {
+      "key": "9091473",
+      "name": "Eumeces schneideri Boulenger, 1887",
+      "canonicalName": "Eumeces schneideri",
+      "authorship": "Boulenger, 1887",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "SYNONYM",
+      "genericName": "Eumeces",
+      "specificEpithet": "schneideri",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Eumeces</i> <i>schneideri</i> Boulenger, 1887"
+    },
+    "acceptedUsage": {
+      "key": "9032472",
+      "name": "Eumeces schneiderii (Daudin, 1802)",
+      "canonicalName": "Eumeces schneiderii",
+      "authorship": "(Daudin, 1802)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "genericName": "Eumeces",
+      "specificEpithet": "schneiderii",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Eumeces</i> <i>schneiderii</i> (Daudin, 1802)"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "44",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "11592253",
+        "name": "Squamata",
+        "rank": "CLASS"
+      },
+      {
+        "key": "9115",
+        "name": "Scincidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "9068937",
+        "name": "Eumeces",
+        "rank": "GENUS"
+      },
+      {
+        "key": "9032472",
+        "name": "Eumeces schneiderii",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 98,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=0; score=114; nextMatch=4",
+      "timeTaken": 10,
+      "alternatives": [
+        {
+          "usage": {
+            "key": "9032472",
+            "name": "Eumeces schneiderii (Daudin, 1802)",
+            "canonicalName": "Eumeces schneiderii",
+            "authorship": "(Daudin, 1802)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Eumeces",
+            "specificEpithet": "schneiderii",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Eumeces</i> <i>schneiderii</i> (Daudin, 1802)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9115",
+              "name": "Scincidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "9068937",
+              "name": "Eumeces",
+              "rank": "GENUS"
+            },
+            {
+              "key": "9032472",
+              "name": "Eumeces schneiderii",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 95,
+            "note": "Similarity: name=100; authorship=0; classification=-2; rank=6; status=1; score=105",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "LEAST_CONCERN",
+              "statusCode": "LC",
+              "sourceId": "157289"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "11052867",
+            "name": "Eumelus schneideri Kuwert, 1898",
+            "canonicalName": "Eumelus schneideri",
+            "authorship": "Kuwert, 1898",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Eumelus",
+            "specificEpithet": "schneideri",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Eumelus</i> <i>schneideri</i> Kuwert, 1898"
+          },
+          "acceptedUsage": {
+            "key": "6991427",
+            "name": "Passalus schneideri (Kuwert, 1898)",
+            "canonicalName": "Passalus schneideri",
+            "authorship": "(Kuwert, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Passalus",
+            "specificEpithet": "schneideri",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Passalus</i> <i>schneideri</i> (Kuwert, 1898)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "54",
+              "name": "Arthropoda",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "216",
+              "name": "Insecta",
+              "rank": "CLASS"
+            },
+            {
+              "key": "1470",
+              "name": "Coleoptera",
+              "rank": "ORDER"
+            },
+            {
+              "key": "3262948",
+              "name": "Passalidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "1093967",
+              "name": "Passalus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "6991427",
+              "name": "Passalus schneideri",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 69,
+            "note": "Similarity: name=65; authorship=0; classification=-2; rank=6; status=0; score=69",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true
+        }
+      ],
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 11,
+        "nameParse": 0,
+        "luceneMatch": 11
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "NOT_EVALUATED",
+        "statusCode": "NE"
+      }
+    ],
+    "synonym": true
+  }
+}

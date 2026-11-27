@@ -1,0 +1,276 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/3024754491",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:16.635159+00:00",
+  "data": {
+    "key": 3024754491,
+    "datasetKey": "98db0c34-403c-448d-9ac7-e8546abd6e63",
+    "publishingOrgKey": "e88c96a3-5884-4e51-a580-e417ca4c9eed",
+    "networkKeys": [
+      "17abcf75-2f1e-46dd-bf75-a5b21dd02655",
+      "2b7c7b4f-4d4f-40d3-94de-c28b6fa054a6"
+    ],
+    "installationKey": "712ce2e3-1409-45c1-9bd4-904991c8aa19",
+    "hostingOrganizationKey": "e88c96a3-5884-4e51-a580-e417ca4c9eed",
+    "publishingCountry": "BE",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-30T08:41:51.305+00:00",
+    "lastParsed": "2026-11-05T13:37:10.387+00:00",
+    "crawlId": 203,
+    "extensions": {
+      "http://rs.iobis.org/obis/terms/ExtendedMeasurementOrFact": [
+        {
+          "http://rs.tdwg.org/dwc/terms/measurementUnit": "Number of individuals in container",
+          "http://rs.tdwg.org/dwc/terms/measurementType": "count",
+          "http://rs.tdwg.org/dwc/terms/occurrenceID": "https://darwin.naturalsciences.be/uri/object/7baac2d1-b432-4aac-b7f7-da22b958c92b",
+          "http://rs.iobis.org/obis/terms/measurementTypeID": "vocab.nerc.ac.uk/collection/P01/current/OCOUNT01",
+          "http://rs.tdwg.org/dwc/terms/measurementValue": "1"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/measurementType": "lifestage",
+          "http://rs.tdwg.org/dwc/terms/occurrenceID": "https://darwin.naturalsciences.be/uri/object/7baac2d1-b432-4aac-b7f7-da22b958c92b",
+          "http://rs.iobis.org/obis/terms/measurementTypeID": "vocab.nerc.ac.uk/collection/P01/current/LSTAGE01",
+          "http://rs.tdwg.org/dwc/terms/measurementValue": "unknown",
+          "http://rs.iobis.org/obis/terms/measurementValueID": "http://vocab.nerc.ac.uk/collection/S11/current/S1152"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/measurementType": "sex",
+          "http://rs.tdwg.org/dwc/terms/occurrenceID": "https://darwin.naturalsciences.be/uri/object/7baac2d1-b432-4aac-b7f7-da22b958c92b",
+          "http://rs.iobis.org/obis/terms/measurementTypeID": "vocab.nerc.ac.uk/collection/P01/current/ENTSEX01",
+          "http://rs.tdwg.org/dwc/terms/measurementValue": "unknown",
+          "http://rs.iobis.org/obis/terms/measurementValueID": "http://vocab.nerc.ac.uk/collection/S10/current/S104"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "sex": "Indeterminate",
+    "lifeStage": "Unknown",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "7NZRK",
+          "name": "Clausilia Draparnaud, 1805",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Draparnaud, 1805",
+          "formattedName": "<i>Clausilia</i> Draparnaud, 1805"
+        },
+        "acceptedUsage": {
+          "key": "7NZRK",
+          "name": "Clausilia Draparnaud, 1805",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Draparnaud, 1805",
+          "formattedName": "<i>Clausilia</i> Draparnaud, 1805"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "M2L",
+            "name": "Mollusca",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "7NF3Y",
+            "name": "Gastropoda",
+            "rank": "CLASS"
+          },
+          {
+            "key": "7NVXJ",
+            "name": "Heterobranchia",
+            "rank": "SUBCLASS"
+          },
+          {
+            "key": "CFV7Q",
+            "name": "Euthyneura",
+            "rank": "INFRACLASS"
+          },
+          {
+            "key": "7VBDS",
+            "name": "Tectipleura",
+            "rank": "SUBTERCLASS"
+          },
+          {
+            "key": "7NVXY",
+            "name": "Eupulmonata",
+            "rank": "SUPERORDER"
+          },
+          {
+            "key": "7NW27",
+            "name": "Clausilioidei",
+            "rank": "INFRAORDER"
+          },
+          {
+            "key": "7NXJH",
+            "name": "Clausiliinae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "7NYDM",
+            "name": "Clausiliini",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "7NZRK",
+            "name": "Clausilia",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "3243939",
+          "name": "Clausiliidae",
+          "rank": "FAMILY",
+          "code": "ZOOLOGICAL",
+          "formattedName": "<i>Clausiliidae</i>"
+        },
+        "acceptedUsage": {
+          "key": "3243939",
+          "name": "Clausiliidae",
+          "rank": "FAMILY",
+          "code": "ZOOLOGICAL",
+          "formattedName": "<i>Clausiliidae</i>"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "52",
+            "name": "Mollusca",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "225",
+            "name": "Gastropoda",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1456",
+            "name": "Stylommatophora",
+            "rank": "ORDER"
+          },
+          {
+            "key": "3243939",
+            "name": "Clausiliidae",
+            "rank": "FAMILY"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      }
+    },
+    "taxonKey": 3243939,
+    "kingdomKey": 1,
+    "phylumKey": 52,
+    "classKey": 225,
+    "orderKey": 1456,
+    "familyKey": 3243939,
+    "acceptedTaxonKey": 3243939,
+    "scientificName": "Clausiliidae",
+    "acceptedScientificName": "Clausiliidae",
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "order": "Stylommatophora",
+    "family": "Clausiliidae",
+    "taxonRank": "FAMILY",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "1905-01-01T00:00:00",
+    "decimalLatitude": 35.0,
+    "decimalLongitude": 38.0,
+    "coordinateUncertaintyInMeters": 999999.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.8_1",
+        "name": "Hamah"
+      },
+      "level2": {
+        "gid": "SYR.8.5_1",
+        "name": "Salamiyah"
+      }
+    },
+    "distanceFromCentroidInMeters": 0.0,
+    "issues": [
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_MATCH_HIGHERRANK"
+    ],
+    "lastInterpreted": "2026-11-05T13:37:10.387+00:00",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "organismQuantity": 1.0,
+    "organismQuantityType": "SpecimensInContainer",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "https://darwin.naturalsciences.be/uri/object/7baac2d1-b432-4aac-b7f7-da22b958c92b"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "c2bfdeef-9c03-435e-8465-c483dadd6995",
+    "collectionKey": "8c49fd2c-4da9-4779-96bc-d363d85f67f4",
+    "isInCluster": false,
+    "datasetID": "be_rbins_invertebrates_mollusca",
+    "identifiedBy": "Colbeau",
+    "preparations": "container type: plateau-caisse; preservation method: dry",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Gastropoda",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "rightsHolder": "Royal Belgian Institute of Natural Sciences",
+    "identifier": "https://darwin.naturalsciences.be/uri/object/7baac2d1-b432-4aac-b7f7-da22b958c92b",
+    "recordNumber": "urn:catalog:RBINS:IG:7065/bis",
+    "institutionID": "https://ror.org/02y22ws83",
+    "nomenclaturalCode": "ICZN",
+    "http://unknown.org/crawl_attempt": "279",
+    "locality": "Syria",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "fieldNumber": "7065",
+    "collectionCode": "INV-MOL",
+    "verbatimLocality": "Syria, Syrie",
+    "gbifID": "3024754491",
+    "occurrenceID": "https://darwin.naturalsciences.be/uri/object/7baac2d1-b432-4aac-b7f7-da22b958c92b",
+    "catalogNumber": "HIST.809",
+    "disposition": "Present",
+    "institutionCode": "RBINS",
+    "locationID": "http://www.geonames.org/163843",
+    "ownerInstitutionCode": "RBINS",
+    "collectionID": "8c49fd2c-4da9-4779-96bc-d363d85f67f4",
+    "materialEntityID": "7baac2d1-b432-4aac-b7f7-da22b958c92b",
+    "parentNameUsage": "Clausilia Draparnaud, 1805"
+  }
+}

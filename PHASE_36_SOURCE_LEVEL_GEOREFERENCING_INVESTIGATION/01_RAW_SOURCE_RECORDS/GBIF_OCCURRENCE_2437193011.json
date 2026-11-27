@@ -1,0 +1,235 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/2437193011",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:29.069340+00:00",
+  "data": {
+    "key": 2437193011,
+    "datasetKey": "4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+    "publishingOrgKey": "215fad6d-884d-4127-9635-fad209824cdf",
+    "networkKeys": [
+      "8e30b684-6a54-4aba-aa73-66201c2c736e"
+    ],
+    "installationKey": "19893c10-381e-4534-9bb8-6c37d03ad29e",
+    "hostingOrganizationKey": "3c5e4331-7f2f-4a8d-aa56-81ece7014fc8",
+    "publishingCountry": "AU",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-20T01:40:40.182+00:00",
+    "lastParsed": "2026-11-20T02:00:11.823+00:00",
+    "crawlId": 691,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "68Z",
+          "name": "Amaranthaceae Juss.",
+          "rank": "FAMILY",
+          "code": "BOTANICAL",
+          "authorship": "Juss.",
+          "formattedName": "<i>Amaranthaceae</i> Juss."
+        },
+        "acceptedUsage": {
+          "key": "68Z",
+          "name": "Amaranthaceae Juss.",
+          "rank": "FAMILY",
+          "code": "BOTANICAL",
+          "authorship": "Juss.",
+          "formattedName": "<i>Amaranthaceae</i> Juss."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "VW",
+            "name": "Caryophyllales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "68Z",
+            "name": "Amaranthaceae",
+            "rank": "FAMILY"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "3064",
+          "name": "Amaranthaceae",
+          "rank": "FAMILY",
+          "code": "BOTANICAL",
+          "formattedName": "<i>Amaranthaceae</i>"
+        },
+        "acceptedUsage": {
+          "key": "3064",
+          "name": "Amaranthaceae",
+          "rank": "FAMILY",
+          "code": "BOTANICAL",
+          "formattedName": "<i>Amaranthaceae</i>"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "422",
+            "name": "Caryophyllales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "3064",
+            "name": "Amaranthaceae",
+            "rank": "FAMILY"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 3064,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 422,
+    "familyKey": 3064,
+    "acceptedTaxonKey": 3064,
+    "scientificName": "Amaranthaceae",
+    "acceptedScientificName": "Amaranthaceae",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Caryophyllales",
+    "family": "Amaranthaceae",
+    "taxonRank": "FAMILY",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "2019-04-02T00:00:00",
+    "decimalLatitude": 33.5,
+    "decimalLongitude": 36.25,
+    "coordinatePrecision": 0.0166666667,
+    "coordinateUncertaintyInMeters": 10000.0,
+    "continent": "ASIA",
+    "stateProvince": "Dimashq",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "year": 1856,
+    "month": 8,
+    "day": 9,
+    "eventDate": "1856-08-09",
+    "startDayOfYear": 222,
+    "endDayOfYear": 222,
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_CONCEPT_ID_NOT_FOUND"
+    ],
+    "modified": "2019-04-02T14:22:56.000+00:00",
+    "lastInterpreted": "2026-11-20T02:00:11.823+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "e9e2836c-4f4e-4cd7-b4dd-6f33515eab40"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "collectionKey": "7777d910-553a-45ac-b0e5-635261c1e992",
+    "isInCluster": false,
+    "recordedBy": "Gaillardot, C.",
+    "identifiedBy": "Macheda, D.R.",
+    "preparations": "Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "OCEANIA",
+    "rightsHolder": "Royal Botanic Gardens Board",
+    "eventID": "671870c0-076d-49ec-8797-161f57a6fd57",
+    "institutionID": "https://scientific-collections.gbif.org/institution/70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "gbifID": "2437193011",
+    "type": "PhysicalObject",
+    "catalogNumber": "MEL 2456154A",
+    "vernacularName": "Foxtails",
+    "institutionCode": "MEL",
+    "taxonConceptID": "https://id.biodiversity.org.au/taxon/apni/51735668",
+    "identifier": "e9e2836c-4f4e-4cd7-b4dd-6f33515eab40",
+    "recordNumber": "s.n.",
+    "nomenclaturalCode": "ICN",
+    "http://unknown.org/crawl_attempt": "691",
+    "http://unknown.org/taxonRankID": "5000",
+    "georeferenceProtocol": "GeoNames",
+    "verbatimSRS": "epsg:4326",
+    "locality": "Talus pierreux du jardin Boustan el Nashé à Mezzé [=Al Mazzah] près de Damas, Syrie.",
+    "verbatimCoordinateSystem": "degrees decimal minutes",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "verbatimLocality": "Talus pierreux du jardin Boustan el Nashé à Mezzé [=Al Mazzah] près de Damas, Syrie.",
+    "collectionCode": "MEL",
+    "occurrenceID": "e9e2836c-4f4e-4cd7-b4dd-6f33515eab40",
+    "previousIdentifications": "Salsola vermiculata var. villosa (Schult.) Moq., Salsola vermiculata L. v. villosa Moq.-Tand. (Boiss.)",
+    "locationID": "6e12db2f-260f-4b31-910a-58701afe6323",
+    "higherClassification": "Eukarya | Plantae | Viridaeplantae | Streptophyta | Embryophyta | Tracheophyta | Spermatophytina | Angiospermae | Magnoliopsida | Caryophyllales | Amaranthaceae | Caroxylon",
+    "collectionID": "https://scientific-collections.gbif.org/collection/7777d910-553a-45ac-b0e5-635261c1e992",
+    "identificationID": "b275ca87-5a2a-4ba3-9bc1-0f0d99343df4"
+  }
+}

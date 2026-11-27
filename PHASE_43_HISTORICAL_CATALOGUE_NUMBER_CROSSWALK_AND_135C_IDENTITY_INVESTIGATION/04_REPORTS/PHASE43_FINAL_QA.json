@@ -1,0 +1,25 @@
+{
+  "phase": 43,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "records_compared": 7,
+  "135c_records": 6,
+  "235b_direct_image_record": "MCZ:Ent:543980",
+  "235c_historical_taxon": "Patapius spinosus",
+  "135c_identity_resolved": false,
+  "catalogue_number_equivalence_established": false,
+  "phase42_manifest_entries": 28,
+  "phase42_manifest_failures": 0,
+  "coordinates_changed": 0,
+  "candidate_reassignments": 0,
+  "priority_changes": 0,
+  "field_approvals": 0,
+  "limitations": [
+    "No original label images for the six 135-c MCZ records were found in prior GBIF media checks.",
+    "The six 135-c occurrence records are identified only to Monomorium genus in GBIF.",
+    "The Hoberlandt 1983 235-c publication concerns Patapius spinosus, a different order/family from the MCZ ant records.",
+    "The 235-b direct label image belongs to Tetramorium caespitum, not Monomorium."
+  ],
+  "output_manifest_entries": 8,
+  "output_manifest_hash_failures": 0,
+  "output_manifest_verified": true
+}

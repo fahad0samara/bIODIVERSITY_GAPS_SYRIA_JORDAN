@@ -1,0 +1,71 @@
+{
+  "checked": 13,
+  "failures": [],
+  "files": {
+    "00_PROJECT_FOUNDATION\\DATA_AVAILABILITY_REPORT.md": {
+      "expected": "ae9e9dae65dc059fad45c6afb758ce7bc69e0721fabc225a34410b12bc9db517",
+      "actual": "ae9e9dae65dc059fad45c6afb758ce7bc69e0721fabc225a34410b12bc9db517",
+      "match": true
+    },
+    "00_PROJECT_FOUNDATION\\DATA_QUALITY_FRAMEWORK.md": {
+      "expected": "f3ecc3377bb29548cb8c6fa6e1c2501a23dca12850ba8ad45ad86ea2ef731387",
+      "actual": "f3ecc3377bb29548cb8c6fa6e1c2501a23dca12850ba8ad45ad86ea2ef731387",
+      "match": true
+    },
+    "00_PROJECT_FOUNDATION\\DATA_SOURCE_REGISTER.md": {
+      "expected": "f6f9cfbc3650c7bf972adabed8da08c9fbbbf02f88ba0c3a43548848771e00a0",
+      "actual": "f6f9cfbc3650c7bf972adabed8da08c9fbbbf02f88ba0c3a43548848771e00a0",
+      "match": true
+    },
+    "00_PROJECT_FOUNDATION\\DECISION_LOG.md": {
+      "expected": "2842f8c2463b40d1fd90b2a2494f5bb9b4def9cc397a42b264a82449b4938976",
+      "actual": "2842f8c2463b40d1fd90b2a2494f5bb9b4def9cc397a42b264a82449b4938976",
+      "match": true
+    },
+    "00_PROJECT_FOUNDATION\\GBIF_LIVE_DISCOVERY.json": {
+      "expected": "30ebebf2716654c4c64e8c43db70c9f2d897cd372140183a26226912eb9c5d03",
+      "actual": "30ebebf2716654c4c64e8c43db70c9f2d897cd372140183a26226912eb9c5d03",
+      "match": true
+    },
+    "00_PROJECT_FOUNDATION\\PHASE_00_REPORT.md": {
+      "expected": "bba17a67619f3a21a390487b0da4830ba90f24e9159b9919b7a7a60e83e36037",
+      "actual": "bba17a67619f3a21a390487b0da4830ba90f24e9159b9919b7a7a60e83e36037",
+      "match": true
+    },
+    "00_PROJECT_FOUNDATION\\PROJECT_CHARTER.md": {
+      "expected": "91582fb4d6c36975f325ce92c29f709e385a40aaaa3557c903e9182aaa41fbf9",
+      "actual": "91582fb4d6c36975f325ce92c29f709e385a40aaaa3557c903e9182aaa41fbf9",
+      "match": true
+    },
+    "00_PROJECT_FOUNDATION\\PROJECT_ROADMAP.md": {
+      "expected": "8c1fcecc893500ae8d641f0a9dcd4ca89bf3eefa7e79f9439d78670c85a8a5f2",
+      "actual": "8c1fcecc893500ae8d641f0a9dcd4ca89bf3eefa7e79f9439d78670c85a8a5f2",
+      "match": true
+    },
+    "00_PROJECT_FOUNDATION\\PROPOSED_ANALYTICAL_METHODOLOGY.md": {
+      "expected": "776eba20abf35cae8e59d5a26a1755dca757c11c725716a62b1ae0ff2aec2b03",
+      "actual": "776eba20abf35cae8e59d5a26a1755dca757c11c725716a62b1ae0ff2aec2b03",
+      "match": true
+    },
+    "00_PROJECT_FOUNDATION\\run_gbif_discovery.py": {
+      "expected": "966124a6b07b43faa9d9ff981c5ab5a30c0a536b2827b15f6d081ddb3fda6392",
+      "actual": "966124a6b07b43faa9d9ff981c5ab5a30c0a536b2827b15f6d081ddb3fda6392",
+      "match": true
+    },
+    "99_AUDIT\\PROJECT_FILE_INVENTORY.txt": {
+      "expected": "fcf63bd668b72afbe3c37ec2a938a9ed5dd32ff135315e11a463f4371617d4ea",
+      "actual": "fcf63bd668b72afbe3c37ec2a938a9ed5dd32ff135315e11a463f4371617d4ea",
+      "match": true
+    },
+    "99_AUDIT\\SHA256_MANIFEST.txt": {
+      "expected": "822aabefdce079a3dbc929ea73a79748f671b7bef1f78dd385a139904fb0f396",
+      "actual": "822aabefdce079a3dbc929ea73a79748f671b7bef1f78dd385a139904fb0f396",
+      "match": true
+    },
+    "README.md": {
+      "expected": "50550769bcd5e1696d52233e6442b712a4e4171a4f49e7787e48028053ffb4f8",
+      "actual": "50550769bcd5e1696d52233e6442b712a4e4171a4f49e7787e48028053ffb4f8",
+      "match": true
+    }
+  }
+}

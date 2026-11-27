@@ -1,0 +1,391 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Lasius emarginatus Wadi Jahhnam Christiansen' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 1 - 10 of 11623</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Lasius%20emarginatus%20Wadi%20Jahhnam%20Christiansen&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Lasius%20emarginatus%20Wadi%20Jahhnam%20Christiansen&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Lasius%20emarginatus%20Wadi%20Jahhnam%20Christiansen&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Lasius%20emarginatus%20Wadi%20Jahhnam%20Christiansen&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Lasius%20emarginatus%20Wadi%20Jahhnam%20Christiansen&page=1163'>1163</a></li>
+      <li class='next'><a href='/fts/search?query=Lasius%20emarginatus%20Wadi%20Jahhnam%20Christiansen&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 1 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14272112?n=104' target='_blank'>Harvard University. Museum of Comparative Zoology. Bulletin of the Museum of Comparative Zoology at Harvard College. v.113 (1955).  104</a></h3>
+        <!-- Score 27.503389358520508 -->
+        <div class='result_context' style='clear:both'>.; 
+Oxford University Museum) has a preponderance of suberect- 
+erect hairs along the plane of the seta count ; two series from 
+Lebanon (Kammouha Plain and <b>Wadi</b> <b>Jahhnam</b>; K. <b>Christiansen</b> 
+leg.; MCZ) lack standing hairs altogether. 
+
+Queen. Several interesting character trends have been noted 
+which are, however, of less than diagnostic value. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 2 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14272112?n=106' target='_blank'>Harvard University. Museum of Comparative Zoology. Bulletin of the Museum of Comparative Zoology at Harvard College. v.113 (1955).  106</a></h3>
+        <!-- Score 26.586750030517578 -->
+        <div class='result_context' style='clear:both'>.; MCZ). LEBANON: moun- 
+tain above Kammouha Plain, 1900 meters ; <b>Wadi</b> <b>Jahhnam</b>, N. W. 
+Tripoli Prov., 700-1100 meters; Berouk Cedars (all three col- 
+lections K. <b>Christiansen</b> leg.; MCZ). IRAN: northwestern Iran 
+(Buxton leg.; Oxford University Museum). </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 3 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14272112?n=101' target='_blank'>Harvard University. Museum of Comparative Zoology. Bulletin of the Museum of Comparative Zoology at Harvard College. v.113 (1955).  101</a></h3>
+        <!-- Score 16.62520408630371 -->
+        <div class='result_context' style='clear:both'><b>Lasius</b> <b>emarginatus</b>, Mayr, 1861, Die europaischen Formiciden (Carl. Cer- 
+oid 's Sohn), p. 49. 
+
+<b>Lasius</b> niger <b>emarginatus</b>, Forel, 1874, Les founnis de la Suisse (Nouv. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 4 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:17255614?n=245' target='_blank'>Revue et magasin de zoologie pure et appliquée. 3e sér.:t.2 (1874).  245</a></h3>
+        <!-- Score 16.008352279663086 -->
+        <div class='result_context' style='clear:both'>Rouget. 
+
+282 Tychus niger. Payk. — <b>Lasius</b> fuliginosus. Rouget. — 
+
+Formica rufa. Meerkel, no 258. 
+
+283 Batrisns formicarius. Aube. — <b>Lasius</b> brunneus. Rouget! 
+
+<b>Lasius</b> <b>emarginatus</b>. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 5 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14272112?n=72' target='_blank'>Harvard University. Museum of Comparative Zoology. Bulletin of the Museum of Comparative Zoology at Harvard College. v.113 (1955).  72</a></h3>
+        <!-- Score 15.682144165039062 -->
+        <div class='result_context' style='clear:both'>60 BULLETIN : MUSEUM OF COMPARATIVE ZOOLOGY 
+
+<b>Lasius</b> <b>emarginatus</b> var. nigrescens Stitz, 1930, Mitt. Zool. Mus. Berlin, 16: 
+240 ; queen ; original description. Type locality : Maz, Westl. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 6 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:38085942?n=42' target='_blank'>Zeitschrift für wissenschaftliche Insektenbiologie. Bd.11 (1915).  42</a></h3>
+        <!-- Score 15.661737442016602 -->
+        <div class='result_context' style='clear:both'>Dieser Geruch ist so stark, dass man ihn eine Strecke weit von 
+einem von <b>Lasius</b> fuliginosus bewohnten Baum merken kann." — Diese 
+Beschreibung stimmt im allgemeinen mit meinen Beobachtungen 
+überein. Doch scheint mir der Karton von <b>Lasius</b> umbratus mehr 
+Aehnlichkeit mit dem Kartonbau von <b>Lasius</b> <b>emarginatus</b> als von <b>Lasius</b> 
+fuliginosus zu haben. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 7 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14272112?n=88' target='_blank'>Harvard University. Museum of Comparative Zoology. Bulletin of the Museum of Comparative Zoology at Harvard College. v.113 (1955).  88</a></h3>
+        <!-- Score 14.825567245483398 -->
+        <div class='result_context' style='clear:both'>These two specimens are typical 
+of the Formosan pilosity variant described in the section on 
+geographic variation. 
+
+<b>Lasius</b> <b>emarginatus</b> var. japonicus Santschi. Lectotype by 
+present selection, a worker in the Santschi Collection. PW 0.62 
+mm., HW 0.96 mm., SL 0.98 mm., SI 102, ML 0.20 mm., EW 0.19 
+mm., seta count 21. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 8 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:16050554?n=125' target='_blank'>Verhandlungen des Naturwissenschaftlichen Vereins in Hamburg. 3.F.:9 (1901).  125</a></h3>
+        <!-- Score 14.735790252685547 -->
+        <div class='result_context' style='clear:both'>Von seinen Versuchen mit Ameisen verschiedener Arten 
+seien folgende genannt. Durch einen Vorversuch stellte Bethe 
+fest, dass <b>Lasius</b> iiiger, in ein Nest von <b>Lasius</b> <b>emarginatus</b> gesetzt, 
+sofort angegriffen und getötet wurde. — Nun badete er erstens 
+<b>Lasius</b> <b>emarginatus</b> in Körperflüssigkeit von <b>Lasius</b> niger. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 9 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:17255614?n=255' target='_blank'>Revue et magasin de zoologie pure et appliquée. 3e sér.:t.2 (1874).  255</a></h3>
+        <!-- Score 14.503350257873535 -->
+        <div class='result_context' style='clear:both'>Msekl. Formica rufa. Mseklin, n° 124. 
+
+474 Mycetœa hirta. Marsh. — <b>Lasius</b> <b>emarginatus</b>. Rouget. 
+
+Mycétophagides . 
+
+475 Mycetophagus piceus. F. — Formica rufa. Mserkel, 
+
+n° 236. 
+
+476 — quadriguttatus. Mull. — <b>Lasius</b> fuliginosus. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 10 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:17255614?n=253' target='_blank'>Revue et magasin de zoologie pure et appliquée. 3e sér.:t.2 (1874).  253</a></h3>
+        <!-- Score 14.379782676696777 -->
+        <div class='result_context' style='clear:both'>TRAVAUX INEDITS. 225 
+
+424 Colobicus <b>emarginatus</b> . Latr. — <b>Lasius</b> fuliginosus. 
+
+Rouget. 
+
+425 Synchita juglandis. Helw. — Formica rafa. Mseklin, 
+
+n° 119. — Formica rufibarbis. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Lasius%20emarginatus%20Wadi%20Jahhnam%20Christiansen&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Lasius%20emarginatus%20Wadi%20Jahhnam%20Christiansen&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Lasius%20emarginatus%20Wadi%20Jahhnam%20Christiansen&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Lasius%20emarginatus%20Wadi%20Jahhnam%20Christiansen&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Lasius%20emarginatus%20Wadi%20Jahhnam%20Christiansen&page=1163'>1163</a></li>
+      <li class='next'><a href='/fts/search?query=Lasius%20emarginatus%20Wadi%20Jahhnam%20Christiansen&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

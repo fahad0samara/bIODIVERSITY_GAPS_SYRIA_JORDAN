@@ -1,0 +1,119 @@
+{
+  "name": "Laudakia stellio",
+  "checklist": "COL_XR",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Laudakia+stellio&checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:37:58.427287+00:00",
+  "response": {
+    "usage": {
+      "key": "C7M59",
+      "name": "Laudakia stellio (Linnaeus, 1758)",
+      "canonicalName": "Laudakia stellio",
+      "authorship": "(Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Laudakia",
+      "specificEpithet": "stellio",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Laudakia</i> <i>stellio</i> (Linnaeus, 1758)"
+    },
+    "classification": [
+      {
+        "key": "CS5HF",
+        "name": "Eukaryota",
+        "rank": "DOMAIN"
+      },
+      {
+        "key": "N",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "CH2",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "8V4V3",
+        "name": "Vertebrata",
+        "rank": "SUBPHYLUM"
+      },
+      {
+        "key": "8V4V5",
+        "name": "Gnathostomata",
+        "rank": "INFRAPHYLUM"
+      },
+      {
+        "key": "8VVWB",
+        "name": "Osteichthyes",
+        "rank": "PARVPHYLUM"
+      },
+      {
+        "key": "9CK8W",
+        "name": "Tetrapoda",
+        "rank": "MEGACLASS"
+      },
+      {
+        "key": "RP",
+        "name": "Reptilia",
+        "rank": "CLASS"
+      },
+      {
+        "key": "45C",
+        "name": "Squamata",
+        "rank": "ORDER"
+      },
+      {
+        "key": "87BW7",
+        "name": "Iguania",
+        "rank": "SUBORDER"
+      },
+      {
+        "key": "64B",
+        "name": "Agamidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "87CD2",
+        "name": "Agaminae",
+        "rank": "SUBFAMILY"
+      },
+      {
+        "key": "5BFF",
+        "name": "Laudakia",
+        "rank": "GENUS"
+      },
+      {
+        "key": "C7M59",
+        "name": "Laudakia stellio",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; singleMatch=5",
+      "timeTaken": 7,
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 7,
+        "nameParse": 0,
+        "luceneMatch": 7
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "LEAST_CONCERN",
+        "statusCode": "LC",
+        "sourceId": "213773477"
+      }
+    ],
+    "synonym": false,
+    "left": 2412966,
+    "right": 2412975
+  }
+}

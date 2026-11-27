@@ -1,0 +1,227 @@
+{
+  "phase": 46,
+  "algorithm": "SHA-256",
+  "file_count": 44,
+  "files": [
+    {
+      "path": "00_CONTROL\\finalize_phase46.py",
+      "size_bytes": 8427,
+      "sha256": "75e2a9e401dc03e53a5ea2096652ba47ce36b30e13a9897cc6e7e46a6b83ff4a"
+    },
+    {
+      "path": "00_CONTROL\\phase46_acquire_specimens_and_media.py",
+      "size_bytes": 2754,
+      "sha256": "5eeabf2b6b02d85fa3c721d85bdf08a89fe8a868493b9213d49e240a82349a02"
+    },
+    {
+      "path": "00_CONTROL\\phase46_media_probe.py",
+      "size_bytes": 1069,
+      "sha256": "5487a03666a4cce8b217eeb992c65c50f3c0aa5b3a09eab292d9b17e97f40e59"
+    },
+    {
+      "path": "00_CONTROL\\phase46_test_mczbase.py",
+      "size_bytes": 2923,
+      "sha256": "716ee3a5a16cf887b4dcc98c127ae98aa6c61cdb52ee27d76d1678f465e195cc"
+    },
+    {
+      "path": "00_CONTROL\\phase46_test_search_variants.py",
+      "size_bytes": 1887,
+      "sha256": "0f86d6633c9aa8326885796c8e0bb67f9a5c91f365398a56bc670fddd4666445"
+    },
+    {
+      "path": "00_CONTROL\\refresh_phase46_manifest.py",
+      "size_bytes": 2341,
+      "sha256": "425f56d73fa07038c03658f438bc87017df1d6801abc2d46c414ef039b5f439b"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_GUID_843621_html.json",
+      "size_bytes": 2034,
+      "sha256": "5b6b7bbc672a7056317aeb48ae73f876a224d6ac7566efb4dff6e98d7f5ac28d"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_GUID_843621_json_ld.json",
+      "size_bytes": 646,
+      "sha256": "ea6e266cf5a761cc7612d3ede7d7b2a61f0b0e4bd88069d238a69e76bbc1c1e1"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_GUID_843621_turtle.json",
+      "size_bytes": 2051,
+      "sha256": "30aa1a9d001faa2ec85b31cf1e75238a5e77ead7aa1de48abb7897359f3fd19e"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_GUID_843622_html.json",
+      "size_bytes": 2034,
+      "sha256": "11941b65fd44aeddf9d685eda9059c7fbcb7127dc61a8a32f41a2aa94b77aac8"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_GUID_843622_json_ld.json",
+      "size_bytes": 646,
+      "sha256": "be8cf44f904b78ffb240d35643f94afd41a496d11405f3de45271f4a6dc28c5b"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_GUID_843622_turtle.json",
+      "size_bytes": 2051,
+      "sha256": "388c3c0fe9660fd8f4bd26b4997b51c0313c13baf25499c60cb2f1fda357e2cd"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_GUID_843623_html.json",
+      "size_bytes": 2034,
+      "sha256": "68079542e29b164572abcc39cda84be79be026cee2fbd6145d8747f96492436a"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_GUID_843623_json_ld.json",
+      "size_bytes": 646,
+      "sha256": "a6863f36b2a83ff3760a61165b89b9c7826da24efd185c3a611e0947829f51e0"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_GUID_843623_turtle.json",
+      "size_bytes": 2051,
+      "sha256": "281d18b6a63f21d86601ecb7b219e8e09f6757f8747d5bc2b15b6a318b1a1793"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_GUID_843624_html.json",
+      "size_bytes": 2034,
+      "sha256": "48c1669d7f1b0404402bbd3e806eb5afabc123351bcd3ac2ed5d38984edebb0c"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_GUID_843624_json_ld.json",
+      "size_bytes": 646,
+      "sha256": "91accf372bd9a6eec45ff1ff53b5031398ea532401fa160dccf478cf9156588a"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_GUID_843624_turtle.json",
+      "size_bytes": 2051,
+      "sha256": "9cbaa6712911b4596cb1f3a179ff6a79a522205d7215c12cec7b9ff102b5b559"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_GUID_843625_html.json",
+      "size_bytes": 2034,
+      "sha256": "9d0f3dff3af5e82d4da7cd316283571b180d16592861331fc4cabfb1e0f72955"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_GUID_843625_json_ld.json",
+      "size_bytes": 646,
+      "sha256": "5baad5ab89f2b16cfc387419a14684ab92c545cc1314d9aad0657ece2596dfbf"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_GUID_843625_turtle.json",
+      "size_bytes": 2051,
+      "sha256": "45d9a86b57f7376e778d79ef03a25b4419a37df1f31e7352e75f83e7ccab9c6a"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_GUID_843626_html.json",
+      "size_bytes": 2034,
+      "sha256": "e5fed913e24b6da30f9bb2b5d031d4d8521dcc56aac8839b1b2c627e385a4b9a"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_GUID_843626_json_ld.json",
+      "size_bytes": 646,
+      "sha256": "92058d1179f103fc6e0b631f5a527058a70d791f406d173791dbad33b837a6ab"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_GUID_843626_turtle.json",
+      "size_bytes": 2051,
+      "sha256": "c64212ab7cc45c58b47fdfe1cca6f7766f235fea4508ad71f492ede687f2f6b4"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_SEARCH_843621.json",
+      "size_bytes": 764,
+      "sha256": "2c22f605b7066e486b98f8f1102d8733fe18464648b37d9da1882c7e6ad7739c"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_SEARCH_843622.json",
+      "size_bytes": 764,
+      "sha256": "070b9adc10e8c41624b12caf23c140f6d8cfd0038948e39b20f374d7e656c074"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_SEARCH_843623.json",
+      "size_bytes": 764,
+      "sha256": "b0b267c08db1fbe534f356a03b37da8d50c57d8ae07bec7f8d3bec2368918985"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_SEARCH_843624.json",
+      "size_bytes": 764,
+      "sha256": "9833e4638e6c09e4c2184b6b50b2a6de938768bf20ab93e239bb0d819907fbaa"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_SEARCH_843625.json",
+      "size_bytes": 764,
+      "sha256": "025cf36ea13a8dfeeaf7534b335ea1bda96646b7a39a47638bf5cf0f9c29a3b9"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_SEARCH_843626.json",
+      "size_bytes": 764,
+      "sha256": "1a3573fed0754f87538fbcc7c651acfb8ccdb7022e646df0dd6b456698fa34c3"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_SPECIMEN_843621.json",
+      "size_bytes": 5826,
+      "sha256": "6bfafbb68b8dd5862f479d08c201de96f8d330e0451d06e772a25bffe6904a84"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_SPECIMEN_843622.json",
+      "size_bytes": 5826,
+      "sha256": "4e4f7f50aa555b3afcfd61a4068ae98c2d89b06e8d2f9aa7de6f54775f83173d"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_SPECIMEN_843623.json",
+      "size_bytes": 5826,
+      "sha256": "2853499caee49b15a9128765662c97f4dadcae4fe808aba2b51a733e51fd2143"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_SPECIMEN_843624.json",
+      "size_bytes": 5826,
+      "sha256": "b4bba832a11e1d1ec6b57d3b42e2dac93c09c62f6f8dd90dc08bb50ba17d93a9"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_SPECIMEN_843625.json",
+      "size_bytes": 5826,
+      "sha256": "de87cc6664572ce1606c5c3279d487971d75c2c5000a5a1614a4f34beca35edd"
+    },
+    {
+      "path": "01_MCZBASE_PUBLIC_ACCESS\\MCZBASE_SPECIMEN_843626.json",
+      "size_bytes": 5826,
+      "sha256": "74e8f09eaaa9deb06c2f3428d7a3e488c95e4322c098f6830451c43c42b8c873"
+    },
+    {
+      "path": "02_ALTERNATIVE_DATA_ENDPOINTS\\MCZBASE_SEARCH_VARIANTS_843621.json",
+      "size_bytes": 26046,
+      "sha256": "01f04fd17f635c39b6c12eca62b3e35713d3288484b253e32316412a5934d060"
+    },
+    {
+      "path": "02_ALTERNATIVE_DATA_ENDPOINTS\\MCZBASE_SESSION_PREFLIGHT.json",
+      "size_bytes": 570,
+      "sha256": "92a35a1603f5bf79faacd59a90c859f7779db9d9922d929c3393bf987ee4d460"
+    },
+    {
+      "path": "02_ALTERNATIVE_DATA_ENDPOINTS\\PHASE46_ENDPOINT_TESTS.json",
+      "size_bytes": 8193,
+      "sha256": "b4e534bbb3078fafbb18acfd818f2c2b5c8759de889fc0d7f99b77034fe8867c"
+    },
+    {
+      "path": "02_ALTERNATIVE_DATA_ENDPOINTS\\PHASE46_MEDIA_API_PROBE.json",
+      "size_bytes": 841,
+      "sha256": "e8579b54ffd341750e66c136f00f837cb95ed23a2d5de65bdf615ed4eb811232"
+    },
+    {
+      "path": "03_SPECIMEN_CROSSWALK\\PHASE46_MCZBASE_SIX_SPECIMEN_CROSSWALK.csv",
+      "size_bytes": 2163,
+      "sha256": "8b9ca8d3c317e6b0b52c87e6d48edd259d3daaade06124afef6ffd11c7a24a34"
+    },
+    {
+      "path": "03_SPECIMEN_CROSSWALK\\PHASE46_MCZBASE_SIX_SPECIMEN_CROSSWALK.json",
+      "size_bytes": 4623,
+      "sha256": "828dc6a7f8f937cd37aa7575f67ebcef38a9cea6d31e0b16eadb731587d6ad82"
+    },
+    {
+      "path": "04_REPORTS\\PHASE46_FINAL_QA.json",
+      "size_bytes": 2315,
+      "sha256": "9557c163e207265ef16ae8a6c3d72fcdbc0625542b3a00c7e7123aa9133cfecd"
+    },
+    {
+      "path": "04_REPORTS\\PHASE_46_REPORT.md",
+      "size_bytes": 3013,
+      "sha256": "ad794b8d7cac756cc62f6c8f4488491fc0ac1967b32deb81a09d3bc9cece97c1"
+    }
+  ]
+}

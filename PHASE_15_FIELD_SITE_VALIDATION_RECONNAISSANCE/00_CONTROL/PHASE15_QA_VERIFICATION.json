@@ -1,0 +1,28 @@
+{
+  "status": "PASS_WITH_BOUNDARY_CLIPPED_CELLS",
+  "candidate_rows": 57,
+  "unique_candidate_ids": 57,
+  "primary": 30,
+  "reserve": 27,
+  "register_complete": true,
+  "gpkg_features": 57,
+  "gpkg_invalid_geometries": 0,
+  "phase13_manifest_unchanged": true,
+  "phase14_manifest_unchanged": true,
+  "all_sites_not_approved": true,
+  "review_flags": 0,
+  "phase13_manifest_post": {
+    "manifest": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_13_SYRIA_PILOT_FIELD_DESIGN\\00_CONTROL\\PHASE_13_SHA256_MANIFEST.json",
+    "expected_files": 11,
+    "verified_files": 11,
+    "failed_files": [],
+    "all_pass": true
+  },
+  "phase14_manifest_post": {
+    "manifest": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_14_STANDARDISED_FIELD_PROTOCOL\\00_CONTROL\\PHASE_14_SHA256_MANIFEST.json",
+    "expected_files": 12,
+    "verified_files": 12,
+    "failed_files": [],
+    "all_pass": true
+  }
+}

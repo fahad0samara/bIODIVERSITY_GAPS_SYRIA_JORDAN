@@ -1,0 +1,476 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Bahr Atibe' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 1 - 10 of 5684</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Bahr%20Atibe&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Bahr%20Atibe&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Bahr%20Atibe&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahr%20Atibe&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahr%20Atibe&page=569'>569</a></li>
+      <li class='next'><a href='/fts/search?query=Bahr%20Atibe&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 1 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:38327710?n=29' target='_blank'>Elera  Casto de  1852-. Catálogo sistemático de toda la fauna de Filipinas conocida hasta el presente  y á la vez el de la colección zoológica del Museo de PP. Dominicos del Colegio-universidad de Sto. Tomás de Manila  escrito con motivo de la Exposición Regional Filipina. v.2 (1895).  29</a></h3>
+        <!-- Score 10.872777938842773 -->
+        <div class='result_context' style='clear:both'>
+
+
+S 7 H leander, Rttssi. N. v. (M S. T.) 
+
+Ross Faun. Etr. I. i 7 (jo, p. 202; <b>Atibe</b> , loe. cit. p. 198; Shar- 
+pe. loe. cit. p. 662; Baer. loe. cit. p. 8. 
+
+Hab. Filipinas; Europa, Africa. 
+
+2S H. var. rufulus, <b>Atibé</b>. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 2 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:13893611?n=582' target='_blank'>v. 1. CHAPTER XX. page 502. 582</a></h3>
+        <!-- Score 10.57673454284668 -->
+        <div class='result_context' style='clear:both'>One branch passes near Jebel Salahiyah, and along 
+the northern side of the city, 2 whilst the southern is directed 
+into eight different channels, 3 which, after watering the city 
+and fertilizing its extensive gardens, re-unite a little beyond ; 
+and the trunk, probably the Abana, or Amana, 4 is joined by 
+the northern branch, possibly the Pharpar, 6 which has also 
+been greatly diminished by irrigation. 6 Shortly afterwards, 
+the trunk enters the marshes and Lake of <b>Bahr</b>-el-Merdj 
+<b>Atibe</b>, receiving just previously on its southern side the 
+Nahr-el-Berde, and another tributary, the Awaadj Kisweh. 
+The former descends from the district of Rasheia in two 
+branches, which unite at the foot of Jebel Rabusieh, from 
+whence the trunk makes a tortuous course; first eastward 
+i 
+O', 
+1 Edrisi, p. 350, tome V., Recueil de Voyages, &c. 
+3 Plurimi tamen Damascum ex epoto riguis amne Chrysorrhoa fertilem. — 
+Pliny, lib. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 3 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:38327710?n=619' target='_blank'>Elera  Casto de  1852-. Catálogo sistemático de toda la fauna de Filipinas conocida hasta el presente  y á la vez el de la colección zoológica del Museo de PP. Dominicos del Colegio-universidad de Sto. Tomás de Manila  escrito con motivo de la Exposición Regional Filipina. v.2 (1895).  619</a></h3>
+        <!-- Score 10.017837524414062 -->
+        <div class='result_context' style='clear:both'>. , 16 
+
+bihamatus, Aubé. . . » 
+
+Ieander, Rossi. . ■ . 17 
+
+var. rufulus, <b>Atibe</b>. . » 
+
+var. confussus, Bohem. » 
+philippinensis, Weh nc- 
+
+ke. -» 
+
+le\eillei , Regimb. . . » 
+
+vittatus, Fabr. ... » 
+
+var. bipunctatus, Wehm. » 
+luzonicus, <b>Atibe</b>. . . » 
+
+Gén. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 4 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:38327710?n=30' target='_blank'>Elera  Casto de  1852-. Catálogo sistemático de toda la fauna de Filipinas conocida hasta el presente  y á la vez el de la colección zoológica del Museo de PP. Dominicos del Colegio-universidad de Sto. Tomás de Manila  escrito con motivo de la Exposición Regional Filipina. v.2 (1895).  30</a></h3>
+        <!-- Score 8.938220977783203 -->
+        <div class='result_context' style='clear:both'>(M. S. T.) 
+
+Olivier , Ent, iii, 1795, 40, p. 14, lam. 3. fig. 24; <b>Atibe</b> Spec. loe. 
+cit., p. 76; Sharp, loe. cit., p. 727; Baer, loe. cit. p. 9. 
+
+
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 5 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HLS.Libr:7960329?n=186' target='_blank'>The John G. Palfrey (1875-1945) collection of Oliver Wendell Holmes Jr. Papers, 1715-1938. Family and Personal Material, Family and Ancestors: Box 37, Folder 6, Cancelled Checks, Personal, Riggs National, 1920  186</a></h3>
+        <!-- Score 8.451436996459961 -->
+        <div class='result_context' style='clear:both'>﻿%
+
+
+
+• •
+
+• •
+
+• •
+• _ •
+
+• •
+
+• • • •
+• • •
+
+:
+
+• • •
+• • • • •
+
+• *
+• •
+
+•TC Ut« CBlikrijT OF.,
+
+<b>Atìb</b> Ü¿ Lóílífiür, ««ir</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 6 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:39315373?n=75' target='_blank'>Alber  August. Atlas der Geisteskrankheiten : im Anschluss an Sommer&#039;s Diagnostik der Geisteskrankheiten.  75</a></h3>
+        <!-- Score 8.266231536865234 -->
+        <div class='result_context' style='clear:both'>TAFEL XXVIII. 
+
+
+
+
+
+Abb. 55. 
+
+
+
+
+
+<b>Atib</b>. 56. 
+
+
+
+61 
+
+
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 7 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.AC:1150543?n=238' target='_blank'>[BODY.]. page 239. 238</a></h3>
+        <!-- Score 8.108694076538086 -->
+        <div class='result_context' style='clear:both'>
+View op 
+HOLLOW SPOKE AND RIM 
+ENGINE AND TENDER TRUCK WHEELS;. 
+THE RAMAPO WHEEL AND FOUNDRY CO. 
+Ramapo Hljkl <b>atib</b> Jfoutrbrg Co. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 8 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.AC:1124972?n=5' target='_blank'>Our Pacific railroads :the Union and Central Pacific, and northern routes : their character and relative merits. New York : [s.n.], 1868. page 1. 5</a></h3>
+        <!-- Score 8.067692756652832 -->
+        <div class='result_context' style='clear:both'>
+Our Pacific Railroads. 
+t h :e 
+Wxm <b>atib</b> Central ]§utih, 
+AID I0ETHEEI SOUTES ; 
+Tleir Glaracter aill Relative Merits. 
+J- a-SM* 
+NEW YORK CITY : 
+15£5. 
+■* </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 9 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34693211?n=41' target='_blank'>AUTHOR AND TITLE LISTING. page 29. 41</a></h3>
+        <!-- Score 8.00376033782959 -->
+        <div class='result_context' style='clear:both'><b>Bahr</b>, Hermann. Dialog vom Tragischen. Berlin, 1904. 51537.48.1100 
+<b>Bahr</b>, Hermann. Dora. Berlin, 1893. 
+<b>Bahr</b>, Hermann. Drut. 3. Aufl. Berlin, 1910. 50556.11.24 
+<b>Bahr</b>, Hermann. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 10 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HLS.Libr:5550069?n=55' target='_blank'>The John G. Palfrey (1875-1945) collection of Oliver Wendell Holmes Jr. Papers, 1715-1938. Family and Personal Material, Family and Ancestors: Box 26, Folder 16, Miscellaneous bills and receipts of OWH and Dr. O. W. Holmes, 1889  55</a></h3>
+        <!-- Score 7.99692964553833 -->
+        <div class='result_context' style='clear:both'>﻿C, H. SHELDON & CO,
+
+DEALERS IN
+
+Pf P
+D, r
+
+<b>:^a]Tib,</b> Lard and Mams.
+
+Game and Poultry
+
+OF AULi kinds.
+
+CEJSLTRAU STREET.
+
+
+
+To C. H. SHELiDOH & CO. Dr.
+
+A
+
+/
+
+
+
+SHELDON ii CO,
+.....
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Bahr%20Atibe&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Bahr%20Atibe&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Bahr%20Atibe&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahr%20Atibe&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahr%20Atibe&page=569'>569</a></li>
+      <li class='next'><a href='/fts/search?query=Bahr%20Atibe&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

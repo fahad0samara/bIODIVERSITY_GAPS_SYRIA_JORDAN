@@ -1,0 +1,152 @@
+{
+  "created_utc": "2026-11-26T06:00:29.241015+00:00",
+  "scope": "Phase 02 validation deliverables plus immutable source archive, extraction, and Natural Earth boundary source files",
+  "files_count": 29,
+  "files": [
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\00_CONTROL\\build_phase02_manifest.py",
+      "bytes": 1524,
+      "sha256": "0e6130442d9ce879657da08ffb9b7c53ba75eeb97eabc9abab8c3f8474f1b68c"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\01_QA\\audit_gbif_dwca_syria.py",
+      "bytes": 6155,
+      "sha256": "e1f6214eca6f6234c25e9853b6a961e4cc56153f2f8f8fa2304b7e6d685c1b21"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\01_QA\\BASISOFRECORD_COUNTS.csv",
+      "bytes": 216,
+      "sha256": "effa3d76a7e190ac433ae67e919158e6edc2a0ea2dd09bfeaef6748303cb652f"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\01_QA\\COUNTRYCODE_COUNTS.csv",
+      "bytes": 26,
+      "sha256": "1c1e5ab7c4b7fe629df3c7f5fad2ae2fada3bd7a70a60bc95a600bd7b7c1ed04"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\01_QA\\GBIF_SYRIA_DWCA_QA_REPORT.md",
+      "bytes": 955,
+      "sha256": "84b9f913ec5deab494f02507d117f72835b67ccfeb40f06649f297ee02b41033"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\01_QA\\GBIF_SYRIA_DWCA_QA_SUMMARY.json",
+      "bytes": 8824,
+      "sha256": "62583c08d6ae22f09bb1d5077707f50bef5bdf8838fe8464a9a5d7458fa740e6"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\01_QA\\GBIF_SYRIA_POINT_IN_POLYGON_SUMMARY.json",
+      "bytes": 5709,
+      "sha256": "a6eb5404cedcb779a3d26211ab18263266e40fc6343c32b241c09df151b12ac8"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\01_QA\\INSIDE_BASISOFRECORD_COUNTS.csv",
+      "bytes": 196,
+      "sha256": "bcad662496deb057f87dc72d10af2a328b4e9ac266183231c83f924cf9687f8a"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\01_QA\\INSIDE_GEOSPATIAL_ISSUES_COUNTS.csv",
+      "bytes": 37,
+      "sha256": "c4cef609d71c0f659387a5b2104de3d53aae7f081808a00f87acb4b35b37558c"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\01_QA\\INSIDE_LICENSE_COUNTS.csv",
+      "bytes": 66,
+      "sha256": "1f435b70b10e87e980c13e90eb875803c8552d9e908f9db5434355118d250982"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\01_QA\\INSIDE_YEAR_COUNTS.csv",
+      "bytes": 1678,
+      "sha256": "714db42583248adc08208b6cc11a12f75e0350188aefd7a8c09b185f3fef013a"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\01_QA\\ISSUE_FLAGS_COUNTS.csv",
+      "bytes": 1735,
+      "sha256": "21091a0a527f0dd3841a9ac632a61f370767ae4849ce65a6eab9d8476500dae6"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\01_QA\\IUCNREDLISTCATEGORY_COUNTS.csv",
+      "bytes": 101,
+      "sha256": "def8614543637c30d7d6070be599fdbfe9a0e647525044050da5da6ebf010fbb"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\01_QA\\KINGDOM_COUNTS.csv",
+      "bytes": 147,
+      "sha256": "730121148dc4b6e24090ba83c9a685a964850f0a22defeb98d1a48efb91e3fce"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\01_QA\\LICENSE_COUNTS.csv",
+      "bytes": 68,
+      "sha256": "e2be66cd56d5280effd1163648b1236188f277743d6b1c002e04db4dd9ff9264"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\01_QA\\point_in_polygon_syria.py",
+      "bytes": 5356,
+      "sha256": "021dd9ac6e50d4a657ed20db02b840582e2a839cf045f48aacc6c6a557db3c73"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\01_QA\\PUBLISHINGCOUNTRY_COUNTS.csv",
+      "bytes": 347,
+      "sha256": "be99f76e9e057d623200ff5429cc5acecda0f9c4c210cbd87d16db062a3ecee4"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\01_QA\\TAXONRANK_COUNTS.csv",
+      "bytes": 160,
+      "sha256": "99afbaba2c1ddf194ed8c08f71ead1d9023eee4aea44f60e0e9f67dc54f7a2d6"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\01_QA\\YEAR_COUNTS.csv",
+      "bytes": 2242,
+      "sha256": "ac4a3cf6223d9859c7fc0d274b6d113e685d3fde560667b7b47a691084e6d90d"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\02_COUNTRY_FILTERED\\build_syria_country_subset.py",
+      "bytes": 4856,
+      "sha256": "79ba53d9e867d0902ac067031533136b72b34a32b62cdc630aa272bf8cc526f6"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\02_COUNTRY_FILTERED\\COUNTRY_FILTER_MANIFEST.json",
+      "bytes": 1293,
+      "sha256": "b7799f6a1f47ee2d8098bf91185405d4b3b007a619e0ae397571b5288daf2132"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\02_COUNTRY_FILTERED\\GBIF_SYRIA_COORDINATES_OUTSIDE_COUNTRY_REVIEW.csv",
+      "bytes": 6343013,
+      "sha256": "1fb20710e96dddccdbd0524deddc314bb29f1de3ceb5c8a9c8eb5eebbaa184e4"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\02_COUNTRY_FILTERED\\GBIF_SYRIA_OCCURRENCES_POINT_IN_POLYGON.csv",
+      "bytes": 93302798,
+      "sha256": "3a31443bca0eec206f52dd118124d46d6294c6ab65ccdafaa700198bde60fcad"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\PHASE_02_REPORT.md",
+      "bytes": 5215,
+      "sha256": "88eeccfe4e7391be599a9719f13268dbdaf036918b8e80e995f9a121f9a96412"
+    },
+    {
+      "path": "01_DATA_RAW\\GBIF\\GBIF_SY_0018211-261118162104854.zip",
+      "bytes": 55060670,
+      "sha256": "98e66d48d7418338d969e14ecd600272801934895fc85cd594ec2ade827934f2"
+    },
+    {
+      "path": "01_DATA_RAW\\GBIF\\GBIF_SY_0018211-261118162104854_manifest.json",
+      "bytes": 556,
+      "sha256": "192125b6b32260ff4f8e3aaf8aa57255150e65e8f6d8f4717de81f0403c8641b"
+    },
+    {
+      "path": "01_DATA_RAW\\GBIF\\GBIF_SY_0018211-261118162104854_extraction_manifest.json",
+      "bytes": 84523,
+      "sha256": "92046eb22fd25c793af0725af09be13aabaf0c97175bb83944350e0754c67e1a"
+    },
+    {
+      "path": "01_DATA_RAW\\BOUNDARIES\\ne_10m_admin_0_countries_5.1.1.zip",
+      "bytes": 4930492,
+      "sha256": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+    },
+    {
+      "path": "01_DATA_RAW\\BOUNDARIES\\NATURAL_EARTH_BOUNDARY_SOURCE_MANIFEST.json",
+      "bytes": 632,
+      "sha256": "03bc5799dc490d494118becacd379d5f1f093e2dbc36741f43ba7cbe5b58a78a"
+    }
+  ]
+}

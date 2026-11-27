@@ -1,0 +1,29 @@
+[
+  {
+    "name": "keyword_get",
+    "status": 200,
+    "url": "https://mczbase.mcz.harvard.edu/MediaSearch.cfm?action=search&srchType=key&keyword=843621&kwType=phrase",
+    "bytes": 11123,
+    "content_type": "text/html;charset=UTF-8",
+    "saved": "03_TARGETED_SEARCH_TESTS\\keyword_get.html",
+    "text_preview": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\"> <head> <script async src=\"https://www.googletagmanager.com/gtag/js?id=UA-11397952-1\"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){ dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'UA-11397952-1'); </script> <style> table td {border:none;} </style> <link rel=\"stylesheet\" href=\"/lib/jquery-ui-1.14.1/jquery-ui.min.css\"> <script type=\"text/javascript\" src=\"/lib/jquery/jquery-3.7.1.min.js\"></script> <script type=\"text/javascript\" src=\"/lib/jquery-ui-1.14.1/jquery-ui.min.js\"></script> <script type=\"text/javascript\"> // The date pickers on the legacy pages were written for these defaults. $.datepicker.setDefaults({ dateFormat: \"yy-mm-dd\", changeMonth: true, changeYear: true, yearRange: \"1800:+0\", constrainInput: false }); </script> <script type=\"text/javascript\" src=\"/includes/ajax.js\"></script> <link rel=\"stylesheet\" type=\"text/css\" href=\"/includes/style.css\" > <link rel=\"stylesheet\" href=\"/shared/css/customstyles_jquery-ui.css\"> <script language=\"JavaScript\" src=\"/shared/js/vocabulary_scripts.js\" type=\"text/javascript\"></script> <scr"
+  },
+  {
+    "name": "native_find_media",
+    "status": 200,
+    "url": "https://mczbase.mcz.harvard.edu/media/findMedia.cfm",
+    "bytes": 72222,
+    "content_type": "text/html;charset=UTF-8",
+    "saved": "03_TARGETED_SEARCH_TESTS\\native_find_media.html",
+    "text_preview": "<!DOCTYPE html> <html lang=\"en\"> <head> <script async src=\"https://www.googletagmanager.com/gtag/js?id=UA-11397952-1\"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'UA-11397952-1'); </script> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> <meta name=\"description\" content=\"MCZbase, the database of the natural science collections of the Museum of Comparative Zoology, Harvard University. \"> <meta name=\"keywords\" content=\"museum, collection, management, system \"> <meta name=\"author\" content=\"Museum of Comparative Zoology, Harvard University\"> <link rel=\"SHORTCUT ICON\" href=\"/shared/images/favicon.ico\"> <title>Search Media | MCZbase</title> <link rel=\"stylesheet\" href=\"/lib/bootstrap/bootstrap-4.6.2-dist/css/bootstrap.min.css\"> <link rel=\"stylesheet\" href=\"/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/styles/jqx.base.css\"> <link rel=\"stylesheet\" href=\"/lib/jquery-ui-1.14.1/jquery-ui.min.css\"> <link rel=\"stylesheet\" href=\"/lib/fontawesome/fontawesome-free-5.5.0-web/css/all.css\"><!-- Provides account, magnifier, and cog icons--> <link rel=\"styles"
+  },
+  {
+    "name": "keyword_guid_get",
+    "status": 200,
+    "url": "https://mczbase.mcz.harvard.edu/MediaSearch.cfm?action=search&srchType=key&keyword=MCZ%3AEnt%3A843621&kwType=phrase",
+    "bytes": 11145,
+    "content_type": "text/html;charset=UTF-8",
+    "saved": "03_TARGETED_SEARCH_TESTS\\keyword_guid_get.html",
+    "text_preview": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\"> <head> <script async src=\"https://www.googletagmanager.com/gtag/js?id=UA-11397952-1\"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){ dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'UA-11397952-1'); </script> <style> table td {border:none;} </style> <link rel=\"stylesheet\" href=\"/lib/jquery-ui-1.14.1/jquery-ui.min.css\"> <script type=\"text/javascript\" src=\"/lib/jquery/jquery-3.7.1.min.js\"></script> <script type=\"text/javascript\" src=\"/lib/jquery-ui-1.14.1/jquery-ui.min.js\"></script> <script type=\"text/javascript\"> // The date pickers on the legacy pages were written for these defaults. $.datepicker.setDefaults({ dateFormat: \"yy-mm-dd\", changeMonth: true, changeYear: true, yearRange: \"1800:+0\", constrainInput: false }); </script> <script type=\"text/javascript\" src=\"/includes/ajax.js\"></script> <link rel=\"stylesheet\" type=\"text/css\" href=\"/includes/style.css\" > <link rel=\"stylesheet\" href=\"/shared/css/customstyles_jquery-ui.css\"> <script language=\"JavaScript\" src=\"/shared/js/vocabulary_scripts.js\" type=\"text/javascript\"></script> <scr"
+  }
+]

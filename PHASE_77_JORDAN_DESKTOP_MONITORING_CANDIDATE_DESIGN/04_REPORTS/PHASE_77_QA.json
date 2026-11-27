@@ -1,0 +1,14 @@
+{
+  "phase": 77,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "grid_cells_total": 1136,
+  "eligible_cells": 1136,
+  "environmental_strata": 18,
+  "primary_candidates": 30,
+  "reserve_candidates": 23,
+  "all_primary_unique": true,
+  "all_candidates_have_centroid_coordinates": true,
+  "field_approved_count": 0,
+  "outputs_exist": true,
+  "pass": true
+}

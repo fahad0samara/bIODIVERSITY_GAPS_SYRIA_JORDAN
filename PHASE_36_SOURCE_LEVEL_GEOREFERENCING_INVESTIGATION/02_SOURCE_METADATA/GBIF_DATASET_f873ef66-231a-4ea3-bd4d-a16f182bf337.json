@@ -1,0 +1,199 @@
+{
+  "url": "https://api.gbif.org/v1/dataset/f873ef66-231a-4ea3-bd4d-a16f182bf337",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:49.041257+00:00",
+  "data": {
+    "key": "f873ef66-231a-4ea3-bd4d-a16f182bf337",
+    "installationKey": "ac2ad091-91eb-482d-a73f-061744da5dbf",
+    "publishingOrganizationKey": "f9b67ad0-9c9b-11d9-b9db-b8a03c50a862",
+    "doi": "10.15468/s55f2k",
+    "external": false,
+    "numConstituents": 0,
+    "type": "OCCURRENCE",
+    "title": "Academy of Natural Sciences of Drexel University",
+    "description": "<p>The herbarium of the Academy of Natural Sciences (PH) is the oldest institutional herbarium in the United States. It is a national resource for material from 1750-1850. The diatom herbarium (ANSP) is managed separately.</p>",
+    "language": "eng",
+    "citation": {
+      "text": "Academy of Natural Sciences (2026). Academy of Natural Sciences of Drexel University. Occurrence dataset https://doi.org/10.15468/s55f2k accessed via GBIF.org on 2026-11-26.",
+      "citationProvidedBySource": false
+    },
+    "contactsCitation": [],
+    "lockedForAutoUpdate": false,
+    "createdBy": "symb-seinet",
+    "modifiedBy": "crawler.gbif.org",
+    "created": "2022-07-22T21:51:42.473+00:00",
+    "modified": "2026-11-17T18:46:30.857+00:00",
+    "contacts": [
+      {
+        "key": 7685313,
+        "type": "ORIGINATOR",
+        "primary": true,
+        "userId": [],
+        "position": [],
+        "email": [
+          "egilbert@ku.edu"
+        ],
+        "phone": [],
+        "homepage": [
+          "https://midatlanticherbaria.org/portal/index.php"
+        ],
+        "organization": "Mid-Atlantic Herbaria",
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-17T18:46:30.814+00:00",
+        "modified": "2026-11-17T18:46:30.814+00:00"
+      },
+      {
+        "key": 7685314,
+        "type": "METADATA_AUTHOR",
+        "primary": true,
+        "userId": [],
+        "position": [],
+        "email": [
+          "egilbert@ku.edu"
+        ],
+        "phone": [],
+        "homepage": [
+          "https://midatlanticherbaria.org/portal/index.php"
+        ],
+        "organization": "Mid-Atlantic Herbaria",
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-17T18:46:30.817+00:00",
+        "modified": "2026-11-17T18:46:30.817+00:00"
+      },
+      {
+        "key": 7685315,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": true,
+        "userId": [],
+        "position": [],
+        "email": [
+          "tl534@drexel.edu"
+        ],
+        "phone": [],
+        "homepage": [
+          "https://ansp.org/research/systematics-evolution/botany/"
+        ],
+        "organization": "Academy of Natural Sciences of Drexel University",
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-17T18:46:30.819+00:00",
+        "modified": "2026-11-17T18:46:30.819+00:00"
+      },
+      {
+        "key": 7685316,
+        "type": "CONTENT_PROVIDER",
+        "primary": false,
+        "userId": [],
+        "firstName": "Tatyana",
+        "lastName": "Livshultz",
+        "position": [
+          "Curator"
+        ],
+        "email": [
+          "tl534@drexel.edu"
+        ],
+        "phone": [],
+        "homepage": [],
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-17T18:46:30.821+00:00",
+        "modified": "2026-11-17T18:46:30.821+00:00"
+      },
+      {
+        "key": 7685317,
+        "type": "CONTENT_PROVIDER",
+        "primary": false,
+        "userId": [],
+        "firstName": "Chelsea",
+        "lastName": "Smith",
+        "position": [
+          "Collection Manager"
+        ],
+        "email": [
+          "ans_ph_herbarium@drexel.edu"
+        ],
+        "phone": [],
+        "homepage": [],
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-17T18:46:30.823+00:00",
+        "modified": "2026-11-17T18:46:30.823+00:00"
+      }
+    ],
+    "endpoints": [
+      {
+        "key": 1254606,
+        "type": "DWC_ARCHIVE",
+        "url": "https://midatlanticherbaria.org/portal/content/dwca/ANSP-PH_DwC-A.zip",
+        "createdBy": "symb-seinet",
+        "modifiedBy": "symb-seinet",
+        "created": "2026-03-18T02:40:29.468+00:00",
+        "modified": "2026-03-18T02:40:29.468+00:00",
+        "machineTags": []
+      }
+    ],
+    "machineTags": [
+      {
+        "key": 33676628,
+        "namespace": "crawler.gbif.org",
+        "name": "crawl_attempt",
+        "value": "280",
+        "createdBy": "crawler.gbif.org",
+        "created": "2026-11-24T10:53:07.786+00:00"
+      },
+      {
+        "key": 33129749,
+        "namespace": "pipelines.gbif.org",
+        "name": "allowCoordinatesFlipping",
+        "value": "true",
+        "createdBy": "MattBlissett",
+        "created": "2026-10-08T14:15:51.234+00:00"
+      }
+    ],
+    "tags": [],
+    "identifiers": [
+      {
+        "key": 314262,
+        "type": "URL",
+        "identifier": "https://midatlanticherbaria.org/portal/collections/misc/collprofiles.php?collid=277",
+        "createdBy": "crawler.gbif.org",
+        "created": "2022-07-22T21:53:26.160+00:00",
+        "primary": false
+      }
+    ],
+    "comments": [],
+    "bibliographicCitations": [],
+    "curatorialUnits": [],
+    "taxonomicCoverages": [],
+    "geographicCoverages": [],
+    "temporalCoverages": [],
+    "keywordCollections": [],
+    "countryCoverage": [],
+    "collections": [],
+    "dataDescriptions": [],
+    "dataLanguage": "eng",
+    "pubDate": "2026-11-17T00:00:00.000+00:00",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "dwca": {
+      "coreType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+      "extensions": [
+        "http://rs.tdwg.org/ac/terms/Multimedia",
+        "http://rs.iobis.org/obis/terms/ExtendedMeasurementOrFact",
+        "http://rs.gbif.org/terms/1.0/Identifier",
+        "http://rs.tdwg.org/dwc/terms/ResourceRelationship",
+        "http://rs.tdwg.org/dwc/terms/Identification"
+      ],
+      "modified": "2026-11-17T18:46:30.749+00:00"
+    },
+    "approximateCounts": {
+      "occurrenceCount": 634338
+    }
+  }
+}

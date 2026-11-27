@@ -1,0 +1,7 @@
+﻿source_taxon_key,scientific_name,doi,zenodo_record_requested,status,error
+2365313,Luciobarbus longiceps,https://doi.org/10.5281/zenodo.17819993,17819993,ERROR,HTTPError:503 Server Error: Service Temporarily Unavailable for url: https://zenodo.org/api/records/17819993
+7989489,Oxynoemacheilus tigris,https://doi.org/10.5281/zenodo.17820928,17820928,ERROR,HTTPError:503 Server Error: Service Temporarily Unavailable for url: https://zenodo.org/api/records/17820928
+2362904,Alburnus orontis,https://doi.org/10.5281/zenodo.17820302,17820302,ERROR,HTTPError:503 Server Error: Service Temporarily Unavailable for url: https://zenodo.org/api/records/17820302
+2362904,Alburnus orontis,https://doi.org/10.5281/zenodo.18509228,18509228,ERROR,HTTPError:503 Server Error: Service Temporarily Unavailable for url: https://zenodo.org/api/records/18509228
+4285725,Tristramella simonis,https://doi.org/10.5281/zenodo.17821634,17821634,ERROR,HTTPError:503 Server Error: Service Temporarily Unavailable for url: https://zenodo.org/api/records/17821634
+2360162,Acanthobrama lissneri,https://doi.org/10.5281/zenodo.17969104,17969104,ERROR,HTTPError:503 Server Error: Service Temporarily Unavailable for url: https://zenodo.org/api/records/17969104

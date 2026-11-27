@@ -1,0 +1,18 @@
+﻿component,evidence_result,status,interpretation
+GBIF Syria archive,"Download 0018211-261118162104854; DOI 10.15468/dl.db66ec; 171,706 archive rows",COMPLETE_WITH_QUALIFICATIONS,Country-filtered archive; not all rows belong spatially inside Syria.
+Syria spatial filter,"78,047 records inside Natural Earth Syria polygon from 98,792 coordinate pairs",COMPLETE_WITH_QUALIFICATIONS,"20,745 coordinate-bearing rows fell outside polygon."
+Analysis grid,"2,289 10-km hexagons; EPSG:6933",COMPLETE,Grid preserves zero-record cells.
+Observation footprint,"1,237 cells with records; 1,052 without; 102,294.06 km2 represented; 83,645.54 km2 without records",COMPLETE_WITH_INTERPRETATION_LIMITS,Coverage footprint only; no-record cells do not imply species absence.
+Dataset concentration,Top 10 datasets = 81.493%; top 4 = 53.29%,COMPLETE_WITH_BIAS_LIMITS,Different dataset-generation processes dominate the pooled data.
+Spatial modelling,"5-fold 50-km blocked CV; all-record OOF R2=0.059; Moran I=0.1162, p=0.002",EXPLORATORY_ONLY,Low predictive skill and residual spatial structure remain.
+Residual correction,Kernel correction MAE 39.33 vs original model 32.65; rejected,CLOSED_REJECTED,Do not use corrected surface.
+Environmental representation,23 landcover/elevation strata; bare/sparse vegetation coverage 37.53%,COMPLETE_WITH_EFFORT_LIMITS,"Raw presence-of-record footprint, not effort-corrected sampling."
+Metadata quality,Coordinate uncertainty missing 84.409%; event year missing 28.327%; protocol missing 98.733%,COMPLETE_WITH_MAJOR_LIMITS,Unknown uncertainty is not zero uncertainty.
+Monitoring framework,Separate dimensions and scenario sensitivity; no validated final ranking,COMPLETE_AS_FRAMEWORK,No definitive priority score.
+Syria pilot candidates,30 primary + 27 reserve; 23 strata,COMPLETE_AS_DESKTOP_DESIGN,Candidates only; not field-approved.
+Satellite screening,57/57 usable Sentinel-2 site chips; Phase18 matched all 57,COMPLETE_AS_SCREENING,Spectral indicators are not habitat validation.
+Integrated pilot screening,57 features; 19 environmental no-record candidates; all not approved,QA_PASS,No ecological priority score or field approval.
+Taxonomic/ecological evidence,Taxonomic metadata and literature triage completed in later phases; expert validation incomplete,PARTIAL,No verified occupancy or comprehensive species ecology.
+Jordan workstream,Discovery snapshot only; no Jordan download DOI or harmonised grid/analysis located,PENDING,Two-country comparison cannot be reported.
+Field validation,"No visits, permits, safety clearance, or completed protocol surveys documented",NOT_DONE,All 57 sites remain NOT_APPROVED.
+MCZ archival enquiry,Email submitted; inbox delivery and response not verified,WAITING_EXTERNAL,Separate evidence stream; not a blocker to Syria package.

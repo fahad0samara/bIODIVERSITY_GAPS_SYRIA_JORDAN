@@ -1,0 +1,126 @@
+[
+  {
+    "text": "Browse Data",
+    "href": "/specimens/browseSpecimens.cfm?target=noscript"
+  },
+  {
+    "text": "Specimens",
+    "href": "/Specimens.cfm"
+  },
+  {
+    "text": "Browse Specimens",
+    "href": "/specimens/browseSpecimens.cfm"
+  },
+  {
+    "text": "50 records",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&collection_id=3"
+  },
+  {
+    "text": "19 records",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&collection_id=9"
+  },
+  {
+    "text": "All",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172"
+  },
+  {
+    "text": "1 record",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Hypogastruridae"
+  },
+  {
+    "text": "1 record",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Cerithiidae"
+  },
+  {
+    "text": "2 records",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Clausiliidae"
+  },
+  {
+    "text": "1 record",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Discidae"
+  },
+  {
+    "text": "2 records",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Enidae"
+  },
+  {
+    "text": "1 record",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Euconulidae"
+  },
+  {
+    "text": "5 records",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Gastrodontidae"
+  },
+  {
+    "text": "3 records",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Helicellidae"
+  },
+  {
+    "text": "1 record",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Helicidae"
+  },
+  {
+    "text": "1 record",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Helminthoglyptidae"
+  },
+  {
+    "text": "1 record",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Janthinidae"
+  },
+  {
+    "text": "1 record",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Littorinidae"
+  },
+  {
+    "text": "4 records",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Lymnaeidae"
+  },
+  {
+    "text": "8 records",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Melanopsidae"
+  },
+  {
+    "text": "1 record",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Micromelaniidae"
+  },
+  {
+    "text": "1 record",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Muricidae"
+  },
+  {
+    "text": "1 record",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Polygyridae"
+  },
+  {
+    "text": "1 record",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Pupillidae"
+  },
+  {
+    "text": "3 records",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Spiraxidae"
+  },
+  {
+    "text": "2 records",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Strobilopsidae"
+  },
+  {
+    "text": "1 record",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Succineidae"
+  },
+  {
+    "text": "2 records",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Trochidae"
+  },
+  {
+    "text": "1 record",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Vitrinidae"
+  },
+  {
+    "text": "6 records",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Zonitidae"
+  },
+  {
+    "text": "18 records",
+    "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Formicidae"
+  }
+]

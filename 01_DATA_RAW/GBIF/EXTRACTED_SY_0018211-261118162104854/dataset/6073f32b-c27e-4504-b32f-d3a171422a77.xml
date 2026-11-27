@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="6073f32b-c27e-4504-b32f-d3a171422a77"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/r2jt3x</alternateIdentifier>
+        <alternateIdentifier>273375</alternateIdentifier>
+        <alternateIdentifier>2A61FF9CFFABFF85985FD605FFCEFFC0</alternateIdentifier>
+        <title>Freshwater fishes of Iraq: a revised and updated annotated checklist- 2023</title>
+        <creator>
+            <individualName>
+                <givenName>Erdoğan</givenName>
+                <surName>Çiçek</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Laith</givenName>
+                <surName>Jawad</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Soheil</givenName>
+                <surName>Eagderi</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Hamid Reza</givenName>
+                <surName>Esmaeili</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Atta</givenName>
+                <surName>Mouludi-Saleh</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sevil</givenName>
+                <surName>Sungur</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ronald</givenName>
+                <surName>Fricke</surName>
+            </individualName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>plazi</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Magnolia Press</organizationName>
+            <address>
+                <deliveryPoint>St. Lukes 1346</deliveryPoint>
+                <city>Auckland</city>
+                <country>NEW_ZEALAND</country>
+            </address>
+            <electronicMailAddress>magnolia@mapress.com</electronicMailAddress>
+            <onlineUrl>https://www.mapress.com/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2023-10-17
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Çiçek, Erdoğan, Jawad, Laith, Eagderi, Soheil, Esmaeili, Hamid Reza, Mouludi-Saleh, Atta, Sungur, Sevil, Fricke, Ronald (2023): Freshwater fishes of Iraq: a revised and updated annotated checklist- 2023. Zootaxa 5357 (1): 1-49, DOI: 10.11646/zootaxa.5357.1.1, URL: http://dx.doi.org/10.11646/zootaxa.5357.1.1</para><para>Abstract</para><para>The current status of the freshwater fishes of Iraq is revised, and an updated checklist is presented. The confirmed freshwater fishes of Iraq comprise 98 species belonging to 16 orders, 28 families, and 56 genera. Among these, 21 species (21.4%) are alien, and three species (3.0%) are considered endemic to Iraq. The orders with the largest numbers of species in the ichthyofauna of Iraq are Cypriniformes (57 species), followed by Siluriformes (12 species), Mugiliformes and Cyprinodontiformes (six species in each), Acanthuriformes and Cichliformes (three species in each), Centrarchiformes and Gobiiformes (two species in each), and the others represent only one species. At the family level, the Cyprinidae have the greatest number of species (28; 28.3% of the total species), followed by Nemacheilidae (16 species), Leuciscidae (eight species), Mugilidae (six species), Sisoridae (five species), and Xenocyprididae (four species in each). A total of 20 species that have been previously reported from Iraq have been excluded from the checklist. According to IUCN Red List criteria, among 77 naturally distributed species (alien species not included), 10 species (13.0%) are categorized as threatened extinctions, with three (3.9%) as CR, one (1.3%) as EN, and six (7.8%) as VU. A total of 38 taxa were assessed (49.4%) as LC, 27 species were not assigned NE (35.1%), and two species (2.0%) were classified as DD, i.e., with insufficient knowledge.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>diversity</keyword>
+            <keyword>IUCN</keyword>
+            <keyword>Tigris</keyword>
+            <keyword>endemic</keyword>
+            <keyword>exotic</keyword>
+            <keyword>Euphrates</keyword>
+            <keyword>Freshwater ichthyofauna</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/2A61FF9CFFABFF85985FD605FFCEFFC0</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/2A61FF9CFFABFF85985FD605FFCEFFC0.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:37Z</dateStamp>
+                <citation>Çiçek E, Jawad L, Eagderi S, Esmaeili H R, Mouludi-Saleh A, Sungur S, Fricke R, plazi (2023). Freshwater fishes of Iraq: a revised and updated annotated checklist- 2023. Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.15468/r2jt3x accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

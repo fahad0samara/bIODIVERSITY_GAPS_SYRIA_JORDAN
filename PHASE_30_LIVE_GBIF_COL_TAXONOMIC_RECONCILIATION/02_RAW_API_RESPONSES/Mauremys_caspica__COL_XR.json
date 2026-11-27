@@ -1,0 +1,121 @@
+{
+  "name": "Mauremys caspica",
+  "checklist": "COL_XR",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Mauremys+caspica&checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:37:54.855293+00:00",
+  "response": {
+    "usage": {
+      "key": "3YFW8",
+      "name": "Mauremys caspica (Gmelin, 1774)",
+      "canonicalName": "Mauremys caspica",
+      "authorship": "(Gmelin, 1774)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Mauremys",
+      "specificEpithet": "caspica",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Mauremys</i> <i>caspica</i> (Gmelin, 1774)"
+    },
+    "classification": [
+      {
+        "key": "CS5HF",
+        "name": "Eukaryota",
+        "rank": "DOMAIN"
+      },
+      {
+        "key": "N",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "CH2",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "8V4V3",
+        "name": "Vertebrata",
+        "rank": "SUBPHYLUM"
+      },
+      {
+        "key": "8V4V5",
+        "name": "Gnathostomata",
+        "rank": "INFRAPHYLUM"
+      },
+      {
+        "key": "8VVWB",
+        "name": "Osteichthyes",
+        "rank": "PARVPHYLUM"
+      },
+      {
+        "key": "9CK8W",
+        "name": "Tetrapoda",
+        "rank": "MEGACLASS"
+      },
+      {
+        "key": "RP",
+        "name": "Reptilia",
+        "rank": "CLASS"
+      },
+      {
+        "key": "477",
+        "name": "Testudines",
+        "rank": "ORDER"
+      },
+      {
+        "key": "87BW5",
+        "name": "Cryptodira",
+        "rank": "SUBORDER"
+      },
+      {
+        "key": "87BWY",
+        "name": "Testudinoidea",
+        "rank": "SUPERFAMILY"
+      },
+      {
+        "key": "623VH",
+        "name": "Geoemydidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "5M57",
+        "name": "Mauremys",
+        "rank": "GENUS"
+      },
+      {
+        "key": "3YFW8",
+        "name": "Mauremys caspica",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; singleMatch=5",
+      "timeTaken": 8,
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 9,
+        "nameParse": 1,
+        "luceneMatch": 8
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "NOT_EVALUATED",
+        "statusCode": "NE"
+      }
+    ],
+    "environments": [
+      "FRESHWATER"
+    ],
+    "synonym": false,
+    "left": 2426082,
+    "right": 2426083
+  }
+}

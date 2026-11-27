@@ -1,0 +1,20 @@
+{
+  "https://mczbase.mcz.harvard.edu/SpecimenSearchHTML.cfm": {
+    "status": 200,
+    "cookies": {
+      "CFID": "35196606",
+      "CFTOKEN": "61aa8ccbfa4b130c-EEB077D7-CC0E-BC2E-42CABAF72F7B1958"
+    },
+    "url": "https://mczbase.mcz.harvard.edu/SpecimenSearchHTML.cfm",
+    "bytes": 19632
+  },
+  "https://mczbase.mcz.harvard.edu/": {
+    "status": 200,
+    "cookies": {
+      "CFID": "35196606",
+      "CFTOKEN": "61aa8ccbfa4b130c-EEB077D7-CC0E-BC2E-42CABAF72F7B1958"
+    },
+    "url": "https://mczbase.mcz.harvard.edu/",
+    "bytes": 480821
+  }
+}

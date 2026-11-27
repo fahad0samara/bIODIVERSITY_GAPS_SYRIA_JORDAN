@@ -1,0 +1,67 @@
+{
+  "created_utc": "2026-11-26T06:52:21.809566+00:00",
+  "files_count": 12,
+  "total_bytes": 38939,
+  "files": [
+    {
+      "path": "PHASE_14_STANDARDISED_FIELD_PROTOCOL\\00_CONTROL\\build_phase14.py",
+      "bytes": 15143,
+      "sha256": "4c17c89cb9e5701ba5fe90ecad351f82710a4ded3cba18efe2c0a77e02f654c7"
+    },
+    {
+      "path": "PHASE_14_STANDARDISED_FIELD_PROTOCOL\\00_CONTROL\\PHASE_14_QA_VERIFICATION.json",
+      "bytes": 428,
+      "sha256": "40cbfb65e59fb42906233fed7b34a63ebcd9f1a43d28671cce7ae54fa7ce5fba"
+    },
+    {
+      "path": "PHASE_14_STANDARDISED_FIELD_PROTOCOL\\01_PROTOCOL\\CORE_DATA_RULES.csv",
+      "bytes": 1009,
+      "sha256": "c13d799391dfc91dcb047f93db087cfe310eeaa86e4c9ecaa54bca491edce8a1"
+    },
+    {
+      "path": "PHASE_14_STANDARDISED_FIELD_PROTOCOL\\01_PROTOCOL\\PHASE14_FIELD_PROTOCOL_DRAFT.md",
+      "bytes": 4193,
+      "sha256": "cf00683bbfd0f46bd67c78974ebbf7eec5d4ed71b6246492ac019e65ac8987b0"
+    },
+    {
+      "path": "PHASE_14_STANDARDISED_FIELD_PROTOCOL\\01_PROTOCOL\\REPEAT_VISIT_SCHEDULE.csv",
+      "bytes": 812,
+      "sha256": "dfa204d1a15c11e4f4630b112fed980e9549735f6821b52bc28f6ed5568c43cd"
+    },
+    {
+      "path": "PHASE_14_STANDARDISED_FIELD_PROTOCOL\\01_PROTOCOL\\TAXONOMIC_MODULE_CATALOGUE.csv",
+      "bytes": 2492,
+      "sha256": "c7d98325f0590092eb6b183afda5a49351ad2414c954fdb710e194e64e45cc1a"
+    },
+    {
+      "path": "PHASE_14_STANDARDISED_FIELD_PROTOCOL\\02_FIELD_FORMS\\FIELD_VISIT_LOG_TEMPLATE.csv",
+      "bytes": 398,
+      "sha256": "40d97dc58e8149dd43861c1ff7d1fbb3cda7762baa4f5f94cfc19cb1810fd71c"
+    },
+    {
+      "path": "PHASE_14_STANDARDISED_FIELD_PROTOCOL\\02_FIELD_FORMS\\OBSERVATION_RECORD_TEMPLATE.csv",
+      "bytes": 314,
+      "sha256": "d5ba1671f97ee70a739a9fcc14c52c25718263733d2bdaf64e19542cf6255d48"
+    },
+    {
+      "path": "PHASE_14_STANDARDISED_FIELD_PROTOCOL\\02_FIELD_FORMS\\PROTOCOL_DEVIATION_LOG_TEMPLATE.csv",
+      "bytes": 156,
+      "sha256": "593854c72cc3311ec73929dd89e713ed103a8a68de91c6223480183040f2cb9f"
+    },
+    {
+      "path": "PHASE_14_STANDARDISED_FIELD_PROTOCOL\\02_FIELD_FORMS\\SITE_RECONNAISSANCE_TEMPLATE.csv",
+      "bytes": 308,
+      "sha256": "baff1ea1f2c856ffb74b49e50ad6f76385eded55f099696830f8c6ff49d71c79"
+    },
+    {
+      "path": "PHASE_14_STANDARDISED_FIELD_PROTOCOL\\03_QA\\CANDIDATE_PRE_FIELD_SCREENING.csv",
+      "bytes": 12019,
+      "sha256": "12d9a8bc7f4ca4013994c75df7c0bc7b66d6941804373bf10b2ccacce55e7753"
+    },
+    {
+      "path": "PHASE_14_STANDARDISED_FIELD_PROTOCOL\\PHASE_14_REPORT.md",
+      "bytes": 1667,
+      "sha256": "a4cb41c5d9bad1a06ba53392b869d3bd2f5c6cedbec2f989c02efa31622f1400"
+    }
+  ]
+}

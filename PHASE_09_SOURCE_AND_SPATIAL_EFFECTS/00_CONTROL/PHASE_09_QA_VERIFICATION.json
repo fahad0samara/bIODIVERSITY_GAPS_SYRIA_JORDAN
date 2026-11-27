@@ -1,0 +1,51 @@
+{
+  "created_utc": "2026-11-26T06:37:47.543722+00:00",
+  "hex_cells": 2289,
+  "unique_cell_ids": 2289,
+  "record_count_sum": 78047,
+  "top4_source_records": 41591,
+  "top4_source_share_pct": 53.2897,
+  "sensitivity_metric_rows": 15,
+  "oof_prediction_rows": 25179,
+  "all_oof_predictions_finite": true,
+  "prior_phase_integrity": [
+    {
+      "phase": "PHASE_02_GBIF_SYRIA_VALIDATION",
+      "manifest_files": 29,
+      "issues": 0,
+      "issue_paths": []
+    },
+    {
+      "phase": "PHASE_03_SYRIA_RECORD_PROFILE",
+      "manifest_files": 24,
+      "issues": 0,
+      "issue_paths": []
+    },
+    {
+      "phase": "PHASE_05_SOURCE_BIAS_STRATIFICATION",
+      "manifest_files": 6,
+      "issues": 0,
+      "issue_paths": []
+    },
+    {
+      "phase": "PHASE_06_ACCESSIBILITY_ENVIRONMENT",
+      "manifest_files": 22,
+      "issues": 0,
+      "issue_paths": []
+    },
+    {
+      "phase": "PHASE_07_LANDCOVER_TERRAIN",
+      "manifest_files": 29,
+      "issues": 0,
+      "issue_paths": []
+    },
+    {
+      "phase": "PHASE_08_SPATIAL_BIAS_MODELLING",
+      "manifest_files": 11,
+      "issues": 0,
+      "issue_paths": []
+    }
+  ],
+  "prior_phases_intact": true,
+  "overall": "PASS"
+}

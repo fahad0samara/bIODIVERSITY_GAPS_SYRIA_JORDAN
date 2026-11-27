@@ -1,0 +1,455 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Kenneth Allen Christiansen Syria' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 1 - 10 of 517773</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Kenneth%20Allen%20Christiansen%20Syria&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Kenneth%20Allen%20Christiansen%20Syria&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Kenneth%20Allen%20Christiansen%20Syria&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Kenneth%20Allen%20Christiansen%20Syria&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Kenneth%20Allen%20Christiansen%20Syria&page=51778'>51778</a></li>
+      <li class='next'><a href='/fts/search?query=Kenneth%20Allen%20Christiansen%20Syria&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 1 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HUL.ARCH:30163266?n=107' target='_blank'>1950-1951. Graduate School of Arts and Sciences. page 105. 107</a></h3>
+        <!-- Score 10.952435493469238 -->
+        <div class='result_context' style='clear:both'>Thesis, "The Development of the Shoulder Region of
+the Opossum, Didelphys Virginiana, with special reference to the Musculature."
+<b>KENNETH</b> <b>ALLEN</b> <b>CHRISTIANSEN</b>, A.B. (Boston Univ.) I948.
+Special Field, Zoology. Thesis, "Studies of the Nearctic Members of the
+Genus Entomobrya."
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 2 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:RAD.SCHL:102955388?n=113' target='_blank'>Papers of Ruth Batson, 1919-2003. National Association for the Advancement of Colored People (NAACP) conference and award programs featuring Batson, 1958-1963. MC 590, folder 4.12. Schlesinger Library, Radcliffe Institute, Harvard University, Cambridge, Mass.  113</a></h3>
+        <!-- Score 10.863641738891602 -->
+        <div class='result_context' style='clear:both'>Akers
+Bruce <b>Allen</b>
+David <b>Allen</b>
+Jacqueline <b>Allen</b>
+Linda <b>Allen</b>
+
+Iris Alpert
+
+Jeanne L <b>Allen</b>
+Roberta <b>Allen</b>
+Susan D. <b>Allen</b>
+Debbie Almond
+Paul E. Andrews
+Joanne Appleton
+Lynn Alsmeyer
+Yali Amit
+
+Evelyn Andrews
+Kimberly Bruce Andrews
+Maria Angelloni
+William Appel
+Joyce Arancio
+Donna Marie Arsenault
+Jo Ann Arsenault
+Mary Ann Arsenault
+Harold Astors
+
+M. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 3 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14323845?n=228' target='_blank'>Harvard University. Museum of Comparative Zoology. Bulletin of the Museum of Comparative Zoology at Harvard College. v.122 (1959-1960).  228</a></h3>
+        <!-- Score 10.746622085571289 -->
+        <div class='result_context' style='clear:both'>198 BULLETIN : MUSEUM OF COMPARATIVE ZOOLOGY 
+
+It seems likely that A. santschii, from Senegal, belongs with 
+the denticulatum group, although the description is too sketchy 
+to make this certain. 
+
+Dr. <b>Kenneth</b> <b>Christiansen</b> has given me some interesting small 
+yellowish males with light brown heads, which he took in July 
+and August, 1952 and 1953, in NW Tripoli Province, Lebanon, 
+at 1100 m. altitude, and beloAv the Turkish border, Latakia, 
+<b>Syria</b>, at 800 m. ; presumably both collections were made at 
+light. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 4 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:KSG.LIBR:41448644?n=12' target='_blank'>REFERENCES Arrow, Kenneth J., Maureen L. Cropper, George C. Eads, Robert W. Hahn, Lester B. Lave,... 12</a></h3>
+        <!-- Score 10.529767990112305 -->
+        <div class='result_context' style='clear:both'>Stavins (1996), "Benefit-Cost Analysis in Environmental, Health, and Safety Regulation," AEI
+Press, Washington, D.C.
+
+<b>Christiansen</b>, G. B. and Thomas H. Tietenberg (1985), "Distributional and Macroeconomic Aspects of
+Environmental Policy," Handbook of Natural Resource and Energy Economics, Volume I, <b>Allen</b>
+V. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 5 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14322539?n=519' target='_blank'>Harvard University. Museum of Comparative Zoology. Bulletin of the Museum of Comparative Zoology at Harvard College. v.118 (1958).  519</a></h3>
+        <!-- Score 10.484015464782715 -->
+        <div class='result_context' style='clear:both'>Bulletin of the Museum of Compcorative Zoology 
+
+AT HARVAED COLLEGE 
+Vol. 118, No. 7 
+
+
+
+THE NE ARCTIC MEMBERS OF THE GENUS 
+ENTOMOBRYA (COLLBMBOLA) 
+
+
+
+By <b>Kenneth</b> <b>Christiansen</b> 
+
+Griiuiell College 
+
+With Twenty-Fot^r Plates 
+
+
+
+CAMBRIDGE, MASS., U. S. A. 
+PRINTED FOR THE MUSEUM 
+
+June, 1958 
+
+
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 6 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14322539?n=521' target='_blank'>Harvard University. Museum of Comparative Zoology. Bulletin of the Museum of Comparative Zoology at Harvard College. v.118 (1958).  521</a></h3>
+        <!-- Score 10.442975044250488 -->
+        <div class='result_context' style='clear:both'>Bulletin of the Museum of Comparative Zoology 
+
+AT HARVARD COLLEGE 
+Vol. 118, No. 7 
+
+
+
+THE NEARCTIC MEMBERS OP THE GENUS 
+ENTOMOBRYA (COLLEMBOLA) 
+
+
+
+By <b>Kenneth</b> <b>Christiansen</b> 
+
+G-rinnell College 
+With Twenty-Four Plates 
+
+
+
+CAMBRIDGE, MASS., U. S. A. 
+PRINTED FOR THE MUSEUM 
+
+June, 1958 
+
+
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 7 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:KSG.LIBR:40974812?n=10' target='_blank'>REFERENCES Alberini, Anna, Winston Harrington, and Virginia D. McConnell. &#034;Determinants of Partic... 10</a></h3>
+        <!-- Score 10.295909881591797 -->
+        <div class='result_context' style='clear:both'><b>Allen</b> V. Kneese and James L. Sweeney, pp. 345-393. Amsterdam: North-Holland,
+1985.
+
+Hahn, Robert W. and Gordon L. Hester. "Marketable Permits: Lessons for Theory and Practice."
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 8 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:KSG.LIBR:101586521?n=12' target='_blank'>﻿REFERENCES Alberini, Anna, Winston Harrington, and Virginia D. McConnell. &#034;Determinants of Parti... 12</a></h3>
+        <!-- Score 10.295909881591797 -->
+        <div class='result_context' style='clear:both'><b>Allen</b> V. Kneese and James L. Sweeney, pp. 345-393. Amsterdam: North-Holland,
+1985.
+Hahn, Robert W. and Gordon L. Hester. "Marketable Permits: Lessons for Theory and Practice."
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 9 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:17965933?n=20' target='_blank'>Harvard University. Museum of Comparative Zoology. Annual report of the acting director of the Museum of Comparative Zoölogy at Harvard College to the Provost of Harvard University for .... 1945/1946. (1946).  20</a></h3>
+        <!-- Score 10.100326538085938 -->
+        <div class='result_context' style='clear:both'>The hearty thanks of the Museum are also due to the following 
+friends, all of whom have worked actively in one or other of the 
+departments as volunteers without financial reward, whether 
+from the Museum or from any other department of the Uni- 
+versity : 
+
+Reptiles : Master <b>Kenneth</b> Korb ; Insects, Spiders and other 
+Arachnids : Mr. K. A. <b>Christiansen</b>, Mr. George E. Erikson, Miss 
+Sarah Jones, and Mrs. Dorothy Prendeville ; Mollusks : Mr. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 10 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:HLS.LIBR:100004410?n=50' target='_blank'>Stanley S. Surrey Papers, 1945-1979. Assistant Secretary of the Treasury for Tax Policy’s Administrative Subset Files,1953-1972. Alphabetical File,1960-1969: Box 283, Folders 4-5, &#034;Tax Treaties - Canada (1),1961-1963&#034;. Harvard Law School Library, Historical &amp; Special Collections. Box 283-4. 50</a></h3>
+        <!-- Score 9.875617980957031 -->
+        <div class='result_context' style='clear:both'>William Steinmetz W. B. Lyden C. W. Dhein
+Continental Can Co.
+<b>Kenneth</b> <b>Christiansen</b>
+Celanese Corporation of America
+H. J. Dohrmann
+International Paper Co.
+G. N. Buffington, Jr.
+Crown Zellerbach Corporation
+Francis M. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Kenneth%20Allen%20Christiansen%20Syria&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Kenneth%20Allen%20Christiansen%20Syria&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Kenneth%20Allen%20Christiansen%20Syria&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Kenneth%20Allen%20Christiansen%20Syria&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Kenneth%20Allen%20Christiansen%20Syria&page=51778'>51778</a></li>
+      <li class='next'><a href='/fts/search?query=Kenneth%20Allen%20Christiansen%20Syria&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

@@ -1,0 +1,1851 @@
+{
+  "retrieved_utc": "2026-11-26T05:04:19.427718+00:00",
+  "taxa": {
+    "0": {
+      "key": 0,
+      "scientificName": "incertae sedis",
+      "canonicalName": "incertae sedis",
+      "rank": "KINGDOM",
+      "kingdom": "incertae sedis",
+      "phylum": null,
+      "class": null
+    },
+    "1": {
+      "key": 1,
+      "scientificName": "Animalia",
+      "canonicalName": "Animalia",
+      "rank": "KINGDOM",
+      "kingdom": "Animalia",
+      "phylum": null,
+      "class": null
+    },
+    "2": {
+      "key": 2,
+      "scientificName": "Archaea",
+      "canonicalName": "Archaea",
+      "rank": "KINGDOM",
+      "kingdom": "Archaea",
+      "phylum": null,
+      "class": null
+    },
+    "3": {
+      "key": 3,
+      "scientificName": "Bacteria",
+      "canonicalName": "Bacteria",
+      "rank": "KINGDOM",
+      "kingdom": "Bacteria",
+      "phylum": null,
+      "class": null
+    },
+    "4": {
+      "key": 4,
+      "scientificName": "Chromista",
+      "canonicalName": "Chromista",
+      "rank": "KINGDOM",
+      "kingdom": "Chromista",
+      "phylum": null,
+      "class": null
+    },
+    "5": {
+      "key": 5,
+      "scientificName": "Fungi",
+      "canonicalName": "Fungi",
+      "rank": "KINGDOM",
+      "kingdom": "Fungi",
+      "phylum": null,
+      "class": null
+    },
+    "6": {
+      "key": 6,
+      "scientificName": "Plantae",
+      "canonicalName": "Plantae",
+      "rank": "KINGDOM",
+      "kingdom": "Plantae",
+      "phylum": null,
+      "class": null
+    },
+    "7": {
+      "key": 7,
+      "scientificName": "Protozoa",
+      "canonicalName": "Protozoa",
+      "rank": "KINGDOM",
+      "kingdom": "Protozoa",
+      "phylum": null,
+      "class": null
+    },
+    "8": {
+      "key": 8,
+      "scientificName": "Viruses",
+      "canonicalName": "Viruses",
+      "rank": "KINGDOM",
+      "kingdom": "Viruses",
+      "phylum": null,
+      "class": null
+    },
+    "9": {
+      "key": 9,
+      "scientificName": "Marchantiophyta",
+      "canonicalName": "Marchantiophyta",
+      "rank": "PHYLUM",
+      "kingdom": "Plantae",
+      "phylum": "Marchantiophyta",
+      "class": null
+    },
+    "14": {
+      "key": 14,
+      "scientificName": "Tardigrada",
+      "canonicalName": "Tardigrada",
+      "rank": "PHYLUM",
+      "kingdom": "Animalia",
+      "phylum": "Tardigrada",
+      "class": null
+    },
+    "18": {
+      "key": 18,
+      "scientificName": "Glomeromycota",
+      "canonicalName": "Glomeromycota",
+      "rank": "PHYLUM",
+      "kingdom": "Fungi",
+      "phylum": "Glomeromycota",
+      "class": null
+    },
+    "32": {
+      "key": 32,
+      "scientificName": "Oomycota",
+      "canonicalName": "Oomycota",
+      "rank": "PHYLUM",
+      "kingdom": "Chromista",
+      "phylum": "Oomycota",
+      "class": null
+    },
+    "33": {
+      "key": 33,
+      "scientificName": "Mycetozoa",
+      "canonicalName": "Mycetozoa",
+      "rank": "PHYLUM",
+      "kingdom": "Protozoa",
+      "phylum": "Mycetozoa",
+      "class": null
+    },
+    "34": {
+      "key": 34,
+      "scientificName": "Basidiomycota",
+      "canonicalName": "Basidiomycota",
+      "rank": "PHYLUM",
+      "kingdom": "Fungi",
+      "phylum": "Basidiomycota",
+      "class": null
+    },
+    "35": {
+      "key": 35,
+      "scientificName": "Bryophyta",
+      "canonicalName": "Bryophyta",
+      "rank": "PHYLUM",
+      "kingdom": "Plantae",
+      "phylum": "Bryophyta",
+      "class": null
+    },
+    "36": {
+      "key": 36,
+      "scientificName": "Chlorophyta",
+      "canonicalName": "Chlorophyta",
+      "rank": "PHYLUM",
+      "kingdom": "Plantae",
+      "phylum": "Chlorophyta",
+      "class": null
+    },
+    "38": {
+      "key": 38,
+      "scientificName": "Cercozoa",
+      "canonicalName": "Cercozoa",
+      "rank": "PHYLUM",
+      "kingdom": "Chromista",
+      "phylum": "Cercozoa",
+      "class": null
+    },
+    "41": {
+      "key": 41,
+      "scientificName": "Euglenozoa",
+      "canonicalName": "Euglenozoa",
+      "rank": "PHYLUM",
+      "kingdom": "Protozoa",
+      "phylum": "Euglenozoa",
+      "class": null
+    },
+    "42": {
+      "key": 42,
+      "scientificName": "Annelida",
+      "canonicalName": "Annelida",
+      "rank": "PHYLUM",
+      "kingdom": "Animalia",
+      "phylum": "Annelida",
+      "class": null
+    },
+    "43": {
+      "key": 43,
+      "scientificName": "Cnidaria",
+      "canonicalName": "Cnidaria",
+      "rank": "PHYLUM",
+      "kingdom": "Animalia",
+      "phylum": "Cnidaria",
+      "class": null
+    },
+    "44": {
+      "key": 44,
+      "scientificName": "Chordata",
+      "canonicalName": "Chordata",
+      "rank": "PHYLUM",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": null
+    },
+    "50": {
+      "key": 50,
+      "scientificName": "Echinodermata",
+      "canonicalName": "Echinodermata",
+      "rank": "PHYLUM",
+      "kingdom": "Animalia",
+      "phylum": "Echinodermata",
+      "class": null
+    },
+    "52": {
+      "key": 52,
+      "scientificName": "Mollusca",
+      "canonicalName": "Mollusca",
+      "rank": "PHYLUM",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": null
+    },
+    "53": {
+      "key": 53,
+      "scientificName": "Bryozoa",
+      "canonicalName": "Bryozoa",
+      "rank": "PHYLUM",
+      "kingdom": "Animalia",
+      "phylum": "Bryozoa",
+      "class": null
+    },
+    "54": {
+      "key": 54,
+      "scientificName": "Arthropoda",
+      "canonicalName": "Arthropoda",
+      "rank": "PHYLUM",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": null
+    },
+    "62": {
+      "key": 62,
+      "scientificName": "Onychophora",
+      "canonicalName": "Onychophora",
+      "rank": "PHYLUM",
+      "kingdom": "Animalia",
+      "phylum": "Onychophora",
+      "class": null
+    },
+    "68": {
+      "key": 68,
+      "scientificName": "Cyanobacteria",
+      "canonicalName": "Cyanobacteria",
+      "rank": "PHYLUM",
+      "kingdom": "Bacteria",
+      "phylum": "Cyanobacteria",
+      "class": null
+    },
+    "70": {
+      "key": 70,
+      "scientificName": "Haptophyta",
+      "canonicalName": "Haptophyta",
+      "rank": "PHYLUM",
+      "kingdom": "Chromista",
+      "phylum": "Haptophyta",
+      "class": null
+    },
+    "73": {
+      "key": 73,
+      "scientificName": "Blastocladiomycota",
+      "canonicalName": "Blastocladiomycota",
+      "rank": "PHYLUM",
+      "kingdom": "Fungi",
+      "phylum": "Blastocladiomycota",
+      "class": null
+    },
+    "74": {
+      "key": 74,
+      "scientificName": "Sipuncula",
+      "canonicalName": "Sipuncula",
+      "rank": "PHYLUM",
+      "kingdom": "Animalia",
+      "phylum": "Sipuncula",
+      "class": null
+    },
+    "75": {
+      "key": 75,
+      "scientificName": "Hemichordata",
+      "canonicalName": "Hemichordata",
+      "rank": "PHYLUM",
+      "kingdom": "Animalia",
+      "phylum": "Hemichordata",
+      "class": null
+    },
+    "87": {
+      "key": 87,
+      "scientificName": "Firmicutes",
+      "canonicalName": "Firmicutes",
+      "rank": "PHYLUM",
+      "kingdom": "Bacteria",
+      "phylum": "Firmicutes",
+      "class": null
+    },
+    "94": {
+      "key": 94,
+      "scientificName": "Chytridiomycota",
+      "canonicalName": "Chytridiomycota",
+      "rank": "PHYLUM",
+      "kingdom": "Fungi",
+      "phylum": "Chytridiomycota",
+      "class": null
+    },
+    "95": {
+      "key": 95,
+      "scientificName": "Ascomycota",
+      "canonicalName": "Ascomycota",
+      "rank": "PHYLUM",
+      "kingdom": "Fungi",
+      "phylum": "Ascomycota",
+      "class": null
+    },
+    "96": {
+      "key": 96,
+      "scientificName": "Zygomycota",
+      "canonicalName": "Zygomycota",
+      "rank": "PHYLUM",
+      "kingdom": "Fungi",
+      "phylum": "Zygomycota",
+      "class": null
+    },
+    "98": {
+      "key": 98,
+      "scientificName": "Ochrophyta",
+      "canonicalName": "Ochrophyta",
+      "rank": "PHYLUM",
+      "kingdom": "Chromista",
+      "phylum": "Ochrophyta",
+      "class": null
+    },
+    "105": {
+      "key": 105,
+      "scientificName": "Porifera",
+      "canonicalName": "Porifera",
+      "rank": "PHYLUM",
+      "kingdom": "Animalia",
+      "phylum": "Porifera",
+      "class": null
+    },
+    "106": {
+      "key": 106,
+      "scientificName": "Rhodophyta",
+      "canonicalName": "Rhodophyta",
+      "rank": "PHYLUM",
+      "kingdom": "Plantae",
+      "phylum": "Rhodophyta",
+      "class": null
+    },
+    "108": {
+      "key": 108,
+      "scientificName": "Platyhelminthes",
+      "canonicalName": "Platyhelminthes",
+      "rank": "PHYLUM",
+      "kingdom": "Animalia",
+      "phylum": "Platyhelminthes",
+      "class": null
+    },
+    "110": {
+      "key": 110,
+      "scientificName": "Brachiopoda",
+      "canonicalName": "Brachiopoda",
+      "rank": "PHYLUM",
+      "kingdom": "Animalia",
+      "phylum": "Brachiopoda",
+      "class": null
+    },
+    "111": {
+      "key": 111,
+      "scientificName": "Proteobacteria",
+      "canonicalName": "Proteobacteria",
+      "rank": "PHYLUM",
+      "kingdom": "Bacteria",
+      "phylum": "Proteobacteria",
+      "class": null
+    },
+    "121": {
+      "key": 121,
+      "scientificName": "Elasmobranchii",
+      "canonicalName": "Elasmobranchii",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Elasmobranchii"
+    },
+    "125": {
+      "key": 125,
+      "scientificName": "Marchantiopsida",
+      "canonicalName": "Marchantiopsida",
+      "rank": "CLASS",
+      "kingdom": "Plantae",
+      "phylum": "Marchantiophyta",
+      "class": "Marchantiopsida"
+    },
+    "131": {
+      "key": 131,
+      "scientificName": "Amphibia",
+      "canonicalName": "Amphibia",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Amphibia"
+    },
+    "136": {
+      "key": 136,
+      "scientificName": "Cephalopoda",
+      "canonicalName": "Cephalopoda",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Cephalopoda"
+    },
+    "137": {
+      "key": 137,
+      "scientificName": "Bivalvia",
+      "canonicalName": "Bivalvia",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Bivalvia"
+    },
+    "144": {
+      "key": 144,
+      "scientificName": "Cestoda",
+      "canonicalName": "Cestoda",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Platyhelminthes",
+      "class": "Cestoda"
+    },
+    "148": {
+      "key": 148,
+      "scientificName": "Ustilaginomycetes",
+      "canonicalName": "Ustilaginomycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Basidiomycota",
+      "class": "Ustilaginomycetes"
+    },
+    "149": {
+      "key": 149,
+      "scientificName": "Tremellomycetes",
+      "canonicalName": "Tremellomycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Basidiomycota",
+      "class": "Tremellomycetes"
+    },
+    "150": {
+      "key": 150,
+      "scientificName": "Microbotryomycetes",
+      "canonicalName": "Microbotryomycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Basidiomycota",
+      "class": "Microbotryomycetes"
+    },
+    "151": {
+      "key": 151,
+      "scientificName": "Exobasidiomycetes",
+      "canonicalName": "Exobasidiomycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Basidiomycota",
+      "class": "Exobasidiomycetes"
+    },
+    "156": {
+      "key": 156,
+      "scientificName": "Glomeromycetes",
+      "canonicalName": "Glomeromycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Glomeromycota",
+      "class": "Glomeromycetes"
+    },
+    "158": {
+      "key": 158,
+      "scientificName": "Phascolosomatidea",
+      "canonicalName": "Phascolosomatidea",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Sipuncula",
+      "class": "Phascolosomatidea"
+    },
+    "160": {
+      "key": 160,
+      "scientificName": "Halobacteria",
+      "canonicalName": "Halobacteria",
+      "rank": "CLASS",
+      "kingdom": "Archaea",
+      "phylum": "Halobacteriota",
+      "class": "Halobacteria"
+    },
+    "176": {
+      "key": 176,
+      "scientificName": "Cubozoa",
+      "canonicalName": "Cubozoa",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Cnidaria",
+      "class": "Cubozoa"
+    },
+    "178": {
+      "key": 178,
+      "scientificName": "Eurotiomycetes",
+      "canonicalName": "Eurotiomycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Ascomycota",
+      "class": "Eurotiomycetes"
+    },
+    "179": {
+      "key": 179,
+      "scientificName": "Leotiomycetes",
+      "canonicalName": "Leotiomycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Ascomycota",
+      "class": "Leotiomycetes"
+    },
+    "180": {
+      "key": 180,
+      "scientificName": "Lecanoromycetes",
+      "canonicalName": "Lecanoromycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Ascomycota",
+      "class": "Lecanoromycetes"
+    },
+    "181": {
+      "key": 181,
+      "scientificName": "Orbiliomycetes",
+      "canonicalName": "Orbiliomycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Ascomycota",
+      "class": "Orbiliomycetes"
+    },
+    "183": {
+      "key": 183,
+      "scientificName": "Dothideomycetes",
+      "canonicalName": "Dothideomycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Ascomycota",
+      "class": "Dothideomycetes"
+    },
+    "184": {
+      "key": 184,
+      "scientificName": "Taphrinomycetes",
+      "canonicalName": "Taphrinomycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Ascomycota",
+      "class": "Taphrinomycetes"
+    },
+    "186": {
+      "key": 186,
+      "scientificName": "Agaricomycetes",
+      "canonicalName": "Agaricomycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Basidiomycota",
+      "class": "Agaricomycetes"
+    },
+    "194": {
+      "key": 194,
+      "scientificName": "Pinopsida",
+      "canonicalName": "Pinopsida",
+      "rank": "CLASS",
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Pinopsida"
+    },
+    "195": {
+      "key": 195,
+      "scientificName": "Ulvophyceae",
+      "canonicalName": "Ulvophyceae",
+      "rank": "CLASS",
+      "kingdom": "Plantae",
+      "phylum": "Chlorophyta",
+      "class": "Ulvophyceae"
+    },
+    "196": {
+      "key": 196,
+      "scientificName": "Liliopsida",
+      "canonicalName": "Liliopsida",
+      "rank": "CLASS",
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Liliopsida"
+    },
+    "197": {
+      "key": 197,
+      "scientificName": "Alphaproteobacteria",
+      "canonicalName": "Alphaproteobacteria",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Proteobacteria",
+      "class": "Alphaproteobacteria"
+    },
+    "199": {
+      "key": 199,
+      "scientificName": "Demospongiae",
+      "canonicalName": "Demospongiae",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Porifera",
+      "class": "Demospongiae"
+    },
+    "203": {
+      "key": 203,
+      "scientificName": "Maxillopoda",
+      "canonicalName": "Maxillopoda",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Maxillopoda"
+    },
+    "205": {
+      "key": 205,
+      "scientificName": "Hydrozoa",
+      "canonicalName": "Hydrozoa",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Cnidaria",
+      "class": "Hydrozoa"
+    },
+    "206": {
+      "key": 206,
+      "scientificName": "Anthozoa",
+      "canonicalName": "Anthozoa",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Cnidaria",
+      "class": "Anthozoa"
+    },
+    "209": {
+      "key": 209,
+      "scientificName": "Lingulata",
+      "canonicalName": "Lingulata",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Brachiopoda",
+      "class": "Lingulata"
+    },
+    "210": {
+      "key": 210,
+      "scientificName": "Rhynchonellata",
+      "canonicalName": "Rhynchonellata",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Brachiopoda",
+      "class": "Rhynchonellata"
+    },
+    "212": {
+      "key": 212,
+      "scientificName": "Aves",
+      "canonicalName": "Aves",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Aves"
+    },
+    "214": {
+      "key": 214,
+      "scientificName": "Asteroidea",
+      "canonicalName": "Asteroidea",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Echinodermata",
+      "class": "Asteroidea"
+    },
+    "215": {
+      "key": 215,
+      "scientificName": "Crinoidea",
+      "canonicalName": "Crinoidea",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Echinodermata",
+      "class": "Crinoidea"
+    },
+    "216": {
+      "key": 216,
+      "scientificName": "Insecta",
+      "canonicalName": "Insecta",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Insecta"
+    },
+    "219": {
+      "key": 219,
+      "scientificName": "Verrucomicrobiae",
+      "canonicalName": "Verrucomicrobiae",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Verrucomicrobiota",
+      "class": "Verrucomicrobiae"
+    },
+    "220": {
+      "key": 220,
+      "scientificName": "Magnoliopsida",
+      "canonicalName": "Magnoliopsida",
+      "rank": "CLASS",
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Magnoliopsida"
+    },
+    "221": {
+      "key": 221,
+      "scientificName": "Echinoidea",
+      "canonicalName": "Echinoidea",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Echinodermata",
+      "class": "Echinoidea"
+    },
+    "222": {
+      "key": 222,
+      "scientificName": "Holothuroidea",
+      "canonicalName": "Holothuroidea",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Echinodermata",
+      "class": "Holothuroidea"
+    },
+    "225": {
+      "key": 225,
+      "scientificName": "Gastropoda",
+      "canonicalName": "Gastropoda",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Gastropoda"
+    },
+    "228": {
+      "key": 228,
+      "scientificName": "Cycadopsida",
+      "canonicalName": "Cycadopsida",
+      "rank": "CLASS",
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Cycadopsida"
+    },
+    "229": {
+      "key": 229,
+      "scientificName": "Malacostraca",
+      "canonicalName": "Malacostraca",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Malacostraca"
+    },
+    "244": {
+      "key": 244,
+      "scientificName": "Ginkgoopsida",
+      "canonicalName": "Ginkgoopsida",
+      "rank": "CLASS",
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Ginkgoopsida"
+    },
+    "245": {
+      "key": 245,
+      "scientificName": "Lycopodiopsida",
+      "canonicalName": "Lycopodiopsida",
+      "rank": "CLASS",
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Lycopodiopsida"
+    },
+    "247": {
+      "key": 247,
+      "scientificName": "Heterotardigrada",
+      "canonicalName": "Heterotardigrada",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Tardigrada",
+      "class": "Heterotardigrada"
+    },
+    "252": {
+      "key": 252,
+      "scientificName": "Gymnolaemata",
+      "canonicalName": "Gymnolaemata",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Bryozoa",
+      "class": "Gymnolaemata"
+    },
+    "255": {
+      "key": 255,
+      "scientificName": "Clitellata",
+      "canonicalName": "Clitellata",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Annelida",
+      "class": "Clitellata"
+    },
+    "256": {
+      "key": 256,
+      "scientificName": "Polychaeta",
+      "canonicalName": "Polychaeta",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Annelida",
+      "class": "Polychaeta"
+    },
+    "258": {
+      "key": 258,
+      "scientificName": "Prymnesiophyceae",
+      "canonicalName": "Prymnesiophyceae",
+      "rank": "CLASS",
+      "kingdom": "Chromista",
+      "phylum": "Haptophyta",
+      "class": "Prymnesiophyceae"
+    },
+    "270": {
+      "key": 270,
+      "scientificName": "Pucciniomycetes",
+      "canonicalName": "Pucciniomycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Basidiomycota",
+      "class": "Pucciniomycetes"
+    },
+    "273": {
+      "key": 273,
+      "scientificName": "Dacrymycetes",
+      "canonicalName": "Dacrymycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Basidiomycota",
+      "class": "Dacrymycetes"
+    },
+    "276": {
+      "key": 276,
+      "scientificName": "Scaphopoda",
+      "canonicalName": "Scaphopoda",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Scaphopoda"
+    },
+    "278": {
+      "key": 278,
+      "scientificName": "Pterobranchia",
+      "canonicalName": "Pterobranchia",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Hemichordata",
+      "class": "Pterobranchia"
+    },
+    "281": {
+      "key": 281,
+      "scientificName": "Branchiopoda",
+      "canonicalName": "Branchiopoda",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Branchiopoda"
+    },
+    "282": {
+      "key": 282,
+      "scientificName": "Gnetopsida",
+      "canonicalName": "Gnetopsida",
+      "rank": "CLASS",
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Gnetopsida"
+    },
+    "295": {
+      "key": 295,
+      "scientificName": "Thermoplasmata",
+      "canonicalName": "Thermoplasmata",
+      "rank": "CLASS",
+      "kingdom": "Archaea",
+      "phylum": "Thermoplasmatota",
+      "class": "Thermoplasmata"
+    },
+    "303": {
+      "key": 303,
+      "scientificName": "Bacilli",
+      "canonicalName": "Bacilli",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Firmicutes",
+      "class": "Bacilli"
+    },
+    "304": {
+      "key": 304,
+      "scientificName": "Clostridia",
+      "canonicalName": "Clostridia",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Firmicutes_A",
+      "class": "Clostridia"
+    },
+    "305": {
+      "key": 305,
+      "scientificName": "Gemmatimonadetes",
+      "canonicalName": "Gemmatimonadetes",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Gemmatimonadota",
+      "class": "Gemmatimonadetes"
+    },
+    "308": {
+      "key": 308,
+      "scientificName": "Calcarea",
+      "canonicalName": "Calcarea",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Porifera",
+      "class": "Calcarea"
+    },
+    "313": {
+      "key": 313,
+      "scientificName": "Arthoniomycetes",
+      "canonicalName": "Arthoniomycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Ascomycota",
+      "class": "Arthoniomycetes"
+    },
+    "314": {
+      "key": 314,
+      "scientificName": "Lichinomycetes",
+      "canonicalName": "Lichinomycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Ascomycota",
+      "class": "Lichinomycetes"
+    },
+    "316": {
+      "key": 316,
+      "scientificName": "Pezizomycetes",
+      "canonicalName": "Pezizomycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Ascomycota",
+      "class": "Pezizomycetes"
+    },
+    "318": {
+      "key": 318,
+      "scientificName": "Chytridiomycetes",
+      "canonicalName": "Chytridiomycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Chytridiomycota",
+      "class": "Chytridiomycetes"
+    },
+    "319": {
+      "key": 319,
+      "scientificName": "Myxomycetes",
+      "canonicalName": "Myxomycetes",
+      "rank": "CLASS",
+      "kingdom": "Protozoa",
+      "phylum": "Mycetozoa",
+      "class": "Myxomycetes"
+    },
+    "320": {
+      "key": 320,
+      "scientificName": "Sordariomycetes",
+      "canonicalName": "Sordariomycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Ascomycota",
+      "class": "Sordariomycetes"
+    },
+    "327": {
+      "key": 327,
+      "scientificName": "Bryopsida",
+      "canonicalName": "Bryopsida",
+      "rank": "CLASS",
+      "kingdom": "Plantae",
+      "phylum": "Bryophyta",
+      "class": "Bryopsida"
+    },
+    "328": {
+      "key": 328,
+      "scientificName": "Charophyceae",
+      "canonicalName": "Charophyceae",
+      "rank": "CLASS",
+      "kingdom": "Plantae",
+      "phylum": "Charophyta",
+      "class": "Charophyceae"
+    },
+    "329": {
+      "key": 329,
+      "scientificName": "Chlorophyceae",
+      "canonicalName": "Chlorophyceae",
+      "rank": "CLASS",
+      "kingdom": "Plantae",
+      "phylum": "Chlorophyta",
+      "class": "Chlorophyceae"
+    },
+    "332": {
+      "key": 332,
+      "scientificName": "Trebouxiophyceae",
+      "canonicalName": "Trebouxiophyceae",
+      "rank": "CLASS",
+      "kingdom": "Plantae",
+      "phylum": "Chlorophyta",
+      "class": "Trebouxiophyceae"
+    },
+    "341": {
+      "key": 341,
+      "scientificName": "Turbellaria",
+      "canonicalName": "Turbellaria",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Platyhelminthes",
+      "class": "Turbellaria"
+    },
+    "342": {
+      "key": 342,
+      "scientificName": "Florideophyceae",
+      "canonicalName": "Florideophyceae",
+      "rank": "CLASS",
+      "kingdom": "Plantae",
+      "phylum": "Rhodophyta",
+      "class": "Florideophyceae"
+    },
+    "346": {
+      "key": 346,
+      "scientificName": "Polyplacophora",
+      "canonicalName": "Polyplacophora",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Mollusca",
+      "class": "Polyplacophora"
+    },
+    "350": {
+      "key": 350,
+      "scientificName": "Ophiuroidea",
+      "canonicalName": "Ophiuroidea",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Echinodermata",
+      "class": "Ophiuroidea"
+    },
+    "352": {
+      "key": 352,
+      "scientificName": "Scyphozoa",
+      "canonicalName": "Scyphozoa",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Cnidaria",
+      "class": "Scyphozoa"
+    },
+    "353": {
+      "key": 353,
+      "scientificName": "Ostracoda",
+      "canonicalName": "Ostracoda",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Ostracoda"
+    },
+    "356": {
+      "key": 356,
+      "scientificName": "Ascidiacea",
+      "canonicalName": "Ascidiacea",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Ascidiacea"
+    },
+    "359": {
+      "key": 359,
+      "scientificName": "Mammalia",
+      "canonicalName": "Mammalia",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Mammalia"
+    },
+    "360": {
+      "key": 360,
+      "scientificName": "Chilopoda",
+      "canonicalName": "Chilopoda",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Chilopoda"
+    },
+    "361": {
+      "key": 361,
+      "scientificName": "Diplopoda",
+      "canonicalName": "Diplopoda",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Diplopoda"
+    },
+    "362": {
+      "key": 362,
+      "scientificName": "Gammaproteobacteria",
+      "canonicalName": "Gammaproteobacteria",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Proteobacteria",
+      "class": "Gammaproteobacteria"
+    },
+    "367": {
+      "key": 367,
+      "scientificName": "Arachnida",
+      "canonicalName": "Arachnida",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Arachnida"
+    },
+    "5967481": {
+      "key": 5967481,
+      "scientificName": "Nematoda",
+      "canonicalName": "Nematoda",
+      "rank": "PHYLUM",
+      "kingdom": "Animalia",
+      "phylum": "Nematoda",
+      "class": null
+    },
+    "7073563": {
+      "key": 7073563,
+      "scientificName": "Chrysophyceae",
+      "canonicalName": "Chrysophyceae",
+      "rank": "CLASS",
+      "kingdom": "Chromista",
+      "phylum": "Ochrophyta",
+      "class": "Chrysophyceae"
+    },
+    "7073593": {
+      "key": 7073593,
+      "scientificName": "Phaeophyceae",
+      "canonicalName": "Phaeophyceae",
+      "rank": "CLASS",
+      "kingdom": "Chromista",
+      "phylum": "Ochrophyta",
+      "class": "Phaeophyceae"
+    },
+    "7073629": {
+      "key": 7073629,
+      "scientificName": "Xanthophyceae",
+      "canonicalName": "Xanthophyceae",
+      "rank": "CLASS",
+      "kingdom": "Chromista",
+      "phylum": "Ochrophyta",
+      "class": "Xanthophyceae"
+    },
+    "7228684": {
+      "key": 7228684,
+      "scientificName": "Polypodiopsida",
+      "canonicalName": "Polypodiopsida",
+      "rank": "CLASS",
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": "Polypodiopsida"
+    },
+    "7434778": {
+      "key": 7434778,
+      "scientificName": "Globothalamea",
+      "canonicalName": "Globothalamea",
+      "rank": "CLASS",
+      "kingdom": "Chromista",
+      "phylum": "Foraminifera",
+      "class": "Globothalamea"
+    },
+    "7498440": {
+      "key": 7498440,
+      "scientificName": "Bacteroidia",
+      "canonicalName": "Bacteroidia",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Bacteroidota",
+      "class": "Bacteroidia"
+    },
+    "7531158": {
+      "key": 7531158,
+      "scientificName": "Conoidasida",
+      "canonicalName": "Conoidasida",
+      "rank": "CLASS",
+      "kingdom": "Chromista",
+      "phylum": "Myzozoa",
+      "class": "Conoidasida"
+    },
+    "7550408": {
+      "key": 7550408,
+      "scientificName": "Hypotrichea",
+      "canonicalName": "Hypotrichea",
+      "rank": "CLASS",
+      "kingdom": "Chromista",
+      "phylum": "Ciliophora",
+      "class": "Hypotrichea"
+    },
+    "7687234": {
+      "key": 7687234,
+      "scientificName": "Kinetoplastea",
+      "canonicalName": "Kinetoplastea",
+      "rank": "CLASS",
+      "kingdom": "Protozoa",
+      "phylum": "Euglenozoa",
+      "class": "Kinetoplastea"
+    },
+    "7707728": {
+      "key": 7707728,
+      "scientificName": "Tracheophyta",
+      "canonicalName": "Tracheophyta",
+      "rank": "PHYLUM",
+      "kingdom": "Plantae",
+      "phylum": "Tracheophyta",
+      "class": null
+    },
+    "7732358": {
+      "key": 7732358,
+      "scientificName": "Oligotrichea",
+      "canonicalName": "Oligotrichea",
+      "rank": "CLASS",
+      "kingdom": "Chromista",
+      "phylum": "Ciliophora",
+      "class": "Oligotrichea"
+    },
+    "7765738": {
+      "key": 7765738,
+      "scientificName": "Ciliophora",
+      "canonicalName": "Ciliophora",
+      "rank": "PHYLUM",
+      "kingdom": "Chromista",
+      "phylum": "Ciliophora",
+      "class": null
+    },
+    "7819616": {
+      "key": 7819616,
+      "scientificName": "Charophyta",
+      "canonicalName": "Charophyta",
+      "rank": "PHYLUM",
+      "kingdom": "Plantae",
+      "phylum": "Charophyta",
+      "class": null
+    },
+    "7921896": {
+      "key": 7921896,
+      "scientificName": "Fusobacteriia",
+      "canonicalName": "Fusobacteriia",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Fusobacteriota",
+      "class": "Fusobacteriia"
+    },
+    "7947184": {
+      "key": 7947184,
+      "scientificName": "Bacillariophyceae",
+      "canonicalName": "Bacillariophyceae",
+      "rank": "CLASS",
+      "kingdom": "Chromista",
+      "phylum": "Ochrophyta",
+      "class": "Bacillariophyceae"
+    },
+    "7982209": {
+      "key": 7982209,
+      "scientificName": "Spirotrichea",
+      "canonicalName": "Spirotrichea",
+      "rank": "CLASS",
+      "kingdom": "Chromista",
+      "phylum": "Ciliophora",
+      "class": "Spirotrichea"
+    },
+    "8006472": {
+      "key": 8006472,
+      "scientificName": "Oligohymenophorea",
+      "canonicalName": "Oligohymenophorea",
+      "rank": "CLASS",
+      "kingdom": "Chromista",
+      "phylum": "Ciliophora",
+      "class": "Oligohymenophorea"
+    },
+    "8179345": {
+      "key": 8179345,
+      "scientificName": "Peronosporea",
+      "canonicalName": "Peronosporea",
+      "rank": "CLASS",
+      "kingdom": "Chromista",
+      "phylum": "Oomycota",
+      "class": "Peronosporea"
+    },
+    "8211192": {
+      "key": 8211192,
+      "scientificName": "Phycisphaerae",
+      "canonicalName": "Phycisphaerae",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Planctomycetota",
+      "class": "Phycisphaerae"
+    },
+    "8229102": {
+      "key": 8229102,
+      "scientificName": "Colpodea",
+      "canonicalName": "Colpodea",
+      "rank": "CLASS",
+      "kingdom": "Chromista",
+      "phylum": "Ciliophora",
+      "class": "Colpodea"
+    },
+    "8297263": {
+      "key": 8297263,
+      "scientificName": "Tubothalamea",
+      "canonicalName": "Tubothalamea",
+      "rank": "CLASS",
+      "kingdom": "Chromista",
+      "phylum": "Foraminifera",
+      "class": "Tubothalamea"
+    },
+    "8308597": {
+      "key": 8308597,
+      "scientificName": "Chloroflexia",
+      "canonicalName": "Chloroflexia",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Chloroflexota",
+      "class": "Chloroflexia"
+    },
+    "8319235": {
+      "key": 8319235,
+      "scientificName": "Gymnostomatea",
+      "canonicalName": "Gymnostomatea",
+      "rank": "CLASS",
+      "kingdom": "Chromista",
+      "phylum": "Ciliophora",
+      "class": "Gymnostomatea"
+    },
+    "8376456": {
+      "key": 8376456,
+      "scientificName": "Foraminifera",
+      "canonicalName": "Foraminifera",
+      "rank": "PHYLUM",
+      "kingdom": "Chromista",
+      "phylum": "Foraminifera",
+      "class": null
+    },
+    "8770992": {
+      "key": 8770992,
+      "scientificName": "Myzozoa",
+      "canonicalName": "Myzozoa",
+      "rank": "PHYLUM",
+      "kingdom": "Chromista",
+      "phylum": "Myzozoa",
+      "class": null
+    },
+    "9049014": {
+      "key": 9049014,
+      "scientificName": "Dinophyceae",
+      "canonicalName": "Dinophyceae",
+      "rank": "CLASS",
+      "kingdom": "Chromista",
+      "phylum": "Myzozoa",
+      "class": "Dinophyceae"
+    },
+    "9273948": {
+      "key": 9273948,
+      "scientificName": "Trilobita",
+      "canonicalName": "Trilobita",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Trilobita"
+    },
+    "9651048": {
+      "key": 9651048,
+      "scientificName": "Mortierellomycetes",
+      "canonicalName": "Mortierellomycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Mucoromycota",
+      "class": "Mortierellomycetes"
+    },
+    "10685384": {
+      "key": 10685384,
+      "scientificName": "Fusobacteriota",
+      "canonicalName": "Fusobacteriota",
+      "rank": "PHYLUM",
+      "kingdom": "Bacteria",
+      "phylum": "Fusobacteriota",
+      "class": null
+    },
+    "10686636": {
+      "key": 10686636,
+      "scientificName": "Thermoleophilia",
+      "canonicalName": "Thermoleophilia",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Actinobacteriota",
+      "class": "Thermoleophilia"
+    },
+    "10689325": {
+      "key": 10689325,
+      "scientificName": "Rhizophydiomycetes",
+      "canonicalName": "Rhizophydiomycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Chytridiomycota",
+      "class": "Rhizophydiomycetes"
+    },
+    "10689929": {
+      "key": 10689929,
+      "scientificName": "Acidobacteriae",
+      "canonicalName": "Acidobacteriae",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Acidobacteriota",
+      "class": "Acidobacteriae"
+    },
+    "10690675": {
+      "key": 10690675,
+      "scientificName": "Chloroflexota",
+      "canonicalName": "Chloroflexota",
+      "rank": "PHYLUM",
+      "kingdom": "Bacteria",
+      "phylum": "Chloroflexota",
+      "class": null
+    },
+    "10701047": {
+      "key": 10701047,
+      "scientificName": "Polyangia",
+      "canonicalName": "Polyangia",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Myxococcota",
+      "class": "Polyangia"
+    },
+    "10701801": {
+      "key": 10701801,
+      "scientificName": "Actinomycetia",
+      "canonicalName": "Actinomycetia",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Actinobacteriota",
+      "class": "Actinomycetia"
+    },
+    "10705018": {
+      "key": 10705018,
+      "scientificName": "Peptococcia",
+      "canonicalName": "Peptococcia",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Firmicutes_B",
+      "class": "Peptococcia"
+    },
+    "10707955": {
+      "key": 10707955,
+      "scientificName": "Bacteroidota",
+      "canonicalName": "Bacteroidota",
+      "rank": "PHYLUM",
+      "kingdom": "Bacteria",
+      "phylum": "Bacteroidota",
+      "class": null
+    },
+    "10714438": {
+      "key": 10714438,
+      "scientificName": "Myxococcia",
+      "canonicalName": "Myxococcia",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Myxococcota",
+      "class": "Myxococcia"
+    },
+    "10716559": {
+      "key": 10716559,
+      "scientificName": "Bdellovibrionota",
+      "canonicalName": "Bdellovibrionota",
+      "rank": "PHYLUM",
+      "kingdom": "Bacteria",
+      "phylum": "Bdellovibrionota",
+      "class": null
+    },
+    "10725132": {
+      "key": 10725132,
+      "scientificName": "Gemmatimonadota",
+      "canonicalName": "Gemmatimonadota",
+      "rank": "PHYLUM",
+      "kingdom": "Bacteria",
+      "phylum": "Gemmatimonadota",
+      "class": null
+    },
+    "10753629": {
+      "key": 10753629,
+      "scientificName": "Negarnaviricota",
+      "canonicalName": "Negarnaviricota",
+      "rank": "PHYLUM",
+      "kingdom": "Viruses",
+      "phylum": "Negarnaviricota",
+      "class": null
+    },
+    "10756161": {
+      "key": 10756161,
+      "scientificName": "Halanaerobiia",
+      "canonicalName": "Halanaerobiia",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Firmicutes_F",
+      "class": "Halanaerobiia"
+    },
+    "10764301": {
+      "key": 10764301,
+      "scientificName": "Halobacteriota",
+      "canonicalName": "Halobacteriota",
+      "rank": "PHYLUM",
+      "kingdom": "Archaea",
+      "phylum": "Halobacteriota",
+      "class": null
+    },
+    "10766403": {
+      "key": 10766403,
+      "scientificName": "Alsuviricetes",
+      "canonicalName": "Alsuviricetes",
+      "rank": "CLASS",
+      "kingdom": "Viruses",
+      "phylum": "Kitrinoviricota",
+      "class": "Alsuviricetes"
+    },
+    "10770556": {
+      "key": 10770556,
+      "scientificName": "Rhodothermia",
+      "canonicalName": "Rhodothermia",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Bacteroidota",
+      "class": "Rhodothermia"
+    },
+    "10773962": {
+      "key": 10773962,
+      "scientificName": "Verrucomicrobiota",
+      "canonicalName": "Verrucomicrobiota",
+      "rank": "PHYLUM",
+      "kingdom": "Bacteria",
+      "phylum": "Verrucomicrobiota",
+      "class": null
+    },
+    "10774316": {
+      "key": 10774316,
+      "scientificName": "Cyanobacteriia",
+      "canonicalName": "Cyanobacteriia",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Cyanobacteria",
+      "class": "Cyanobacteriia"
+    },
+    "10778666": {
+      "key": 10778666,
+      "scientificName": "Pisoniviricetes",
+      "canonicalName": "Pisoniviricetes",
+      "rank": "CLASS",
+      "kingdom": "Viruses",
+      "phylum": "Pisuviricota",
+      "class": "Pisoniviricetes"
+    },
+    "10792796": {
+      "key": 10792796,
+      "scientificName": "Candelariomycetes",
+      "canonicalName": "Candelariomycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Ascomycota",
+      "class": "Candelariomycetes"
+    },
+    "10795427": {
+      "key": 10795427,
+      "scientificName": "Chlamydiia",
+      "canonicalName": "Chlamydiia",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Chlamydiota",
+      "class": "Chlamydiia"
+    },
+    "10801891": {
+      "key": 10801891,
+      "scientificName": "Thermoplasmatota",
+      "canonicalName": "Thermoplasmatota",
+      "rank": "PHYLUM",
+      "kingdom": "Archaea",
+      "phylum": "Thermoplasmatota",
+      "class": null
+    },
+    "10813635": {
+      "key": 10813635,
+      "scientificName": "Actinobacteriota",
+      "canonicalName": "Actinobacteriota",
+      "rank": "PHYLUM",
+      "kingdom": "Bacteria",
+      "phylum": "Actinobacteriota",
+      "class": null
+    },
+    "10814448": {
+      "key": 10814448,
+      "scientificName": "Myxococcota",
+      "canonicalName": "Myxococcota",
+      "rank": "PHYLUM",
+      "kingdom": "Bacteria",
+      "phylum": "Myxococcota",
+      "class": null
+    },
+    "10815135": {
+      "key": 10815135,
+      "scientificName": "Planctomycetota",
+      "canonicalName": "Planctomycetota",
+      "rank": "PHYLUM",
+      "kingdom": "Bacteria",
+      "phylum": "Planctomycetota",
+      "class": null
+    },
+    "10818831": {
+      "key": 10818831,
+      "scientificName": "Kiritimatiellae",
+      "canonicalName": "Kiritimatiellae",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Verrucomicrobiota",
+      "class": "Kiritimatiellae"
+    },
+    "10831204": {
+      "key": 10831204,
+      "scientificName": "Bacteriovoracia",
+      "canonicalName": "Bacteriovoracia",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Bdellovibrionota",
+      "class": "Bacteriovoracia"
+    },
+    "10836535": {
+      "key": 10836535,
+      "scientificName": "Desulfovibrionia",
+      "canonicalName": "Desulfovibrionia",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Desulfobacterota_I",
+      "class": "Desulfovibrionia"
+    },
+    "10841181": {
+      "key": 10841181,
+      "scientificName": "Acidobacteriota",
+      "canonicalName": "Acidobacteriota",
+      "rank": "PHYLUM",
+      "kingdom": "Bacteria",
+      "phylum": "Acidobacteriota",
+      "class": null
+    },
+    "10844503": {
+      "key": 10844503,
+      "scientificName": "Campylobacterota",
+      "canonicalName": "Campylobacterota",
+      "rank": "PHYLUM",
+      "kingdom": "Bacteria",
+      "phylum": "Campylobacterota",
+      "class": null
+    },
+    "10854423": {
+      "key": 10854423,
+      "scientificName": "Monjiviricetes",
+      "canonicalName": "Monjiviricetes",
+      "rank": "CLASS",
+      "kingdom": "Viruses",
+      "phylum": "Negarnaviricota",
+      "class": "Monjiviricetes"
+    },
+    "10855568": {
+      "key": 10855568,
+      "scientificName": "Desulfitobacteriia",
+      "canonicalName": "Desulfitobacteriia",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Firmicutes_B",
+      "class": "Desulfitobacteriia"
+    },
+    "10860289": {
+      "key": 10860289,
+      "scientificName": "Campylobacteria",
+      "canonicalName": "Campylobacteria",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Campylobacterota",
+      "class": "Campylobacteria"
+    },
+    "10864450": {
+      "key": 10864450,
+      "scientificName": "Kitrinoviricota",
+      "canonicalName": "Kitrinoviricota",
+      "rank": "PHYLUM",
+      "kingdom": "Viruses",
+      "phylum": "Kitrinoviricota",
+      "class": null
+    },
+    "10866681": {
+      "key": 10866681,
+      "scientificName": "Acidimicrobiia",
+      "canonicalName": "Acidimicrobiia",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Actinobacteriota",
+      "class": "Acidimicrobiia"
+    },
+    "10869995": {
+      "key": 10869995,
+      "scientificName": "Ellioviricetes",
+      "canonicalName": "Ellioviricetes",
+      "rank": "CLASS",
+      "kingdom": "Viruses",
+      "phylum": "Negarnaviricota",
+      "class": "Ellioviricetes"
+    },
+    "10895884": {
+      "key": 10895884,
+      "scientificName": "Pisuviricota",
+      "canonicalName": "Pisuviricota",
+      "rank": "PHYLUM",
+      "kingdom": "Viruses",
+      "phylum": "Pisuviricota",
+      "class": null
+    },
+    "11133537": {
+      "key": 11133537,
+      "scientificName": "Chromadorea",
+      "canonicalName": "Chromadorea",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Nematoda",
+      "class": "Chromadorea"
+    },
+    "11141473": {
+      "key": 11141473,
+      "scientificName": "Chlamydiota",
+      "canonicalName": "Chlamydiota",
+      "rank": "PHYLUM",
+      "kingdom": "Bacteria",
+      "phylum": "Chlamydiota",
+      "class": null
+    },
+    "11143796": {
+      "key": 11143796,
+      "scientificName": "Firmicutes_B",
+      "canonicalName": null,
+      "rank": "PHYLUM",
+      "kingdom": "Bacteria",
+      "phylum": "Firmicutes_B",
+      "class": null
+    },
+    "11157936": {
+      "key": 11157936,
+      "scientificName": "Firmicutes_F",
+      "canonicalName": null,
+      "rank": "PHYLUM",
+      "kingdom": "Bacteria",
+      "phylum": "Firmicutes_F",
+      "class": null
+    },
+    "11371390": {
+      "key": 11371390,
+      "scientificName": "Firmicutes_A",
+      "canonicalName": null,
+      "rank": "PHYLUM",
+      "kingdom": "Bacteria",
+      "phylum": "Firmicutes_A",
+      "class": null
+    },
+    "11374670": {
+      "key": 11374670,
+      "scientificName": "Diplura",
+      "canonicalName": "Diplura",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Arthropoda",
+      "class": "Diplura"
+    },
+    "11418114": {
+      "key": 11418114,
+      "scientificName": "Testudines",
+      "canonicalName": "Testudines",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Testudines"
+    },
+    "11493978": {
+      "key": 11493978,
+      "scientificName": "Crocodylia",
+      "canonicalName": "Crocodylia",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Crocodylia"
+    },
+    "11521612": {
+      "key": 11521612,
+      "scientificName": "Desulfobacterota_I",
+      "canonicalName": null,
+      "rank": "PHYLUM",
+      "kingdom": "Bacteria",
+      "phylum": "Desulfobacterota_I",
+      "class": null
+    },
+    "11592253": {
+      "key": 11592253,
+      "scientificName": "Squamata",
+      "canonicalName": "Squamata",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Squamata"
+    },
+    "11707077": {
+      "key": 11707077,
+      "scientificName": "Planctomycetia",
+      "canonicalName": "Planctomycetia",
+      "rank": "CLASS",
+      "kingdom": "Bacteria",
+      "phylum": "Planctomycetota",
+      "class": "Planctomycetia"
+    },
+    "11733052": {
+      "key": 11733052,
+      "scientificName": "Coelacanthi",
+      "canonicalName": "Coelacanthi",
+      "rank": "CLASS",
+      "kingdom": "Animalia",
+      "phylum": "Chordata",
+      "class": "Coelacanthi"
+    },
+    "12190331": {
+      "key": 12190331,
+      "scientificName": "Lobulomycetes",
+      "canonicalName": "Lobulomycetes",
+      "rank": "CLASS",
+      "kingdom": "Fungi",
+      "phylum": "Chytridiomycota",
+      "class": "Lobulomycetes"
+    },
+    "12238325": {
+      "key": 12238325,
+      "scientificName": "Mucoromycota",
+      "canonicalName": "Mucoromycota",
+      "rank": "PHYLUM",
+      "kingdom": "Fungi",
+      "phylum": "Mucoromycota",
+      "class": null
+    }
+  },
+  "errors": []
+}

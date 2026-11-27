@@ -1,0 +1,88 @@
+{
+  "phase": 74,
+  "status": "RECORD_PROFILE_AND_SOURCE_BIAS_COMPLETE_WITH_METADATA_LIMITATIONS",
+  "profile": {
+    "records": 188939,
+    "unique_gbif_ids": 188939,
+    "duplicate_gbif_id_rows": 0,
+    "unique_dataset_keys": 232,
+    "unique_taxon_keys": 6326,
+    "unique_species_keys": 4534,
+    "missing_year": 9310,
+    "missing_year_pct": 4.928,
+    "year_min": 1835,
+    "year_max": 2026,
+    "missing_eventDate": 9201,
+    "missing_recordedBy": 38686,
+    "missing_samplingProtocol": 181644,
+    "coordinate_uncertainty_missing": 169161,
+    "coordinate_uncertainty_missing_pct": 89.532,
+    "uncertainty_le_100m": 9900,
+    "uncertainty_le_1km": 14087,
+    "uncertainty_le_10km": 18086,
+    "uncertainty_median_m": 100.0,
+    "uncertainty_p90_m": 7647.0,
+    "missing_species_key": 5773,
+    "missing_species_key_pct": 3.055,
+    "unique_coordinate_pairs_5dp": 29998,
+    "records_at_repeated_coordinate_pairs": 168056,
+    "top4_dataset_share_pct": 81.127,
+    "top10_dataset_share_pct": 91.271,
+    "top20_dataset_share_pct": 96.078,
+    "basis_of_record": {
+      "HUMAN_OBSERVATION": 162853,
+      "OCCURRENCE": 10002,
+      "PRESERVED_SPECIMEN": 8372,
+      "MACHINE_OBSERVATION": 4383,
+      "MATERIAL_SAMPLE": 1271,
+      "MATERIAL_CITATION": 1189,
+      "LIVING_SPECIMEN": 720,
+      "FOSSIL_SPECIMEN": 149
+    },
+    "year_groups": {
+      "before_2000": 23252,
+      "2000_2014": 22390,
+      "2015_2020": 32005,
+      "2021_2026": 101982,
+      "missing": 9310
+    },
+    "source_concentration_top4": [
+      {
+        "datasetKey": "4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+        "records": 121069,
+        "share_pct": 64.07835333096925
+      },
+      {
+        "datasetKey": "6c8d87be-829d-4364-b2bc-578258761cc2",
+        "records": 15163,
+        "share_pct": 8.025341512339962
+      },
+      {
+        "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+        "records": 11173,
+        "share_pct": 5.913548817343163
+      },
+      {
+        "datasetKey": "8a863029-f435-446a-821e-275f4f641165",
+        "records": 5876,
+        "share_pct": 3.1099984651130788
+      }
+    ]
+  },
+  "grid_cells": 1136,
+  "cells_with_records": 643,
+  "cells_without_records": 493,
+  "cells_with_source_composition": 643,
+  "outputs": [
+    "01_RECORD_PROFILE/JORDAN_RECORD_PROFILE.json",
+    "01_RECORD_PROFILE/BASIS_OF_RECORD_COUNTS.csv",
+    "01_RECORD_PROFILE/LICENSE_COUNTS.csv",
+    "01_RECORD_PROFILE/YEAR_COUNTS.csv",
+    "01_RECORD_PROFILE/TAXON_RANK_COUNTS.csv",
+    "02_SOURCE_BIAS/TOP_DATASETS_JORDAN.csv",
+    "03_HEX_DIAGNOSTICS/JORDAN_HEX_SOURCE_BIAS.csv",
+    "03_HEX_DIAGNOSTICS/JORDAN_HEX_SOURCE_BIAS.gpkg",
+    "03_HEX_DIAGNOSTICS/JORDAN_HEX_SOURCE_DOMINANCE.png"
+  ],
+  "interpretation": "Occurrence record counts and documented taxon keys are not abundance or true richness. Source concentration describes dataset contribution, not dataset invalidity. Missing uncertainty is unknown, not zero. No-record cells do not establish species absence."
+}

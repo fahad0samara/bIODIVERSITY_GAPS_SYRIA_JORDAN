@@ -1,0 +1,442 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Christiansen Syria' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 1 - 10 of 26679</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria&page=2668'>2668</a></li>
+      <li class='next'><a href='/fts/search?query=Christiansen%20Syria&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 1 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:17966444?n=27' target='_blank'>Harvard University. Museum of Comparative Zoology. Annual report of the director of the Museum of Comparative Zoology at Harvard College.. 1959/1960. (1961).  27</a></h3>
+        <!-- Score 8.784286499023438 -->
+        <div class='result_context' style='clear:both'>Car- 
+penter. Pp. 52-58. 1959. 
+
+The Collembola of Lebanon and western <b>Syria</b>. Part III : family 
+Isotomidae. By K. <b>Christiansen</b>. Pp. 59-80. 1959. 
+
+The Indo-Australian species of the ant genus Strumigenys Fr. 
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 2 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:18591764?n=384' target='_blank'>Tijdschrift voor entomologie. 119.d. (1976).  384</a></h3>
+        <!-- Score 8.059459686279297 -->
+        <div class='result_context' style='clear:both'>An ecological study on Collembola of West Bengal (India). — Ree. 
+Zool. Survey India 66 (1/4): 81 — 101. 
+
+<b>Christiansen</b>, K., 1958. The Collembola of Lebanon and Western <b>Syria</b>. Part II. Families Cyphoderidae 
+and Oncopoduridae. — Psyche, Cambr. 64 (3): 77 — 89</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 3 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14323845?n=228' target='_blank'>Harvard University. Museum of Comparative Zoology. Bulletin of the Museum of Comparative Zoology at Harvard College. v.122 (1959-1960).  228</a></h3>
+        <!-- Score 7.917232036590576 -->
+        <div class='result_context' style='clear:both'>198 BULLETIN : MUSEUM OF COMPARATIVE ZOOLOGY 
+
+It seems likely that A. santschii, from Senegal, belongs with 
+the denticulatum group, although the description is too sketchy 
+to make this certain. 
+
+Dr. Kenneth <b>Christiansen</b> has given me some interesting small 
+yellowish males with light brown heads, which he took in July 
+and August, 1952 and 1953, in NW Tripoli Province, Lebanon, 
+at 1100 m. altitude, and beloAv the Turkish border, Latakia, 
+<b>Syria</b>, at 800 m. ; presumably both collections were made at 
+light. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 4 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HLS.LIBR:30403762?n=651' target='_blank'>Bulletin Officiel du Congo Belge. 14ᵉ Année, nos. 1-12 . Bruxelles, 1921. Harvard Law School Library. p. 641. 651</a></h3>
+        <!-- Score 7.765329837799072 -->
+        <div class='result_context' style='clear:both'>﻿— 641 —
+Trois raies :
+MM. <b>Christiansen</b>, H., mécanicien de 1” classe; Kempf, P.-E., administrateur territorial de 2eclasse; Yallo, G.-G.-E.-C.-E., capitaine-commandant.
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 5 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:15576367?n=104' target='_blank'>American Philosophical Society. Proceedings of the American Philosophical Society held at Philadelphia for promoting useful knowledge. 61. (1922).  104</a></h3>
+        <!-- Score 7.7447004318237305 -->
+        <div class='result_context' style='clear:both'>The figures for the use of the 
+apex in the M. A. are given by <b>Christiansen</b>-- as follows : 
+
+a o e u i ae 
+
+157 102 65 49 1 1 
+
+If we subtract the total of these, 365, from the total number of 
+marks, 487, we get 112 as the number of tall I's, giving that letter 
+second place. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 6 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:DIV.LIB:102034351?n=25' target='_blank'>Kirk, Hazel Ida. Papers, 1886-1957. Programs, ca. 1936. bMS 190/3 (8), Harvard Divinity School Library, Harvard University.  25</a></h3>
+        <!-- Score 7.595826148986816 -->
+        <div class='result_context' style='clear:both'>MERRILL Director Ninth District
+Mrs. S. R. CaRSLEY Organist
+
+Miss Grace <b>CHRISTIANSEN</b>
+
+oloists
+Miss DoroTHY <b>CHRISTIANSEN</b> Ss i
+
+ 
+
+ 
+
+Prelude -.. =. Mrs. Carsley
+Praise Service
+Greeting Mrs. Frederick A. Mooney
+Response ~ 002). </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 7 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:HLS.LIBR:100532027?n=30' target='_blank'>Hudson, Manley Ottmer. Papers, 1894-1960. Contingent I. Correspondence, 1909-1960. B - Miscellany, 1943-1948. Box 15, Folder 14, Harvard Law School Library.  30</a></h3>
+        <!-- Score 7.4850873947143555 -->
+        <div class='result_context' style='clear:both'><b>Christiansen</b> can
+call at your convenience.
+
+Yours very truly,
+
+Gongs: LoBred
+
+ 
+ </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 8 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:HBS.BAKER.GEN:100640437-2021?n=225' target='_blank'>Volume 59. Number 2. April 1983. 225</a></h3>
+        <!-- Score 7.35152530670166 -->
+        <div class='result_context' style='clear:both'> 
+
+ 
+
+ 
+
+<b>Christiansen</b>, Cooper, and Palepu Named Assistant Professor
+
+ 
+
+Evelyn <b>Christiansen</b>, who recently
+received the degree of doctor of busi-
+ness administration from the School,
+has been named an assistant profes-
+sor.
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 9 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:8947977?n=109' target='_blank'>27. Hefte. I. Beretning om Expeditionen til Grønlands Østkyst 1898-99. page 89. 109</a></h3>
+        <!-- Score 7.302619934082031 -->
+        <div class='result_context' style='clear:both'>Vi kom ud af Jago s-Fjord, 
+roede' langs med Kanten af den übrudte Vinteris i den lille 
+Bugt lier nordenfor og fulgte nu Landet op til Kap <b>Christiansen</b> 
+(opkaldt efter Professor C. <b>Christiansen</b>, Medlem af 
+Carlsbergfondets Direktion). Vi havde hele Dagen gode Isforhold. 
+Det var for Størstedelen Vinterisskodser, tildels meget store, 
+som vi roede imellem. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 10 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:HLS.LIBR:100914333?n=2' target='_blank'>Hudson, Manley Ottmer. Papers, 1894-1960. Contingent I. Correspondence, 1909-1960. C - Miscellany, 1945-1948. Box 16, Folder 1, Harvard Law School Library.  2</a></h3>
+        <!-- Score 7.284334182739258 -->
+        <div class='result_context' style='clear:both'>September 2,
+
+Dear Sir,
+
+I am pleased to learn that
+Fr, Erling <b>Christiansen</b> is seeking ad-
+‘mission to the Law School at Columbia,
+
+<b>Christiansen</b> wes in my cless
+in International Law last yeer and did
+excellent work, He is a most agreeable
+man and speaks good English,
+
+I recormend him to you most
+highly. - : >
+
+-
+
+Faithfully yours,
+
+Henley O, Hudson
+
+A
+Desa, School of Law
+
+Columbia University
+Hew York 27, Hew York
+
+) t
+
+ 
+ </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria&page=2668'>2668</a></li>
+      <li class='next'><a href='/fts/search?query=Christiansen%20Syria&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

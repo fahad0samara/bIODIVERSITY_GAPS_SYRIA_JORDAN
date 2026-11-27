@@ -1,0 +1,326 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/4034662403",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:36.310094+00:00",
+  "data": {
+    "key": 4034662403,
+    "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+    "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "datasetCategory": [
+      "CitizenScience"
+    ],
+    "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+    "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "publishingCountry": "US",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-19T00:42:59.795+00:00",
+    "lastParsed": "2026-11-19T20:30:14.621+00:00",
+    "crawlId": 615,
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/169473120/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/169473120",
+          "http://purl.org/dc/terms/rightsHolder": "Polina Gudkova",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "169473120",
+          "http://purl.org/dc/terms/creator": "Polina Gudkova",
+          "http://purl.org/dc/terms/created": "2021-11-18T06:08:48Z",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/169473190/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/169473190",
+          "http://purl.org/dc/terms/rightsHolder": "Polina Gudkova",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "169473190",
+          "http://purl.org/dc/terms/creator": "Polina Gudkova",
+          "http://purl.org/dc/terms/created": "2021-11-18T06:08:48Z",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "36NPQ",
+          "name": "Diplotaxis erucoides (L.) DC.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) DC.",
+          "genericName": "Diplotaxis",
+          "specificEpithet": "erucoides",
+          "formattedName": "<i>Diplotaxis</i> <i>erucoides</i> (L.) DC."
+        },
+        "acceptedUsage": {
+          "key": "36NPQ",
+          "name": "Diplotaxis erucoides (L.) DC.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) DC.",
+          "genericName": "Diplotaxis",
+          "specificEpithet": "erucoides",
+          "formattedName": "<i>Diplotaxis</i> <i>erucoides</i> (L.) DC."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "V5D96",
+            "name": "Capparales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "C6GCC",
+            "name": "Brassicaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "C6GDD",
+            "name": "Brassicoideae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "KV2RP",
+            "name": "Brassiceae",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "KV2RS",
+            "name": "Brassicinae",
+            "rank": "SUBTRIBE"
+          },
+          {
+            "key": "C73CQ",
+            "name": "Diplotaxis",
+            "rank": "GENUS"
+          },
+          {
+            "key": "36NPQ",
+            "name": "Diplotaxis erucoides",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "5376309",
+          "name": "Diplotaxis erucoides (L.) DC.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) DC.",
+          "genericName": "Diplotaxis",
+          "specificEpithet": "erucoides",
+          "formattedName": "<i>Diplotaxis</i> <i>erucoides</i> (L.) DC."
+        },
+        "acceptedUsage": {
+          "key": "5376309",
+          "name": "Diplotaxis erucoides (L.) DC.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) DC.",
+          "genericName": "Diplotaxis",
+          "specificEpithet": "erucoides",
+          "formattedName": "<i>Diplotaxis</i> <i>erucoides</i> (L.) DC."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "7225535",
+            "name": "Brassicales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "3112",
+            "name": "Brassicaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3051461",
+            "name": "Diplotaxis",
+            "rank": "GENUS"
+          },
+          {
+            "key": "5376309",
+            "name": "Diplotaxis erucoides",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 5376309,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 7225535,
+    "familyKey": 3112,
+    "genusKey": 3051461,
+    "speciesKey": 5376309,
+    "acceptedTaxonKey": 5376309,
+    "scientificName": "Diplotaxis erucoides (L.) DC.",
+    "scientificNameAuthorship": "(L.) DC.",
+    "acceptedScientificName": "Diplotaxis erucoides (L.) DC.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Brassicales",
+    "family": "Brassicaceae",
+    "genus": "Diplotaxis",
+    "species": "Diplotaxis erucoides",
+    "genericName": "Diplotaxis",
+    "specificEpithet": "erucoides",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "2021-12-30T21:27:55",
+    "decimalLatitude": 33.501817,
+    "decimalLongitude": 36.344821,
+    "coordinateUncertaintyInMeters": 65561.0,
+    "continent": "ASIA",
+    "stateProvince": "Rif Dimashq",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "year": 2021,
+    "month": 11,
+    "day": 18,
+    "eventDate": "2021-11-18T09:08:48",
+    "startDayOfYear": 322,
+    "endDayOfYear": 322,
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_ID_NOT_FOUND"
+    ],
+    "modified": "2023-02-08T15:20:48.000+00:00",
+    "lastInterpreted": "2026-11-19T20:30:14.621+00:00",
+    "references": "https://www.inaturalist.org/observations/101470863",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "101470863"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/169473120",
+        "created": "2021-11-18T06:08:48.000+00:00",
+        "creator": "Polina Gudkova",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Polina Gudkova",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/169473120/original.jpg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/169473190",
+        "created": "2021-11-18T06:08:48.000+00:00",
+        "creator": "Polina Gudkova",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Polina Gudkova",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/169473190/original.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetName": "iNaturalist research-grade observations",
+    "recordedBy": "Polina Gudkova",
+    "identifiedBy": "Ori Fragman-Sapir",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "rightsHolder": "Polina Gudkova",
+    "identifier": "101470863",
+    "http://unknown.org/nick": "polinagudkova",
+    "verbatimEventDate": "Thu Nov 18 2021 09:08:48 GMT+0300 (GMT+3)",
+    "http://unknown.org/crawl_attempt": "616",
+    "http://unknown.org/status": "not_reviewed",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Observations",
+    "verbatimLocality": "Дамаск, Дамаск город, SY",
+    "gbifID": "4034662403",
+    "occurrenceID": "https://www.inaturalist.org/observations/101470863",
+    "taxonID": "181891",
+    "http://unknown.org/captive_cultivated": "wild",
+    "catalogNumber": "101470863",
+    "institutionCode": "iNaturalist",
+    "eventTime": "09:08:48+03:00",
+    "identificationID": "228746968"
+  }
+}

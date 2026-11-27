@@ -1,0 +1,106 @@
+{
+  "phase": 21,
+  "status": "PASS_WITH_TAXONOMIC_AND_IUCN_LIMITATIONS",
+  "unique_taxon_keys": 2262,
+  "site_taxon_rows": 3396,
+  "site_taxon_rows_unique_by_candidate_and_key": true,
+  "one_match_per_taxon": true,
+  "api_error_count": 0,
+  "review_queue_count": 270,
+  "iucn_verified_count": 0,
+  "phase20_unchanged": true,
+  "phase20_manifest_before": [
+    {
+      "path": "00_CONTROL/finalize_phase20.py",
+      "pass": true
+    },
+    {
+      "path": "00_CONTROL/inspect_inputs.py",
+      "pass": true
+    },
+    {
+      "path": "00_CONTROL/inspect_manifests.py",
+      "pass": true
+    },
+    {
+      "path": "00_CONTROL/PHASE20_FINAL_QA.json",
+      "pass": true
+    },
+    {
+      "path": "00_CONTROL/run_phase20.py",
+      "pass": true
+    },
+    {
+      "path": "01_SPATIAL_LINKAGE/GBIF_OCCURRENCES_LINKED_TO_CANDIDATE_POLYGONS.csv",
+      "pass": true
+    },
+    {
+      "path": "01_SPATIAL_LINKAGE/PHASE20_CANDIDATE_LINKAGE_SUMMARY.csv",
+      "pass": true
+    },
+    {
+      "path": "02_SITE_TAXA/PHASE20_SPECIES_EVIDENCE_BY_CANDIDATE.csv",
+      "pass": true
+    },
+    {
+      "path": "03_QUALITY_FLAGS/PHASE20_TAXONOMIC_REVIEW_FLAGS.csv",
+      "pass": true
+    },
+    {
+      "path": "04_REPORTS/PHASE20_SUMMARY.json",
+      "pass": true
+    },
+    {
+      "path": "04_REPORTS/PHASE_20_REPORT.md",
+      "pass": true
+    }
+  ],
+  "phase20_manifest_after": [
+    {
+      "path": "00_CONTROL/finalize_phase20.py",
+      "pass": true
+    },
+    {
+      "path": "00_CONTROL/inspect_inputs.py",
+      "pass": true
+    },
+    {
+      "path": "00_CONTROL/inspect_manifests.py",
+      "pass": true
+    },
+    {
+      "path": "00_CONTROL/PHASE20_FINAL_QA.json",
+      "pass": true
+    },
+    {
+      "path": "00_CONTROL/run_phase20.py",
+      "pass": true
+    },
+    {
+      "path": "01_SPATIAL_LINKAGE/GBIF_OCCURRENCES_LINKED_TO_CANDIDATE_POLYGONS.csv",
+      "pass": true
+    },
+    {
+      "path": "01_SPATIAL_LINKAGE/PHASE20_CANDIDATE_LINKAGE_SUMMARY.csv",
+      "pass": true
+    },
+    {
+      "path": "02_SITE_TAXA/PHASE20_SPECIES_EVIDENCE_BY_CANDIDATE.csv",
+      "pass": true
+    },
+    {
+      "path": "03_QUALITY_FLAGS/PHASE20_TAXONOMIC_REVIEW_FLAGS.csv",
+      "pass": true
+    },
+    {
+      "path": "04_REPORTS/PHASE20_SUMMARY.json",
+      "pass": true
+    },
+    {
+      "path": "04_REPORTS/PHASE_20_REPORT.md",
+      "pass": true
+    }
+  ],
+  "ecological_traits_explicitly_unassessed": true,
+  "source_register_present": true
+}

@@ -1,0 +1,313 @@
+{
+  "url": "https://api.gbif.org/v1/dataset/dce8feb0-6c89-11de-8225-b8a03c50a862",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:46.917860+00:00",
+  "data": {
+    "key": "dce8feb0-6c89-11de-8225-b8a03c50a862",
+    "installationKey": "19893c10-381e-4534-9bb8-6c37d03ad29e",
+    "publishingOrganizationKey": "770c30d2-c2a8-4bb2-8056-6167297cddae",
+    "doi": "10.15468/e7susi",
+    "external": false,
+    "numConstituents": 0,
+    "type": "OCCURRENCE",
+    "title": "Australian Museum provider for OZCAM",
+    "description": "Australian Museum provider for OZCAM",
+    "language": "eng",
+    "logoUrl": "https://collections.ala.org.au/data/dataProvider/ozcam.png",
+    "citation": {
+      "text": "Atlas of Living Australia (2026). Australian Museum provider for OZCAM. Australian Museum. Occurrence dataset https://doi.org/10.15468/e7susi accessed via GBIF.org on 2026-11-26.",
+      "citationProvidedBySource": false
+    },
+    "contactsCitation": [
+      {
+        "key": 7672609,
+        "abbreviatedName": "Atlas of Living Australia",
+        "lastName": "Atlas of Living Australia",
+        "roles": [
+          "METADATA_AUTHOR",
+          "ORIGINATOR"
+        ],
+        "userId": []
+      }
+    ],
+    "lockedForAutoUpdate": false,
+    "createdBy": "registry-migration.gbif.org",
+    "modifiedBy": "aladata",
+    "created": "2010-05-03T22:02:18.000+00:00",
+    "modified": "2026-11-13T03:32:56.223+00:00",
+    "contacts": [
+      {
+        "key": 7672609,
+        "type": "ORIGINATOR",
+        "primary": true,
+        "userId": [],
+        "lastName": "Atlas of Living Australia",
+        "position": [],
+        "email": [
+          "support@ala.org.au"
+        ],
+        "phone": [],
+        "homepage": [
+          "http://www.ozcam.org.au/"
+        ],
+        "organization": "OZCAM (Online Zoological Collections of Australian Museums) Provider",
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-10T13:03:47.180+00:00",
+        "modified": "2026-11-10T13:03:47.180+00:00"
+      },
+      {
+        "key": 7672610,
+        "type": "METADATA_AUTHOR",
+        "primary": true,
+        "userId": [],
+        "lastName": "Atlas of Living Australia",
+        "position": [],
+        "email": [
+          "support@ala.org.au"
+        ],
+        "phone": [],
+        "homepage": [
+          "http://www.ozcam.org.au/"
+        ],
+        "organization": "OZCAM (Online Zoological Collections of Australian Museums) Provider",
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-10T13:03:47.182+00:00",
+        "modified": "2026-11-10T13:03:47.182+00:00"
+      },
+      {
+        "key": 7672611,
+        "type": "DISTRIBUTOR",
+        "primary": false,
+        "userId": [],
+        "position": [],
+        "email": [
+          "info@ala.org.au"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "Atlas of Living Australia",
+        "address": [
+          "CSIRO Ecosystems Services"
+        ],
+        "city": "Canberra",
+        "province": "ACT",
+        "country": "AU",
+        "postalCode": "2601",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-10T13:03:47.184+00:00",
+        "modified": "2026-11-10T13:03:47.184+00:00"
+      },
+      {
+        "key": 7672612,
+        "type": "ORIGINATOR",
+        "primary": false,
+        "userId": [],
+        "position": [],
+        "email": [],
+        "phone": [
+          "(612) 9320 6000"
+        ],
+        "homepage": [
+          "http://australian.museum/"
+        ],
+        "organization": "Australian Museum",
+        "address": [
+          "1 William Street"
+        ],
+        "city": "Sydney",
+        "province": "New South Wales",
+        "country": "AU",
+        "postalCode": "2010",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-10T13:03:47.186+00:00",
+        "modified": "2026-11-10T13:03:47.186+00:00"
+      },
+      {
+        "key": 7672613,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": true,
+        "userId": [],
+        "lastName": "Atlas of Living Australia",
+        "position": [],
+        "email": [
+          "support@ala.org.au"
+        ],
+        "phone": [],
+        "homepage": [],
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-10T13:03:47.187+00:00",
+        "modified": "2026-11-10T13:03:47.187+00:00"
+      }
+    ],
+    "endpoints": [
+      {
+        "key": 877396,
+        "type": "DWC_ARCHIVE",
+        "url": "https://dwca-exports.ala.org.au/dr340.zip",
+        "createdBy": "dmartin",
+        "modifiedBy": "dmartin",
+        "created": "2023-06-30T15:54:51.277+00:00",
+        "modified": "2023-06-30T15:54:51.277+00:00",
+        "machineTags": []
+      }
+    ],
+    "machineTags": [
+      {
+        "key": 33659940,
+        "namespace": "crawler.gbif.org",
+        "name": "crawl_attempt",
+        "value": "668",
+        "createdBy": "crawler.gbif.org",
+        "created": "2026-11-20T01:43:42.647+00:00"
+      },
+      {
+        "key": 33130240,
+        "namespace": "pipelines.gbif.org",
+        "name": "allowCoordinatesFlipping",
+        "value": "true",
+        "createdBy": "MattBlissett",
+        "created": "2026-10-08T14:17:29.492+00:00"
+      }
+    ],
+    "tags": [],
+    "identifiers": [
+      {
+        "key": 110182,
+        "type": "URL",
+        "identifier": "https://collections.ala.org.au/public/show/dr340",
+        "createdBy": "crawler.gbif.org",
+        "created": "2018-01-27T23:30:35.633+00:00",
+        "primary": false
+      },
+      {
+        "key": 110181,
+        "type": "UUID",
+        "identifier": "bed2ea03-4d06-31c1-a2ef-5fb7a8de04e7",
+        "createdBy": "crawler.gbif.org",
+        "created": "2018-01-27T23:30:35.632+00:00",
+        "primary": false
+      },
+      {
+        "key": 105841,
+        "type": "URL",
+        "identifier": "http://collections.ala.org.au/public/show/dr340",
+        "createdBy": "crawler.gbif.org",
+        "created": "2017-10-08T22:02:04.301+00:00",
+        "primary": false
+      },
+      {
+        "key": 105840,
+        "type": "UUID",
+        "identifier": "dce8feb0-6c89-11de-8225-b8a03c50a862",
+        "createdBy": "crawler.gbif.org",
+        "created": "2017-10-08T22:02:04.300+00:00",
+        "primary": false
+      },
+      {
+        "key": 105839,
+        "type": "UUID",
+        "identifier": "da1b4dd3-8fde-3b3b-98e8-6850d474a089",
+        "createdBy": "crawler.gbif.org",
+        "created": "2017-10-08T22:02:04.298+00:00",
+        "primary": false
+      },
+      {
+        "key": 25720,
+        "type": "UUID",
+        "identifier": "575103a1-ff40-3c12-9f8d-6d6b93ebcfa6",
+        "createdBy": "crawler.gbif.org",
+        "created": "2015-07-16T13:37:33.493+00:00",
+        "primary": false
+      },
+      {
+        "key": 11725,
+        "type": "GBIF_PORTAL",
+        "identifier": "14113",
+        "createdBy": "registry-migration.gbif.org",
+        "created": "2012-09-05T14:04:22.000+00:00",
+        "primary": false
+      }
+    ],
+    "comments": [
+      {
+        "key": 23236,
+        "content": "Auto-deletion of stale records: 81497 occurrence(s) flagged for deletion. 106 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-01-15T00:53:18.493+00:00",
+        "modified": "2019-01-15T00:53:18.493+00:00"
+      },
+      {
+        "key": 15390,
+        "content": "Auto-deletion of stale records: 0 occurrence(s) flagged for deletion. 54 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2017-09-21T07:46:27.738+00:00",
+        "modified": "2017-09-21T07:46:27.738+00:00"
+      },
+      {
+        "key": 15385,
+        "content": "Auto-deletion of stale records: 1330707 occurrence(s) flagged for deletion. 53 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2017-09-20T18:55:05.408+00:00",
+        "modified": "2017-09-20T18:55:05.408+00:00"
+      },
+      {
+        "key": 15376,
+        "content": "Auto-deletion of stale records: 1330707 occurrence(s) flagged for deletion. 53 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2017-09-20T12:53:36.881+00:00",
+        "modified": "2017-09-20T12:53:36.881+00:00"
+      },
+      {
+        "key": 14920,
+        "content": "Auto-deletion of stale records: 5064 occurrence(s) flagged for deletion. 47 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2017-06-20T07:45:23.255+00:00",
+        "modified": "2017-06-20T07:45:23.255+00:00"
+      },
+      {
+        "key": 2181,
+        "content": "Import script set license to CC_BY_4_0",
+        "createdBy": "License Import script",
+        "modifiedBy": "License Import script",
+        "created": "2016-08-18T12:36:25.225+00:00",
+        "modified": "2016-08-18T12:36:25.225+00:00"
+      }
+    ],
+    "bibliographicCitations": [],
+    "curatorialUnits": [],
+    "taxonomicCoverages": [],
+    "geographicCoverages": [],
+    "temporalCoverages": [],
+    "keywordCollections": [],
+    "countryCoverage": [],
+    "collections": [],
+    "dataDescriptions": [],
+    "dataLanguage": "eng",
+    "purpose": "<para/>",
+    "pubDate": "2026-11-05T00:00:00.000+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "dwca": {
+      "coreType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+      "extensions": [
+        "http://rs.gbif.org/terms/1.0/Multimedia"
+      ],
+      "modified": "2026-11-10T13:03:47.081+00:00"
+    },
+    "approximateCounts": {
+      "occurrenceCount": 1905318
+    }
+  }
+}

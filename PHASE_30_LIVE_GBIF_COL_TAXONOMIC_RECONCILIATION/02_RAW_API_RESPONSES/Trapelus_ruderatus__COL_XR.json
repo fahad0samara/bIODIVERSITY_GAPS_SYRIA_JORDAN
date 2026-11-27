@@ -1,0 +1,119 @@
+{
+  "name": "Trapelus ruderatus",
+  "checklist": "COL_XR",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Trapelus+ruderatus&checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:37:59.323524+00:00",
+  "response": {
+    "usage": {
+      "key": "57XYV",
+      "name": "Trapelus ruderatus (Olivier, 1804)",
+      "canonicalName": "Trapelus ruderatus",
+      "authorship": "(Olivier, 1804)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Trapelus",
+      "specificEpithet": "ruderatus",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Trapelus</i> <i>ruderatus</i> (Olivier, 1804)"
+    },
+    "classification": [
+      {
+        "key": "CS5HF",
+        "name": "Eukaryota",
+        "rank": "DOMAIN"
+      },
+      {
+        "key": "N",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "CH2",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "8V4V3",
+        "name": "Vertebrata",
+        "rank": "SUBPHYLUM"
+      },
+      {
+        "key": "8V4V5",
+        "name": "Gnathostomata",
+        "rank": "INFRAPHYLUM"
+      },
+      {
+        "key": "8VVWB",
+        "name": "Osteichthyes",
+        "rank": "PARVPHYLUM"
+      },
+      {
+        "key": "9CK8W",
+        "name": "Tetrapoda",
+        "rank": "MEGACLASS"
+      },
+      {
+        "key": "RP",
+        "name": "Reptilia",
+        "rank": "CLASS"
+      },
+      {
+        "key": "45C",
+        "name": "Squamata",
+        "rank": "ORDER"
+      },
+      {
+        "key": "87BW7",
+        "name": "Iguania",
+        "rank": "SUBORDER"
+      },
+      {
+        "key": "64B",
+        "name": "Agamidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "87CD2",
+        "name": "Agaminae",
+        "rank": "SUBFAMILY"
+      },
+      {
+        "key": "7YL2",
+        "name": "Trapelus",
+        "rank": "GENUS"
+      },
+      {
+        "key": "57XYV",
+        "name": "Trapelus ruderatus",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; singleMatch=5",
+      "timeTaken": 9,
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 10,
+        "nameParse": 1,
+        "luceneMatch": 9
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "LEAST_CONCERN",
+        "statusCode": "LC",
+        "sourceId": "164567"
+      }
+    ],
+    "synonym": false,
+    "left": 2413239,
+    "right": 2413246
+  }
+}

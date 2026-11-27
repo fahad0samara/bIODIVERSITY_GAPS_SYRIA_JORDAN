@@ -1,0 +1,81 @@
+{
+  "name": "Lacon zenobiae",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Lacon+zenobiae&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:38:13.727335+00:00",
+  "response": {
+    "usage": {
+      "key": "10768936",
+      "name": "Lacon zenobiae Kundrata, Mertlik & Németh, 2019",
+      "canonicalName": "Lacon zenobiae",
+      "authorship": "Kundrata, Mertlik & Németh, 2019",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Lacon",
+      "specificEpithet": "zenobiae",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Lacon</i> <i>zenobiae</i> Kundrata, Mertlik & Németh, 2019"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "54",
+        "name": "Arthropoda",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "216",
+        "name": "Insecta",
+        "rank": "CLASS"
+      },
+      {
+        "key": "1470",
+        "name": "Coleoptera",
+        "rank": "ORDER"
+      },
+      {
+        "key": "7825",
+        "name": "Elateridae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "1162067",
+        "name": "Lacon",
+        "rank": "GENUS"
+      },
+      {
+        "key": "10768936",
+        "name": "Lacon zenobiae",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; singleMatch=5",
+      "timeTaken": 7,
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 7,
+        "nameParse": 0,
+        "luceneMatch": 7
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "NOT_EVALUATED",
+        "statusCode": "NE"
+      }
+    ],
+    "synonym": false
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "name": "Lacon graecus",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Lacon+graecus&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:38:15.433388+00:00",
+  "response": {
+    "usage": {
+      "key": "4428894",
+      "name": "Lacon graecus (Candèze, 1857)",
+      "canonicalName": "Lacon graecus",
+      "authorship": "(Candèze, 1857)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Lacon",
+      "specificEpithet": "graecus",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Lacon</i> <i>graecus</i> (Candèze, 1857)"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "54",
+        "name": "Arthropoda",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "216",
+        "name": "Insecta",
+        "rank": "CLASS"
+      },
+      {
+        "key": "1470",
+        "name": "Coleoptera",
+        "rank": "ORDER"
+      },
+      {
+        "key": "7825",
+        "name": "Elateridae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "1162067",
+        "name": "Lacon",
+        "rank": "GENUS"
+      },
+      {
+        "key": "4428894",
+        "name": "Lacon graecus",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; singleMatch=5",
+      "timeTaken": 2,
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 3,
+        "nameParse": 1,
+        "luceneMatch": 2
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "NOT_EVALUATED",
+        "statusCode": "NE"
+      }
+    ],
+    "synonym": false
+  }
+}

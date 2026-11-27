@@ -1,0 +1,259 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/4024846597",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:17.580666+00:00",
+  "data": {
+    "key": 4024846597,
+    "datasetKey": "1066dc76-6416-477a-a953-aec2bcd8de6b",
+    "publishingOrgKey": "e147be40-75eb-11d9-b257-b8a03c50a862",
+    "installationKey": "834a30a5-9170-415c-8411-ea85db9157fb",
+    "hostingOrganizationKey": "17fba53b-3c1b-4689-82e1-4d66ad4f445c",
+    "publishingCountry": "PL",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-29T15:57:04.344+00:00",
+    "lastParsed": "2026-11-05T22:16:04.638+00:00",
+    "crawlId": 157,
+    "projectId": "IMBIO",
+    "extensions": {},
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "53N3J",
+          "name": "Sylvia atricapilla (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Sylvia",
+          "specificEpithet": "atricapilla",
+          "formattedName": "<i>Sylvia</i> <i>atricapilla</i> (Linnaeus, 1758)"
+        },
+        "acceptedUsage": {
+          "key": "53N3J",
+          "name": "Sylvia atricapilla (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Sylvia",
+          "specificEpithet": "atricapilla",
+          "formattedName": "<i>Sylvia</i> <i>atricapilla</i> (Linnaeus, 1758)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CH2",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "8V4V3",
+            "name": "Vertebrata",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "8V4V5",
+            "name": "Gnathostomata",
+            "rank": "INFRAPHYLUM"
+          },
+          {
+            "key": "8VVWB",
+            "name": "Osteichthyes",
+            "rank": "PARVPHYLUM"
+          },
+          {
+            "key": "9CK8W",
+            "name": "Tetrapoda",
+            "rank": "MEGACLASS"
+          },
+          {
+            "key": "V2",
+            "name": "Aves",
+            "rank": "CLASS"
+          },
+          {
+            "key": "3RL",
+            "name": "Passeriformes",
+            "rank": "ORDER"
+          },
+          {
+            "key": "626LT",
+            "name": "Sylviidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "7QQP",
+            "name": "Sylvia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "53N3J",
+            "name": "Sylvia atricapilla",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "LC",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2492956",
+          "name": "Sylvia atricapilla (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Sylvia",
+          "specificEpithet": "atricapilla",
+          "formattedName": "<i>Sylvia</i> <i>atricapilla</i> (Linnaeus, 1758)"
+        },
+        "acceptedUsage": {
+          "key": "2492956",
+          "name": "Sylvia atricapilla (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Sylvia",
+          "specificEpithet": "atricapilla",
+          "formattedName": "<i>Sylvia</i> <i>atricapilla</i> (Linnaeus, 1758)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "44",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "212",
+            "name": "Aves",
+            "rank": "CLASS"
+          },
+          {
+            "key": "729",
+            "name": "Passeriformes",
+            "rank": "ORDER"
+          },
+          {
+            "key": "5285",
+            "name": "Sylviidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2492941",
+            "name": "Sylvia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "2492956",
+            "name": "Sylvia atricapilla",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "LC",
+        "issues": []
+      }
+    },
+    "taxonKey": 2492956,
+    "kingdomKey": 1,
+    "phylumKey": 44,
+    "classKey": 212,
+    "orderKey": 729,
+    "familyKey": 5285,
+    "genusKey": 2492941,
+    "speciesKey": 2492956,
+    "acceptedTaxonKey": 2492956,
+    "scientificName": "Sylvia atricapilla (Linnaeus, 1758)",
+    "scientificNameAuthorship": "(Linnaeus, 1758)",
+    "acceptedScientificName": "Sylvia atricapilla (Linnaeus, 1758)",
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "order": "Passeriformes",
+    "family": "Sylviidae",
+    "genus": "Sylvia",
+    "species": "Sylvia atricapilla",
+    "genericName": "Sylvia",
+    "specificEpithet": "atricapilla",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "LC",
+    "decimalLatitude": 33.5,
+    "decimalLongitude": 36.3,
+    "coordinateUncertaintyInMeters": 5000.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "year": 1954,
+    "month": 10,
+    "day": 3,
+    "eventDate": "1954-10-03",
+    "startDayOfYear": 276,
+    "endDayOfYear": 276,
+    "issues": [
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES"
+    ],
+    "modified": "2023-06-01T00:00:00.000+00:00",
+    "lastInterpreted": "2026-11-05T22:16:04.638+00:00",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "0092727"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "identifiedBy": "Mrugasiewicz Adam",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Aves",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "0092727",
+    "organismID": "002016427",
+    "verbatimEventDate": "3-X-1954",
+    "http://unknown.org/crawl_attempt": "186",
+    "institutionCode": "Muzeum i Instytut Zoologii Polskiej Akademii Nauk",
+    "dynamicProperties": "{\"created_by\":\"Tomasz Mokwa\"}",
+    "verbatimLocality": "Syria\\Damascus\\Cały Obszar",
+    "occurrenceRemarks": "3",
+    "gbifID": "4024846597",
+    "occurrenceID": "0092727",
+    "verbatimIdentification": "Sylvia atricapilla",
+    "verbatimLabel": "[det. Mrugasiewicz Adam]"
+  }
+}

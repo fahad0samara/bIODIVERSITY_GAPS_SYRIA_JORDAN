@@ -1,0 +1,295 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/476848335",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:26.050445+00:00",
+  "data": {
+    "key": 476848335,
+    "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+    "publishingOrgKey": "b4640710-8e03-11d8-b956-b8a03c50a862",
+    "networkKeys": [
+      "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+      "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+    ],
+    "installationKey": "b0f5183c-5ed0-47f4-b75f-65e0c1036cb5",
+    "hostingOrganizationKey": "b4640710-8e03-11d8-b956-b8a03c50a862",
+    "publishingCountry": "US",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-31T18:54:24.430+00:00",
+    "lastParsed": "2026-11-05T14:10:01.906+00:00",
+    "crawlId": 745,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Sciurus caucasicus",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "migration",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "444085"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "individualCount": 1,
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "63TBP",
+          "name": "Sciurus Linnaeus, 1758",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Linnaeus, 1758",
+          "formattedName": "<i>Sciurus</i> Linnaeus, 1758"
+        },
+        "acceptedUsage": {
+          "key": "63TBP",
+          "name": "Sciurus Linnaeus, 1758",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Linnaeus, 1758",
+          "formattedName": "<i>Sciurus</i> Linnaeus, 1758"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CH2",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "8V4V3",
+            "name": "Vertebrata",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "8V4V5",
+            "name": "Gnathostomata",
+            "rank": "INFRAPHYLUM"
+          },
+          {
+            "key": "8VVWB",
+            "name": "Osteichthyes",
+            "rank": "PARVPHYLUM"
+          },
+          {
+            "key": "9CK8W",
+            "name": "Tetrapoda",
+            "rank": "MEGACLASS"
+          },
+          {
+            "key": "6224G",
+            "name": "Mammalia",
+            "rank": "CLASS"
+          },
+          {
+            "key": "6226C",
+            "name": "Theria",
+            "rank": "SUBCLASS"
+          },
+          {
+            "key": "LG",
+            "name": "Eutheria",
+            "rank": "INFRACLASS"
+          },
+          {
+            "key": "3Z5",
+            "name": "Rodentia",
+            "rank": "ORDER"
+          },
+          {
+            "key": "4FD",
+            "name": "Sciuromorpha",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "G48",
+            "name": "Sciuridae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "KB9",
+            "name": "Sciurinae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "L87",
+            "name": "Sciurini",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "63TBP",
+            "name": "Sciurus",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2437489",
+          "name": "Sciurus Linnaeus, 1758",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Linnaeus, 1758",
+          "formattedName": "<i>Sciurus</i> Linnaeus, 1758"
+        },
+        "acceptedUsage": {
+          "key": "2437489",
+          "name": "Sciurus Linnaeus, 1758",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Linnaeus, 1758",
+          "formattedName": "<i>Sciurus</i> Linnaeus, 1758"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "44",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "359",
+            "name": "Mammalia",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1459",
+            "name": "Rodentia",
+            "rank": "ORDER"
+          },
+          {
+            "key": "9456",
+            "name": "Sciuridae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2437489",
+            "name": "Sciurus",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      }
+    },
+    "taxonKey": 2437489,
+    "kingdomKey": 1,
+    "phylumKey": 44,
+    "classKey": 359,
+    "orderKey": 1459,
+    "familyKey": 9456,
+    "genusKey": 2437489,
+    "acceptedTaxonKey": 2437489,
+    "scientificName": "Sciurus Linnaeus, 1758",
+    "scientificNameAuthorship": "Linnaeus, 1758",
+    "acceptedScientificName": "Sciurus Linnaeus, 1758",
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "order": "Rodentia",
+    "family": "Sciuridae",
+    "genus": "Sciurus",
+    "taxonRank": "GENUS",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.51253,
+    "decimalLongitude": 36.27802,
+    "coordinatePrecision": 1e-05,
+    "coordinateUncertaintyInMeters": 9004.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "higherGeography": "Asia: Syria",
+    "georeferencedBy": "Jeremy Kisala",
+    "year": 1882,
+    "month": 3,
+    "day": 29,
+    "eventDate": "1882-03-29",
+    "startDayOfYear": 88,
+    "endDayOfYear": 88,
+    "issues": [
+      "TAXON_MATCH_HIGHERRANK",
+      "INSTITUTION_MATCH_FUZZY",
+      "COLLECTION_MATCH_FUZZY"
+    ],
+    "modified": "2024-12-20T16:12:16.000+00:00",
+    "lastInterpreted": "2026-11-05T14:10:01.906+00:00",
+    "references": "http://mczbase.mcz.harvard.edu/guid/MCZ:Mamm:6475",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "MCZ:Mamm:6475"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "1cfca87c-083e-4d67-8e60-cb7d311f6058",
+    "collectionKey": "2c3695ff-a712-4a47-8665-f313dc0a1a5d",
+    "isInCluster": false,
+    "recordedBy": "Henry Augustus Ward",
+    "preparations": "skin (mounted)",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Mammalia",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "rightsHolder": "President and Fellows of Harvard College",
+    "identifier": "MCZ:Mamm:6475",
+    "institutionID": "b4640710-8e03-11d8-b956-b8a03c50a862",
+    "nomenclaturalCode": "ICZN",
+    "verbatimEventDate": "Migrated as 29-Mar-1882",
+    "http://unknown.org/crawl_attempt": "746",
+    "georeferenceProtocol": "GEOLocate",
+    "georeferenceVerificationStatus": "verified by MCZ collection",
+    "locality": "Damascus",
+    "verbatimCoordinateSystem": "decimal degrees",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Mamm",
+    "verbatimLocality": "Damascus, Syria",
+    "gbifID": "476848335",
+    "occurrenceID": "MCZ:Mamm:6475",
+    "catalogNumber": "6475",
+    "disposition": "unknown",
+    "institutionCode": "MCZ",
+    "ownerInstitutionCode": "Museum of Comparative Zoology, Harvard University",
+    "higherClassification": "Animalia Chordata Mammalia Rodentia Sciuridae Sciurus caucasicus",
+    "georeferenceSources": "GEOLocate"
+  }
+}

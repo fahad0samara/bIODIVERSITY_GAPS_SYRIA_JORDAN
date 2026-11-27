@@ -1,0 +1,61 @@
+{
+  "created_utc": "2026-11-26T06:12:24.955549+00:00",
+  "hex_cells": 2289,
+  "record_present_cells": 1237,
+  "zero_record_cells": 1052,
+  "analysis": "Exploratory bivariate associations only; no causal inference, no correction for spatial autocorrelation, dataset source or confounding.",
+  "results": [
+    {
+      "covariate": "osm_road_density_km_per_100km2",
+      "n_cells": 2289,
+      "spearman_record_count_rho": 0.6002627265209428,
+      "spearman_record_count_p": 3.678149197571408e-224,
+      "spearman_log1p_rho": 0.6002627265209428,
+      "spearman_log1p_p": 3.678149197571408e-224
+    },
+    {
+      "covariate": "worldpop_2020_mean_density_people_km2",
+      "n_cells": 2260,
+      "spearman_record_count_rho": 0.6173282259597073,
+      "spearman_record_count_p": 1.507894515395692e-237,
+      "spearman_log1p_rho": 0.6173282259597073,
+      "spearman_log1p_p": 1.507894515395692e-237
+    },
+    {
+      "covariate": "dominant_dataset_share_pct",
+      "n_cells": 2289,
+      "spearman_record_count_rho": 0.7175165722238049,
+      "spearman_record_count_p": 0.0,
+      "spearman_log1p_rho": 0.7175165722238049,
+      "spearman_log1p_p": 0.0
+    },
+    {
+      "covariate": "unique_dataset_keys",
+      "n_cells": 2289,
+      "spearman_record_count_rho": 0.9762676699658188,
+      "spearman_record_count_p": 0.0,
+      "spearman_log1p_rho": 0.9762676699658188,
+      "spearman_log1p_p": 0.0
+    },
+    {
+      "covariate": "osm_road_density_km_per_100km2",
+      "comparison": "record_present_vs_zero_record_cells",
+      "n_present": 1237,
+      "n_zero": 1052,
+      "median_present": 104.7354921219748,
+      "median_zero": 15.911917204889006,
+      "mann_whitney_u": 1012337.0,
+      "mann_whitney_p": 9.597220370833015e-117
+    },
+    {
+      "covariate": "worldpop_2020_mean_density_people_km2",
+      "comparison": "record_present_vs_zero_record_cells",
+      "n_present": 1231,
+      "n_zero": 1029,
+      "median_present": 80.14835512145491,
+      "median_zero": 7.364895522594452,
+      "mann_whitney_u": 991572.0,
+      "mann_whitney_p": 6.073084930123936e-119
+    }
+  ]
+}

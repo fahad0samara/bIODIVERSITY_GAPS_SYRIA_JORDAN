@@ -1,0 +1,46 @@
+{
+  "type": "FeatureCollection",
+  "name": "Phase54_Bahr_Ataibe_reference_features",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Buḩayrat al ‘Utaybah",
+        "geonames_id": "162763",
+        "feature_type": "intermittent lake",
+        "coordinate_role": "gazetteer feature point / lake reference only",
+        "specimen_coordinate": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.63128,
+          33.52516
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "‘Utaybah",
+        "geonames_id": "162764",
+        "feature_type": "populated place",
+        "coordinate_role": "gazetteer settlement point / distinct from lake",
+        "specimen_coordinate": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.608595,
+          33.485064
+        ]
+      }
+    }
+  ]
+}

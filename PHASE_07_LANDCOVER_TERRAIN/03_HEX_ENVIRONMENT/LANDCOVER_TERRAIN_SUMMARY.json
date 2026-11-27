@@ -1,0 +1,44 @@
+{
+  "created_utc": "2026-11-26T06:17:37.384503+00:00",
+  "grid_cells": 2289,
+  "grid_shape_100m": [
+    5271,
+    6420
+  ],
+  "worldcover_tiles": [
+    "N30E033",
+    "N30E036",
+    "N33E033",
+    "N33E036"
+  ],
+  "worldcover_valid_pixels": 9769437,
+  "worldcover_cells_with_data": 1219,
+  "worldcover_class_pixel_counts": {
+    "10": 496311,
+    "20": 196801,
+    "30": 2659279,
+    "40": 1989340,
+    "50": 216291,
+    "60": 6464737,
+    "70": 0,
+    "80": 330899,
+    "90": 2691,
+    "95": 0,
+    "100": 0
+  },
+  "dem_tiles": [
+    "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N32_00_E035_00_DEM/Copernicus_DSM_COG_10_N32_00_E035_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N32_00_E036_00_DEM/Copernicus_DSM_COG_10_N32_00_E036_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N32_00_E037_00_DEM/Copernicus_DSM_COG_10_N32_00_E037_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N33_00_E035_00_DEM/Copernicus_DSM_COG_10_N33_00_E035_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N33_00_E036_00_DEM/Copernicus_DSM_COG_10_N33_00_E036_00_DEM.tif",
+    "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N33_00_E037_00_DEM/Copernicus_DSM_COG_10_N33_00_E037_00_DEM.tif"
+  ],
+  "dem_valid_100m_pixels": 3089611,
+  "dem_cells_with_data": 406,
+  "elevation_min_m": -66.59601593017578,
+  "elevation_max_m": 2804.552001953125,
+  "mean_hex_elevation_m": 856.3432054298504,
+  "mean_hex_slope_deg": 2.512542602969561,
+  "caveat": "100m derivatives are suitable for broad hexagon context only. WorldCover classes are nearest-neighbour downsampled from 10m, so proportions are approximate; DEM is a DSM. No richness or abundance inference."
+}

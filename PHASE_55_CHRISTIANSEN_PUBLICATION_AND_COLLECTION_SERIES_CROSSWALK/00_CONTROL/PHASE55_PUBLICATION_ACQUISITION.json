@@ -1,0 +1,28 @@
+[
+  {
+    "name": "CHRISTIANSEN_PART_I_1956",
+    "url": "https://psyche2.entclub.org/articles/63/63-119.pdf",
+    "error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='psyche2.entclub.org', port=443): Max retries exceeded with url: /articles/63/63-119.pdf (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1028)')))\"))"
+  },
+  {
+    "name": "CHRISTIANSEN_PART_II_1957",
+    "url": "https://psyche2.entclub.org/articles/64/64-077.pdf",
+    "error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='psyche2.entclub.org', port=443): Max retries exceeded with url: /articles/64/64-077.pdf (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1028)')))\"))"
+  },
+  {
+    "name": "CHRISTIANSEN_PART_I_BHL_FALLBACK",
+    "url": "https://www.biodiversitylibrary.org/partpdf/181876",
+    "status": 403,
+    "bytes": 5470,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "b461e3d87ba4b6ab46680e6c0dbec8a0c55a58f465434901e72e5c923481453c"
+  },
+  {
+    "name": "CHRISTIANSEN_PART_I_BHL_FALLBACK",
+    "url": "https://www.biodiversitylibrary.org/partpdf/181876.pdf",
+    "status": 403,
+    "bytes": 5376,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "2c721083750526ac901e06c6efd5ab9b275f809794c351939639b39d385fdb65"
+  }
+]

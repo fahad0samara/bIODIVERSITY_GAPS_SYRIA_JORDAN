@@ -1,0 +1,288 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/1703118687",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:16.505042+00:00",
+  "data": {
+    "key": 1703118687,
+    "datasetKey": "f534f8bf-b84c-4412-bfee-536c000528c6",
+    "publishingOrgKey": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "installationKey": "2a3f6a56-7591-4f05-8c4c-a1bb77aa4ea6",
+    "hostingOrganizationKey": "6c4a0bb0-2a4d-11d8-aa2d-b8a03c50a862",
+    "publishingCountry": "ES",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-29T09:29:58.028+00:00",
+    "lastParsed": "2026-11-05T15:42:50.842+00:00",
+    "crawlId": 119,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "calcaria",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "Werner",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Lecanora calcaria (L.) Sommerf. f. subopegraphoides Werner",
+          "http://rs.tdwg.org/dwc/terms/infraspecificEpithet": "subopegraphoides",
+          "http://rs.tdwg.org/dwc/terms/genus": "Lecanora",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "BDD96637-2724-451B-A335-B2D494CE8DDB",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Forma",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Original label"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "substerilis",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "Sipman",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Aspicilia substerilis Sipman",
+          "http://rs.tdwg.org/dwc/terms/identifiedBy": "A. Semhardesles",
+          "http://rs.tdwg.org/dwc/terms/genus": "Aspicilia",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "BE281A26-83C2-40ED-A022-362AF96241D9",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+          "http://rs.tdwg.org/dwc/terms/dateIdentified": "2009/09",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Second label. Date Identified: 09-2009"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "farinosa",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "Werner",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Lecanora farinosa (Flörke) Nyl. f. subopegraphoides Werner",
+          "http://rs.tdwg.org/dwc/terms/infraspecificEpithet": "subopegraphoides",
+          "http://rs.tdwg.org/dwc/terms/genus": "Lecanora",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "BF3C5FAB-208E-4FCC-9228-CD288F32EEAF",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Forma",
+          "http://rs.tdwg.org/dwc/terms/typeStatus": "Lectotipo",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Last label. Notes: Bull.Soc.Bot.Fr.  103 (7-8): 462 (1956)"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "3SSK6",
+          "name": "Lecanora farinosa (Flörke) Nyl.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Flörke) Nyl.",
+          "genericName": "Lecanora",
+          "specificEpithet": "farinosa",
+          "formattedName": "<i>Lecanora</i> <i>farinosa</i> (Flörke) Nyl."
+        },
+        "acceptedUsage": {
+          "key": "3VTW6",
+          "name": "Lobothallia farinosa (Flörke) A. Nordin, Savić & Tibell",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Flörke) A. Nordin, Savić & Tibell",
+          "genericName": "Lobothallia",
+          "specificEpithet": "farinosa",
+          "formattedName": "<i>Lobothallia</i> <i>farinosa</i> (Flörke) A. Nordin, Savić & Tibell"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "F",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "SM",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "DM",
+            "name": "Lecanoromycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "3SK",
+            "name": "Pertusariales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "CHX",
+            "name": "Megasporaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "5G3B",
+            "name": "Lobothallia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "3VTW6",
+            "name": "Lobothallia farinosa",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "7248817",
+          "name": "Lecanora farinosa (Flörke) Nyl.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Flörke) Nyl.",
+          "genericName": "Lecanora",
+          "specificEpithet": "farinosa",
+          "formattedName": "<i>Lecanora</i> <i>farinosa</i> (Flörke) Nyl."
+        },
+        "acceptedUsage": {
+          "key": "8354345",
+          "name": "Lobothallia farinosa (Flörke) A.Nordin, Savić & Tibell",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Flörke) A.Nordin, Savić & Tibell",
+          "genericName": "Lobothallia",
+          "specificEpithet": "farinosa",
+          "formattedName": "<i>Lobothallia</i> <i>farinosa</i> (Flörke) A.Nordin, Savić & Tibell"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "5",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "95",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "180",
+            "name": "Lecanoromycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1051",
+            "name": "Pertusariales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "4116",
+            "name": "Megasporaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "8692447",
+            "name": "Lobothallia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "8354345",
+            "name": "Lobothallia farinosa",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      }
+    },
+    "taxonKey": 7248817,
+    "kingdomKey": 5,
+    "phylumKey": 95,
+    "classKey": 180,
+    "orderKey": 1051,
+    "familyKey": 4116,
+    "genusKey": 8692447,
+    "speciesKey": 8354345,
+    "acceptedTaxonKey": 8354345,
+    "scientificName": "Lecanora farinosa (Flörke) Nyl.",
+    "scientificNameAuthorship": "(Flörke) Nyl.",
+    "acceptedScientificName": "Lobothallia farinosa (Flörke) A.Nordin, Savić & Tibell",
+    "kingdom": "Fungi",
+    "phylum": "Ascomycota",
+    "order": "Pertusariales",
+    "family": "Megasporaceae",
+    "genus": "Lobothallia",
+    "species": "Lobothallia farinosa",
+    "genericName": "Lecanora",
+    "specificEpithet": "farinosa",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "SYNONYM",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.8423,
+    "decimalLongitude": 35.9865,
+    "coordinateUncertaintyInMeters": 8000.0,
+    "elevation": 1250.0,
+    "elevationAccuracy": 50.0,
+    "continent": "ASIA",
+    "stateProvince": "Al lādhiqīyah",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.11_1",
+        "name": "Lattakia"
+      },
+      "level2": {
+        "gid": "SYR.11.3_1",
+        "name": "Latakia"
+      }
+    },
+    "year": 1938,
+    "month": 8,
+    "day": 27,
+    "eventDate": "1938-08-27",
+    "startDayOfYear": 239,
+    "endDayOfYear": 239,
+    "typeStatus": "Lectotype",
+    "issues": [
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_MATCH_HIGHERRANK",
+      "INSTITUTION_MATCH_NONE"
+    ],
+    "modified": "2017-06-12T13:36:57.000+00:00",
+    "lastInterpreted": "2026-11-05T15:42:50.842+00:00",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "C6C48BA7-C703-4151-B1CD-000C3D732BA8"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetID": "doi:10.15470/gufuyr",
+    "datasetName": "Institut Botanic de Barcelona (IBB-CSIC-ICUB), BC-Lichen-Werner",
+    "recordedBy": "R.G. Werner",
+    "preparations": "Herbarium specimen",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Lecanoromycetes",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "C6C48BA7-C703-4151-B1CD-000C3D732BA8",
+    "habitat": "sur les rochers calcaires",
+    "institutionID": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "verbatimEventDate": "27/08/1938",
+    "http://unknown.org/crawl_attempt": "148",
+    "locality": "Alaouites, Monts Ansariéh, Cedretum près de Slenfé, vessant Est",
+    "collectionCode": "BC-Lichen-Werner",
+    "gbifID": "1703118687",
+    "occurrenceID": "C6C48BA7-C703-4151-B1CD-000C3D732BA8",
+    "type": "Collection",
+    "catalogNumber": "BC-Lichen-Werner-959346",
+    "institutionCode": "BC",
+    "fieldNotes": "Lichenes libano-syriaci",
+    "identificationRemarks": "Last label. Notes: Bull.Soc.Bot.Fr.  103 (7-8): 462 (1956)"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "name": "Lacon tafilensis",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Lacon+tafilensis&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:38:12.879947+00:00",
+  "response": {
+    "usage": {
+      "key": "10855011",
+      "name": "Lacon tafilensis Kundrata, Mertlik & Németh, 2019",
+      "canonicalName": "Lacon tafilensis",
+      "authorship": "Kundrata, Mertlik & Németh, 2019",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Lacon",
+      "specificEpithet": "tafilensis",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Lacon</i> <i>tafilensis</i> Kundrata, Mertlik & Németh, 2019"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "54",
+        "name": "Arthropoda",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "216",
+        "name": "Insecta",
+        "rank": "CLASS"
+      },
+      {
+        "key": "1470",
+        "name": "Coleoptera",
+        "rank": "ORDER"
+      },
+      {
+        "key": "7825",
+        "name": "Elateridae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "1162067",
+        "name": "Lacon",
+        "rank": "GENUS"
+      },
+      {
+        "key": "10855011",
+        "name": "Lacon tafilensis",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; nextMatch=5",
+      "timeTaken": 8,
+      "alternatives": [
+        {
+          "usage": {
+            "key": "10727396",
+            "name": "Lacon safitensis Kundrata, Mertlik & Németh, 2019",
+            "canonicalName": "Lacon safitensis",
+            "authorship": "Kundrata, Mertlik & Németh, 2019",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Lacon",
+            "specificEpithet": "safitensis",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Lacon</i> <i>safitensis</i> Kundrata, Mertlik & Németh, 2019"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "54",
+              "name": "Arthropoda",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "216",
+              "name": "Insecta",
+              "rank": "CLASS"
+            },
+            {
+              "key": "1470",
+              "name": "Coleoptera",
+              "rank": "ORDER"
+            },
+            {
+              "key": "7825",
+              "name": "Elateridae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "1162067",
+              "name": "Lacon",
+              "rank": "GENUS"
+            },
+            {
+              "key": "10727396",
+              "name": "Lacon safitensis",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 10,
+            "note": "Similarity: name=5; authorship=0; classification=-2; rank=6; status=1; score=10",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": false
+        }
+      ],
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 9,
+        "nameParse": 1,
+        "luceneMatch": 8
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "NOT_EVALUATED",
+        "statusCode": "NE"
+      }
+    ],
+    "synonym": false
+  }
+}

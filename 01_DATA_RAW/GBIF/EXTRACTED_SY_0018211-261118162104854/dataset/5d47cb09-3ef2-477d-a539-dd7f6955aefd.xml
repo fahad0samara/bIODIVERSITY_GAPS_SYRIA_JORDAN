@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="5d47cb09-3ef2-477d-a539-dd7f6955aefd"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/hiiw6b</alternateIdentifier>
+        <title>Herbarium GAT</title>
+        <creator>
+            <organizationName>Leibniz Institute of Plant Genetics and Crop Plant Research (IPK)</organizationName>
+        </creator>
+        <metadataProvider>
+            <organizationName>Klaus Pistrick</organizationName>
+            <address>
+                <deliveryPoint>Corrensstraße 3, 06466 Gatersleben</deliveryPoint>
+            </address>
+            <phone>+49 (0)39482-5278</phone>
+            <electronicMailAddress>pistrick@ipk-gatersleben.de</electronicMailAddress>
+        </metadataProvider>
+        <pubDate>
+                2026-01-01
+        </pubDate>
+        <language>en</language>
+        <abstract>
+            <para>The Gatersleben Herbarium (GAT) of the IPK contains a representative 400,000 specimens&amp;#39; collection of cultivated plants and their wild relatives from extra-tropical regions. It is one of the largest of such special herbaria in the world and serves as an essential source of reference and working material for the reproduction of genebank accessions and various IPK research activities. Furthermore the Gatersleben Herbarium takes part in the international loan and exchange network of botanical collections and can be used by German and foreign specialists.</para>
+        </abstract>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://access.jacq.org/biocase/downloads/gbif_gat/Herbarium%20GAT.DwCA.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <surName>Klaus Pistrick</surName>
+            </individualName>
+            <address>
+                <deliveryPoint>Corrensstraße 3, 06466 Gatersleben</deliveryPoint>
+            </address>
+            <phone>+49 (0)39482-5278</phone>
+            <electronicMailAddress>pistrick@ipk-gatersleben.de</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:20Z</dateStamp>
+                <citation>Leibniz Institute of Plant Genetics and Crop Plant Research (IPK) (2026). Herbarium GAT. Occurrence dataset https://doi.org/10.15468/hiiw6b accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

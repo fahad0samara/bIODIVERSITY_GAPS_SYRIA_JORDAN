@@ -1,0 +1,25 @@
+{
+  "phase": 24,
+  "status": "PARTIAL_IUCN_ASSESSMENT_VERIFICATION_ONLY",
+  "iucn_taxa_unique": 24,
+  "iucn_pages_fetched": 24,
+  "iucn_category_parse_count": 24,
+  "iucn_rows_unique_by_taxon": true,
+  "zenodo_records_attempted": 6,
+  "zenodo_503_count": 6,
+  "no_zenodo_files_copied": true,
+  "evidence_snippets": 0,
+  "ecological_traits_verified": 0,
+  "upstream_unchanged": true,
+  "upstream_manifest_failures": {
+    "20": 0,
+    "21": 0,
+    "22": 0,
+    "23": 0
+  },
+  "iucn_criteria_reparsed_with_lowercase_and_parentheses": true,
+  "gbif_field_comparison_counts": {
+    "MATCH": 21,
+    "MISMATCH_OR_DIFFERENT_ASSESSMENT_VERSION": 3
+  }
+}

@@ -1,0 +1,6 @@
+decision_id,topic,decision,confidence_or_status,control
+D55-01,Collector identity,"K. Christiansen is strongly corroborated as the regional researcher Kenneth Allen Christiansen by his 1956–1958 Collembola papers, Brown 1960 and MCZ ant collection records.",STRONG_PERSON_CONTEXT; NOT SPECIMEN_IDENTITY,Retain author/collector context; do not assign individual target specimens without primary labels.
+D55-02,Bahr Atibe 1953 record,"Christiansen Part II (1957) records Cyphoderus assimilis at Bahr Atibe east of Damascus on 10 July 1953, p.85.",DIRECT_PUBLISHED_LOCALITY_RECORD,Use as a historical collecting-event reference only.
+D55-03,MCZ ant collector provenance,Wilson 1955 documents multiple Lasius collections from Lebanon attributed to K. Christiansen leg.; MCZ.,DIRECT_MCz_ANT_COLLECTOR_CONTEXT,Does not establish that target Syrian Monomorium specimens were part of those lots.
+D55-04,Series-number interpretation,"No 135-c, 235-b or 235-c crosswalk appears in the searched Christiansen Part I/II volume or Wilson 1955 monograph text.",UNRESOLVED_SERIES_LINEAGE,Keep the three series identifiers separate.
+D55-05,Target specimen status,MCZ Ent 843621–843626 remain genus-level Monomorium records with source locality text Bahr Ataibe 135-c; Christiansen leg.; Syria.,UNRESOLVED,"No date, taxon promotion, georeference or site link change."

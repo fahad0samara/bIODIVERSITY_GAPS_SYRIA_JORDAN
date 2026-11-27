@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "phase12_manifest_files": 19,
+  "phase12_hashes_valid": 19,
+  "upstream_integrity": {
+    "PHASE_06": {
+      "manifest_entries": 22,
+      "valid": 22,
+      "invalid": 0,
+      "missing": []
+    },
+    "PHASE_07": {
+      "manifest_entries": 29,
+      "valid": 29,
+      "invalid": 0,
+      "missing": []
+    },
+    "PHASE_09": {
+      "manifest_entries": 12,
+      "valid": 12,
+      "invalid": 0,
+      "missing": []
+    },
+    "PHASE_10": {
+      "manifest_entries": 15,
+      "valid": 15,
+      "invalid": 0,
+      "missing": []
+    },
+    "PHASE_11": {
+      "manifest_entries": 15,
+      "valid": 15,
+      "invalid": 0,
+      "missing": []
+    }
+  },
+  "upstream_all_valid": true,
+  "analytical_checks": {
+    "cells": 2289,
+    "records": 78047,
+    "maps": 6,
+    "no_final_priority_score": true
+  },
+  "prior_phase_mutations": "NONE"
+}

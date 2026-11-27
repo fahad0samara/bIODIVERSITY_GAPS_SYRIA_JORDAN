@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-11-26T05:59:58.420473+00:00",
+  "source_archive": "GBIF_SY_0018211-261118162104854.zip",
+  "source_doi": "10.15468/dl.db66ec",
+  "boundary": "Natural Earth Admin 0 Countries 1:10m v5.1.1; Syria polygon; EPSG:4326",
+  "filter": "shapely.covers(point, Syria polygon), includes points on polygon boundary",
+  "source_archive_rows": 171706,
+  "counts": {
+    "inside": 78047,
+    "outside": 20745,
+    "no_coordinate": 72914,
+    "invalid_coordinate": 0
+  },
+  "inside_subset_file": "GBIF_SYRIA_OCCURRENCES_POINT_IN_POLYGON.csv",
+  "inside_subset_bytes": 93302798,
+  "inside_subset_sha256": "3a31443bca0eec206f52dd118124d46d6294c6ab65ccdafaa700198bde60fcad",
+  "outside_review_file": "GBIF_SYRIA_COORDINATES_OUTSIDE_COUNTRY_REVIEW.csv",
+  "outside_review_bytes": 6343013,
+  "outside_review_sha256": "1fb20710e96dddccdbd0524deddc314bb29f1de3ceb5c8a9c8eb5eebbaa184e4",
+  "coordinate_fields": "All indexed Darwin Core core fields retained; DWCA geodeticDatum default is represented as an explicit WGS84 assumption column.",
+  "caveat": "This is a geographic country-scope subset, not a final taxonomic or positional-quality cleaned dataset. Outside points are quarantined for review, not deleted. Original DWCA archive and extraction remain unchanged."
+}

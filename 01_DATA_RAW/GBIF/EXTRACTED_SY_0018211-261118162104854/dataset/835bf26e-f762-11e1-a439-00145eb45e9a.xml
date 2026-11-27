@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="835bf26e-f762-11e1-a439-00145eb45e9a"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/pqfubx</alternateIdentifier>
+        <alternateIdentifier>https://ipt.gbif.es/resource?r=mncn_ent</alternateIdentifier>
+        <alternateIdentifier>835bf26e-f762-11e1-a439-00145eb45e9a</alternateIdentifier>
+        <alternateIdentifier>254</alternateIdentifier>
+        <title>Museo Nacional de Ciencias Naturales, Entomología</title>
+        <creator>
+            <individualName>
+                <givenName>Mercedes</givenName>
+                <surName>París</surName>
+            </individualName>
+            <organizationName>Spanish National Museum of Natural Sciences (CSIC)</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+            <electronicMailAddress>m.paris@mncn.csic.es</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Amparo</givenName>
+                <surName>Blay</surName>
+            </individualName>
+            <organizationName>Spanish National Museum of Natural Sciences (CSIC)</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Miguel Ángel</givenName>
+                <surName>Alonso Zarazaga</surName>
+            </individualName>
+            <organizationName>Spanish National Museum of Natural Sciences (CSIC)</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Mercedes</givenName>
+                <surName>París</surName>
+            </individualName>
+            <organizationName>Spanish National Museum of Natural Sciences (CSIC)</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+            <electronicMailAddress>m.paris@mncn.csic.es</electronicMailAddress>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Amparo</givenName>
+                <surName>Blay</surName>
+            </individualName>
+            <organizationName>Spanish National Museum of Natural Sciences (CSIC)</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Miguel Ángel</givenName>
+                <surName>Alonso Zarazaga</surName>
+            </individualName>
+            <organizationName>Spanish National Museum of Natural Sciences (CSIC)</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <surName>Mercedes París</surName>
+            </individualName>
+            <phone>+34 91 411 13 28 ext. 1104</phone>
+            <electronicMailAddress>m.paris@mncn.csic.es</electronicMailAddress>
+            <role>TECHNICAL_POINT_OF_CONTACT</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <surName>Amparo Blay</surName>
+            </individualName>
+            <phone>+34 91 411 13 28 ext. 1104</phone>
+            <electronicMailAddress>a.blay@mncn.csic.es</electronicMailAddress>
+            <role>TECHNICAL_POINT_OF_CONTACT</role>
+        </associatedParty>
+        <pubDate>
+                2020-06-18
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>The collection of insects of the MNCN (Madrid, Spain) constitutes the most valuable scientific section in this Museum. It holds about 4,000,000 specimens from almost all over the world, being its main strength the Iberian Peninsula, Canary Islands, Morocco and Equatorial Guinea. It keeps some 25,000 type specimens, representing some 6,100 taxa. Strong points are Orthoptera (s.l.), Coleoptera and Hymenoptera.Iberian Orthopteroids, some Coleoptera and Hymenoptera are accessible online</para>
+<para>Note: this dataset was previously orphaned. It has been rescued by ① extracting it from the GBIF.org index (see GBIF Download in External Data) and ② republishing it on this IPT data hosting centre as version 1.0.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">http://www.mncn.csic.es/coentomologia.htm</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.gbif.es/archive.do?r=mncn_ent</url>
+            </online>
+        </distribution>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Mercedes</givenName>
+                <surName>París</surName>
+            </individualName>
+            <organizationName>Spanish National Museum of Natural Sciences (CSIC)</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+            <electronicMailAddress>m.paris@mncn.csic.es</electronicMailAddress>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Amparo</givenName>
+                <surName>Blay</surName>
+            </individualName>
+            <organizationName>Spanish National Museum of Natural Sciences (CSIC)</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Miguel Ángel</givenName>
+                <surName>Alonso Zarazaga</surName>
+            </individualName>
+            <organizationName>Spanish National Museum of Natural Sciences (CSIC)</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:44Z</dateStamp>
+                <citation>París M, Blay A, Alonso Zarazaga M Á (2020). Museo Nacional de Ciencias Naturales, Entomología. Museo Nacional de Ciencias Naturales (CSIC). Occurrence dataset https://doi.org/10.15468/pqfubx accessed via GBIF.org on 2026-11-26.</citation>
+                <physical>
+                    <objectName>GBIF Occurrence Download</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>Darwin Core Archive</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">http://api.gbif.org/v1/occurrence/download/request/0002117-180131172636756.zip</url>
+                        </online>
+                    </distribution>
+                </physical>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

@@ -1,0 +1,264 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/912385517",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:47.493209+00:00",
+  "data": {
+    "key": 912385517,
+    "datasetKey": "cd6e21c8-9e8a-493a-8a76-fbf7862069e5",
+    "publishingOrgKey": "061b4f20-f241-11da-a328-b8a03c50a862",
+    "networkKeys": [
+      "17abcf75-2f1e-46dd-bf75-a5b21dd02655"
+    ],
+    "installationKey": "996e30f8-f762-11e1-a439-00145eb45e9a",
+    "hostingOrganizationKey": "061b4f20-f241-11da-a328-b8a03c50a862",
+    "publishingCountry": "GB",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-25T22:43:08.328+00:00",
+    "lastParsed": "2026-11-25T23:07:24.078+00:00",
+    "crawlId": 549,
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/identifier": "https://d2jcv3kl45hlgi.cloudfront.net/ea4bb9623fb1f262be6b5b93c1425ce7.jpg",
+          "http://purl.org/dc/terms/references": "http://specimens.kew.org/Herbarium/K000459722",
+          "http://purl.org/dc/terms/rightsHolder": "Royal Botanic Gardens, Kew",
+          "http://purl.org/dc/terms/license": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "3G4QL",
+          "name": "Gladiolus italicus Mill.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Mill.",
+          "genericName": "Gladiolus",
+          "specificEpithet": "italicus",
+          "formattedName": "<i>Gladiolus</i> <i>italicus</i> Mill."
+        },
+        "acceptedUsage": {
+          "key": "3G4QL",
+          "name": "Gladiolus italicus Mill.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Mill.",
+          "genericName": "Gladiolus",
+          "specificEpithet": "italicus",
+          "formattedName": "<i>Gladiolus</i> <i>italicus</i> Mill."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2L",
+            "name": "Liliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "SP",
+            "name": "Asparagales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "BFJ",
+            "name": "Iridaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "8VXVR",
+            "name": "Gladiolus",
+            "rank": "GENUS"
+          },
+          {
+            "key": "3G4QL",
+            "name": "Gladiolus italicus",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "LC",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2749791",
+          "name": "Gladiolus italicus Mill.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Mill.",
+          "genericName": "Gladiolus",
+          "specificEpithet": "italicus",
+          "formattedName": "<i>Gladiolus</i> <i>italicus</i> Mill."
+        },
+        "acceptedUsage": {
+          "key": "2749791",
+          "name": "Gladiolus italicus Mill.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Mill.",
+          "genericName": "Gladiolus",
+          "specificEpithet": "italicus",
+          "formattedName": "<i>Gladiolus</i> <i>italicus</i> Mill."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "196",
+            "name": "Liliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1169",
+            "name": "Asparagales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "7698",
+            "name": "Iridaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2749747",
+            "name": "Gladiolus",
+            "rank": "GENUS"
+          },
+          {
+            "key": "2749791",
+            "name": "Gladiolus italicus",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "LC",
+        "issues": []
+      }
+    },
+    "taxonKey": 2749791,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 196,
+    "orderKey": 1169,
+    "familyKey": 7698,
+    "genusKey": 2749747,
+    "speciesKey": 2749791,
+    "acceptedTaxonKey": 2749791,
+    "scientificName": "Gladiolus italicus Mill.",
+    "scientificNameAuthorship": "Mill.",
+    "acceptedScientificName": "Gladiolus italicus Mill.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Asparagales",
+    "family": "Iridaceae",
+    "genus": "Gladiolus",
+    "species": "Gladiolus italicus",
+    "genericName": "Gladiolus",
+    "specificEpithet": "italicus",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "LC",
+    "decimalLatitude": 36.202222,
+    "decimalLongitude": 37.158611,
+    "coordinateUncertaintyInMeters": 50000.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.2_1",
+        "name": "Aleppo"
+      },
+      "level2": {
+        "gid": "SYR.2.6_1",
+        "name": "Jabal Sam'an"
+      }
+    },
+    "higherGeography": "Aleppo (Halab)",
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "INSTITUTION_MATCH_FUZZY",
+      "INSTITUTION_COLLECTION_MISMATCH"
+    ],
+    "modified": "2025-11-09T07:07:33.707+00:00",
+    "lastInterpreted": "2026-11-25T23:07:24.078+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "K000459722"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "http://specimens.kew.org/Herbarium/K000459722",
+        "license": "http://creativecommons.org/licenses/by/4.0/",
+        "rightsHolder": "Royal Botanic Gardens, Kew",
+        "identifier": "https://d2jcv3kl45hlgi.cloudfront.net/ea4bb9623fb1f262be6b5b93c1425ce7.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "fa252605-26f6-426c-9892-94d071c2c77f",
+    "isInCluster": false,
+    "recordedBy": "Kotschy",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Liliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "recordNumber": "1841",
+    "identifier": "K000459722",
+    "catalogNumber": "K000459722",
+    "locationRemarks": "Aleppo",
+    "http://unknown.org/crawl_attempt": "549",
+    "institutionCode": "K",
+    "georeferenceProtocol": "others",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Herbarium",
+    "gbifID": "912385517",
+    "occurrenceID": "http://specimens.kew.org/herbarium/K000459722",
+    "higherClassification": "Iridaceae"
+  }
+}

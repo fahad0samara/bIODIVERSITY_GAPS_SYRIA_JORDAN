@@ -1,0 +1,271 @@
+{
+  "url": "https://api.gbif.org/v1/dataset/f534f8bf-b84c-4412-bfee-536c000528c6",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:48.381368+00:00",
+  "data": {
+    "key": "f534f8bf-b84c-4412-bfee-536c000528c6",
+    "installationKey": "2a3f6a56-7591-4f05-8c4c-a1bb77aa4ea6",
+    "publishingOrganizationKey": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "doi": "10.15470/gufuyr",
+    "version": "2.0",
+    "external": false,
+    "numConstituents": 0,
+    "type": "OCCURRENCE",
+    "subtype": "SPECIMEN",
+    "title": "Institut Botanic de Barcelona (IBB, CSIC-Ajuntament de Barcelona), BC-Lichen-Werner",
+    "description": "Esta colección fue cedida en el Instituto Botánico de Barcelona (IBB) por el Dr. Xavier Llimona, albacea de la herencia científica del autor, motivado por la alta consideración que Roger-Guy Werner (1901-1977) tenía de Pius Font y Quer, con quién había hecho exploraciones en el Marruecos.\nWerner empieza a trabajar a la colección de criptógamas de la Institute Scientifique Chérifien de Rabat (Marruecos) en 1928 bajo la dirección de Louis Emberger (1897-1969). Posteriormente, el 1936, lo sucedió como conservador de esta colección. El 1948 volvió a Francia donde fue profesor en la Facultad de Ciencias de Nancy.\nEsta colección fue creada durante su estancia a Rabat en el transcurso de su servicio militar, en 1928 y por este motivo la mayoría de especímenes proceden del Marruecos. La colección incluye también líquenes procedentes de intercambio con otros herbarios, entre los cuales se cuentan ejemplares de Suecia, los Estados Unidos y Haití.\nLa colección fue ordenada y catalogada por el Dr. Limona para facilitar la consulta. Cabe destacar su gran valor para la taxonomía liquénica de todo el Mediterráneo debido al gran número de tipos que contiene. \nAunque la colección se estima que incluye más de 3000 especímenes actualmente solo se encuentran informatizados en la base de datos 1988 registros correspondientes a 1612 muestras. En la parte informatizada se han detectado 261 especímenes tipo: 58 isotipos, 19 lectotipos, 17 holotipos, 9 isolectotipos, 1 sintipo y 157 tipos sin especificar. Actualmente, se está trabajando con estos tipos sin especificar para determinar su tipología y evaluar si se encuentran más holotipos, lectotipos o neotipos.",
+    "language": "spa",
+    "homepage": "http://www.ibb.csic.es/",
+    "logoUrl": "https://ipt.gbif.es/logo.do?r=bc-lichen-werner",
+    "citation": {
+      "text": "Nualart N (2023). Institut Botanic de Barcelona (IBB, CSIC-Ajuntament de Barcelona), BC-Lichen-Werner. Version 2.0. Institut Botànic de Barcelona (CSIC-CMCNB). Occurrence dataset https://doi.org/10.15470/gufuyr accessed via GBIF.org on 2026-11-26.",
+      "identifier": "https://doi.org/10.15470/gufuyr",
+      "citationProvidedBySource": false
+    },
+    "contactsCitation": [
+      {
+        "key": 5055628,
+        "abbreviatedName": "Nualart N",
+        "firstName": "Neus",
+        "lastName": "Nualart",
+        "roles": [
+          "ORIGINATOR"
+        ],
+        "userId": []
+      }
+    ],
+    "lockedForAutoUpdate": false,
+    "createdBy": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "modifiedBy": "crawler.gbif.org",
+    "created": "2023-10-24T12:06:44.515+00:00",
+    "modified": "2023-11-29T12:46:45.668+00:00",
+    "contacts": [
+      {
+        "key": 5055628,
+        "type": "ORIGINATOR",
+        "primary": true,
+        "userId": [],
+        "firstName": "Neus",
+        "lastName": "Nualart",
+        "position": [
+          "Conservadora"
+        ],
+        "email": [
+          "nnualart@ibb.csic.es"
+        ],
+        "phone": [
+          "+34 932890611"
+        ],
+        "homepage": [],
+        "organization": "Instituto Botánico de Barcelona",
+        "address": [
+          "Pg. Migdia s/n"
+        ],
+        "city": "Barcelona",
+        "province": "Barcelona",
+        "country": "ES",
+        "postalCode": "08038",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2023-11-29T12:46:45.652+00:00",
+        "modified": "2023-11-29T12:46:45.652+00:00"
+      },
+      {
+        "key": 5055629,
+        "type": "CONTENT_PROVIDER",
+        "primary": false,
+        "userId": [],
+        "firstName": "Neus",
+        "lastName": "Ibáñez",
+        "position": [
+          "Directora y Conservadora"
+        ],
+        "email": [
+          "nibanez@ibb.csic.es"
+        ],
+        "phone": [
+          "+34 932890611"
+        ],
+        "homepage": [],
+        "organization": "Instituto Botánico de Barcelona",
+        "address": [
+          "Pg. Migdia s/n"
+        ],
+        "city": "Barcelona",
+        "province": "Barcelona",
+        "country": "ES",
+        "postalCode": "08038",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2023-11-29T12:46:45.654+00:00",
+        "modified": "2023-11-29T12:46:45.654+00:00"
+      },
+      {
+        "key": 5055630,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": true,
+        "userId": [],
+        "firstName": "Neus",
+        "lastName": "Ibáñez",
+        "position": [
+          "Directora y Conservadora"
+        ],
+        "email": [
+          "nibanez@ibb.csic.es"
+        ],
+        "phone": [
+          "+34 932890611"
+        ],
+        "homepage": [],
+        "organization": "Instituto Botánico de Barcelona",
+        "address": [
+          "Pg. Migdia s/n"
+        ],
+        "city": "Barcelona",
+        "province": "Barcelona",
+        "country": "ES",
+        "postalCode": "08038",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2023-11-29T12:46:45.655+00:00",
+        "modified": "2023-11-29T12:46:45.655+00:00"
+      }
+    ],
+    "endpoints": [
+      {
+        "key": 947404,
+        "type": "DWC_ARCHIVE",
+        "url": "https://ipt.gbif.es/archive.do?r=bc-lichen-werner",
+        "createdBy": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+        "modifiedBy": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+        "created": "2023-11-29T12:45:38.415+00:00",
+        "modified": "2023-11-29T12:45:38.415+00:00",
+        "machineTags": []
+      },
+      {
+        "key": 947403,
+        "type": "EML",
+        "url": "https://ipt.gbif.es/eml.do?r=bc-lichen-werner",
+        "createdBy": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+        "modifiedBy": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+        "created": "2023-11-29T12:45:38.351+00:00",
+        "modified": "2023-11-29T12:45:38.351+00:00",
+        "machineTags": []
+      }
+    ],
+    "machineTags": [
+      {
+        "key": 33673528,
+        "namespace": "crawler.gbif.org",
+        "name": "crawl_attempt",
+        "value": "151",
+        "createdBy": "crawler.gbif.org",
+        "created": "2026-11-24T08:45:20.965+00:00"
+      }
+    ],
+    "tags": [],
+    "identifiers": [
+      {
+        "key": 358602,
+        "type": "UUID",
+        "identifier": "f534f8bf-b84c-4412-bfee-536c000528c6",
+        "createdBy": "crawler.gbif.org",
+        "created": "2023-11-29T12:46:45.657+00:00",
+        "primary": false
+      },
+      {
+        "key": 358601,
+        "type": "DOI",
+        "identifier": "10.15468/ndm62p",
+        "createdBy": "katia",
+        "created": "2023-11-29T12:42:39.583+00:00",
+        "primary": false
+      },
+      {
+        "key": 357374,
+        "type": "URL",
+        "identifier": "https://ipt.gbif.es/resource?r=bc-lichen-werner",
+        "createdBy": "crawler.gbif.org",
+        "created": "2023-10-24T12:07:46.957+00:00",
+        "primary": false
+      }
+    ],
+    "comments": [],
+    "bibliographicCitations": [],
+    "curatorialUnits": [],
+    "taxonomicCoverages": [
+      {
+        "description": "Contiene 51 familias, de las que destacan Teloschistaceae (480 registros), Parmeliaceae (185 registros) y Cladoniaceae (164 registros). \nIncluye 112 géneros de líquenes, los más destacados son Caloplaca (445 registros), Cladonia (163 registros), Lecanora (154 registros) y Acarospora (124 registros). \nEn total hay 917 especies diferentes, de las que destacan Caloplaca pyracea (23 registros), Alectoria jubata (19 registros) y Caloplaca flavovirescens (18 registros).",
+        "coverages": [
+          {
+            "scientificName": "Fungi",
+            "rank": {
+              "verbatim": "kingdom",
+              "interpreted": "KINGDOM"
+            }
+          }
+        ]
+      }
+    ],
+    "geographicCoverages": [
+      {
+        "description": "La gran mayoría de las registros proceden de Marruecos (1104 registros). Destacan también países como Francia (351 registros), Siria (91 registros) y España (89 registros).",
+        "boundingBox": {
+          "minLatitude": -90.0,
+          "maxLatitude": 90.0,
+          "minLongitude": -180.0,
+          "maxLongitude": 180.0,
+          "globalCoverage": true
+        }
+      }
+    ],
+    "temporalCoverages": [
+      {
+        "@type": "range",
+        "start": "1837-01-01T00:00:00.000+00:00",
+        "end": "1974-07-28T00:00:00.000+00:00"
+      }
+    ],
+    "keywordCollections": [
+      {
+        "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml",
+        "keywords": [
+          "Occurrence"
+        ]
+      },
+      {
+        "thesaurus": "GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml",
+        "keywords": [
+          "Specimen"
+        ]
+      }
+    ],
+    "samplingDescription": {
+      "methodSteps": []
+    },
+    "countryCoverage": [],
+    "collections": [
+      {
+        "name": "Colección histórica de Werner del Instituto Botánico de Barcelona (IBB, CSIC-Ajuntament de Barcelona)",
+        "curatorialUnits": []
+      }
+    ],
+    "dataDescriptions": [],
+    "dataLanguage": "spa",
+    "pubDate": "2023-11-29T00:00:00.000+00:00",
+    "maintenanceUpdateFrequency": "ANNUALLY",
+    "maintenanceDescription": "",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "dwca": {
+      "coreType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+      "extensions": [
+        "http://rs.gbif.org/terms/1.0/Multimedia",
+        "http://rs.tdwg.org/dwc/terms/Identification"
+      ],
+      "modified": "2026-07-12T10:11:18.024+00:00"
+    },
+    "approximateCounts": {
+      "occurrenceCount": 1988
+    }
+  }
+}

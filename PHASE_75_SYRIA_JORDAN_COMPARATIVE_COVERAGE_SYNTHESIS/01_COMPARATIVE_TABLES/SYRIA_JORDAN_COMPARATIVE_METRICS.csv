@@ -1,0 +1,13 @@
+﻿metric,Syria,Jordan,interpretation
+In-country coordinate records,78047,188939,Records inside Natural Earth country polygon
+Grid cells,2289,1136,10-km across-flats hexagons; EPSG:6933
+Cells with records,1237,643,At least one GBIF record
+Cells without records,1052,493,Observation gap only; not confirmed absence
+Cell coverage percent,54.04,56.602,Share of grid cells with >=1 record
+Area in cells with records km2,102294.06,53038.01,"Cell area, not surveyed area"
+Top-4 dataset share percent,53.29,81.127,Source concentration
+Top-10 dataset share percent,81.493,91.271,Source concentration
+Coordinate uncertainty missing percent,84.409,89.532,Unknown positional precision
+Event year missing percent,28.327,4.928,Temporal metadata completeness
+Recorder missing percent,56.777,20.475,Recorder metadata completeness
+Sampling protocol missing percent,98.733,96.139,Effort metadata completeness

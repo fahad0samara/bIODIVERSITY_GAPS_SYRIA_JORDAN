@@ -1,0 +1,58 @@
+{
+  "phase": 40,
+  "algorithm": "SHA-256",
+  "manifest_self_excluded": true,
+  "file_count": 10,
+  "files": [
+    {
+      "path": "00_CONTROL/PHASE40_UPSTREAM_MANIFEST_REAUDIT.csv",
+      "bytes": 1131,
+      "sha256": "91eb2caa51cdcbbefedc3d83726c44ff73d955d7a75d82d04dd3f9fdd42898f1"
+    },
+    {
+      "path": "00_CONTROL/run_phase40.py",
+      "bytes": 17817,
+      "sha256": "58614e77b1b4da1e4681246323a3f2bdb95ec08ef6ae53a9d688907d21bb780b"
+    },
+    {
+      "path": "00_CONTROL/verify_phase40.py",
+      "bytes": 3179,
+      "sha256": "cec4ffcde320e3a3d52323e73ff6aed653c4194649fbf5fc3526c3be5288f19b"
+    },
+    {
+      "path": "01_RECORD_LEVEL_CONFIDENCE/PHASE40_RECORD_LEVEL_EVIDENCE_CONFIDENCE.csv",
+      "bytes": 113664,
+      "sha256": "11c991a7518d623374c047b75d0435ae3603b4b7f6bccad244837ac39733e56f"
+    },
+    {
+      "path": "02_LOCALITY_RESOLUTION/PHASE40_MCZ_LOCALITY_RESOLUTION_REGISTER.csv",
+      "bytes": 7704,
+      "sha256": "c4a5c3e2d83f428054dc7ec521afbffd36a68aa13506a089cc2851ff29fd61a6"
+    },
+    {
+      "path": "03_MANUAL_VERIFICATION_QUEUE/PHASE40_MANUAL_VERIFICATION_QUEUE.csv",
+      "bytes": 3204,
+      "sha256": "d92c6e947d831453d3390055ab21afe832d9ecd59f4825cc2f7559d46cd9e508"
+    },
+    {
+      "path": "04_CANDIDATE_IMPACT/PHASE40_CANDIDATE_SITE_IMPACT_57.csv",
+      "bytes": 10903,
+      "sha256": "13bd80b63997e8965bf227662031ce113d0372283c9e32edf7bf5b98305caca7"
+    },
+    {
+      "path": "05_REPORTS/PHASE40_FINAL_QA.json",
+      "bytes": 3261,
+      "sha256": "99d303af8e5993115edc386c718a3392fe34ab97f08042b75f08a230bdb8094d"
+    },
+    {
+      "path": "05_REPORTS/PHASE40_SUMMARY.json",
+      "bytes": 2620,
+      "sha256": "525c521067314916c9315050d0479fc00f80fad2a68460e460b190eee0cd4fa5"
+    },
+    {
+      "path": "05_REPORTS/PHASE_40_REPORT.md",
+      "bytes": 1652,
+      "sha256": "c7b294db599319d0b0075dbecb994a8cadf4944fee3015b9766f0b42f2c0ceac"
+    }
+  ]
+}

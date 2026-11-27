@@ -1,0 +1,257 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/1809588533",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:13.046637+00:00",
+  "data": {
+    "key": 1809588533,
+    "datasetKey": "1bec5de3-758c-4ed2-ab13-1597601ad07a",
+    "publishingOrgKey": "a8144f37-5ff7-4137-9400-94b5b2ea4ec4",
+    "networkKeys": [
+      "17abcf75-2f1e-46dd-bf75-a5b21dd02655",
+      "379a0de5-f377-4661-9a30-33dd844e7b9a"
+    ],
+    "installationKey": "c4e83f8a-f24c-4573-a197-f085ca242917",
+    "hostingOrganizationKey": "64795dcb-ad74-41b3-95e5-cc52ba754776",
+    "publishingCountry": "NO",
+    "protocol": "EML",
+    "lastCrawled": "2026-11-25T12:03:20.916+00:00",
+    "lastParsed": "2026-11-25T12:08:13.814+00:00",
+    "crawlId": 2376,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "individualCount": 1,
+    "occurrenceStatus": "DETECTED",
+    "sex": "Indeterminate",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "LHZF3",
+          "name": "Alosimus Mulsant, 1857",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Mulsant, 1857",
+          "formattedName": "<i>Alosimus</i> Mulsant, 1857"
+        },
+        "acceptedUsage": {
+          "key": "LHZF3",
+          "name": "Alosimus Mulsant, 1857",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Mulsant, 1857",
+          "formattedName": "<i>Alosimus</i> Mulsant, 1857"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "C2L",
+            "name": "Coleoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "DDHNW",
+            "name": "Polyphaga",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "KZYT4",
+            "name": "Cucujiformia",
+            "rank": "SERIES_ZOOLOGY"
+          },
+          {
+            "key": "KVWC5",
+            "name": "Tenebrionoidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "KVJL2",
+            "name": "Meloidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "LHZF3",
+            "name": "Alosimus",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "4457171",
+          "name": "Alosimus pallidicollis (Gyllenhal, 1806)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Gyllenhal, 1806)",
+          "genericName": "Alosimus",
+          "specificEpithet": "pallidicollis",
+          "formattedName": "<i>Alosimus</i> <i>pallidicollis</i> (Gyllenhal, 1806)"
+        },
+        "acceptedUsage": {
+          "key": "4457171",
+          "name": "Alosimus pallidicollis (Gyllenhal, 1806)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Gyllenhal, 1806)",
+          "genericName": "Alosimus",
+          "specificEpithet": "pallidicollis",
+          "formattedName": "<i>Alosimus</i> <i>pallidicollis</i> (Gyllenhal, 1806)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1470",
+            "name": "Coleoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "4742",
+            "name": "Meloidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "4457168",
+            "name": "Alosimus",
+            "rank": "GENUS"
+          },
+          {
+            "key": "4457171",
+            "name": "Alosimus pallidicollis",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 4457171,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 1470,
+    "familyKey": 4742,
+    "genusKey": 4457168,
+    "speciesKey": 4457171,
+    "acceptedTaxonKey": 4457171,
+    "scientificName": "Alosimus pallidicollis (Gyllenhal, 1806)",
+    "scientificNameAuthorship": "(Gyllenhal, 1806)",
+    "acceptedScientificName": "Alosimus pallidicollis (Gyllenhal, 1806)",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Coleoptera",
+    "family": "Meloidae",
+    "genus": "Alosimus",
+    "species": "Alosimus pallidicollis",
+    "genericName": "Alosimus",
+    "specificEpithet": "pallidicollis",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.0,
+    "decimalLongitude": 38.0,
+    "coordinateUncertaintyInMeters": 100000.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.8_1",
+        "name": "Hamah"
+      },
+      "level2": {
+        "gid": "SYR.8.5_1",
+        "name": "Salamiyah"
+      }
+    },
+    "distanceFromCentroidInMeters": 0.0,
+    "issues": [
+      "COUNTRY_DERIVED_FROM_COORDINATES",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_MATCH_HIGHERRANK",
+      "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT",
+      "INSTITUTION_MATCH_FUZZY",
+      "INSTITUTION_COLLECTION_MISMATCH"
+    ],
+    "modified": "2012-11-08T00:00:00.000+00:00",
+    "lastInterpreted": "2026-11-25T12:08:13.814+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "urn:uuid:0E3ED009-715F-45E6-B319-AF30FF18C119"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "aa1e5367-c95e-493f-88cc-a34ccfbf4b36",
+    "isInCluster": false,
+    "datasetName": "Utenlandsk samling (Coleoptera)",
+    "recordedBy": "Anon",
+    "identifiedBy": "Anon",
+    "preparations": "Pinned",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "urn:uuid:0E3ED009-715F-45E6-B319-AF30FF18C119",
+    "catalogNumber": "DRY-134752",
+    "http://unknown.org/crawl_attempt": "2376",
+    "institutionCode": "NTNU-VM",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "TI",
+    "materialSampleID": "0e3ed009-715f-45e6-b319-af30ff18c119",
+    "gbifID": "1809588533",
+    "occurrenceID": "urn:uuid:0E3ED009-715F-45E6-B319-AF30FF18C119"
+  }
+}

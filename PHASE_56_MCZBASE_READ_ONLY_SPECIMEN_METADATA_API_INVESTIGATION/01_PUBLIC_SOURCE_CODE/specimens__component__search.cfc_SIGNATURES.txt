@@ -1,0 +1,157 @@
+FUNCTION getCatalogedItemAutocompleteMeta
+<cffunction name="getCatalogedItemAutocompleteMeta" access="remote" returntype="any" returnformat="json">
+<cfargument name="term" type="string" required="yes">
+BODY:
+<cffunction name="getCatalogedItemAutocompleteMeta" access="remote" returntype="any" returnformat="json">
+	<cfargument name="term" type="string" required="yes">
+	<cfset data = ArrayNew(1)>
+	<cftry>
+		<cfset rows = 0>
+		<cfquery name="search" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#" result="search_result">
+			SELECT distinct
+				f.collection_object_id, f.guid,
+				f.scientific_name, f.spec_locality
+			FROM
+				#session.flatTableName# f
+			WHERE
+				(
+				f.guid like <cfqueryparam cfsqltype="CF_SQL_VARCHAR" value="%#arguments.term#%">
+				OR
+				f.scientific_name like <cfqueryparam cfsqltype="CF_SQL_VARCHAR" value="%#arguments.term#%">
+				OR
+				f.spec_locality like <cfqueryparam cfsqltype="CF_SQL_VARCHAR" value="%#arguments.term#%">
+				)
+			ORDER BY 
+				f.guid
+			<cfif REFind("^MCZ:[A-Za-z:]+$", arguments.term)>
+				FETCH FIRST 10 ROWS ONLY
+			<cfelse>
+				FETCH FIRST 100 ROWS ONLY
+			</cfif>
+		</cfquery>
+		<cfset rows = search_result.recordcount>
+		<cfset i = 1>
+		<cfloop query="search">
+			<cfset row = StructNew()>
+			<cfset row["id"] = "#search.collection_object_id#">
+			<cfset row["value"] = "#search.guid#" >
+			<cfset row["meta"] = "#search.guid# (#search.scientific_name# #search.spec_locality#)" >
+			<cfset data[i]  = row>
+			<cfset i = i + 1>
+		</cfloop>
+		<cfreturn #serializeJSON(data)#>
+	<cfcatch>
+		<cfif isDefined("cfcatch.queryError") ><cfset queryError=cfcatch.queryError><cfelse><cfset queryError = ''></cfif>
+		<cfset error_message = trim(cfcatch.message & " " & cfcatch.detail & " " & queryError) >
+		<cfset function_called = "#GetFunctionCalledName()#">
+		<cfscript> reportError(function_called="#function_called#",error_message="#error_message#");</cfscript>
+		<cfabort>
+	</cfcatch>
+	</cftry>
+	<cfreturn #serializeJSON(data)#>
+</cffunction>
+========================================
+FUNCTION getCollectingEventAutocompleteMeta
+<cffunction name="getCollectingEventAutocompleteMeta" access="remote" returntype="any" returnformat="json">
+<cfargument name="term" type="string" required="yes">
+BODY:
+<cffunction name="getCollectingEventAutocompleteMeta" access="remote" returntype="any" returnformat="json">
+	<cfargument name="term" type="string" required="yes">
+	<cfset data = ArrayNew(1)>
+	<cftry>
+		<cfset rows = 0>
+		<cfquery name="search" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#" result="search_result">
+			SELECT distinct
+				f.collecting_event_id,
+				f.began_date, f.ended_date,
+				f.collecting_source, f.collecting_method,
+				f.verbatimlocality,
+				f.spec_locality
+			FROM
+				#session.flatTableName# f
+			WHERE
+				f.spec_locality like <cfqueryparam cfsqltype="CF_SQL_VARCHAR" value="%#term#%">
+				OR
+				f.collecting_source like <cfqueryparam cfsqltype="CF_SQL_VARCHAR" value="%#term#%">
+				OR
+				f.collecting_method like <cfqueryparam cfsqltype="CF_SQL_VARCHAR" value="%#term#%">
+				OR
+				f.began_date like <cfqueryparam cfsqltype="CF_SQL_VARCHAR" value="%#term#%">
+		</cfquery>
+		<cfset rows = search_result.recordcount>
+		<cfset i = 1>
+		<cfloop query="search">
+			<cfset row = StructNew()>
+			<cfset row["id"] = "#search.collecting_event_id#">
+			<cfset row["value"] = "#search.spec_locality# #search.began_date#/#search.ended_date# (#search.collecting_event_id#)" >
+			<cfset row["meta"] = "#search.spec_locality# #search.began_date#/#search.ended_date# #search.collecting_source# #search.collecting_method# (#search.collecting_event_id#)" >
+			<cfset data[i]  = row>
+			<cfset i = i + 1>
+		</cfloop>
+		<cfreturn #serializeJSON(data)#>
+	<cfcatch>
+		<cfif isDefined("cfcatch.queryError") ><cfset queryError=cfcatch.queryError><cfelse><cfset queryError = ''></cfif>
+		<cfset error_message = trim(cfcatch.message & " " & cfcatch.detail & " " & queryError) >
+		<cfset function_called = "#GetFunctionCalledName()#">
+		<cfscript> reportError(function_called="#function_called#",error_message="#error_message#");</cfscript>
+		<cfabort>
+	</cfcatch>
+	</cftry>
+	<cfreturn #serializeJSON(data)#>
+</cffunction>
+========================================
+FUNCTION getLocalityAutocompleteMeta
+<cffunction name="getLocalityAutocompleteMeta" access="remote" returntype="any" returnformat="json">
+<cfargument name="term" type="string" required="yes">
+<cfargument name="limitType" type="string" required="no" default="">
+BODY:
+<cffunction name="getLocalityAutocompleteMeta" access="remote" returntype="any" returnformat="json">
+	<cfargument name="term" type="string" required="yes">
+	<cfargument name="limitType" type="string" required="no" default="">
+	<cfset data = ArrayNew(1)>
+	<cftry>
+		<cfset rows = 0>
+		<cfquery name="search" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#" result="search_result">
+			SELECT distinct
+				locality.locality_id,
+				locality.spec_locality,
+				locality.curated_fg,
+				geog_auth_rec.higher_geog,
+				nvl2(accepted_lat_long.coordinate_precision, round(accepted_lat_long.dec_lat,accepted_lat_long.coordinate_precision), round(accepted_lat_long.dec_lat,5)) dec_lat,
+				nvl2(accepted_lat_long.coordinate_precision, round(accepted_lat_long.dec_long,accepted_lat_long.coordinate_precision), round(accepted_lat_long.dec_long,5)) dec_long
+			FROM
+				locality
+				join geog_auth_rec on locality.geog_auth_rec_id = geog_auth_rec.geog_auth_rec_id
+				<cfif isdefined("limitType") AND limitType EQ "has_accepted_georeference" >
+					join accepted_lat_long on locality.locality_id = accepted_lat_long.locality_id
+				<cfelse>
+					left join accepted_lat_long on locality.locality_id = accepted_lat_long.locality_id
+				</cfif>
+			WHERE 
+				(
+					locality.spec_locality like <cfqueryparam cfsqltype="CF_SQL_VARCHAR" value="%#term#%">
+					<cfif REFind("^[0-9]+$",term) GT 0>
+						OR
+						locality.locality_id = <cfqueryparam cfsqltype="CF_SQL_VARCHAR" value="#term#">
+					</cfif>
+				)
+				<cfif isdefined("limitType") AND limitType EQ "has_footprint" >
+					and locality.locality_id in (select locality_id from lat_long where error_polygon IS NOT NULL and accepted_lat_long_fg = 1)
+				</cfif>
+				<cfif NOT ( isdefined("session.roles") AND listfindnocase(session.roles,"coldfusion_user") ) >
+					and locality_id in (
+						SELECT locality_id
+						FROM <cfif ucase(session.flatTableName) EQ "FLAT"> flat <cfelse> filtered_flat </cfif>
+					)
+				</cfif>
+		</cfquery>
+		<cfset rows = search_result.recordcount>
+		<cfset i = 1>
+		<cfloop query="search">
+			<cfset row = StructNew()>
+			<cfset row["id"] = "#search.locality_id#">
+			<cfif search.curated_fg EQ "1"><cfset vetted="*"><cfelse><cfset vetted=""></cfif>
+			<cfif len(search.dec_lat) GT 0 ><cfset georef=" #search.dec_lat#,#search.dec_long# "><cfelse><cfset georef=" "></cfif>
+			<cfset row["value"] = "#search.spec_locality# (#search.locality_id#)#vetted#" >
+			<cfset row["meta"] = "
+========================================

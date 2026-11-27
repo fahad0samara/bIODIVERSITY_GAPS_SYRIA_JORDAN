@@ -1,0 +1,287 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/2439131053",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:22.243262+00:00",
+  "data": {
+    "key": 2439131053,
+    "datasetKey": "4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+    "publishingOrgKey": "215fad6d-884d-4127-9635-fad209824cdf",
+    "networkKeys": [
+      "8e30b684-6a54-4aba-aa73-66201c2c736e"
+    ],
+    "installationKey": "19893c10-381e-4534-9bb8-6c37d03ad29e",
+    "hostingOrganizationKey": "3c5e4331-7f2f-4a8d-aa56-81ece7014fc8",
+    "publishingCountry": "AU",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-20T01:40:40.182+00:00",
+    "lastParsed": "2026-11-20T01:59:51.879+00:00",
+    "crawlId": 691,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "4F9TP",
+          "name": "Persicaria lapathifolia (L.) Gray",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) Gray",
+          "genericName": "Persicaria",
+          "specificEpithet": "lapathifolia",
+          "formattedName": "<i>Persicaria</i> <i>lapathifolia</i> (L.) Gray"
+        },
+        "acceptedUsage": {
+          "key": "4F9TP",
+          "name": "Persicaria lapathifolia (L.) Gray",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) Gray",
+          "genericName": "Persicaria",
+          "specificEpithet": "lapathifolia",
+          "formattedName": "<i>Persicaria</i> <i>lapathifolia</i> (L.) Gray"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "VW",
+            "name": "Caryophyllales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "627KD",
+            "name": "Polygonaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "K6W",
+            "name": "Polygonoideae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "KVN68",
+            "name": "Persicarieae",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "6LSN",
+            "name": "Persicaria",
+            "rank": "GENUS"
+          },
+          {
+            "key": "4F9TP",
+            "name": "Persicaria lapathifolia",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "7820611",
+          "name": "Persicaria lapathifolia (L.) Delarbre",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) Delarbre",
+          "genericName": "Persicaria",
+          "specificEpithet": "lapathifolia",
+          "formattedName": "<i>Persicaria</i> <i>lapathifolia</i> (L.) Delarbre"
+        },
+        "acceptedUsage": {
+          "key": "7820611",
+          "name": "Persicaria lapathifolia (L.) Delarbre",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) Delarbre",
+          "genericName": "Persicaria",
+          "specificEpithet": "lapathifolia",
+          "formattedName": "<i>Persicaria</i> <i>lapathifolia</i> (L.) Delarbre"
+        },
+        "taxonomicStatus": "PROVISIONALLY_ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "422",
+            "name": "Caryophyllales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "2416",
+            "name": "Polygonaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "6390748",
+            "name": "Persicaria",
+            "rank": "GENUS"
+          },
+          {
+            "key": "7820611",
+            "name": "Persicaria lapathifolia",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "LC",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 7820611,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 422,
+    "familyKey": 2416,
+    "genusKey": 6390748,
+    "speciesKey": 7820611,
+    "acceptedTaxonKey": 7820611,
+    "scientificName": "Persicaria lapathifolia (L.) Delarbre",
+    "scientificNameAuthorship": "(L.) Delarbre",
+    "acceptedScientificName": "Persicaria lapathifolia (L.) Delarbre",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Caryophyllales",
+    "family": "Polygonaceae",
+    "genus": "Persicaria",
+    "species": "Persicaria lapathifolia",
+    "genericName": "Persicaria",
+    "specificEpithet": "lapathifolia",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "PROVISIONALLY_ACCEPTED",
+    "iucnRedListCategory": "LC",
+    "dateIdentified": "2019-04-09T00:00:00",
+    "decimalLatitude": 33.516667,
+    "decimalLongitude": 36.283333,
+    "coordinatePrecision": 0.0166666667,
+    "coordinateUncertaintyInMeters": 10000.0,
+    "continent": "ASIA",
+    "stateProvince": "Dimashq",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "year": 1856,
+    "month": 8,
+    "day": 9,
+    "eventDate": "1856-08-09",
+    "startDayOfYear": 222,
+    "endDayOfYear": 222,
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_CONCEPT_ID_NOT_FOUND"
+    ],
+    "modified": "2019-06-19T09:52:17.000+00:00",
+    "lastInterpreted": "2026-11-20T01:59:51.879+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "d37bd7fe-f7e6-4f6e-8be9-033ebc6a52c2"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "collectionKey": "7777d910-553a-45ac-b0e5-635261c1e992",
+    "isInCluster": false,
+    "recordedBy": "Gaillardot, C.",
+    "identifiedBy": "National Herbarium of Victoria (MEL)",
+    "preparations": "Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "OCEANIA",
+    "rightsHolder": "Royal Botanic Gardens Board",
+    "eventID": "65bd1e6a-68fa-4a7d-9777-660f80bf64d8",
+    "institutionID": "https://scientific-collections.gbif.org/institution/70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "gbifID": "2439131053",
+    "type": "PhysicalObject",
+    "catalogNumber": "MEL 2456604A",
+    "vernacularName": "Pale Knotweed",
+    "institutionCode": "MEL",
+    "taxonConceptID": "https://id.biodiversity.org.au/taxon/apni/51444959",
+    "identificationRemarks": "fide: VicFlora, accessed 9 Apr 2019.",
+    "reproductiveCondition": "flowers | fruit",
+    "identifier": "d37bd7fe-f7e6-4f6e-8be9-033ebc6a52c2",
+    "georeferencedDate": "2019-04-09T00:00",
+    "recordNumber": "2207",
+    "nomenclaturalCode": "ICN",
+    "http://unknown.org/crawl_attempt": "691",
+    "http://unknown.org/taxonRankID": "7000",
+    "georeferenceProtocol": "Google Earth",
+    "verbatimSRS": "epsg:4326",
+    "georeferenceRemarks": "[El Rabouie[?] not found. Geocode is for Damascus].",
+    "locality": "Cl Raboie[?] - N.O. de Damasc [=[???] - North-west of Damascus].",
+    "verbatimCoordinateSystem": "degrees decimal minutes",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "verbatimLocality": "Cl Raboie[?] - N.O. de Damasc [=[???] - North-west of Damascus].",
+    "collectionCode": "MEL",
+    "occurrenceID": "d37bd7fe-f7e6-4f6e-8be9-033ebc6a52c2",
+    "previousIdentifications": "Polygonum lapathifolium L., Polygonum lapathifolium L.",
+    "locationID": "99a8c8ee-8e3d-4ace-be0f-4a22e43fa3ec",
+    "http://unknown.org/species": "Persicaria lapathifolia",
+    "higherClassification": "Eukarya | Plantae | Viridaeplantae | Streptophyta | Embryophyta | Tracheophyta | Spermatophytina | Angiospermae | Magnoliopsida | Caryophyllales | Polygonaceae | Persicaria",
+    "collectionID": "https://scientific-collections.gbif.org/collection/7777d910-553a-45ac-b0e5-635261c1e992",
+    "identificationID": "6408b7db-5e1b-42b5-bf05-2bfc14df340d"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "phase": 42,
+  "algorithm": "SHA-256",
+  "file_count": 28,
+  "files": [
+    {
+      "path": "00_CONTROL\\crop_labels.py",
+      "size_bytes": 742,
+      "sha256": "b9cddb993a0bf8bc24cffac1161c094c339aeb449e7cc04453566f7414cdeda5"
+    },
+    {
+      "path": "00_CONTROL\\download_543980.py",
+      "size_bytes": 932,
+      "sha256": "de98e6b674023329979f6d00182059b976b2d929f6db17fa37867d23d3ef020b"
+    },
+    {
+      "path": "00_CONTROL\\final_report_cleanup.py",
+      "size_bytes": 4208,
+      "sha256": "937e444d8b85dd87372f2d5aaa5d317f226c346cc705c880005cc87954e98fd1"
+    },
+    {
+      "path": "00_CONTROL\\finalize_phase42.py",
+      "size_bytes": 11365,
+      "sha256": "ab8751bddcc7202eee68dd9c29affce44ced462dba954263bc0a78d9a65f457e"
+    },
+    {
+      "path": "00_CONTROL\\make_543980_review.py",
+      "size_bytes": 457,
+      "sha256": "ddf032a3e3490fefe8ab63f690672a8b00e29c7bb5f338169dd102f7cc5030f6"
+    },
+    {
+      "path": "00_CONTROL\\manifest_rebuild.py",
+      "size_bytes": 1577,
+      "sha256": "a9b299644e5e5edf564fc0cfa35b0effd7232ddd1d2ebe2ff8d8daa1fa49054e"
+    },
+    {
+      "path": "00_CONTROL\\phase42_prepare.py",
+      "size_bytes": 1967,
+      "sha256": "6b5a18d34eb15311e7b4983b6a20805c3406fe910a87a03c88e59af2706126da"
+    },
+    {
+      "path": "00_CONTROL\\qa_cleanup.py",
+      "size_bytes": 2220,
+      "sha256": "fe6e5aa7523081f1aef0f0f0a400cc0991f346c512a3d3e3a0c26f9ce8ee11d6"
+    },
+    {
+      "path": "00_CONTROL\\update_phase42_label_adjudication.py",
+      "size_bytes": 6135,
+      "sha256": "2d2b1be2cb41cd67fc274fa2773089b4f6f239359021921098142de30586f096"
+    },
+    {
+      "path": "01_IMAGE_CONTACT_SHEETS\\CONTACT_01.jpg",
+      "size_bytes": 138522,
+      "sha256": "7b37e7eb83b840b7564e3a5d66ba32d2791a0720c8a231a3a417c7297ecb52d5"
+    },
+    {
+      "path": "01_IMAGE_CONTACT_SHEETS\\CONTACT_02.jpg",
+      "size_bytes": 115386,
+      "sha256": "4365d08a9f32d70f149dffc472fbc6ba41e784420540a979efc1e67c81261948"
+    },
+    {
+      "path": "01_IMAGE_CONTACT_SHEETS\\CONTACT_03.jpg",
+      "size_bytes": 91489,
+      "sha256": "b532836047ccb208364a6c38383f8a071b12891c5b08b2c87fca221a22d4128f"
+    },
+    {
+      "path": "01_IMAGE_CONTACT_SHEETS\\MCZ_543840_1_LOWER.jpg",
+      "size_bytes": 1908816,
+      "sha256": "5af6a3f1aad594505073200937fc171aba076dba82b43dca1e76c6690843b8d8"
+    },
+    {
+      "path": "01_IMAGE_CONTACT_SHEETS\\MCZ_543840_1_RIGHT.jpg",
+      "size_bytes": 2412158,
+      "sha256": "0c76fcfe1652986f001c70c32a18200cc871f401a5523164463ba9b6408a8726"
+    },
+    {
+      "path": "01_IMAGE_CONTACT_SHEETS\\MCZ_543984_1_LOWER.jpg",
+      "size_bytes": 1959389,
+      "sha256": "ff14c33006cd1ca2a0bc6b24f0f34ed20ecc94c25c8d7cdfe0ddb899ccfd5997"
+    },
+    {
+      "path": "01_IMAGE_CONTACT_SHEETS\\MCZ_543984_1_RIGHT.jpg",
+      "size_bytes": 2483051,
+      "sha256": "339c2e46e16d6e5507a80a08aaa1e81d43a33c95a5ade4b762a9c62905e959cd"
+    },
+    {
+      "path": "01_IMAGE_CONTACT_SHEETS\\PHASE42_IMAGE_INVENTORY.json",
+      "size_bytes": 2670,
+      "sha256": "70121ac820e6ddf8a7de85287400be4952b424097ab0f7bb1ce257cdee2bf9e4"
+    },
+    {
+      "path": "02_CATALOGUE_RETRY\\MCZ_543980_1.jpg",
+      "size_bytes": 6703263,
+      "sha256": "3ca7f2d7794ce5731c26b9242664c7715734a3a050b026243bec312b6aad6446"
+    },
+    {
+      "path": "02_CATALOGUE_RETRY\\MCZ_543980_LOWER.jpg",
+      "size_bytes": 5511490,
+      "sha256": "c5913aac0fbc7f040e7f3c4324f23c3beee538d263092e9879cf97183404c95e"
+    },
+    {
+      "path": "02_CATALOGUE_RETRY\\MCZ_543980_REVIEW.jpg",
+      "size_bytes": 269567,
+      "sha256": "7dc33a59459cacf55676d335a7881532781c61b0869ca7212eaca628f8a26e53"
+    },
+    {
+      "path": "02_CATALOGUE_RETRY\\MCZ_543980_RIGHT.jpg",
+      "size_bytes": 6719165,
+      "sha256": "adbbc8d49bea4962b8d066cf46cdc0059212d376ea90c3b3bc3d82679eb292d8"
+    },
+    {
+      "path": "02_CATALOGUE_RETRY\\MCZ_543980_RIGHT_LOWER.jpg",
+      "size_bytes": 3937615,
+      "sha256": "69f2598f7bdd18bccc73592767f27226a3482764cff36668fc843d5d5eb6b96c"
+    },
+    {
+      "path": "02_CATALOGUE_RETRY\\PHASE42_543980_RETRY_ADJUDICATION.json",
+      "size_bytes": 1965,
+      "sha256": "8ae182ea5357e83ac7efdc38e87c46dd890c735d961750106325bc7c19d732e0"
+    },
+    {
+      "path": "02_CATALOGUE_RETRY\\PHASE42_GBIF_RETRY_543980.json",
+      "size_bytes": 12531,
+      "sha256": "92ff4cb10ed08b7efa01b556394ad3bdfeb65d7a1c679b77c1f10b99ed8ec2b7"
+    },
+    {
+      "path": "03_IMAGE_ADJUDICATION\\PHASE42_ALL_MEDIA_VISUAL_REVIEW.csv",
+      "size_bytes": 8074,
+      "sha256": "05280d239a059774e2ea3947b920868785f1836785c3783134389507d7ddc171"
+    },
+    {
+      "path": "04_REPORTS\\PHASE42_FINAL_QA.json",
+      "size_bytes": 1473,
+      "sha256": "ed17cb0b1daa8f92e0deed80f36b3fce827e00cf263bbf84971dc7659af85340"
+    },
+    {
+      "path": "04_REPORTS\\PHASE42_UPSTREAM_PHASE41_MANIFEST_AUDIT.json",
+      "size_bytes": 76,
+      "sha256": "67f3ab801c281db9cb25e73d1df9bad53257bf84e1f851a5a0ec02914cb4edd5"
+    },
+    {
+      "path": "04_REPORTS\\PHASE_42_REPORT.md",
+      "size_bytes": 2397,
+      "sha256": "0fd24ae8a8b5008c8b8ab9ef219483c641d0ade1513d8d20341eec1e13e499ae"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "phase": 18,
+  "algorithm": "SHA-256",
+  "manifest_self_excluded": true,
+  "final_qa_excluded_to_avoid_circular_hash": true,
+  "file_count": 10,
+  "files": [
+    {
+      "path": "00_CONTROL/finalize_phase18.py",
+      "bytes": 2141,
+      "sha256": "5b541d262c0b33e1087bdfe9fa65c9f6fb769eb40099a4f52fc0cb9fcd9e18d9"
+    },
+    {
+      "path": "00_CONTROL/PHASE18_INPUT_INTEGRITY.json",
+      "bytes": 760,
+      "sha256": "12a9118fc7300a18a084a338b23575414df16304107595c9819a2678647f6800"
+    },
+    {
+      "path": "00_CONTROL/run_phase18.py",
+      "bytes": 5891,
+      "sha256": "7c37d96c2fbe0dcbf938ca606a0058d846737e2a9df2692ff92dda699124d231"
+    },
+    {
+      "path": "01_INTEGRATED_TABLES/SYRIA_57_CANDIDATE_INTEGRATED_SCREENING.csv",
+      "bytes": 42826,
+      "sha256": "2c9e0522fc5f998b816da513ca64a480a5a4317c30fff7aa8e69304ed2a0c42e"
+    },
+    {
+      "path": "02_SPATIAL_OUTPUTS/SYRIA_INTEGRATED_CANDIDATE_SCREENING.gpkg",
+      "bytes": 180224,
+      "sha256": "cb5198d4aa30bbf8311744be75204077763535d8808b079de592935582df9c3b"
+    },
+    {
+      "path": "03_DIAGNOSTIC_MAPS/PHASE18_GBIF_GAP_FLAG.png",
+      "bytes": 77978,
+      "sha256": "27ec0841499045ff067b7d17d9964104c687d31a9055ecebd43c8d9cb3569b9e"
+    },
+    {
+      "path": "03_DIAGNOSTIC_MAPS/PHASE18_NDVI_SCREENING.png",
+      "bytes": 79581,
+      "sha256": "be571aa55142d3edb130f0d436a2a0281297338a790ae19dafa3fc452a5ba35a"
+    },
+    {
+      "path": "03_DIAGNOSTIC_MAPS/PHASE18_SPECTRAL_VALID_PIXEL_COVERAGE.png",
+      "bytes": 79422,
+      "sha256": "6fa543985bea8ed1873f287424fa18acdbd0ea453f0d7891cf6346b121773050"
+    },
+    {
+      "path": "04_SUMMARIES/PHASE18_INTEGRATED_SUMMARY.json",
+      "bytes": 1655,
+      "sha256": "5915464652fbf872a9a7ea4b2da9dff040dd0dca712bad66e30e485edfc049e9"
+    },
+    {
+      "path": "04_SUMMARIES/PHASE_18_REPORT.md",
+      "bytes": 2885,
+      "sha256": "1ba82d74ca21cedb1a1b504f1e98dd49700deb4ff540e8f469320ac29cd45b8f"
+    }
+  ]
+}

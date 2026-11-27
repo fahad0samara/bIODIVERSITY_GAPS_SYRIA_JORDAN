@@ -1,0 +1,444 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Ataibe Djeroud' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 1 - 10 of 17</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Ataibe%20Djeroud&page=2'>2</a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 1 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:16948886?n=189' target='_blank'>Veröffentlichungen der Zoologischen Staatssammlung München. Bd.18 (1975-1976).  189</a></h3>
+        <!-- Score 15.869853019714355 -->
+        <div class='result_context' style='clear:both'>Nach den bisherigen zerstreuten Nachweisen (z. B. bei Alep, Damaskus, 
+Palmyra, Karyatein, <b>Djeroud</b>, <b>Ataibe</b>) eher in Syrien als im Berg- und 
+Waldgelande des Libanon zu erwarten. Fraglich ist die Subspecieszugeho- 
+rigkeit dieser Populationen. v. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 2 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HLS.LIBR:35068477?n=320' target='_blank'>DEUXIÈME PARTIE JURISPRUDENCE. page 86. 320</a></h3>
+        <!-- Score 11.593050003051758 -->
+        <div class='result_context' style='clear:both'>ARRÊT 
+LA COUR, Considérant que les parties sont d’accord sur 
+l’identité des immeubles qui font l’objet de leur contestation ; 
+que ces immeubles sont désignés sous les n os 893 et 894 du 
+plan cadastral et sous le n" 936 du procès-verbal du commissaire-enquêteur 
+ayant procédé dans la commune de Miliana 
+à l’application de la loi du 26 juillet, 1873; 
+Considérant que Mikaël Zénati revendique contre la nommée 
+Aïcha bent ben Dahman, qui est en possession, ces immeubles, 
+dont il prétend avoir acquis la propriété de El-Hadj 
+Mohammed ben El-<b>Djéroud</b> El-Dib ; 
+Considérant que Mikaël Zénati produit à l’appui de sa prétention 
+: 1° un acte au rapport de M e Martin, notaire à Miliana, 
+en date du 7 janvier 1863, enregistré et transcrit, par lequel El- 
+Hadj Mohammed ben El-<b>Djéroud</b> El-Dib lui aurait vendu à 
+réméré les immeubles ci-dessus spécifiés moyennant le prix 
+de 375 fr., tout en les reprenant à bail en s’engageant à payer 
+un loyer de 80 francs par année ; 2° un acte au rapport de 
+M e Hanout, notaire à Miliana, en date du 20 mars 1869, enregistré, 
+par lequel El-Hadj Mohammed ben El-<b>Djéroud</b> El-Dib 
+aurait renoncé à la faculté d’exercer le réméré, moyennant le 
+payement d’une somme de 34 fr. ; 3° une ordonnance du 
+juge de paix de Miliana, en date du 18 novembre 1868, qui, sur 
+référé, donne acte de la déclaration de El-Hadj Mohammed 
+ben El-<b>Djéroud</b> El-Dib, de ne pas s’opposer, quoiqu’il eût entendu 
+contracter pour un prêt et non pour une vente, à la prise 
+de possession par Mikaël Zénati des immeubles objet des 
+actes ci-dessus énoncées ; 4° enfin un acte délivré par l’administration 
+des Domaines ; 
+Considérant que Aïcha bent Dahman produit de son côté : 
+1° un acte du cadi de Miliana, en date du 4 février 1862, enregistré 
+le 19 mars suivant, par lequel El-Hadj Mohammed ben 
+El-<b>Djéroud</b> El-Dib vend à Mohammed ben Sliman, premier 
+mari d’Aïcha bent Dahman, les immeubles objet du litige, et 
+2° un jugement du cadi de Miliana, en date du 3 mars 1878, 
+enregistré le 4 octobre suivant, qui attribue à Aïcha bent Dahman 
+la moitié desdits immeubles comme les ayant achetés en 
+commun avec son mari ; 
+Considérant que les titres produits par Aïcha bent Dahman 
+sont réguliers et établissent son droit à la propriété des immeubles 
+en litige ; 
+Considérant en effet que l’article 16 de la loi du 16 juin 1851 
+dispose que les transmissions de biens de musulman à musulman </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 3 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:29633235?n=736' target='_blank'>SIXIÈME PARTIE SYRIE. PALESTINE. CHAPITRE IV SYRIE PROPREMENT DITE, OU SYRIE MOYENNE ET PHÉNICIE. page 649. 736</a></h3>
+        <!-- Score 10.202256202697754 -->
+        <div class='result_context' style='clear:both'>E. par le v. de Mou’addamnjèh, 
+pour arriver (2 h. 45 min.) à 
+<b>Djéroûd</b>. Ce joli v. est le cheflieu 
+d’une province et la résidence 
+d’un agha, qui a environ 150 cavaliers 
+sous ses ordres. <b>Djéroûd</b> estprobablement 
+le Géroda de l’itinéraire 
+d’Antonin, marqué sur la route de 
+Palmyre à Damas. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 4 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:HLS.LIBR:106300042?n=196' target='_blank'>Henry Melvin Hart papers. Sales, circa 1927-1930. LAW MMC 101 Box 11, Folder 2, Harvard Law School Library, Historical &amp; Special Collections.  196</a></h3>
+        <!-- Score 9.698787689208984 -->
+        <div class='result_context' style='clear:both'>Sad wa |
+
+Lovee, There . a
+
+to Tiel... vn spt pnt
+
+| socoh Aecags <b>ataibed</b> . Duifl hid .
+
+ett >» dnspe Bb Le cast in LOC .
+
+freee Cl gt; &. . onid seod Loses air
+
+| Jeae Aacklo fins peed. Fregedt era,
+
+ie
+
+THER 04
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 5 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:29633235?n=735' target='_blank'>SIXIÈME PARTIE SYRIE. PALESTINE. CHAPITRE IV SYRIE PROPREMENT DITE, OU SYRIE MOYENNE ET PHÉNICIE. page 648. 735</a></h3>
+        <!-- Score 8.97268295288086 -->
+        <div class='result_context' style='clear:both'>R. 51), lisez en sens inverse. 
+ROUTE 65. 
+DE DAMAS A PALMYRE. 
+42 à 44 h. On couche à <b>Djéroûd</b> et à 
+Qaryéteïn. De cette dernière station, il 
+faut partir la nuit et se rendre en une 
+seule marche à Palmyre, à cause du 
+manque d’eau. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 6 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41381500?n=179' target='_blank'>Parchappe  Max. (Maximien)  1800-1866. Traité théorique et pratique de la folie : observations particulières et documens nécroscopiques. (1841).  179</a></h3>
+        <!-- Score 8.933563232421875 -->
+        <div class='result_context' style='clear:both'>Injection générale du cerveau, 
+
+1. 8. IX. X. XIV. 
+
+Homme. 4S. €élît><b>ataiB</b>*e. Officier retraité. 
+
+— 92 J. Pneumonie. 
+
+Exagération dans les idées; joie, contentement de soi. 
+Agitation excessive. Loquacité. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 7 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41381500?n=138' target='_blank'>Parchappe  Max. (Maximien)  1800-1866. Traité théorique et pratique de la folie : observations particulières et documens nécroscopiques. (1841).  138</a></h3>
+        <!-- Score 8.710653305053711 -->
+        <div class='result_context' style='clear:both'>Substance blanche de la cloison et de la voûte , 
+molle. 
+
+8. XVli. 20. 22. 
+
+A «9 JR.* 
+Homiine. 33. €cIII»<b>ataiB</b>*e. Clei*c de notaire. 
+
+Grand-père mort atteint 
+
+de démence sénile. 4925 J. Entérite. 
+
+Sœur morte aliénée. 
+
+Intelligence très faible. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 8 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41381500?n=135' target='_blank'>Parchappe  Max. (Maximien)  1800-1866. Traité théorique et pratique de la folie : observations particulières et documens nécroscopiques. (1841).  135</a></h3>
+        <!-- Score 8.516865730285645 -->
+        <div class='result_context' style='clear:both'>FOLIE CHRONIQUE. 117 
+
+Honiuie. 40. CéltS)<b>ataîB</b>>e. OEiiYB*ier. 
+
+— 3100 J. Péritonite clironique. 
+
+Ce malade ne parle pas ; son gardien ne lui a jamais 
+entendu proférer une parole. 11 marche bien , est solide 
+sur ses jambes. 11 crie souvent , il est méchant , il frappe 
+les malades ; une fois il a mordu son gardien ; il gâte. 
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 9 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41381500?n=255' target='_blank'>Parchappe  Max. (Maximien)  1800-1866. Traité théorique et pratique de la folie : observations particulières et documens nécroscopiques. (1841).  255</a></h3>
+        <!-- Score 8.288430213928223 -->
+        <div class='result_context' style='clear:both'>FOLIE PARALYTIQDK. 237 
+
+Femme. 99^ Célil><b>ataiB</b><e. Sei'vaute. 
+
+Départ de son frère à l'armée. 425 J. Marasme. 
+
+Quatre ans avant l'entrée , premier accès d'aliénation 
+mentale, guéri après plusieurs mois. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 10 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:16948886?n=198' target='_blank'>Veröffentlichungen der Zoologischen Staatssammlung München. Bd.18 (1975-1976).  198</a></h3>
+        <!-- Score 8.137308120727539 -->
+        <div class='result_context' style='clear:both'>Harrison (1964) nimmt an, daB die nicht wenigen Langohr-Funde aus 
+Palastina, auch aus Sinai und lokal aus Syrien (bei <b>Djeroud</b> NE von Da- 
+maskus, Trouessart & Kollmann 1923) sich auf Plecotus austria- 
+cus beziehen. Da aber friiher das Baculum (Os penis) als wichtigstes Unter- 
+scheidungsmerkmal gegeniiber P. auritus nicht ausreichend erkannt war, 
+sind Vorbehalte notwendig. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Ataibe%20Djeroud&page=2'>2</a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

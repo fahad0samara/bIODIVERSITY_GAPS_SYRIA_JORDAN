@@ -1,0 +1,33 @@
+{
+  "phase": 55,
+  "title": "Christiansen Publication and Collection-Series Crosswalk",
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "execution_date": "2026-11-26",
+  "psyche_63_64_pdf_bytes": 26281621,
+  "psyche_63_64_pages": 350,
+  "mcz_bulletin_113_pdf_bytes": 31679252,
+  "mcz_bulletin_113_pages": 574,
+  "targeted_harvard_fts_queries": 15,
+  "targeted_harvard_fts_returned_hits": 150,
+  "phase53_phase54_upstream_files_audited": 124,
+  "upstream_failures": 0,
+  "key_findings": [
+    "Christiansen Part II (1957), p.85, records Cyphoderus assimilis at Bahr Atibe, east of Damascus, Syria, on 10 July 1953; no collection number or specimen count is stated in the line.",
+    "Wilson (1955), Bulletin MCZ 113, documents multiple K. Christiansen ant collections deposited in MCZ from Lebanon: Lasius emarginatus, L. niger and L. umbratus.",
+    "The Wilson 1955 full text contains no Syria, Bahr, Atibe, Ataibe, Damascus or 135-c strings; it is MCZ ant-collector provenance context, not the target locality record.",
+    "The combined Psyche 63–64 (1956–1957) full text has one Bahr Atibe occurrence, under Cyphoderus assimilis; no 135-c, 235-b or 235-c series strings were found.",
+    "The 1958 Christiansen Part III full text has no Bahr Atibe/Ataibe or series-number strings."
+  ],
+  "target_linkage": "The evidence makes a 1953 K. Christiansen field-collection context at Bahr Atibe plausible for the target MCZ records, but does not prove the six 135-c ants were collected on 10 July 1953 or belong to any published lot.",
+  "no_changes": {
+    "target_taxon": true,
+    "specimen_date": true,
+    "specimen_coordinates": true,
+    "MCZ_series_identity": true,
+    "candidate_site_links": true,
+    "priority_ranking": true,
+    "field_authorisation": true,
+    "external_contact_sent": false
+  },
+  "bahr_atibe_occurrences_in_psyche_63_64": 1
+}

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="146d5b58-b8da-4d69-8f59-ee0210d5b168"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/dynfmx</alternateIdentifier>
+        <alternateIdentifier>301497</alternateIdentifier>
+        <alternateIdentifier>9D12FF84AC59437B0B14FFCB8E650641</alternateIdentifier>
+        <title>Further revisions to the Palaearctic Andrena fauna (Hymenoptera: Andrenidae)</title>
+        <creator>
+            <individualName>
+                <givenName>T. J.</givenName>
+                <surName>WOOD</surName>
+            </individualName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>plazi</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Magnolia Press</organizationName>
+            <address>
+                <deliveryPoint>St. Lukes 1346</deliveryPoint>
+                <city>Auckland</city>
+                <country>NEW_ZEALAND</country>
+            </address>
+            <electronicMailAddress>magnolia@mapress.com</electronicMailAddress>
+            <onlineUrl>https://www.mapress.com/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2024-07-22
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article WOOD, T. J. (2024): Further revisions to the Palaearctic Andrena fauna (Hymenoptera: Andrenidae). Zootaxa 5483 (1): 1-150, DOI: 10.11646/zootaxa.5483.1.1, URL: http://dx.doi.org/10.11646/zootaxa.5483.1.1</para><para>Abstract</para><para>The genus Andrena is the second largest genus of bees, and is undergoing a period of concentrated study that has resulted in the description or recognition of almost 200 additional species during the last decade. This process is far from complete, and substantial revisions are required even in well-studied regions; this present work contributes to this ongoing process. The following new synonymies are reported (senior name first): Andrena (Chrysandrena) fulvago (Christ, 1791) &amp;#61; A. (Chrysandrena) colonialis Morawitz, 1886 syn. nov., Andrena (Cnemidandrena) jagnobensis Morawitz, 1893 &amp;#61; A. (Cnemidandrena) nigriceps ssp. pamirensis Alfken, 1931 syn. nov., Andrena (Hoplandrena) romankovae Osytshnjuk, 1995 &amp;#61; A. (Hoplandrena) fagopyri Xu &amp; Tadauchi, 2005 syn. nov., Andrena (Melanapis) fuscosa Erichson, 1835 &amp;#61; A. cussariensis kohatensis Cockerell, 1917 syn. nov., Andrena (Melandrena) flavipes Panzer, 1799 &amp;#61; A. bentoni Cockerell, 1917 syn. nov. and A. incanescens Cockerell, 1923 syn. nov., Andrena (Melandrena) marmora Nurse, 1904 &amp;#61; A. chionospila Cockerell, 1917 syn. nov. and A. pullipennis Alfken, 1931 syn. nov., Andrena (Melandrena) sibirica Morawitz, 1888 &amp;#61; A. phaneroleuca Cockerell, 1929 syn. nov., Andrena (Micrandrena) alfkenella Perkins, 1914 &amp;#61; A. (Micrandrena) caneibia Strand, 1915 syn. nov., Andrena (Micrandrena) minutuloides Perkins, 1914 &amp;#61; A. (Micrandrena) corssubalpina Theunert, 2007 syn. nov., Andrena (Micrandrena) saxonica Stöckhert, 1935 &amp;#61; A. (Micrandrena) warnckei Gusenleitner &amp; Schwarz, 2000 syn. nov., Andrena (Notandrena) trimarginata (Radoszkowski, 1886) &amp;#61; A. (Notandrena) zostera Warncke, 1975 syn. nov., Andrena (Taeniandrena) afzeliella (Kirby, 1802) &amp;#61; A. heteropoda Cockerell, 1922 syn. nov., and Andrena (Ulandrena) crecca Warncke, 1965 &amp;#61; A. (Ulandrena) resoluta Warncke, 1973 syn. nov. A lectotype is designated for A. (incertae sedis) meripes Friese, 1922 which is recognised as the senior synonym of A. (Tarsandrena) palliata Wood, 2023 syn. nov. A neotype is created for A. (Ulandrena) abbreviata Dours, 1873 and A. abbreviata ssp. osychniukae Osytshnjuk, 1977 syn. nov. is synonymised with it. Andrena carinata Morawitz, 1877 is considered a nomen dubium. Andrena (incertae sedis) splendula Osytshnjuk, 1984 spec. resurr. is returned to species status as distinct from A. kurdistanica Engel, 2005 (&amp;#61; A. minor Warncke nec. Radoszkowski). Lectotypes are designated for A. (Andrena) rogenhoferi Morawitz, 1872, A. (Avandrena) melaleuca Friese, 1922, A. (Chlorandrena) orienticola Strand, 1915 stat. nov., A. (Euandrena) rufula Schmiedeknecht, 1884, A. (Leucandrena) favosa Morawitz, 1872, A. (Melandrena) ovinella Friese, 1914, and A. (Taeniandrena) callopyrrha Cockerell, 1929. Andrena (Avandrena) caligata Warncke, 1974 stat. nov., A. (Avandrena) eureka Warncke, 1974 stat. nov., A. (Avandrena) liturata Warncke, 1974 stat. nov., A. (Avandrena) gavia Warncke, 1974 stat. nov., A. (Micrandrena) pelagica Warncke, 1975 stat. nov., A. (Micrandrena) pillichi Noskiewicz, 1939 stat. rev., and A. (Truncandrena) donata Warncke, 1967 stat. nov. are elevated or returned to species status. The unknown female of A. (Euandrena) hermonella Scheuchl &amp; Pisanty, 2016 is described. Andrena (Euandrena) allosa ssp. canigica Warncke, 1975 is placed in combination with Andrena (Euandrena) pileata ssp. canigica comb. nov. The following twenty-six new species are described: A. (incertae sedis) risha spec. nov. from Algeria, A. (Avandrena) collisa spec. nov. from Cyprus, A. (Aciandrena) elbensis spec. nov. from Egypt, A. (Graecandrena) balticola spec. nov. from Estonia, A. (Micrandrena) lediveleci spec. nov. and A. (Ulandrena) incustodita spec. nov. from Greece (Crete), A. (Euandrena) coronula spec. nov., A. (Euandrena) lustrum spec. nov., A. (Taeniandrena) perpetua spec. nov., A. (incertae sedis) tehranica spec. nov. from Iran, A. (incertae sedis) contraria spec. nov. from Mongolia, A. (incertae sedis) tenasserima spec. nov. from Myanmar and Thailand, A. (incertae sedis) dacia spec. nov. from Romania, A. (Avandrena) melacanoides spec. nov. from Spain, A. (Avandrena) baldocki spec. nov. from Spain and Portugal, A. (incertae sedis) concisura spec. nov. from Tajikistan, A. (Aciandrena) equus spec. nov., A. (Aciandrena) karahisara spec. nov., A. (Euandrena) eosphora spec. nov., A. (Euandrena) ridicula spec. nov., A. (Simandrena) michezi spec. nov., A. (incertae sedis) hakkariensis spec. nov., A. (incertae sedis) perforata spec. nov. from Turkey, A. (Euandrena) semota spec. nov., from Turkey and Iraq, A. (Graecandrena) volkoides spec. nov. from Turkey, Syria, Israel and the West Bank, and Jordan, and A. (Troandrena) namaka spec. nov. from Pakistan. Though the focus of much recent taxonomic attention, the Middle East continues to produce many undescribed Andrena species, in line with its suspected point of origin and centre of diversity for this massive bee genus.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>endemic</keyword>
+            <keyword>identification key</keyword>
+            <keyword>solitary bees</keyword>
+            <keyword>DNA-barcoding</keyword>
+            <keyword>taxonomy</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/9D12FF84AC59437B0B14FFCB8E650641</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/9D12FF84AC59437B0B14FFCB8E650641.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:20Z</dateStamp>
+                <citation>WOOD T J, plazi (2024). Further revisions to the Palaearctic Andrena fauna (Hymenoptera: Andrenidae). Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.15468/dynfmx accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

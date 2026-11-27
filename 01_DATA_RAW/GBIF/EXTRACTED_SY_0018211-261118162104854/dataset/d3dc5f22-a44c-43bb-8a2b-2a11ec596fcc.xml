@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="d3dc5f22-a44c-43bb-8a2b-2a11ec596fcc"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/nfkv9g</alternateIdentifier>
+        <alternateIdentifier>http://id.zfmk.de/dataset_ZFMK/271129</alternateIdentifier>
+        <title>ZMH Crustacea collection</title>
+        <creator>
+            <individualName>
+                <surName>Dr. Nancy Mercado Salas</surName>
+            </individualName>
+            <address>
+                <deliveryPoint>Martin-Luther-King-Platz 3 20146 Hamburg, Germany</deliveryPoint>
+            </address>
+            <electronicMailAddress>n.mercadosalas@leibniz-lib.de</electronicMailAddress>
+        </creator>
+        <associatedParty>
+            <individualName>
+                <surName>LIB Biodiversity Datacenter</surName>
+            </individualName>
+            <address>
+                <deliveryPoint>Leibniz Institute for the Analysis of Biodiversity Change - Adenauerallee 127, 53113 Bonn, Germany</deliveryPoint>
+            </address>
+            <phone>+49 (0) 2289122342</phone>
+            <electronicMailAddress>datacenter@leibniz-lib.de</electronicMailAddress>
+            <role>TECHNICAL_POINT_OF_CONTACT</role>
+        </associatedParty>
+        <language>en</language>
+        <abstract>
+            The Crustacea Collection at the Museum of Nature, Hamburg, represents the most extensive collection of crustaceans in Germany and one of the most important collections of its kind in the World. Currently, it comprises more than 850,000 specimens representing approximately 7,200 species, arranged in 2,100 genera and 350 families. Approximately 90% of the species in the collection are from marine habitats—the Southern Ocean is particularly well represented—but also includes material from freshwater and terrestrial habitats. To date, the collection comprises more than 70,000 catalog numbers of material collected worldwide. The taxonomic scope of the collection encompasses material from all classes within the Crustacea Brünnich, 1772, except the Cephalocarida Sanders, 1955. Particularly well represented are the Malacostraca Latreille, 1802, especially the orders Amphipoda Latreille, 1816 (about 250,000 specimens) and the marine Isopoda Latreille, 1816 (ca. 170,000). The order Decapoda Latreille, 1802 is also present, with about 37,000 individuals. Regarding the type material, the Crustacea collection contains more than 4,000 lots, including holotypes, allotypes, paratypes, neotypes, syntypes, paralectotypes, and unspecific types. The largest type collection is the Ostracoda, with types of 739 species, followed by the Isopoda (369), the Amphipoda (239), and the Cumacea (139). In recent years, digitization, data validation, and data homogenization have been among the primary tasks not only in the Crustacea but in all zoological collections of the Museum of Nature. This is an ongoing process that will continue to be extended and made publicly available through the LIB digital catalog (https://collections.leibniz-lib.de) and the Global Biodiversity Information Facility (GBIF). The Crustacea collection continues to grow through donations and new field collections around the world.
+        </abstract>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://leibniz-lib.de/en/collections/zoological-collections/crustacea-hamburg.html</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <surName>Dr. Nancy Mercado Salas</surName>
+            </individualName>
+            <address>
+                <deliveryPoint>Martin-Luther-King-Platz 3 20146 Hamburg, Germany</deliveryPoint>
+            </address>
+            <electronicMailAddress>n.mercadosalas@leibniz-lib.de</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:30Z</dateStamp>
+                <citation>Leibniz Institute for the Analysis of Biodiversity Change (LIB). ZMH Crustacea collection. Occurrence dataset https://doi.org/10.15468/nfkv9g accessed via GBIF.org on 2026-11-26.</citation>
+                <resourceLogoUrl>https://leibniz-lib.de/wp-content/themes/lib-leibniz/img/logo-en.svg</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

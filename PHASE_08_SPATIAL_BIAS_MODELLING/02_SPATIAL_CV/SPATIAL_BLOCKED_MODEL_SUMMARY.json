@@ -1,0 +1,85 @@
+{
+  "created_utc": "2026-11-26T06:32:39.086041+00:00",
+  "method": "HistGradientBoostingRegressor with Poisson loss; 5-fold GroupKFold using 50 km equal-area spatial blocks; median imputation fit within each training fold; 8-nearest-neighbour residual Moran's I with 499 permutations.",
+  "features": [
+    "osm_road_density_km_per_100km2",
+    "worldpop_2020_mean_density_people_km2",
+    "wc_10_pct",
+    "wc_20_pct",
+    "wc_30_pct",
+    "wc_40_pct",
+    "wc_50_pct",
+    "wc_80_pct",
+    "elevation_mean_m",
+    "elevation_std_m",
+    "slope_mean_deg"
+  ],
+  "targets": [
+    "record_count",
+    "observation_records",
+    "specimen_material_records",
+    "unclassified_occurrence_records"
+  ],
+  "results": [
+    {
+      "target": "record_count",
+      "n_cells": 2289,
+      "spatial_blocks_50km": 96,
+      "cv_folds": 5,
+      "mae_model": 32.64879256798824,
+      "mae_train_mean_baseline": 50.51208726904616,
+      "poisson_deviance_model": 94.65219384982292,
+      "poisson_deviance_baseline": 136.18926184232984,
+      "r2_oof": 0.05935522143949612,
+      "moran_i_oof_residual": 0.116200786330602,
+      "moran_permutation_p_499": 0.002
+    },
+    {
+      "target": "observation_records",
+      "n_cells": 2289,
+      "spatial_blocks_50km": 96,
+      "cv_folds": 5,
+      "mae_model": 15.087350073881467,
+      "mae_train_mean_baseline": 23.97504886419961,
+      "poisson_deviance_model": 80.5385497006854,
+      "poisson_deviance_baseline": 84.87605676595386,
+      "r2_oof": -2.3290929392461024e-05,
+      "moran_i_oof_residual": 0.08567691750429667,
+      "moran_permutation_p_499": 0.002
+    },
+    {
+      "target": "specimen_material_records",
+      "n_cells": 2289,
+      "spatial_blocks_50km": 96,
+      "cv_folds": 5,
+      "mae_model": 8.268776401048697,
+      "mae_train_mean_baseline": 11.911736588134678,
+      "poisson_deviance_model": 26.590780003325946,
+      "poisson_deviance_baseline": 35.83944689046774,
+      "r2_oof": 0.026345782245680183,
+      "moran_i_oof_residual": 0.050096682652169475,
+      "moran_permutation_p_499": 0.002
+    },
+    {
+      "target": "unclassified_occurrence_records",
+      "n_cells": 2289,
+      "spatial_blocks_50km": 96,
+      "cv_folds": 5,
+      "mae_model": 11.379434931236117,
+      "mae_train_mean_baseline": 18.83363002075953,
+      "poisson_deviance_model": 26.84978082323641,
+      "poisson_deviance_baseline": 49.12901993802151,
+      "r2_oof": 0.17734357709298731,
+      "moran_i_oof_residual": 0.12792572001359923,
+      "moran_permutation_p_499": 0.002
+    }
+  ],
+  "interpretation": "Exploratory models of GBIF record intensity conditional on mapped accessibility and environmental covariates. OOF predictions and residuals diagnose observation-process structure only. They are not a biodiversity-richness estimator, not a corrected occurrence surface, and not a field-priority index.",
+  "limitations": [
+    "GBIF data sources and taxonomic composition remain heterogeneous.",
+    "OSM and WorldPop are proxies, not direct measures of sampling effort.",
+    "Spatial autocorrelation is diagnosed but not yet modelled in the predictor.",
+    "No independent survey-effort or true absence data are available.",
+    "Temporal mismatch across GBIF, WorldPop 2020, WorldCover 2021 and OSM 2026 remains."
+  ]
+}

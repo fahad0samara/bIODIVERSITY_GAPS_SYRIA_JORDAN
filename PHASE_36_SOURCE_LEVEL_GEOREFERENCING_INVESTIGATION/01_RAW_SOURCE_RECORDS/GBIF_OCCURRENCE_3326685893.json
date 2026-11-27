@@ -1,0 +1,291 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/3326685893",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:21.115038+00:00",
+  "data": {
+    "key": 3326685893,
+    "datasetKey": "f534f8bf-b84c-4412-bfee-536c000528c6",
+    "publishingOrgKey": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "installationKey": "2a3f6a56-7591-4f05-8c4c-a1bb77aa4ea6",
+    "hostingOrganizationKey": "6c4a0bb0-2a4d-11d8-aa2d-b8a03c50a862",
+    "publishingCountry": "ES",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-29T09:29:58.028+00:00",
+    "lastParsed": "2026-11-05T15:43:08.994+00:00",
+    "crawlId": 119,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "alociza",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(A.Massal.) Mig.",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Caloplaca alociza (A.Massal.) Mig.",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "1",
+          "http://rs.tdwg.org/dwc/terms/genus": "Caloplaca",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "68D89497-DF2D-4356-A5B7-09DAE735D964",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Stored under name"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "alociza",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(A.Massal.) Mig.",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Caloplaca alociza (A.Massal.) Mig.",
+          "http://rs.tdwg.org/dwc/terms/genus": "Caloplaca",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "BAF6DA5C-1608-45E4-8172-1BB13ACE3C51",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Single label. Notes: dans les apothecies parasitics par Conida clemens Mass."
+        }
+      ],
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpg",
+          "http://purl.org/dc/terms/identifier": "http://www.ibb.csic.es/herbari/JPEG/Werner/BC978808.jpg",
+          "http://purl.org/dc/terms/title": "Caloplaca alociza (A.Massal.) Mig. - BC978808",
+          "http://purl.org/dc/terms/rightsHolder": "© Institut Botànic de Barcelona (IBB, CSIC-Ajuntament de Barcelona)",
+          "http://purl.org/dc/terms/creator": "Diana Muñiz",
+          "http://purl.org/dc/terms/created": "22/12/2020",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "PZQG",
+          "name": "Caloplaca alociza (A. Massal.) Mig.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(A. Massal.) Mig.",
+          "genericName": "Caloplaca",
+          "specificEpithet": "alociza",
+          "formattedName": "<i>Caloplaca</i> <i>alociza</i> (A. Massal.) Mig."
+        },
+        "acceptedUsage": {
+          "key": "4QRNC",
+          "name": "Pyrenodesmia alociza (A. Massal.) Arnold",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(A. Massal.) Arnold",
+          "genericName": "Pyrenodesmia",
+          "specificEpithet": "alociza",
+          "formattedName": "<i>Pyrenodesmia</i> <i>alociza</i> (A. Massal.) Arnold"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "F",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "SM",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "DM",
+            "name": "Lecanoromycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "474",
+            "name": "Teloschistales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "GZ3",
+            "name": "Teloschistaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "75Z2",
+            "name": "Pyrenodesmia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "4QRNC",
+            "name": "Pyrenodesmia alociza",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2609990",
+          "name": "Caloplaca alociza (A.Massal.) Mig.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(A.Massal.) Mig.",
+          "genericName": "Caloplaca",
+          "specificEpithet": "alociza",
+          "formattedName": "<i>Caloplaca</i> <i>alociza</i> (A.Massal.) Mig."
+        },
+        "acceptedUsage": {
+          "key": "7921906",
+          "name": "Pyrenodesmia alociza (A.Massal.) Arnold",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(A.Massal.) Arnold",
+          "genericName": "Pyrenodesmia",
+          "specificEpithet": "alociza",
+          "formattedName": "<i>Pyrenodesmia</i> <i>alociza</i> (A.Massal.) Arnold"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "5",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "95",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "180",
+            "name": "Lecanoromycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1050",
+            "name": "Teloschistales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "8368",
+            "name": "Teloschistaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "7251356",
+            "name": "Pyrenodesmia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "7921906",
+            "name": "Pyrenodesmia alociza",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 2609990,
+    "kingdomKey": 5,
+    "phylumKey": 95,
+    "classKey": 180,
+    "orderKey": 1050,
+    "familyKey": 8368,
+    "genusKey": 7251356,
+    "speciesKey": 7921906,
+    "acceptedTaxonKey": 7921906,
+    "scientificName": "Caloplaca alociza (A.Massal.) Mig.",
+    "scientificNameAuthorship": "(A.Massal.) Mig.",
+    "acceptedScientificName": "Pyrenodesmia alociza (A.Massal.) Arnold",
+    "kingdom": "Fungi",
+    "phylum": "Ascomycota",
+    "order": "Teloschistales",
+    "family": "Teloschistaceae",
+    "genus": "Pyrenodesmia",
+    "species": "Pyrenodesmia alociza",
+    "genericName": "Caloplaca",
+    "specificEpithet": "alociza",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "SYNONYM",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.8423,
+    "decimalLongitude": 35.9865,
+    "coordinateUncertaintyInMeters": 8000.0,
+    "elevation": 1250.0,
+    "elevationAccuracy": 50.0,
+    "continent": "ASIA",
+    "stateProvince": "Al lādhiqīyah",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.11_1",
+        "name": "Lattakia"
+      },
+      "level2": {
+        "gid": "SYR.11.3_1",
+        "name": "Latakia"
+      }
+    },
+    "year": 1938,
+    "month": 8,
+    "day": 27,
+    "eventDate": "1938-08-27",
+    "startDayOfYear": 239,
+    "endDayOfYear": 239,
+    "issues": [
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "INSTITUTION_MATCH_NONE"
+    ],
+    "modified": "2020-09-23T13:42:09.000+00:00",
+    "lastInterpreted": "2026-11-05T15:43:08.994+00:00",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "BA6490EC-2897-4E66-887F-8F89A3A46DF0"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpg",
+        "title": "Caloplaca alociza (A.Massal.) Mig. - BC978808",
+        "created": "2020-12-22T00:00:00.000+00:00",
+        "creator": "Diana Muñiz",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "© Institut Botànic de Barcelona (IBB, CSIC-Ajuntament de Barcelona)",
+        "identifier": "http://www.ibb.csic.es/herbari/JPEG/Werner/BC978808.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetID": "doi:10.15470/gufuyr",
+    "datasetName": "Institut Botanic de Barcelona (IBB-CSIC-ICUB), BC-Lichen-Werner",
+    "preparations": "Herbarium specimen",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Lecanoromycetes",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "BA6490EC-2897-4E66-887F-8F89A3A46DF0",
+    "habitat": "sur calcaire",
+    "institutionID": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "verbatimEventDate": "27/08/1938",
+    "http://unknown.org/crawl_attempt": "148",
+    "locality": "Alaouites, Monts Ansariéh, Cedretum près de Slenfé, vessant Est",
+    "collectionCode": "BC-Lichen-Werner",
+    "gbifID": "3326685893",
+    "occurrenceID": "BA6490EC-2897-4E66-887F-8F89A3A46DF0",
+    "type": "Collection",
+    "catalogNumber": "BC-Lichen-Werner-978808-2",
+    "institutionCode": "BC",
+    "fieldNotes": "Lichenes libano-syriaci",
+    "identificationRemarks": "Stored under name"
+  }
+}

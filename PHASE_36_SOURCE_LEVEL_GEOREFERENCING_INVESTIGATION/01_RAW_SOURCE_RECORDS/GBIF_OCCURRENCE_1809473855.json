@@ -1,0 +1,285 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/1809473855",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:10.272632+00:00",
+  "data": {
+    "key": 1809473855,
+    "datasetKey": "1bec5de3-758c-4ed2-ab13-1597601ad07a",
+    "publishingOrgKey": "a8144f37-5ff7-4137-9400-94b5b2ea4ec4",
+    "networkKeys": [
+      "17abcf75-2f1e-46dd-bf75-a5b21dd02655",
+      "379a0de5-f377-4661-9a30-33dd844e7b9a"
+    ],
+    "installationKey": "c4e83f8a-f24c-4573-a197-f085ca242917",
+    "hostingOrganizationKey": "64795dcb-ad74-41b3-95e5-cc52ba754776",
+    "publishingCountry": "NO",
+    "protocol": "EML",
+    "lastCrawled": "2026-11-25T12:03:20.916+00:00",
+    "lastParsed": "2026-11-25T12:08:13.381+00:00",
+    "crawlId": 2376,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "individualCount": 1,
+    "occurrenceStatus": "DETECTED",
+    "sex": "Indeterminate",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "8LXJ9",
+          "name": "Procrustes impressus (Klug, 1832)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Klug, 1832)",
+          "genericName": "Procrustes",
+          "specificEpithet": "impressus",
+          "formattedName": "<i>Procrustes</i> <i>impressus</i> (Klug, 1832)"
+        },
+        "acceptedUsage": {
+          "key": "8MLHB",
+          "name": "Carabus hybridus hybridus (Ganglbauer, 1887)",
+          "rank": "SUBSPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Ganglbauer, 1887)",
+          "genericName": "Carabus",
+          "specificEpithet": "hybridus",
+          "infraspecificEpithet": "hybridus",
+          "formattedName": "<i>Carabus</i> <i>hybridus</i> <i>hybridus</i> (Ganglbauer, 1887)"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "C2L",
+            "name": "Coleoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "DDH7R",
+            "name": "Adephaga",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "8KTL7",
+            "name": "Carabidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "8KTNH",
+            "name": "Carabinae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "8KTT7",
+            "name": "Carabini",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "8LTMH",
+            "name": "Carabina",
+            "rank": "SUBTRIBE"
+          },
+          {
+            "key": "8KVGQ",
+            "name": "Carabus",
+            "rank": "GENUS"
+          },
+          {
+            "key": "8LTRB",
+            "name": "Procrustes",
+            "rank": "SUBGENUS"
+          },
+          {
+            "key": "QV2S",
+            "name": "Carabus hybridus",
+            "rank": "SPECIES"
+          },
+          {
+            "key": "8MLHB",
+            "name": "Carabus hybridus hybridus",
+            "rank": "SUBSPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "11361608",
+          "name": "Procrustes impressus (Klug, 1832)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Klug, 1832)",
+          "genericName": "Procrustes",
+          "specificEpithet": "impressus",
+          "formattedName": "<i>Procrustes</i> <i>impressus</i> (Klug, 1832)"
+        },
+        "acceptedUsage": {
+          "key": "11183949",
+          "name": "Carabus hybridus hybridus (Ganglbauer, 1887)",
+          "rank": "SUBSPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Ganglbauer, 1887)",
+          "genericName": "Carabus",
+          "specificEpithet": "hybridus",
+          "infraspecificEpithet": "hybridus",
+          "formattedName": "<i>Carabus</i> <i>hybridus</i> <i>hybridus</i> (Ganglbauer, 1887)"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1470",
+            "name": "Coleoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "3792",
+            "name": "Carabidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "1036775",
+            "name": "Carabus",
+            "rank": "GENUS"
+          },
+          {
+            "key": "7392194",
+            "name": "Carabus hybridus",
+            "rank": "SPECIES"
+          },
+          {
+            "key": "11183949",
+            "name": "Carabus hybridus hybridus",
+            "rank": "SUBSPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 11361608,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 1470,
+    "familyKey": 3792,
+    "genusKey": 1036775,
+    "speciesKey": 7392194,
+    "acceptedTaxonKey": 11183949,
+    "scientificName": "Procrustes impressus (Klug, 1832)",
+    "scientificNameAuthorship": "(Klug, 1832)",
+    "acceptedScientificName": "Carabus hybridus hybridus (Ganglbauer, 1887)",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Coleoptera",
+    "family": "Carabidae",
+    "genus": "Carabus",
+    "species": "Carabus hybridus",
+    "genericName": "Procrustes",
+    "specificEpithet": "impressus",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "SYNONYM",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.0,
+    "decimalLongitude": 38.0,
+    "coordinateUncertaintyInMeters": 100000.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.8_1",
+        "name": "Hamah"
+      },
+      "level2": {
+        "gid": "SYR.8.5_1",
+        "name": "Salamiyah"
+      }
+    },
+    "distanceFromCentroidInMeters": 0.0,
+    "issues": [
+      "COUNTRY_DERIVED_FROM_COORDINATES",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT",
+      "INSTITUTION_MATCH_FUZZY",
+      "INSTITUTION_COLLECTION_MISMATCH"
+    ],
+    "modified": "2006-12-05T00:00:00.000+00:00",
+    "lastInterpreted": "2026-11-25T12:08:13.381+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "urn:uuid:C5B8BD74-3ABC-44F3-8DF3-9FDED474425E"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "aa1e5367-c95e-493f-88cc-a34ccfbf4b36",
+    "isInCluster": false,
+    "datasetName": "Internasjonal samling (Coleoptera)",
+    "recordedBy": "K. Schneider",
+    "identifiedBy": "Anon",
+    "preparations": "Pinned",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "urn:uuid:C5B8BD74-3ABC-44F3-8DF3-9FDED474425E",
+    "catalogNumber": "DRY-85651",
+    "http://unknown.org/crawl_attempt": "2376",
+    "institutionCode": "NTNU-VM",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "TI",
+    "materialSampleID": "c5b8bd74-3abc-44f3-8df3-9fded474425e",
+    "gbifID": "1809473855",
+    "occurrenceID": "urn:uuid:C5B8BD74-3ABC-44F3-8DF3-9FDED474425E"
+  }
+}

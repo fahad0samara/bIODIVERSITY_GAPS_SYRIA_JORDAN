@@ -1,0 +1,275 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/1809634714",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:58.603100+00:00",
+  "data": {
+    "key": 1809634714,
+    "datasetKey": "1bec5de3-758c-4ed2-ab13-1597601ad07a",
+    "publishingOrgKey": "a8144f37-5ff7-4137-9400-94b5b2ea4ec4",
+    "networkKeys": [
+      "17abcf75-2f1e-46dd-bf75-a5b21dd02655",
+      "379a0de5-f377-4661-9a30-33dd844e7b9a"
+    ],
+    "installationKey": "c4e83f8a-f24c-4573-a197-f085ca242917",
+    "hostingOrganizationKey": "64795dcb-ad74-41b3-95e5-cc52ba754776",
+    "publishingCountry": "NO",
+    "protocol": "EML",
+    "lastCrawled": "2026-11-25T12:03:20.916+00:00",
+    "lastParsed": "2026-11-25T12:08:09.081+00:00",
+    "crawlId": 2376,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "individualCount": 1,
+    "occurrenceStatus": "DETECTED",
+    "sex": "Indeterminate",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "L6TZH",
+          "name": "Amara (Amara) aenea (De Geer, 1774)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(De Geer, 1774)",
+          "genericName": "Amara",
+          "infragenericEpithet": "Amara",
+          "specificEpithet": "aenea",
+          "formattedName": "<i>Amara</i> (<i>Amara</i>) <i>aenea</i> (De Geer, 1774)"
+        },
+        "acceptedUsage": {
+          "key": "65Z5G",
+          "name": "Amara (Amara) aenea (DeGeer, 1774)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(DeGeer, 1774)",
+          "genericName": "Amara",
+          "infragenericEpithet": "Amara",
+          "specificEpithet": "aenea",
+          "formattedName": "<i>Amara</i> (<i>Amara</i>) <i>aenea</i> (DeGeer, 1774)"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "C2L",
+            "name": "Coleoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "DDH7R",
+            "name": "Adephaga",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "8KTL7",
+            "name": "Carabidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "8KTR3",
+            "name": "Pterostichinae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "8KTY5",
+            "name": "Zabrini",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "8LTBH",
+            "name": "Amarina",
+            "rank": "SUBTRIBE"
+          },
+          {
+            "key": "8KV3S",
+            "name": "Amara",
+            "rank": "GENUS"
+          },
+          {
+            "key": "8LTNM",
+            "name": "Amara",
+            "rank": "SUBGENUS"
+          },
+          {
+            "key": "65Z5G",
+            "name": "Amara aenea",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "1035185",
+          "name": "Amara aenea (DeGeer, 1774)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(DeGeer, 1774)",
+          "genericName": "Amara",
+          "specificEpithet": "aenea",
+          "formattedName": "<i>Amara</i> <i>aenea</i> (DeGeer, 1774)"
+        },
+        "acceptedUsage": {
+          "key": "1035185",
+          "name": "Amara aenea (DeGeer, 1774)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(DeGeer, 1774)",
+          "genericName": "Amara",
+          "specificEpithet": "aenea",
+          "formattedName": "<i>Amara</i> <i>aenea</i> (DeGeer, 1774)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1470",
+            "name": "Coleoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "3792",
+            "name": "Carabidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "8169866",
+            "name": "Amara",
+            "rank": "GENUS"
+          },
+          {
+            "key": "1035185",
+            "name": "Amara aenea",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 1035185,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 1470,
+    "familyKey": 3792,
+    "genusKey": 8169866,
+    "speciesKey": 1035185,
+    "acceptedTaxonKey": 1035185,
+    "scientificName": "Amara aenea (DeGeer, 1774)",
+    "scientificNameAuthorship": "(DeGeer, 1774)",
+    "acceptedScientificName": "Amara aenea (DeGeer, 1774)",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Coleoptera",
+    "family": "Carabidae",
+    "genus": "Amara",
+    "species": "Amara aenea",
+    "genericName": "Amara",
+    "specificEpithet": "aenea",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.5097,
+    "decimalLongitude": 36.3092,
+    "coordinateUncertaintyInMeters": 100000.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "issues": [
+      "COUNTRY_DERIVED_FROM_COORDINATES",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT",
+      "INSTITUTION_MATCH_FUZZY",
+      "INSTITUTION_COLLECTION_MISMATCH"
+    ],
+    "modified": "2025-01-31T00:00:00.000+00:00",
+    "lastInterpreted": "2026-11-25T12:08:09.081+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "urn:uuid:358845AB-B56F-46C3-88E0-930149484022"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "aa1e5367-c95e-493f-88cc-a34ccfbf4b36",
+    "isInCluster": false,
+    "datasetName": "Internasjonal samling (Coleoptera)",
+    "recordedBy": "Bjarne Lysholm",
+    "identifiedBy": "Anon",
+    "preparations": "Pinned",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "urn:uuid:358845AB-B56F-46C3-88E0-930149484022",
+    "catalogNumber": "DRY-87001",
+    "http://unknown.org/crawl_attempt": "2376",
+    "institutionCode": "NTNU-VM",
+    "identificationQualifier": "0",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "TI",
+    "materialSampleID": "358845ab-b56f-46c3-88e0-930149484022",
+    "gbifID": "1809634714",
+    "occurrenceID": "urn:uuid:358845AB-B56F-46C3-88E0-930149484022"
+  }
+}

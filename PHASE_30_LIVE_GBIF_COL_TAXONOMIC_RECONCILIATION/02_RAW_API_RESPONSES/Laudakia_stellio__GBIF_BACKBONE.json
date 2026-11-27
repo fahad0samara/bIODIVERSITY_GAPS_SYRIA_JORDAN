@@ -1,0 +1,88 @@
+{
+  "name": "Laudakia stellio",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Laudakia+stellio&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:37:58.849566+00:00",
+  "response": {
+    "usage": {
+      "key": "2465547",
+      "name": "Laudakia stellio (Linnaeus, 1758)",
+      "canonicalName": "Laudakia stellio",
+      "authorship": "(Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "SYNONYM",
+      "genericName": "Laudakia",
+      "specificEpithet": "stellio",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Laudakia</i> <i>stellio</i> (Linnaeus, 1758)"
+    },
+    "acceptedUsage": {
+      "key": "7504253",
+      "name": "Stellagama stellio (Linnaeus, 1758)",
+      "canonicalName": "Stellagama stellio",
+      "authorship": "(Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "genericName": "Stellagama",
+      "specificEpithet": "stellio",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Stellagama</i> <i>stellio</i> (Linnaeus, 1758)"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "44",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "11592253",
+        "name": "Squamata",
+        "rank": "CLASS"
+      },
+      {
+        "key": "9199",
+        "name": "Agamidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "7999722",
+        "name": "Stellagama",
+        "rank": "GENUS"
+      },
+      {
+        "key": "7504253",
+        "name": "Stellagama stellio",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 98,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=0; score=114; singleMatch=5",
+      "timeTaken": 7,
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 7,
+        "nameParse": 1,
+        "luceneMatch": 6
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "NOT_EVALUATED",
+        "statusCode": "NE"
+      }
+    ],
+    "synonym": true
+  }
+}

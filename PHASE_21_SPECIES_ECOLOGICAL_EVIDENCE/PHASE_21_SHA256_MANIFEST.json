@@ -1,0 +1,68 @@
+{
+  "phase": 21,
+  "algorithm": "SHA-256",
+  "manifest_self_excluded": true,
+  "file_count": 12,
+  "files": [
+    {
+      "path": "00_CONTROL/finalize_phase21.py",
+      "bytes": 4804,
+      "sha256": "fd79f79954495ae0199d01ef564b14bb235a8edc5bb3e79e3b119b3c4cf36fef"
+    },
+    {
+      "path": "00_CONTROL/PHASE21_QA.json",
+      "bytes": 2555,
+      "sha256": "ec684af231b505386f82a6bfee1fdb1d9cc031ce72f3c24131301c2df76eb9cd"
+    },
+    {
+      "path": "00_CONTROL/run_phase21.py",
+      "bytes": 10410,
+      "sha256": "fd75092e4b3aaf116c51f0e6a6d8d980349fafba5289403b9c502b1cc32e4b01"
+    },
+    {
+      "path": "01_TAXONOMY/PHASE21_COLXR_MATCH_STATUS_COUNTS.csv",
+      "bytes": 166,
+      "sha256": "f7be7d7376e2900c3eb68415584daba5a05c009b72a0b22b0365625705d6594c"
+    },
+    {
+      "path": "01_TAXONOMY/PHASE21_SOURCE_RANK_COUNTS.csv",
+      "bytes": 487,
+      "sha256": "56f26ca304f0a04550e86f3024e852dd379df16ffb05605089f37323d2e6a51a"
+    },
+    {
+      "path": "01_TAXONOMY/PHASE21_TAXONOMIC_REVIEW_QUEUE.csv",
+      "bytes": 71511,
+      "sha256": "dad2c5bdf8c610837ca5bd885f8e079899af881d5f7ea4821922b8cf055e82fb"
+    },
+    {
+      "path": "01_TAXONOMY/PHASE21_UNIQUE_TAXON_COLXR_REGISTER.csv",
+      "bytes": 652030,
+      "sha256": "6ab071efcdb8641074648ef76d1961848cf74bef17f57af8f039377c1cacf176"
+    },
+    {
+      "path": "02_CONSERVATION_CONTEXT/PHASE21_IUCN_VERIFICATION_QUEUE.csv",
+      "bytes": 575586,
+      "sha256": "458a6439e66c8b9e509ed64ddf708456cd6f915d5931b70d1ac98fc4cc3be074"
+    },
+    {
+      "path": "02_CONSERVATION_CONTEXT/PHASE21_SOURCE_REGISTER.csv",
+      "bytes": 1139,
+      "sha256": "b6f7658bd849a0f36033c28b3d40ed0fff6df5f2dd342ef3790d7fc678c4174b"
+    },
+    {
+      "path": "03_SITE_EVIDENCE/PHASE21_SITE_TAXON_EVIDENCE_WITH_COLXR.csv",
+      "bytes": 1352427,
+      "sha256": "dd5c21fc4c35a4225e0b40cabb114d85f219ec56ae2fc5eb87ad558f240160ab"
+    },
+    {
+      "path": "04_REPORTS/PHASE21_SUMMARY.json",
+      "bytes": 1586,
+      "sha256": "8ee6472db5a3e89cd381fb53e205ad2f13d2bd1b18842ca10bbc68da5cd7c35e"
+    },
+    {
+      "path": "04_REPORTS/PHASE_21_REPORT.md",
+      "bytes": 2112,
+      "sha256": "40d1501af3938b819954631f34b7326ccaba909cc7a18d83751ba4fe704192a2"
+    }
+  ]
+}

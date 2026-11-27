@@ -1,0 +1,283 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/2435638107",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:27.996083+00:00",
+  "data": {
+    "key": 2435638107,
+    "datasetKey": "4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+    "publishingOrgKey": "215fad6d-884d-4127-9635-fad209824cdf",
+    "networkKeys": [
+      "8e30b684-6a54-4aba-aa73-66201c2c736e"
+    ],
+    "installationKey": "19893c10-381e-4534-9bb8-6c37d03ad29e",
+    "hostingOrganizationKey": "3c5e4331-7f2f-4a8d-aa56-81ece7014fc8",
+    "publishingCountry": "AU",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-20T01:40:40.182+00:00",
+    "lastParsed": "2026-11-20T02:00:09.248+00:00",
+    "crawlId": 691,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "64SLD",
+          "name": "Adonis microcarpa DC.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "DC.",
+          "genericName": "Adonis",
+          "specificEpithet": "microcarpa",
+          "formattedName": "<i>Adonis</i> <i>microcarpa</i> DC."
+        },
+        "acceptedUsage": {
+          "key": "64SLD",
+          "name": "Adonis microcarpa DC.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "DC.",
+          "genericName": "Adonis",
+          "specificEpithet": "microcarpa",
+          "formattedName": "<i>Adonis</i> <i>microcarpa</i> DC."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "3XS",
+            "name": "Ranunculales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "FJR",
+            "name": "Ranunculaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "K95",
+            "name": "Ranunculoideae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "KVCDZ",
+            "name": "Helleboreae",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "PCG",
+            "name": "Adonis",
+            "rank": "GENUS"
+          },
+          {
+            "key": "64SLD",
+            "name": "Adonis microcarpa",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "5616463",
+          "name": "Adonis microcarpa DC.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "DC.",
+          "genericName": "Adonis",
+          "specificEpithet": "microcarpa",
+          "formattedName": "<i>Adonis</i> <i>microcarpa</i> DC."
+        },
+        "acceptedUsage": {
+          "key": "5616463",
+          "name": "Adonis microcarpa DC.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "DC.",
+          "genericName": "Adonis",
+          "specificEpithet": "microcarpa",
+          "formattedName": "<i>Adonis</i> <i>microcarpa</i> DC."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "399",
+            "name": "Ranunculales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "2410",
+            "name": "Ranunculaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3033821",
+            "name": "Adonis",
+            "rank": "GENUS"
+          },
+          {
+            "key": "5616463",
+            "name": "Adonis microcarpa",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 5616463,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 399,
+    "familyKey": 2410,
+    "genusKey": 3033821,
+    "speciesKey": 5616463,
+    "acceptedTaxonKey": 5616463,
+    "scientificName": "Adonis microcarpa DC.",
+    "scientificNameAuthorship": "DC.",
+    "acceptedScientificName": "Adonis microcarpa DC.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Ranunculales",
+    "family": "Ranunculaceae",
+    "genus": "Adonis",
+    "species": "Adonis microcarpa",
+    "genericName": "Adonis",
+    "specificEpithet": "microcarpa",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.5,
+    "decimalLongitude": 36.25,
+    "coordinatePrecision": 2.778e-07,
+    "coordinateUncertaintyInMeters": 10000.0,
+    "continent": "ASIA",
+    "stateProvince": "Dimashq",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "year": 1857,
+    "month": 4,
+    "day": 26,
+    "eventDate": "1857-04-26",
+    "startDayOfYear": 116,
+    "endDayOfYear": 116,
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_CONCEPT_ID_NOT_FOUND"
+    ],
+    "modified": "2016-05-19T11:22:22.000+00:00",
+    "lastInterpreted": "2026-11-20T02:00:09.248+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "45b95fc5-a1e6-44fd-8603-539ffaa7275f"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "collectionKey": "7777d910-553a-45ac-b0e5-635261c1e992",
+    "isInCluster": false,
+    "recordedBy": "Gaillardot, C.",
+    "preparations": "Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "OCEANIA",
+    "rightsHolder": "Royal Botanic Gardens Board",
+    "eventID": "29f1e36c-c17f-4e1c-a341-7a217b128dba",
+    "institutionID": "https://scientific-collections.gbif.org/institution/70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "gbifID": "2435638107",
+    "type": "PhysicalObject",
+    "catalogNumber": "MEL 1008755A",
+    "vernacularName": "Pheasant's Eye",
+    "institutionCode": "MEL",
+    "taxonConceptID": "https://id.biodiversity.org.au/node/apni/2917651",
+    "identificationRemarks": "(Boiss.).",
+    "reproductiveCondition": "flowers | fruit",
+    "identifier": "45b95fc5-a1e6-44fd-8603-539ffaa7275f",
+    "georeferencedDate": "2016-05-19T11:22:09",
+    "recordNumber": "s.n.",
+    "nomenclaturalCode": "ICN",
+    "http://unknown.org/crawl_attempt": "691",
+    "http://unknown.org/taxonRankID": "7000",
+    "georeferenceProtocol": "GeoNames",
+    "verbatimSRS": "epsg:4326",
+    "locality": "Calas à l&apos;est du jardin [=east of the garden] Boustan-el-Hashé [?], à l&apos;ouest de Damas près Mezzi [=west of Damascus near Al Mazzah], Syrie.",
+    "verbatimCoordinateSystem": "degrees minutes seconds",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "verbatimLocality": "Calas à l&apos;est du jardin [=east of the garden] Boustan-el-Hashé [?], à l&apos;ouest de Damas près Mezzi [=west of Damascus near Al Mazzah], Syrie.",
+    "collectionCode": "MEL",
+    "occurrenceID": "45b95fc5-a1e6-44fd-8603-539ffaa7275f",
+    "locationID": "893a938b-0d29-4435-8ee8-50ae8dbf3670",
+    "http://unknown.org/species": "Adonis microcarpa",
+    "higherClassification": "Eukarya | Plantae | Viridaeplantae | Streptophyta | Embryophyta | Tracheophyta | Spermatophytina | Angiospermae | Magnoliopsida | Ranunculales | Ranunculaceae | Adonis",
+    "collectionID": "https://scientific-collections.gbif.org/collection/7777d910-553a-45ac-b0e5-635261c1e992",
+    "identificationID": "a61e8a02-ab76-4eb3-910f-30e6c2f06dc1"
+  }
+}

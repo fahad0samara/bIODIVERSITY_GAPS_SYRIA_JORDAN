@@ -1,0 +1,292 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/3326686643",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:23.448633+00:00",
+  "data": {
+    "key": 3326686643,
+    "datasetKey": "f534f8bf-b84c-4412-bfee-536c000528c6",
+    "publishingOrgKey": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "installationKey": "2a3f6a56-7591-4f05-8c4c-a1bb77aa4ea6",
+    "hostingOrganizationKey": "6c4a0bb0-2a4d-11d8-aa2d-b8a03c50a862",
+    "publishingCountry": "ES",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-29T09:29:58.028+00:00",
+    "lastParsed": "2026-11-05T15:43:19.634+00:00",
+    "crawlId": 119,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "intricata",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(DC.) A.Massal.",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Anaptychia intricata (DC.) A.Massal.",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "1",
+          "http://rs.tdwg.org/dwc/terms/genus": "Anaptychia",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "2A2981BA-B66E-4602-AEFB-63A7A7BE453F",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Stored under name"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "intricata",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(DC.) A.Massal.",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Anaptychia intricata (DC.) A.Massal.",
+          "http://rs.tdwg.org/dwc/terms/genus": "Anaptychia",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "3A1873C7-78D4-4338-BFEC-43AFE532F324",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Single label. Notes: glabre à spinulifera"
+        }
+      ],
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpg",
+          "http://purl.org/dc/terms/identifier": "http://www.ibb.csic.es/herbari/JPEG/Werner/BC977302.jpg",
+          "http://purl.org/dc/terms/title": "Anaptychia intricata (DC.) A.Massal. - BC977302",
+          "http://purl.org/dc/terms/rightsHolder": "© Institut Botànic de Barcelona (IBB, CSIC-Ajuntament de Barcelona)",
+          "http://purl.org/dc/terms/creator": "Diana Muñiz",
+          "http://purl.org/dc/terms/created": "11/03/2020",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "DG5J",
+          "name": "Anaptychia intricata (DC.) A. Massal.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(DC.) A. Massal.",
+          "genericName": "Anaptychia",
+          "specificEpithet": "intricata",
+          "formattedName": "<i>Anaptychia</i> <i>intricata</i> (DC.) A. Massal."
+        },
+        "acceptedUsage": {
+          "key": "7CHFR",
+          "name": "Tornabea scutellifera (With.) J.R. Laundon",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(With.) J.R. Laundon",
+          "genericName": "Tornabea",
+          "specificEpithet": "scutellifera",
+          "formattedName": "<i>Tornabea</i> <i>scutellifera</i> (With.) J.R. Laundon"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "F",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "SM",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "DM",
+            "name": "Lecanoromycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "62222",
+            "name": "Caliciales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "625LP",
+            "name": "Physciaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "7XTQ",
+            "name": "Tornabea",
+            "rank": "GENUS"
+          },
+          {
+            "key": "7CHFR",
+            "name": "Tornabea scutellifera",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2609595",
+          "name": "Anaptychia intricata (DC.) A.Massal.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(DC.) A.Massal.",
+          "genericName": "Anaptychia",
+          "specificEpithet": "intricata",
+          "formattedName": "<i>Anaptychia</i> <i>intricata</i> (DC.) A.Massal."
+        },
+        "acceptedUsage": {
+          "key": "2609594",
+          "name": "Tornabea scutellifera (With.) J.R.Laundon",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(With.) J.R.Laundon",
+          "genericName": "Tornabea",
+          "specificEpithet": "scutellifera",
+          "formattedName": "<i>Tornabea</i> <i>scutellifera</i> (With.) J.R.Laundon"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "5",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "95",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "180",
+            "name": "Lecanoromycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "10861608",
+            "name": "Caliciales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "8369",
+            "name": "Physciaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "8014158",
+            "name": "Tornabea",
+            "rank": "GENUS"
+          },
+          {
+            "key": "2609594",
+            "name": "Tornabea scutellifera",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 2609595,
+    "kingdomKey": 5,
+    "phylumKey": 95,
+    "classKey": 180,
+    "orderKey": 10861608,
+    "familyKey": 8369,
+    "genusKey": 8014158,
+    "speciesKey": 2609594,
+    "acceptedTaxonKey": 2609594,
+    "scientificName": "Anaptychia intricata (DC.) A.Massal.",
+    "scientificNameAuthorship": "(DC.) A.Massal.",
+    "acceptedScientificName": "Tornabea scutellifera (With.) J.R.Laundon",
+    "kingdom": "Fungi",
+    "phylum": "Ascomycota",
+    "order": "Caliciales",
+    "family": "Physciaceae",
+    "genus": "Tornabea",
+    "species": "Tornabea scutellifera",
+    "genericName": "Anaptychia",
+    "specificEpithet": "intricata",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "SYNONYM",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.8423,
+    "decimalLongitude": 35.9865,
+    "coordinateUncertaintyInMeters": 8000.0,
+    "elevation": 1300.0,
+    "elevationAccuracy": 0.0,
+    "continent": "ASIA",
+    "stateProvince": "Al lādhiqīyah",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.11_1",
+        "name": "Lattakia"
+      },
+      "level2": {
+        "gid": "SYR.11.3_1",
+        "name": "Latakia"
+      }
+    },
+    "year": 1938,
+    "month": 8,
+    "day": 27,
+    "eventDate": "1938-08-27",
+    "startDayOfYear": 239,
+    "endDayOfYear": 239,
+    "issues": [
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "MULTIMEDIA_DATE_INVALID",
+      "INSTITUTION_MATCH_NONE"
+    ],
+    "modified": "2020-03-30T08:14:38.000+00:00",
+    "lastInterpreted": "2026-11-05T15:43:19.634+00:00",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "3D2B9903-FB2C-47AE-A121-6A351A1F55C5"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpg",
+        "title": "Anaptychia intricata (DC.) A.Massal. - BC977302",
+        "creator": "Diana Muñiz",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "© Institut Botànic de Barcelona (IBB, CSIC-Ajuntament de Barcelona)",
+        "identifier": "http://www.ibb.csic.es/herbari/JPEG/Werner/BC977302.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetID": "doi:10.15470/gufuyr",
+    "datasetName": "Institut Botanic de Barcelona (IBB-CSIC-ICUB), BC-Lichen-Werner",
+    "recordedBy": "R.G. Werner",
+    "preparations": "Herbarium specimen",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Lecanoromycetes",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "3D2B9903-FB2C-47AE-A121-6A351A1F55C5",
+    "habitat": "sur Cedrus libanotis",
+    "institutionID": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "verbatimEventDate": "27/08/1938",
+    "http://unknown.org/crawl_attempt": "148",
+    "locality": "Alaouites, Monts Ansariéh, Cedretum près de Slenfé, vessant Est",
+    "collectionCode": "BC-Lichen-Werner",
+    "gbifID": "3326686643",
+    "occurrenceID": "3D2B9903-FB2C-47AE-A121-6A351A1F55C5",
+    "type": "Collection",
+    "catalogNumber": "BC-Lichen-Werner-977302",
+    "institutionCode": "BC",
+    "fieldNotes": "Lichenes libano-syriaci",
+    "identificationRemarks": "Stored under name"
+  }
+}

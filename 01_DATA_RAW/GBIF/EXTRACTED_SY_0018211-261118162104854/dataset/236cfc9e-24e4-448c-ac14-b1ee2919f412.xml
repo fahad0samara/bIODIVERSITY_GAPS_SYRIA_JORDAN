@@ -1,0 +1,574 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="236cfc9e-24e4-448c-ac14-b1ee2919f412"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/v7azq9</alternateIdentifier>
+        <alternateIdentifier>236cfc9e-24e4-448c-ac14-b1ee2919f412</alternateIdentifier>
+        <alternateIdentifier>https://ipt.ibbr.cnr.it/ipt/resource?r=mandr_mal</alternateIdentifier>
+        <shortName>Malacologia Mandralisca</shortName>
+        <title>Mandralisca malacological collection (Museo Mandralisca, Cefalù, Palermo, Italy)</title>
+        <creator>
+            <individualName>
+                <givenName>Marco Rosario</givenName>
+                <surName>Tedesco</surName>
+            </individualName>
+            <organizationName>University of Palermo</organizationName>
+            <positionName>Scholarship recipient</positionName>
+            <address>
+                <city>Palermo</city>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>marcorosario.tedesco@unipa.it</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-9879-853X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Antonina</givenName>
+                <surName>Badalucco</surName>
+            </individualName>
+            <organizationName>University of Palermo</organizationName>
+            <positionName>PhD student</positionName>
+            <address>
+                <city>Palermo</city>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>antonina.badalucco@unipa.it</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-5003-0692</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Vincenzo</givenName>
+                <surName>Garbo</surName>
+            </individualName>
+            <organizationName>Museo Mandralisca</organizationName>
+            <address>
+                <city>Cefalù</city>
+                <country>ITALY</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sabrina</givenName>
+                <surName>Lo Brutto</surName>
+            </individualName>
+            <organizationName>University of Palermo</organizationName>
+            <positionName>Associate Professor</positionName>
+            <address>
+                <city>Palermo</city>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>sabrina.lobrutto@unipa.it</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-9964-904X</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Marco Rosario</givenName>
+                <surName>Tedesco</surName>
+            </individualName>
+            <organizationName>University of Palermo</organizationName>
+            <positionName>Scholarship recipient</positionName>
+            <address>
+                <city>Palermo</city>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>marcorosario.tedesco@unipa.it</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-9879-853X</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Antonina</givenName>
+                <surName>Badalucco</surName>
+            </individualName>
+            <organizationName>University of Palermo</organizationName>
+            <positionName>PhD student</positionName>
+            <address>
+                <city>Palermo</city>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>antonina.badalucco@unipa.it</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-5003-0692</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Vincenzo</givenName>
+                <surName>Garbo</surName>
+            </individualName>
+            <organizationName>Museo Mandralisca</organizationName>
+            <address>
+                <city>Cefalù</city>
+                <country>ITALY</country>
+            </address>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Sabrina</givenName>
+                <surName>Lo Brutto</surName>
+            </individualName>
+            <organizationName>University of Palermo</organizationName>
+            <positionName>Associate Professor</positionName>
+            <address>
+                <city>Palermo</city>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>sabrina.lobrutto@unipa.it</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-9964-904X</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Marco Rosario</givenName>
+                <surName>Tedesco</surName>
+            </individualName>
+            <organizationName>University of Palermo</organizationName>
+            <address>
+                <city>Palermo</city>
+                <country>ITALY</country>
+            </address>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Antonina</givenName>
+                <surName>Badalucco</surName>
+            </individualName>
+            <organizationName>University of Palermo</organizationName>
+            <address>
+                <city>Palermo</city>
+                <country>ITALY</country>
+            </address>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Sabrina</givenName>
+                <surName>Lo Brutto</surName>
+            </individualName>
+            <organizationName>University of Palermo</organizationName>
+            <address>
+                <city>Palermo</city>
+                <country>ITALY</country>
+            </address>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Vincenzo</givenName>
+                <surName>Garbo</surName>
+            </individualName>
+            <organizationName>Museo Mandralisca</organizationName>
+            <address>
+                <city>Cefalù</city>
+                <country>ITALY</country>
+            </address>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Pietro</givenName>
+                <surName>Di Paola</surName>
+            </individualName>
+            <address>
+                <city>Cefalù</city>
+                <country>ITALY</country>
+            </address>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Erich</givenName>
+                <surName>Messina</surName>
+            </individualName>
+            <address>
+                <city>Cefalù</city>
+                <country>ITALY</country>
+            </address>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <pubDate>
+                2026-05-15
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset represents the results of a digitization effort on the malacological collection originally assembled by Baron Enrico Pirajno di Mandralisca and housed in the Museo Mandralisca, Cefalù (Palermo, Italy).</para><para>The work performed on this collection includes attribution of new univocal specimen numbers, the photographic imaging of each sample together with any available labels, the recording of the sample information in a database and the taxonomic revision of each entry.</para><para>The database contains 2626 entries, representing 1000 taxa of specific and subspecific rank across five classes of Mollusca (Gastropoda, Bivalvia, Cephalopoda, Polyplacophora, Scaphopoda). Both local (i.e., Sicilian) and exotic species are represented.</para><para>Once published, the digitized version of this sizeable, scientifically and historically significant collection will be available for study to all, potentially offering valuable data on historical biodiversity patterns.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Cephalopoda</keyword>
+            <keyword>Bivalvia</keyword>
+            <keyword>Polyplacophora</keyword>
+            <keyword>Scaphopoda</keyword>
+            <keyword>Gastropoda</keyword>
+            <keyword>Mollusca</keyword>
+            <keywordThesaurus>National Center for Biotechnology Information (NCBI) Organismal Classification (NCBITAXON): http://purl.obolibrary.org/obo/ncbitaxon.owl</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Malacology</keyword>
+            <keywordThesaurus>INRAE Thesaurus (INRAETHES)</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>museum</keyword>
+            <keywordThesaurus>Biological Collections Ontology (BCO)</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Digitization</keyword>
+            <keywordThesaurus>UNESCO Thesaurus (UNESCOTHES)</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.ibbr.cnr.it/ipt/archive.do?r=mandr_mal</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Worldwide marine, freshwater and terrestrial environments.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-172.624767</westBoundingCoordinate>
+                    <eastBoundingCoordinate>172.801442</eastBoundingCoordinate>
+                    <northBoundingCoordinate>50.357932</northBoundingCoordinate>
+                    <southBoundingCoordinate>-40.908958</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1830-01-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                1864-10-15
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cardiida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Ellobiida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Pectinida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Chitonida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Carditida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Unionida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Sepiida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Dentaliida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Myida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Solemyida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Lepetellida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bivalvia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Trigoniida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Spirulida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Gastropoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Caenogastropoda incertae sedis</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Arcida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Mollusca</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Mytilida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Trochida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Nuculanida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Siphonariida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Neogastropoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cycloneritida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Ostreida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Patellida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Architaenioglossa</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Umbraculida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Limida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Cephalaspidea</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Sphaeriida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Scaphopoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Animalia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Galeommatida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Nautilida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Venerida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Veneridae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Littorinimorpha</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Polyplacophora</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Adapedonta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Pteropoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Gastrochaenida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Cephalopoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Nuculida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Stylommatophora</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Octopoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Lucinida</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose>Digitization of scientific collections is a core aim of the National Biodiversity Future Center (NBFC)'s Spoke 7, whose mission focuses on fostering the relationship between science and society; natural history museums (NHMs) are a key tool of scientific and environmental outreach and education, as well as representing a central feature of the natural sciences in their role as research institutes. In Italy, natural history museums hold a significant part of the nation's cultural and scientific heritage, but are often underfunded, dispersed and scarcely accessible. Digitization emerges as a prioritary measure to enhance the scientific and cultural vitality of these collections. Enrico Pirajno di Mandralisca (1809-1864) amassed a substantial malacological collection, both with his own research work and by domestic and international trade and exchange. The collection is to this day housed in the Museo Mandralisca in Cefalù (Palermo, Sicily, Italy), previously its namesake's house; however, in the century and a half since Pirajno's death, it has received little attention, barring a revision effort undertaken in the early 1980's by the Palermo chapter of the Italian Malacology Society, which did not result in a publicly (or indeed, internally) available catalog. Drawing on what remains of this effort, this project aims to compile information on this historically and scientifically significant collection, organize and update it and make it available to the public and to the research community, together with a full compliment of specimen photographs. This database will also be available to museum staff and administrators as an aid to conservation, exhibition and management.</purpose>
+        <acknowledgements><para>Project funded under the National Recovery and Resilience Plan (NRRP), Mission 4 Component 2 Investment 1.4 - Call for tender No. 3138 of 16 December 2021, rectified by Decree n.3175 of 18 December 2021 of Italian Ministry of University and Research funded by the European Union – NextGenerationEUAward Number: Project code CN_00000033, Concession Decree No. 1034 of 17 June 2022 adopted by the Italian Ministry of University and Research, CUP B73C22000790001, Project title “National Biodiversity Future Center - NBFC” .</para><para>ITINERIS - Italian Integrated Environmental Research Infrastructures System: ITINERIS is coordinated by the CNR (National Research Council). It started in November 2022, and during 30 (+6) months will carry out an ensemble of cross-disciplinary actions across the different environmental sub-domains, with the main aim to build the network of the Italian environmental Research Infrastructures, connect it to the user community and establish access, trough the ITINERIS HUB, to the vast array of knowledge, data, analytical tools, and service produced by the participating RIs.</para></acknowledgements>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unknown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Sabrina</givenName>
+                <surName>Lo Brutto</surName>
+            </individualName>
+            <organizationName>University of Palermo</organizationName>
+            <positionName>Associate Professor</positionName>
+            <address>
+                <city>Palermo</city>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>sabrina.lobrutto@unipa.it</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-9964-904X</userId>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Marco Rosario</givenName>
+                <surName>Tedesco</surName>
+            </individualName>
+            <organizationName>University of Palermo</organizationName>
+            <positionName>Scholarship recipient</positionName>
+            <address>
+                <city>Palermo</city>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>marcorosario.tedesco@unipa.it</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-9879-853X</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>A new specimen identification code is attributed to the samples, with the format MANDR-MAL-[four digit progressive number].</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Each sample is photographed with a Nikon Z50 camera and Nikon Z18-140 VR lens mounted on a Kaiser Reprokid KSR5360 tabletop stand and lit from both sides with two Sansi LED 40W lights mounted on Bresser BR-225-B stands. The specimens are photographed together with any labels present, a color chart, a measuring chart and a modular paper label with the specimen identification code. The specimens are extracted from their cases and positioned in a visually regular manner on the photographic background unless too numerous or delicate to enable efficient manipulation; in these exceptions, specimens are photographed without precise positioning or without extraction from their case. Multiple photographs of the same specimen(s), e.g. showing apertural and abapertural views for Gastropod shells, are taken wherever judged appropriate.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Information present on the labels, together with position within the collection folders, individual quantity and any other relevant notes, are recorded on an electronic sheet, in association with the specimen identification code.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Scientific names are updated with reference to MolluscaBase (https://www.molluscabase.org/index.php) and reviewed to ascertain accuracy of the identifications.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Images are post-processed (cropped, rotated) and labeled with the specimen code. Multiple images of the same specimen(s) are labeled with the specimen number follower by an underscore and a progressive number (e.g. MANDR-MAL-0001_1, MANDR-MAL-0001_2). Images are uploaded to the MinIO datalake (https://datalake.ibbr.cnr.it:8080/).</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Data is organised following the Darwin Core Standard.</para>
+                </description>
+            </methodStep>
+        </methods>
+
+            <project id="CN_00000033">
+                <title>National Biodiversity Future Center</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Marco Rosario</givenName>
+                    <surName>Tedesco</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0001-9879-853X</userId>
+                    <role>AUTHOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Sabrina</givenName>
+                    <surName>Lo Brutto</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0002-9964-904X</userId>
+                    <role>PRINCIPAL_INVESTIGATOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Lorenzo</givenName>
+                    <surName>Cecchi</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0001-9706-0947</userId>
+                    <role>PRINCIPAL_INVESTIGATOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Antonina</givenName>
+                    <surName>Badalucco</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0002-5003-0692</userId>
+                    <role>AUTHOR</role>
+                </personnel>
+                <abstract>
+                    <para>The National Biodiversity Future Center (NBFC) is the first National Research and Innovation Center dedicated to biodiversity, funded by the MUR through European Union funds - NextGenerationEU. It is a coordinating structure that unites and enhances research efforts, while simultaneously making knowledge and technologies accessible to diverse actors working on the territory. There are more than 2,000 researchers from research centers, universities and companies working within the center implementing basic, applied and innovation research actions dedicated to Mediterranean biodiversity to generate value for the country. The objective of this project is to identify suitable strategies for monitoring, conserving, restoring and valorising the biodiversity of species and habitats in different Italian regions. The Center provides scientific knowledge and technological innovation that make it possible to face biodiversity loss, support ecosystem resilience, monitor endangered species, and restore disturbed biological communities, contributing to the goal of protecting 30% of Italy&apos;s territory by 2030, as required by the European Union.</para>
+                </abstract>
+                <funding>
+                    <para>Project funded under the National Recovery and Resilience Plan (PNRR), Mission 4 Component 2 Investment 1.4, NextGenerationEU. Award Number: Project code CN_00000033, Concession Decree No. 1034 of 17 June 2022 adopted by the Italian Ministry of University and Research, CUP B73C22000790001, Project title “National Biodiversity Future Center – NBFC”.
+
+ITINERIS - Italian Integrated Environmental Research Infrastructures System: ITINERIS is coordinated by the CNR (National Research Council). It started in November 2022, and during 30 (+6) months will carry out an ensemble of cross-disciplinary actions across the different environmental sub-domains, with the main aim to build the network of the Italian environmental Research Infrastructures, connect it to the user community and establish access, trough the ITINERIS HUB, to the vast array of knowledge, data, analytical tools, and service produced by the participating RIs.</para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:32Z</dateStamp>
+                <citation>Tedesco M R, Badalucco A, Garbo V, Lo Brutto S (2026). Mandralisca malacological collection (Museo Mandralisca, Cefalù, Palermo, Italy). Version 1.1. University of Palermo. Occurrence dataset https://doi.org/10.15468/v7azq9 accessed via GBIF.org on 2026-11-26.</citation>
+                <collection>
+                    <parentCollectionIdentifier>Not applicable</parentCollectionIdentifier>
+                    <collectionIdentifier>c2108b08-1dc5-446b-ba6f-c15eb612dce3</collectionIdentifier>
+                    <collectionName>MANDR-ZOO</collectionName>
+                </collection>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

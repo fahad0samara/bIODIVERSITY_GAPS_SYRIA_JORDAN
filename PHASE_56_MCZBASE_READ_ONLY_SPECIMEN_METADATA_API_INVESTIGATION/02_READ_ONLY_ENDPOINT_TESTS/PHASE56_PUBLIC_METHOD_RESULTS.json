@@ -1,0 +1,1245 @@
+{
+  "homepage_status": 200,
+  "cookie_names": [
+    "CFID",
+    "CFTOKEN"
+  ],
+  "records": [
+    {
+      "catalog_number": "843621",
+      "collection_object_id": 5930562,
+      "method": "getSummaryHeaderHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getSummaryHeaderHTML",
+        "collection_object_id": "5930562",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getSummaryHeaderHTML&collection_object_id=5930562&returnformat=plain",
+      "bytes": 1704,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "61cf9097094202ca723d95666ba75edc8f1fc857aab1d94483eb85820ecfca5f",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843621_getSummaryHeaderHTML.html",
+      "text": "MCZ Entomology 843621 Monomorium Date Collected: [date unknown] prior to 2013-12-31 Asia: Syria | Bahr Ataibe occurrenceID: https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843621",
+      "links": [
+        {
+          "text": "Monomorium",
+          "href": "/name/Monomorium"
+        },
+        {
+          "text": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843621",
+          "href": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843621"
+        },
+        {
+          "text": "",
+          "href": "/guid/MCZ:Ent:843621/json"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843621",
+      "collection_object_id": 5930562,
+      "method": "getLocalityHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getLocalityHTML",
+        "collection_object_id": "5930562",
+        "returnformat": "plain",
+        "twoThreeColumnClasses": "col-12 col-md-6"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getLocalityHTML&collection_object_id=5930562&returnformat=plain&twoThreeColumnClasses=col-12+col-md-6",
+      "bytes": 15636,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "e65db6e3fd222ff105dbd3e805113b191f9e0ea7c8ed09aa50c665b7bb680618",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843621_getLocalityHTML.html",
+      "text": "Continent: Asia Country: Syria Sovereign Nation: Syrian Arab Republic Specimens with same Higher Geography Specimens from the same Locality Specimens from the same Collecting Event Specific Locality: Bahr Ataibe Verbatim Locality: Bahr Ataibe 135-c; Christiansen leg. Syria Locality Remarks: Bahrat-el-Atēbe near Dimashk is sugggested as a possible interpretation Georeference: 35.0000000°, 38.0000000° (Error radius: 462859m) By: Jeremy Kisala on 2020-03-11 (Source: GEOLocate) Datum: WGS84 Coordinates Entered As: decimal degrees Collecting Source: wild caught Began Date / Ended Date: 1700-01-01 / 2013-12-31 Verbatim Date: [no verbatim date data] Verbatim Collectors: Christiansen Collector: Keith Christianson",
+      "links": [
+        {
+          "text": "Specimens with same Higher Geography",
+          "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==Asia: Syria"
+        },
+        {
+          "text": "Specimens from the same Locality",
+          "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Bahr+Ataibe%20(1193178)&searchId1=1193178"
+        },
+        {
+          "text": "Specimens from the same Collecting Event",
+          "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Bahr+Ataibe%201700-01-01 / 2013-12-31%20(1590239)&searchId1=1590239"
+        },
+        {
+          "text": "Jeremy Kisala",
+          "href": "/agents/Agent.cfm?agent_id=112230"
+        },
+        {
+          "text": "Keith Christianson",
+          "href": "/agents/Agent.cfm?agent_id=24172"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843621",
+      "collection_object_id": 5930562,
+      "method": "getIdentifiersHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getIdentifiersHTML",
+        "collection_object_id": "5930562",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getIdentifiersHTML&collection_object_id=5930562&returnformat=plain",
+      "bytes": 730,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "ec8fcc11d8fbd46113ae9c74f8524f6b9f359ac00aac9db754d6d2dc5d4a0f7e",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843621_getIdentifiersHTML.html",
+      "text": "Collection: Entomology Catalog Number: 843621 GUID: MCZ:Ent:843621",
+      "links": [
+        {
+          "text": "Entomology",
+          "href": "https://mcz.harvard.edu/entomology"
+        },
+        {
+          "text": "MCZ:Ent:843621",
+          "href": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843621"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843621",
+      "collection_object_id": 5930562,
+      "method": "getMediaCounts",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getMediaCounts",
+        "collection_object_id": "5930562",
+        "returnformat": "json"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getMediaCounts&collection_object_id=5930562&returnformat=json",
+      "bytes": 38,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843621_getMediaCounts.json",
+      "parsed": [
+        {
+          "shows": 0,
+          "ledger": 0,
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "catalog_number": "843621",
+      "collection_object_id": 5930562,
+      "method": "getAttributesHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getAttributesHTML",
+        "collection_object_id": "5930562",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getAttributesHTML&collection_object_id=5930562&returnformat=plain",
+      "bytes": 771,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "3fb280109bfc45c6ccd6d14a3cd1121fabe7a4724934e49f84fe250e0d90fabb",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843621_getAttributesHTML.html",
+      "text": "Attribute Value Determination On age class adult By: Samuel Howard 2026-01-06",
+      "links": [
+        {
+          "text": "Samuel Howard",
+          "href": "/agents/Agent.cfm?agent_id=119872"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843621",
+      "collection_object_id": 5930562,
+      "method": "getRemarksHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getRemarksHTML",
+        "collection_object_id": "5930562",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getRemarksHTML&collection_object_id=5930562&returnformat=plain",
+      "bytes": 133,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "74cee4af6bce0318bc6314ce7e6b774b76bbb6ff618d2983f144f1f771cb1bca",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843621_getRemarksHTML.html",
+      "text": "None",
+      "links": []
+    },
+    {
+      "catalog_number": "843621",
+      "collection_object_id": 5930562,
+      "method": "getTransactionsHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getTransactionsHTML",
+        "collection_object_id": "5930562",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getTransactionsHTML&collection_object_id=5930562&returnformat=plain",
+      "bytes": 155,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "9f766b2750c4ff084ac376fc54d460d24ba4f2ac36fbb928b052b34e23e6651b",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843621_getTransactionsHTML.html",
+      "text": "[Masked]",
+      "links": []
+    },
+    {
+      "catalog_number": "843621",
+      "collection_object_id": 5930562,
+      "method": "getMetaHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getMetaHTML",
+        "collection_object_id": "5930562",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getMetaHTML&collection_object_id=5930562&returnformat=plain",
+      "bytes": 49,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "057c33592d0d491248fb1c15ea9af7f6e24fec107811c7ddea485085292e8046",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843621_getMetaHTML.html",
+      "text": "",
+      "links": []
+    },
+    {
+      "catalog_number": "843622",
+      "collection_object_id": 5930564,
+      "method": "getSummaryHeaderHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getSummaryHeaderHTML",
+        "collection_object_id": "5930564",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getSummaryHeaderHTML&collection_object_id=5930564&returnformat=plain",
+      "bytes": 1704,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "5ef3347a465301e7ba0ea7b3888e7a5af3d9d99d4522738e2ef2d990da9792c1",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843622_getSummaryHeaderHTML.html",
+      "text": "MCZ Entomology 843622 Monomorium Date Collected: [date unknown] prior to 2013-12-31 Asia: Syria | Bahr Ataibe occurrenceID: https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843622",
+      "links": [
+        {
+          "text": "Monomorium",
+          "href": "/name/Monomorium"
+        },
+        {
+          "text": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843622",
+          "href": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843622"
+        },
+        {
+          "text": "",
+          "href": "/guid/MCZ:Ent:843622/json"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843622",
+      "collection_object_id": 5930564,
+      "method": "getLocalityHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getLocalityHTML",
+        "collection_object_id": "5930564",
+        "returnformat": "plain",
+        "twoThreeColumnClasses": "col-12 col-md-6"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getLocalityHTML&collection_object_id=5930564&returnformat=plain&twoThreeColumnClasses=col-12+col-md-6",
+      "bytes": 15636,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "e65db6e3fd222ff105dbd3e805113b191f9e0ea7c8ed09aa50c665b7bb680618",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843622_getLocalityHTML.html",
+      "text": "Continent: Asia Country: Syria Sovereign Nation: Syrian Arab Republic Specimens with same Higher Geography Specimens from the same Locality Specimens from the same Collecting Event Specific Locality: Bahr Ataibe Verbatim Locality: Bahr Ataibe 135-c; Christiansen leg. Syria Locality Remarks: Bahrat-el-Atēbe near Dimashk is sugggested as a possible interpretation Georeference: 35.0000000°, 38.0000000° (Error radius: 462859m) By: Jeremy Kisala on 2020-03-11 (Source: GEOLocate) Datum: WGS84 Coordinates Entered As: decimal degrees Collecting Source: wild caught Began Date / Ended Date: 1700-01-01 / 2013-12-31 Verbatim Date: [no verbatim date data] Verbatim Collectors: Christiansen Collector: Keith Christianson",
+      "links": [
+        {
+          "text": "Specimens with same Higher Geography",
+          "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==Asia: Syria"
+        },
+        {
+          "text": "Specimens from the same Locality",
+          "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Bahr+Ataibe%20(1193178)&searchId1=1193178"
+        },
+        {
+          "text": "Specimens from the same Collecting Event",
+          "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Bahr+Ataibe%201700-01-01 / 2013-12-31%20(1590239)&searchId1=1590239"
+        },
+        {
+          "text": "Jeremy Kisala",
+          "href": "/agents/Agent.cfm?agent_id=112230"
+        },
+        {
+          "text": "Keith Christianson",
+          "href": "/agents/Agent.cfm?agent_id=24172"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843622",
+      "collection_object_id": 5930564,
+      "method": "getIdentifiersHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getIdentifiersHTML",
+        "collection_object_id": "5930564",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getIdentifiersHTML&collection_object_id=5930564&returnformat=plain",
+      "bytes": 730,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "561195869b6cbbfcea4a016ce56427d3c90c1e47eabee66e5465608811f56389",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843622_getIdentifiersHTML.html",
+      "text": "Collection: Entomology Catalog Number: 843622 GUID: MCZ:Ent:843622",
+      "links": [
+        {
+          "text": "Entomology",
+          "href": "https://mcz.harvard.edu/entomology"
+        },
+        {
+          "text": "MCZ:Ent:843622",
+          "href": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843622"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843622",
+      "collection_object_id": 5930564,
+      "method": "getMediaCounts",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getMediaCounts",
+        "collection_object_id": "5930564",
+        "returnformat": "json"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getMediaCounts&collection_object_id=5930564&returnformat=json",
+      "bytes": 38,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843622_getMediaCounts.json",
+      "parsed": [
+        {
+          "shows": 0,
+          "ledger": 0,
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "catalog_number": "843622",
+      "collection_object_id": 5930564,
+      "method": "getAttributesHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getAttributesHTML",
+        "collection_object_id": "5930564",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getAttributesHTML&collection_object_id=5930564&returnformat=plain",
+      "bytes": 771,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "3fb280109bfc45c6ccd6d14a3cd1121fabe7a4724934e49f84fe250e0d90fabb",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843622_getAttributesHTML.html",
+      "text": "Attribute Value Determination On age class adult By: Samuel Howard 2026-01-06",
+      "links": [
+        {
+          "text": "Samuel Howard",
+          "href": "/agents/Agent.cfm?agent_id=119872"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843622",
+      "collection_object_id": 5930564,
+      "method": "getRemarksHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getRemarksHTML",
+        "collection_object_id": "5930564",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getRemarksHTML&collection_object_id=5930564&returnformat=plain",
+      "bytes": 133,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "74cee4af6bce0318bc6314ce7e6b774b76bbb6ff618d2983f144f1f771cb1bca",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843622_getRemarksHTML.html",
+      "text": "None",
+      "links": []
+    },
+    {
+      "catalog_number": "843622",
+      "collection_object_id": 5930564,
+      "method": "getTransactionsHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getTransactionsHTML",
+        "collection_object_id": "5930564",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getTransactionsHTML&collection_object_id=5930564&returnformat=plain",
+      "bytes": 155,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "9f766b2750c4ff084ac376fc54d460d24ba4f2ac36fbb928b052b34e23e6651b",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843622_getTransactionsHTML.html",
+      "text": "[Masked]",
+      "links": []
+    },
+    {
+      "catalog_number": "843622",
+      "collection_object_id": 5930564,
+      "method": "getMetaHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getMetaHTML",
+        "collection_object_id": "5930564",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getMetaHTML&collection_object_id=5930564&returnformat=plain",
+      "bytes": 49,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "057c33592d0d491248fb1c15ea9af7f6e24fec107811c7ddea485085292e8046",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843622_getMetaHTML.html",
+      "text": "",
+      "links": []
+    },
+    {
+      "catalog_number": "843623",
+      "collection_object_id": 5930566,
+      "method": "getSummaryHeaderHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getSummaryHeaderHTML",
+        "collection_object_id": "5930566",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getSummaryHeaderHTML&collection_object_id=5930566&returnformat=plain",
+      "bytes": 1704,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "59dd3e62f5065086776f139f858ab2bc8b1dba47559ce6920d3de408a2582364",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843623_getSummaryHeaderHTML.html",
+      "text": "MCZ Entomology 843623 Monomorium Date Collected: [date unknown] prior to 2013-12-31 Asia: Syria | Bahr Ataibe occurrenceID: https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843623",
+      "links": [
+        {
+          "text": "Monomorium",
+          "href": "/name/Monomorium"
+        },
+        {
+          "text": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843623",
+          "href": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843623"
+        },
+        {
+          "text": "",
+          "href": "/guid/MCZ:Ent:843623/json"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843623",
+      "collection_object_id": 5930566,
+      "method": "getLocalityHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getLocalityHTML",
+        "collection_object_id": "5930566",
+        "returnformat": "plain",
+        "twoThreeColumnClasses": "col-12 col-md-6"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getLocalityHTML&collection_object_id=5930566&returnformat=plain&twoThreeColumnClasses=col-12+col-md-6",
+      "bytes": 15636,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "e65db6e3fd222ff105dbd3e805113b191f9e0ea7c8ed09aa50c665b7bb680618",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843623_getLocalityHTML.html",
+      "text": "Continent: Asia Country: Syria Sovereign Nation: Syrian Arab Republic Specimens with same Higher Geography Specimens from the same Locality Specimens from the same Collecting Event Specific Locality: Bahr Ataibe Verbatim Locality: Bahr Ataibe 135-c; Christiansen leg. Syria Locality Remarks: Bahrat-el-Atēbe near Dimashk is sugggested as a possible interpretation Georeference: 35.0000000°, 38.0000000° (Error radius: 462859m) By: Jeremy Kisala on 2020-03-11 (Source: GEOLocate) Datum: WGS84 Coordinates Entered As: decimal degrees Collecting Source: wild caught Began Date / Ended Date: 1700-01-01 / 2013-12-31 Verbatim Date: [no verbatim date data] Verbatim Collectors: Christiansen Collector: Keith Christianson",
+      "links": [
+        {
+          "text": "Specimens with same Higher Geography",
+          "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==Asia: Syria"
+        },
+        {
+          "text": "Specimens from the same Locality",
+          "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Bahr+Ataibe%20(1193178)&searchId1=1193178"
+        },
+        {
+          "text": "Specimens from the same Collecting Event",
+          "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Bahr+Ataibe%201700-01-01 / 2013-12-31%20(1590239)&searchId1=1590239"
+        },
+        {
+          "text": "Jeremy Kisala",
+          "href": "/agents/Agent.cfm?agent_id=112230"
+        },
+        {
+          "text": "Keith Christianson",
+          "href": "/agents/Agent.cfm?agent_id=24172"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843623",
+      "collection_object_id": 5930566,
+      "method": "getIdentifiersHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getIdentifiersHTML",
+        "collection_object_id": "5930566",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getIdentifiersHTML&collection_object_id=5930566&returnformat=plain",
+      "bytes": 730,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "5a75eec1759800d650532bb8eac378eb0a3782f279edbbf353a23fc6f09538cf",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843623_getIdentifiersHTML.html",
+      "text": "Collection: Entomology Catalog Number: 843623 GUID: MCZ:Ent:843623",
+      "links": [
+        {
+          "text": "Entomology",
+          "href": "https://mcz.harvard.edu/entomology"
+        },
+        {
+          "text": "MCZ:Ent:843623",
+          "href": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843623"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843623",
+      "collection_object_id": 5930566,
+      "method": "getMediaCounts",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getMediaCounts",
+        "collection_object_id": "5930566",
+        "returnformat": "json"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getMediaCounts&collection_object_id=5930566&returnformat=json",
+      "bytes": 38,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843623_getMediaCounts.json",
+      "parsed": [
+        {
+          "shows": 0,
+          "ledger": 0,
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "catalog_number": "843623",
+      "collection_object_id": 5930566,
+      "method": "getAttributesHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getAttributesHTML",
+        "collection_object_id": "5930566",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getAttributesHTML&collection_object_id=5930566&returnformat=plain",
+      "bytes": 771,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "3fb280109bfc45c6ccd6d14a3cd1121fabe7a4724934e49f84fe250e0d90fabb",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843623_getAttributesHTML.html",
+      "text": "Attribute Value Determination On age class adult By: Samuel Howard 2026-01-06",
+      "links": [
+        {
+          "text": "Samuel Howard",
+          "href": "/agents/Agent.cfm?agent_id=119872"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843623",
+      "collection_object_id": 5930566,
+      "method": "getRemarksHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getRemarksHTML",
+        "collection_object_id": "5930566",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getRemarksHTML&collection_object_id=5930566&returnformat=plain",
+      "bytes": 133,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "74cee4af6bce0318bc6314ce7e6b774b76bbb6ff618d2983f144f1f771cb1bca",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843623_getRemarksHTML.html",
+      "text": "None",
+      "links": []
+    },
+    {
+      "catalog_number": "843623",
+      "collection_object_id": 5930566,
+      "method": "getTransactionsHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getTransactionsHTML",
+        "collection_object_id": "5930566",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getTransactionsHTML&collection_object_id=5930566&returnformat=plain",
+      "bytes": 155,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "9f766b2750c4ff084ac376fc54d460d24ba4f2ac36fbb928b052b34e23e6651b",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843623_getTransactionsHTML.html",
+      "text": "[Masked]",
+      "links": []
+    },
+    {
+      "catalog_number": "843623",
+      "collection_object_id": 5930566,
+      "method": "getMetaHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getMetaHTML",
+        "collection_object_id": "5930566",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getMetaHTML&collection_object_id=5930566&returnformat=plain",
+      "bytes": 49,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "057c33592d0d491248fb1c15ea9af7f6e24fec107811c7ddea485085292e8046",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843623_getMetaHTML.html",
+      "text": "",
+      "links": []
+    },
+    {
+      "catalog_number": "843624",
+      "collection_object_id": 5930568,
+      "method": "getSummaryHeaderHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getSummaryHeaderHTML",
+        "collection_object_id": "5930568",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getSummaryHeaderHTML&collection_object_id=5930568&returnformat=plain",
+      "bytes": 1704,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "e46c2b7380dc1954515103638f7c901fcd4135ac47960703f45fdd764dda3287",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843624_getSummaryHeaderHTML.html",
+      "text": "MCZ Entomology 843624 Monomorium Date Collected: [date unknown] prior to 2013-12-31 Asia: Syria | Bahr Ataibe occurrenceID: https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843624",
+      "links": [
+        {
+          "text": "Monomorium",
+          "href": "/name/Monomorium"
+        },
+        {
+          "text": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843624",
+          "href": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843624"
+        },
+        {
+          "text": "",
+          "href": "/guid/MCZ:Ent:843624/json"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843624",
+      "collection_object_id": 5930568,
+      "method": "getLocalityHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getLocalityHTML",
+        "collection_object_id": "5930568",
+        "returnformat": "plain",
+        "twoThreeColumnClasses": "col-12 col-md-6"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getLocalityHTML&collection_object_id=5930568&returnformat=plain&twoThreeColumnClasses=col-12+col-md-6",
+      "bytes": 15636,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "e65db6e3fd222ff105dbd3e805113b191f9e0ea7c8ed09aa50c665b7bb680618",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843624_getLocalityHTML.html",
+      "text": "Continent: Asia Country: Syria Sovereign Nation: Syrian Arab Republic Specimens with same Higher Geography Specimens from the same Locality Specimens from the same Collecting Event Specific Locality: Bahr Ataibe Verbatim Locality: Bahr Ataibe 135-c; Christiansen leg. Syria Locality Remarks: Bahrat-el-Atēbe near Dimashk is sugggested as a possible interpretation Georeference: 35.0000000°, 38.0000000° (Error radius: 462859m) By: Jeremy Kisala on 2020-03-11 (Source: GEOLocate) Datum: WGS84 Coordinates Entered As: decimal degrees Collecting Source: wild caught Began Date / Ended Date: 1700-01-01 / 2013-12-31 Verbatim Date: [no verbatim date data] Verbatim Collectors: Christiansen Collector: Keith Christianson",
+      "links": [
+        {
+          "text": "Specimens with same Higher Geography",
+          "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==Asia: Syria"
+        },
+        {
+          "text": "Specimens from the same Locality",
+          "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Bahr+Ataibe%20(1193178)&searchId1=1193178"
+        },
+        {
+          "text": "Specimens from the same Collecting Event",
+          "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Bahr+Ataibe%201700-01-01 / 2013-12-31%20(1590239)&searchId1=1590239"
+        },
+        {
+          "text": "Jeremy Kisala",
+          "href": "/agents/Agent.cfm?agent_id=112230"
+        },
+        {
+          "text": "Keith Christianson",
+          "href": "/agents/Agent.cfm?agent_id=24172"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843624",
+      "collection_object_id": 5930568,
+      "method": "getIdentifiersHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getIdentifiersHTML",
+        "collection_object_id": "5930568",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getIdentifiersHTML&collection_object_id=5930568&returnformat=plain",
+      "bytes": 730,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "aecdc464b05d84741b34cac862367baf20e75ca3c4344b7e3c6afe5e72e49a8c",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843624_getIdentifiersHTML.html",
+      "text": "Collection: Entomology Catalog Number: 843624 GUID: MCZ:Ent:843624",
+      "links": [
+        {
+          "text": "Entomology",
+          "href": "https://mcz.harvard.edu/entomology"
+        },
+        {
+          "text": "MCZ:Ent:843624",
+          "href": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843624"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843624",
+      "collection_object_id": 5930568,
+      "method": "getMediaCounts",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getMediaCounts",
+        "collection_object_id": "5930568",
+        "returnformat": "json"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getMediaCounts&collection_object_id=5930568&returnformat=json",
+      "bytes": 38,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843624_getMediaCounts.json",
+      "parsed": [
+        {
+          "shows": 0,
+          "ledger": 0,
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "catalog_number": "843624",
+      "collection_object_id": 5930568,
+      "method": "getAttributesHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getAttributesHTML",
+        "collection_object_id": "5930568",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getAttributesHTML&collection_object_id=5930568&returnformat=plain",
+      "bytes": 771,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "3fb280109bfc45c6ccd6d14a3cd1121fabe7a4724934e49f84fe250e0d90fabb",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843624_getAttributesHTML.html",
+      "text": "Attribute Value Determination On age class adult By: Samuel Howard 2026-01-06",
+      "links": [
+        {
+          "text": "Samuel Howard",
+          "href": "/agents/Agent.cfm?agent_id=119872"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843624",
+      "collection_object_id": 5930568,
+      "method": "getRemarksHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getRemarksHTML",
+        "collection_object_id": "5930568",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getRemarksHTML&collection_object_id=5930568&returnformat=plain",
+      "bytes": 133,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "74cee4af6bce0318bc6314ce7e6b774b76bbb6ff618d2983f144f1f771cb1bca",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843624_getRemarksHTML.html",
+      "text": "None",
+      "links": []
+    },
+    {
+      "catalog_number": "843624",
+      "collection_object_id": 5930568,
+      "method": "getTransactionsHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getTransactionsHTML",
+        "collection_object_id": "5930568",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getTransactionsHTML&collection_object_id=5930568&returnformat=plain",
+      "bytes": 155,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "9f766b2750c4ff084ac376fc54d460d24ba4f2ac36fbb928b052b34e23e6651b",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843624_getTransactionsHTML.html",
+      "text": "[Masked]",
+      "links": []
+    },
+    {
+      "catalog_number": "843624",
+      "collection_object_id": 5930568,
+      "method": "getMetaHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getMetaHTML",
+        "collection_object_id": "5930568",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getMetaHTML&collection_object_id=5930568&returnformat=plain",
+      "bytes": 49,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "057c33592d0d491248fb1c15ea9af7f6e24fec107811c7ddea485085292e8046",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843624_getMetaHTML.html",
+      "text": "",
+      "links": []
+    },
+    {
+      "catalog_number": "843625",
+      "collection_object_id": 5930572,
+      "method": "getSummaryHeaderHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getSummaryHeaderHTML",
+        "collection_object_id": "5930572",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getSummaryHeaderHTML&collection_object_id=5930572&returnformat=plain",
+      "bytes": 1704,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "6ac8eb8b4cec2ec585f54a7fe46b022cb48d69ce12c93f31b0bbdb82d671a5b6",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843625_getSummaryHeaderHTML.html",
+      "text": "MCZ Entomology 843625 Monomorium Date Collected: [date unknown] prior to 2013-12-31 Asia: Syria | Bahr Ataibe occurrenceID: https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843625",
+      "links": [
+        {
+          "text": "Monomorium",
+          "href": "/name/Monomorium"
+        },
+        {
+          "text": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843625",
+          "href": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843625"
+        },
+        {
+          "text": "",
+          "href": "/guid/MCZ:Ent:843625/json"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843625",
+      "collection_object_id": 5930572,
+      "method": "getLocalityHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getLocalityHTML",
+        "collection_object_id": "5930572",
+        "returnformat": "plain",
+        "twoThreeColumnClasses": "col-12 col-md-6"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getLocalityHTML&collection_object_id=5930572&returnformat=plain&twoThreeColumnClasses=col-12+col-md-6",
+      "bytes": 15636,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "e65db6e3fd222ff105dbd3e805113b191f9e0ea7c8ed09aa50c665b7bb680618",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843625_getLocalityHTML.html",
+      "text": "Continent: Asia Country: Syria Sovereign Nation: Syrian Arab Republic Specimens with same Higher Geography Specimens from the same Locality Specimens from the same Collecting Event Specific Locality: Bahr Ataibe Verbatim Locality: Bahr Ataibe 135-c; Christiansen leg. Syria Locality Remarks: Bahrat-el-Atēbe near Dimashk is sugggested as a possible interpretation Georeference: 35.0000000°, 38.0000000° (Error radius: 462859m) By: Jeremy Kisala on 2020-03-11 (Source: GEOLocate) Datum: WGS84 Coordinates Entered As: decimal degrees Collecting Source: wild caught Began Date / Ended Date: 1700-01-01 / 2013-12-31 Verbatim Date: [no verbatim date data] Verbatim Collectors: Christiansen Collector: Keith Christianson",
+      "links": [
+        {
+          "text": "Specimens with same Higher Geography",
+          "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==Asia: Syria"
+        },
+        {
+          "text": "Specimens from the same Locality",
+          "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Bahr+Ataibe%20(1193178)&searchId1=1193178"
+        },
+        {
+          "text": "Specimens from the same Collecting Event",
+          "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Bahr+Ataibe%201700-01-01 / 2013-12-31%20(1590239)&searchId1=1590239"
+        },
+        {
+          "text": "Jeremy Kisala",
+          "href": "/agents/Agent.cfm?agent_id=112230"
+        },
+        {
+          "text": "Keith Christianson",
+          "href": "/agents/Agent.cfm?agent_id=24172"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843625",
+      "collection_object_id": 5930572,
+      "method": "getIdentifiersHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getIdentifiersHTML",
+        "collection_object_id": "5930572",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getIdentifiersHTML&collection_object_id=5930572&returnformat=plain",
+      "bytes": 730,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "ae1621650042c0d2eb5c88db58033deb46c57c801741beaad1e46d25343631e3",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843625_getIdentifiersHTML.html",
+      "text": "Collection: Entomology Catalog Number: 843625 GUID: MCZ:Ent:843625",
+      "links": [
+        {
+          "text": "Entomology",
+          "href": "https://mcz.harvard.edu/entomology"
+        },
+        {
+          "text": "MCZ:Ent:843625",
+          "href": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843625"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843625",
+      "collection_object_id": 5930572,
+      "method": "getMediaCounts",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getMediaCounts",
+        "collection_object_id": "5930572",
+        "returnformat": "json"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getMediaCounts&collection_object_id=5930572&returnformat=json",
+      "bytes": 38,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843625_getMediaCounts.json",
+      "parsed": [
+        {
+          "shows": 0,
+          "ledger": 0,
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "catalog_number": "843625",
+      "collection_object_id": 5930572,
+      "method": "getAttributesHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getAttributesHTML",
+        "collection_object_id": "5930572",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getAttributesHTML&collection_object_id=5930572&returnformat=plain",
+      "bytes": 771,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "3fb280109bfc45c6ccd6d14a3cd1121fabe7a4724934e49f84fe250e0d90fabb",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843625_getAttributesHTML.html",
+      "text": "Attribute Value Determination On age class adult By: Samuel Howard 2026-01-06",
+      "links": [
+        {
+          "text": "Samuel Howard",
+          "href": "/agents/Agent.cfm?agent_id=119872"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843625",
+      "collection_object_id": 5930572,
+      "method": "getRemarksHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getRemarksHTML",
+        "collection_object_id": "5930572",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getRemarksHTML&collection_object_id=5930572&returnformat=plain",
+      "bytes": 133,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "74cee4af6bce0318bc6314ce7e6b774b76bbb6ff618d2983f144f1f771cb1bca",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843625_getRemarksHTML.html",
+      "text": "None",
+      "links": []
+    },
+    {
+      "catalog_number": "843625",
+      "collection_object_id": 5930572,
+      "method": "getTransactionsHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getTransactionsHTML",
+        "collection_object_id": "5930572",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getTransactionsHTML&collection_object_id=5930572&returnformat=plain",
+      "bytes": 155,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "9f766b2750c4ff084ac376fc54d460d24ba4f2ac36fbb928b052b34e23e6651b",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843625_getTransactionsHTML.html",
+      "text": "[Masked]",
+      "links": []
+    },
+    {
+      "catalog_number": "843625",
+      "collection_object_id": 5930572,
+      "method": "getMetaHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getMetaHTML",
+        "collection_object_id": "5930572",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getMetaHTML&collection_object_id=5930572&returnformat=plain",
+      "bytes": 49,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "057c33592d0d491248fb1c15ea9af7f6e24fec107811c7ddea485085292e8046",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843625_getMetaHTML.html",
+      "text": "",
+      "links": []
+    },
+    {
+      "catalog_number": "843626",
+      "collection_object_id": 5930570,
+      "method": "getSummaryHeaderHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getSummaryHeaderHTML",
+        "collection_object_id": "5930570",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getSummaryHeaderHTML&collection_object_id=5930570&returnformat=plain",
+      "bytes": 1704,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "93d1c8bf8328824f521a349fabd314f5460fff7e3a5e8cac9e49ca64c43c011b",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843626_getSummaryHeaderHTML.html",
+      "text": "MCZ Entomology 843626 Monomorium Date Collected: [date unknown] prior to 2013-12-31 Asia: Syria | Bahr Ataibe occurrenceID: https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843626",
+      "links": [
+        {
+          "text": "Monomorium",
+          "href": "/name/Monomorium"
+        },
+        {
+          "text": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843626",
+          "href": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843626"
+        },
+        {
+          "text": "",
+          "href": "/guid/MCZ:Ent:843626/json"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843626",
+      "collection_object_id": 5930570,
+      "method": "getLocalityHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getLocalityHTML",
+        "collection_object_id": "5930570",
+        "returnformat": "plain",
+        "twoThreeColumnClasses": "col-12 col-md-6"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getLocalityHTML&collection_object_id=5930570&returnformat=plain&twoThreeColumnClasses=col-12+col-md-6",
+      "bytes": 15636,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "e65db6e3fd222ff105dbd3e805113b191f9e0ea7c8ed09aa50c665b7bb680618",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843626_getLocalityHTML.html",
+      "text": "Continent: Asia Country: Syria Sovereign Nation: Syrian Arab Republic Specimens with same Higher Geography Specimens from the same Locality Specimens from the same Collecting Event Specific Locality: Bahr Ataibe Verbatim Locality: Bahr Ataibe 135-c; Christiansen leg. Syria Locality Remarks: Bahrat-el-Atēbe near Dimashk is sugggested as a possible interpretation Georeference: 35.0000000°, 38.0000000° (Error radius: 462859m) By: Jeremy Kisala on 2020-03-11 (Source: GEOLocate) Datum: WGS84 Coordinates Entered As: decimal degrees Collecting Source: wild caught Began Date / Ended Date: 1700-01-01 / 2013-12-31 Verbatim Date: [no verbatim date data] Verbatim Collectors: Christiansen Collector: Keith Christianson",
+      "links": [
+        {
+          "text": "Specimens with same Higher Geography",
+          "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==Asia: Syria"
+        },
+        {
+          "text": "Specimens from the same Locality",
+          "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Bahr+Ataibe%20(1193178)&searchId1=1193178"
+        },
+        {
+          "text": "Specimens from the same Collecting Event",
+          "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Bahr+Ataibe%201700-01-01 / 2013-12-31%20(1590239)&searchId1=1590239"
+        },
+        {
+          "text": "Jeremy Kisala",
+          "href": "/agents/Agent.cfm?agent_id=112230"
+        },
+        {
+          "text": "Keith Christianson",
+          "href": "/agents/Agent.cfm?agent_id=24172"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843626",
+      "collection_object_id": 5930570,
+      "method": "getIdentifiersHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getIdentifiersHTML",
+        "collection_object_id": "5930570",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getIdentifiersHTML&collection_object_id=5930570&returnformat=plain",
+      "bytes": 730,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "d4441ba3845befe73b5676a5c3fb5a8ebc598402546b912ca189303088a364e9",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843626_getIdentifiersHTML.html",
+      "text": "Collection: Entomology Catalog Number: 843626 GUID: MCZ:Ent:843626",
+      "links": [
+        {
+          "text": "Entomology",
+          "href": "https://mcz.harvard.edu/entomology"
+        },
+        {
+          "text": "MCZ:Ent:843626",
+          "href": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843626"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843626",
+      "collection_object_id": 5930570,
+      "method": "getMediaCounts",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getMediaCounts",
+        "collection_object_id": "5930570",
+        "returnformat": "json"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getMediaCounts&collection_object_id=5930570&returnformat=json",
+      "bytes": 38,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843626_getMediaCounts.json",
+      "parsed": [
+        {
+          "shows": 0,
+          "ledger": 0,
+          "documents": 0
+        }
+      ]
+    },
+    {
+      "catalog_number": "843626",
+      "collection_object_id": 5930570,
+      "method": "getAttributesHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getAttributesHTML",
+        "collection_object_id": "5930570",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getAttributesHTML&collection_object_id=5930570&returnformat=plain",
+      "bytes": 771,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "3fb280109bfc45c6ccd6d14a3cd1121fabe7a4724934e49f84fe250e0d90fabb",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843626_getAttributesHTML.html",
+      "text": "Attribute Value Determination On age class adult By: Samuel Howard 2026-01-06",
+      "links": [
+        {
+          "text": "Samuel Howard",
+          "href": "/agents/Agent.cfm?agent_id=119872"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843626",
+      "collection_object_id": 5930570,
+      "method": "getRemarksHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getRemarksHTML",
+        "collection_object_id": "5930570",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getRemarksHTML&collection_object_id=5930570&returnformat=plain",
+      "bytes": 133,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "74cee4af6bce0318bc6314ce7e6b774b76bbb6ff618d2983f144f1f771cb1bca",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843626_getRemarksHTML.html",
+      "text": "None",
+      "links": []
+    },
+    {
+      "catalog_number": "843626",
+      "collection_object_id": 5930570,
+      "method": "getTransactionsHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getTransactionsHTML",
+        "collection_object_id": "5930570",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getTransactionsHTML&collection_object_id=5930570&returnformat=plain",
+      "bytes": 155,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "9f766b2750c4ff084ac376fc54d460d24ba4f2ac36fbb928b052b34e23e6651b",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843626_getTransactionsHTML.html",
+      "text": "[Masked]",
+      "links": []
+    },
+    {
+      "catalog_number": "843626",
+      "collection_object_id": 5930570,
+      "method": "getMetaHTML",
+      "url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc",
+      "params": {
+        "method": "getMetaHTML",
+        "collection_object_id": "5930570",
+        "returnformat": "plain"
+      },
+      "status": 200,
+      "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/public.cfc?method=getMetaHTML&collection_object_id=5930570&returnformat=plain",
+      "bytes": 49,
+      "content_type": "text/html;charset=UTF-8",
+      "sha256": "057c33592d0d491248fb1c15ea9af7f6e24fec107811c7ddea485085292e8046",
+      "saved_file": "03_RECORD_RESPONSES\\MCZ_ENT_843626_getMetaHTML.html",
+      "text": "",
+      "links": []
+    }
+  ]
+}

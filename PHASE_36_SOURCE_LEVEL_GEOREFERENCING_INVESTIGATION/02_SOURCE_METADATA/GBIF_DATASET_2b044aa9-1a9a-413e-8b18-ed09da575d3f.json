@@ -1,0 +1,204 @@
+{
+  "url": "https://api.gbif.org/v1/dataset/2b044aa9-1a9a-413e-8b18-ed09da575d3f",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:36.047434+00:00",
+  "data": {
+    "key": "2b044aa9-1a9a-413e-8b18-ed09da575d3f",
+    "installationKey": "5f02b486-8869-418b-88ba-1819001f1da7",
+    "publishingOrganizationKey": "cc483d69-50e9-4463-8eb6-41fc459fa485",
+    "doi": "10.15468/6hfnux",
+    "external": false,
+    "numConstituents": 0,
+    "type": "OCCURRENCE",
+    "title": "University of Tartu Natural History Museum and Botanical Garden Zooloogical Collections",
+    "description": "<p>The University of Tartu Natural History Museum preserves the oldest zoological specimens in Estonia, these were collected in 1803–1809 by G. A. Germann, who was the chairman of the Cabinet of Natural History at that time. The Zoological museum was founded in 1822.\n\nPresently ca 283 000 specimens are preserved there, prepared as required. In addition, ca 250 000 specimens of unprepared entomological materials are preserved on cotton wool. Mostly in entomological collections, ca 500 type specimens are preserved. The materials have been collected mostly in the northern part of Palearctic, some of it comes from elsewhere in the world as well.\n\nThe materials are: mammalian skins (2123 items), bird skins (8275 items), lower vertebrates – fish, amphibians, reptiles (both dry and wet materials, 1708 items), oological collections (15 914 items), osteological collections (ca 60 000), malacological collections (ca 82 700 items), entomological collections (ca 110 000 items).\n\nThe collections are used by researchers both from Estonia and from abroad.</p>",
+    "language": "eng",
+    "homepage": "https://natmuseum.ut.ee/en/natmuseum-zoological-collections",
+    "logoUrl": "https://s3.hpc.ut.ee/plutof-public/original/3b7dcd5a-8030-4672-9562-36b2d6e51deb.png",
+    "citation": {
+      "text": "Soon V. University of Tartu Natural History Museum and Botanical Garden Zooloogical Collections. University of Tartu, Natural History Museum and Botanical Garden. Occurrence dataset https://doi.org/10.15468/6hfnux accessed via GBIF.org on 2026-11-26.",
+      "citationProvidedBySource": false
+    },
+    "contactsCitation": [
+      {
+        "key": 7655110,
+        "abbreviatedName": "Soon V",
+        "firstName": "Villu",
+        "lastName": "Soon",
+        "roles": [
+          "METADATA_AUTHOR",
+          "ORIGINATOR"
+        ],
+        "userId": [
+          "https://orcid.org/0000-0001-5368-0319"
+        ]
+      }
+    ],
+    "lockedForAutoUpdate": false,
+    "createdBy": "plutof",
+    "modifiedBy": "crawler.gbif.org",
+    "created": "2021-01-15T13:05:24.428+00:00",
+    "modified": "2026-10-22T15:26:40.198+00:00",
+    "contacts": [
+      {
+        "key": 7655110,
+        "type": "ORIGINATOR",
+        "primary": true,
+        "userId": [
+          "https://orcid.org/0000-0001-5368-0319"
+        ],
+        "firstName": "Villu",
+        "lastName": "Soon",
+        "position": [
+          "Curator"
+        ],
+        "email": [
+          "villu.soon@ut.ee"
+        ],
+        "phone": [],
+        "homepage": [],
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-10-22T15:26:40.141+00:00",
+        "modified": "2026-10-22T15:26:40.141+00:00"
+      },
+      {
+        "key": 7655111,
+        "type": "METADATA_AUTHOR",
+        "primary": true,
+        "userId": [
+          "https://orcid.org/0000-0001-5368-0319"
+        ],
+        "firstName": "Villu",
+        "lastName": "Soon",
+        "position": [
+          "Curator"
+        ],
+        "email": [
+          "villu.soon@ut.ee"
+        ],
+        "phone": [],
+        "homepage": [],
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-10-22T15:26:40.144+00:00",
+        "modified": "2026-10-22T15:26:40.144+00:00"
+      },
+      {
+        "key": 7655112,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": true,
+        "userId": [
+          "https://orcid.org/0000-0001-5368-0319"
+        ],
+        "firstName": "Villu",
+        "lastName": "Soon",
+        "position": [
+          "Curator"
+        ],
+        "email": [
+          "villu.soon@ut.ee"
+        ],
+        "phone": [],
+        "homepage": [],
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-10-22T15:26:40.146+00:00",
+        "modified": "2026-10-22T15:26:40.146+00:00"
+      },
+      {
+        "key": 7655113,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": false,
+        "userId": [
+          "https://orcid.org/0000-0002-4989-7037"
+        ],
+        "firstName": "Andrei",
+        "lastName": "Miljutin",
+        "position": [
+          "Curator"
+        ],
+        "email": [
+          "andrei.miljutin@ut.ee"
+        ],
+        "phone": [],
+        "homepage": [],
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-10-22T15:26:40.148+00:00",
+        "modified": "2026-10-22T15:26:40.148+00:00"
+      }
+    ],
+    "endpoints": [
+      {
+        "key": 1332562,
+        "type": "DWC_ARCHIVE",
+        "url": "https://s3.hpc.ut.ee/plutof-public/original/2f81ff24-0b5a-4e6f-aa31-0f305a737de6.zip",
+        "createdBy": "plutof",
+        "modifiedBy": "plutof",
+        "created": "2026-10-22T15:25:29.825+00:00",
+        "modified": "2026-10-22T15:25:29.825+00:00",
+        "machineTags": []
+      }
+    ],
+    "machineTags": [
+      {
+        "key": 33695181,
+        "namespace": "crawler.gbif.org",
+        "name": "crawl_attempt",
+        "value": "289",
+        "createdBy": "crawler.gbif.org",
+        "created": "2026-11-25T13:39:11.470+00:00"
+      },
+      {
+        "key": 33129471,
+        "namespace": "pipelines.gbif.org",
+        "name": "allowCoordinatesFlipping",
+        "value": "true",
+        "createdBy": "MattBlissett",
+        "created": "2026-10-08T14:14:42.859+00:00"
+      }
+    ],
+    "tags": [],
+    "identifiers": [],
+    "comments": [],
+    "bibliographicCitations": [],
+    "curatorialUnits": [],
+    "taxonomicCoverages": [],
+    "geographicCoverages": [
+      {
+        "description": "Worldwide"
+      }
+    ],
+    "temporalCoverages": [],
+    "keywordCollections": [],
+    "project": {
+      "awards": [],
+      "relatedProjects": []
+    },
+    "samplingDescription": {
+      "methodSteps": []
+    },
+    "countryCoverage": [],
+    "collections": [],
+    "dataDescriptions": [],
+    "dataLanguage": "eng",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "dwca": {
+      "coreType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+      "extensions": [
+        "http://rs.gbif.org/terms/1.0/Multimedia",
+        "http://rs.gbif.org/terms/1.0/DNADerivedData",
+        "http://rs.tdwg.org/dwc/terms/MeasurementOrFact"
+      ],
+      "modified": "2026-10-30T08:52:07.513+00:00"
+    },
+    "approximateCounts": {
+      "occurrenceCount": 455280
+    }
+  }
+}

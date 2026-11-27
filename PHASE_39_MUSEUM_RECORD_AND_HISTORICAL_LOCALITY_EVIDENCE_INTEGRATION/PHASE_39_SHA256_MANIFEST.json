@@ -1,0 +1,68 @@
+{
+  "phase": 39,
+  "algorithm": "SHA-256",
+  "manifest_self_excluded": true,
+  "file_count": 12,
+  "files": [
+    {
+      "path": "00_CONTROL/inspect_phase39_inputs.py",
+      "bytes": 1712,
+      "sha256": "dab8a0f3f4ca206fcebb598f5b9aac0eb0a2e57dbfe1a22becce723b7a92c7f3"
+    },
+    {
+      "path": "00_CONTROL/PHASE39_UPSTREAM_MANIFEST_AUDIT.csv",
+      "bytes": 1054,
+      "sha256": "2c4613fbd0e84dfb830626238c6eb9069736f6a1a7553b35cdf6d1f4f685058d"
+    },
+    {
+      "path": "00_CONTROL/run_phase39.py",
+      "bytes": 15797,
+      "sha256": "48ceda0092495666a661092bd0de3a5eef8018591470c4b1adc76af12d31a156"
+    },
+    {
+      "path": "01_MUSEUM_RECORD_RECONCILIATION/PHASE39_MCZ_27_RECORD_EVIDENCE.csv",
+      "bytes": 10578,
+      "sha256": "5623b5b1e0da50b72f10b657448185daab4f4e4ff1fe7d45abd577fb080ebbe7"
+    },
+    {
+      "path": "01_MUSEUM_RECORD_RECONCILIATION/PHASE39_NTNU_100_RECORD_CROSSWALK.csv",
+      "bytes": 12783,
+      "sha256": "65bcff2daf974c276cd9f531e2d1839dca50b46066c86dcaef09d1b3f74a117b"
+    },
+    {
+      "path": "01_MUSEUM_RECORD_RECONCILIATION/PHASE39_RBINS_17_SPECIMEN_CROSSWALK.csv",
+      "bytes": 6634,
+      "sha256": "16cb7cface86c8ae2f924e2d3cb112f65ed0b9a68921780424166913b9580bc6"
+    },
+    {
+      "path": "02_LOCALITY_EVIDENCE_ASSESSMENT/PHASE39_HISTORICAL_LOCALITY_REVIEW.csv",
+      "bytes": 6634,
+      "sha256": "1c50687ad91b7fbded88688fd22e1587974f1637da595014e7daed66ddd52d7a"
+    },
+    {
+      "path": "03_SPECIMEN_TO_GBIF_CROSSWALK/PHASE39_UNIFIED_MUSEUM_GBIF_CROSSWALK.csv",
+      "bytes": 19292,
+      "sha256": "0e72908eab78642f48c2025c29a32d49affe9bcef9abbd5321849db9f0b1a640"
+    },
+    {
+      "path": "03_SPECIMEN_TO_GBIF_CROSSWALK/PHASE39_UNRETURNED_GBIF_IDS.csv",
+      "bytes": 345,
+      "sha256": "f0f5980805bdb31f629fc48859f078c7646eb160c7cca334e0c86a18975f55d9"
+    },
+    {
+      "path": "04_CANDIDATE_IMPACT/PHASE39_CANDIDATE_SITE_EVIDENCE_IMPACT_57.csv",
+      "bytes": 6547,
+      "sha256": "0f678b46582da43cafad66780b41ae8b106ec81723191dfe0e46c159a5af871e"
+    },
+    {
+      "path": "05_REPORTS/PHASE39_SUMMARY.json",
+      "bytes": 1765,
+      "sha256": "dbe235142c1ddccedbda253e7c38156afcef181dcfc267cfabb1918711880934"
+    },
+    {
+      "path": "05_REPORTS/PHASE_39_REPORT.md",
+      "bytes": 1952,
+      "sha256": "058e4f91a1f9e66a7ab3e59b1d5b3cfdb971748d6392cc76b64fdfc6e8c6a789"
+    }
+  ]
+}

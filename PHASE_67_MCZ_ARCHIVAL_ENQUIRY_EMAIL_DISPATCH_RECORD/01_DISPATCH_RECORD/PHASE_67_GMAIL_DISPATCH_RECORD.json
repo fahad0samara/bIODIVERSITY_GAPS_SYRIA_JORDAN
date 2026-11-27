@@ -1,0 +1,34 @@
+{
+  "phase": 67,
+  "status": "SENT_CONFIRMED_BY_GMAIL_SEND_TOOL",
+  "sent_date": "2026-11-26",
+  "provider": "Gmail",
+  "account": "fahadsamara17@gmail.com",
+  "message_id": "1a218c7e89052067",
+  "thread_id": "1a218c7e89052067",
+  "message_url": "https://mail.google.com/mail/?authuser=fahadsamara17@gmail.com#all/thread-f:1882940594310160487|msg-f:1882940594310160487",
+  "to": [
+    "mcz_entomology@fas.harvard.edu",
+    "mcz_collections_operations@oeb.harvard.edu"
+  ],
+  "cc": [
+    "mayrlib@oeb.harvard.edu"
+  ],
+  "subject": "Research enquiry — original labels and archival provenance for six MCZ Entomology specimens (Bahr Ataibe 135-c)",
+  "source_draft": "PHASE_65_MCZ_PRIMARY_EVIDENCE_REQUEST_DRAFT_REVISION\\01_DRAFT\\MCZ_ENTOMOLOGY_ARCHIVAL_ENQUIRY_REVISED_DRAFT.md",
+  "primary_targets": [
+    "MCZ:Ent:843621",
+    "MCZ:Ent:843622",
+    "MCZ:Ent:843623",
+    "MCZ:Ent:843624",
+    "MCZ:Ent:843625",
+    "MCZ:Ent:843626"
+  ],
+  "comparison_only": [
+    "MCZ:Ent:843668 (reported 235-f)",
+    "MCZ:Ent:543980 (reported 235-b)"
+  ],
+  "attachments": [],
+  "delivery_claim": "Gmail send operation returned a message ID. This confirms submission to Gmail's send operation; it does not establish recipient inbox delivery or a response.",
+  "follow_up": "Monitor the Gmail thread for replies and record any institutional evidence without merging distinct collection series."
+}

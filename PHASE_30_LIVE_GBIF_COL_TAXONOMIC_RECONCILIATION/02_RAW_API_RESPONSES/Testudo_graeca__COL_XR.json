@@ -1,0 +1,461 @@
+{
+  "name": "Testudo graeca",
+  "checklist": "COL_XR",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Testudo+graeca&checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:37:53.144467+00:00",
+  "response": {
+    "usage": {
+      "key": "55JSJ",
+      "name": "Testudo graeca Linnaeus, 1758",
+      "canonicalName": "Testudo graeca",
+      "authorship": "Linnaeus, 1758",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Testudo",
+      "specificEpithet": "graeca",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Testudo</i> <i>graeca</i> Linnaeus, 1758"
+    },
+    "classification": [
+      {
+        "key": "CS5HF",
+        "name": "Eukaryota",
+        "rank": "DOMAIN"
+      },
+      {
+        "key": "N",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "CH2",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "8V4V3",
+        "name": "Vertebrata",
+        "rank": "SUBPHYLUM"
+      },
+      {
+        "key": "8V4V5",
+        "name": "Gnathostomata",
+        "rank": "INFRAPHYLUM"
+      },
+      {
+        "key": "8VVWB",
+        "name": "Osteichthyes",
+        "rank": "PARVPHYLUM"
+      },
+      {
+        "key": "9CK8W",
+        "name": "Tetrapoda",
+        "rank": "MEGACLASS"
+      },
+      {
+        "key": "RP",
+        "name": "Reptilia",
+        "rank": "CLASS"
+      },
+      {
+        "key": "477",
+        "name": "Testudines",
+        "rank": "ORDER"
+      },
+      {
+        "key": "87BW5",
+        "name": "Cryptodira",
+        "rank": "SUBORDER"
+      },
+      {
+        "key": "87BWY",
+        "name": "Testudinoidea",
+        "rank": "SUPERFAMILY"
+      },
+      {
+        "key": "626NZ",
+        "name": "Testudinidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "646YY",
+        "name": "Testudo",
+        "rank": "GENUS"
+      },
+      {
+        "key": "55JSJ",
+        "name": "Testudo graeca",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; nextMatch=5",
+      "timeTaken": 9,
+      "alternatives": [
+        {
+          "usage": {
+            "key": "KRS66",
+            "name": "Testudo gracea",
+            "canonicalName": "Testudo gracea",
+            "rank": "SPECIES",
+            "status": "ACCEPTED",
+            "genericName": "Testudo",
+            "specificEpithet": "gracea",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Testudo</i> <i>gracea</i>"
+          },
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "9CK8W",
+              "name": "Tetrapoda",
+              "rank": "MEGACLASS"
+            },
+            {
+              "key": "RP",
+              "name": "Reptilia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "477",
+              "name": "Testudines",
+              "rank": "ORDER"
+            },
+            {
+              "key": "87BW5",
+              "name": "Cryptodira",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "87BWY",
+              "name": "Testudinoidea",
+              "rank": "SUPERFAMILY"
+            },
+            {
+              "key": "626NZ",
+              "name": "Testudinidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "646YY",
+              "name": "Testudo",
+              "rank": "GENUS"
+            },
+            {
+              "key": "KRS66",
+              "name": "Testudo gracea",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 93,
+            "note": "Similarity: name=95; authorship=0; classification=-2; rank=6; status=1; score=100",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": false,
+          "left": 2426350,
+          "right": 2426350
+        },
+        {
+          "usage": {
+            "key": "55JSK",
+            "name": "Testudo graja Hermann, 1804",
+            "canonicalName": "Testudo graja",
+            "authorship": "Hermann, 1804",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Testudo",
+            "specificEpithet": "graja",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Testudo</i> <i>graja</i> Hermann, 1804"
+          },
+          "acceptedUsage": {
+            "key": "55JTW",
+            "name": "Testudo marginata Schoepff, 1792",
+            "canonicalName": "Testudo marginata",
+            "authorship": "Schoepff, 1792",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Testudo",
+            "specificEpithet": "marginata",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Testudo</i> <i>marginata</i> Schoepff, 1792"
+          },
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "9CK8W",
+              "name": "Tetrapoda",
+              "rank": "MEGACLASS"
+            },
+            {
+              "key": "RP",
+              "name": "Reptilia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "477",
+              "name": "Testudines",
+              "rank": "ORDER"
+            },
+            {
+              "key": "87BW5",
+              "name": "Cryptodira",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "87BWY",
+              "name": "Testudinoidea",
+              "rank": "SUPERFAMILY"
+            },
+            {
+              "key": "626NZ",
+              "name": "Testudinidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "646YY",
+              "name": "Testudo",
+              "rank": "GENUS"
+            },
+            {
+              "key": "55JTW",
+              "name": "Testudo marginata",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 90,
+            "note": "Similarity: name=90; authorship=0; classification=-2; rank=6; status=0; score=94",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true,
+          "left": 2426375,
+          "right": 2426376
+        },
+        {
+          "usage": {
+            "key": "T4N53",
+            "name": "Testudo graii Duméril & Bibron, 1835",
+            "canonicalName": "Testudo graii",
+            "authorship": "Duméril & Bibron, 1835",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Testudo",
+            "specificEpithet": "graii",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Testudo</i> <i>graii</i> Duméril & Bibron, 1835"
+          },
+          "acceptedUsage": {
+            "key": "MZMRY",
+            "name": "Cylindraspis indica (Schneider, 1783)",
+            "canonicalName": "Cylindraspis indica",
+            "authorship": "(Schneider, 1783)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Cylindraspis",
+            "specificEpithet": "indica",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Cylindraspis</i> <i>indica</i> (Schneider, 1783)"
+          },
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "9CK8W",
+              "name": "Tetrapoda",
+              "rank": "MEGACLASS"
+            },
+            {
+              "key": "RP",
+              "name": "Reptilia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "477",
+              "name": "Testudines",
+              "rank": "ORDER"
+            },
+            {
+              "key": "87BW5",
+              "name": "Cryptodira",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "87BWY",
+              "name": "Testudinoidea",
+              "rank": "SUPERFAMILY"
+            },
+            {
+              "key": "626NZ",
+              "name": "Testudinidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "MZMRC",
+              "name": "Cylindraspis",
+              "rank": "GENUS"
+            },
+            {
+              "key": "MZMRY",
+              "name": "Cylindraspis indica",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 9,
+            "note": "Similarity: name=5; authorship=0; classification=-2; rank=6; status=0; score=9",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true,
+          "left": 2426265,
+          "right": 2426265
+        }
+      ],
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 9,
+        "nameParse": 0,
+        "luceneMatch": 9
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "VULNERABLE",
+        "statusCode": "VU",
+        "sourceId": "21646"
+      }
+    ],
+    "environments": [
+      "TERRESTRIAL"
+    ],
+    "synonym": false,
+    "left": 2426350,
+    "right": 2426364
+  }
+}

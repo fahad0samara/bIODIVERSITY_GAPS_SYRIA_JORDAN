@@ -1,0 +1,22 @@
+{
+  "phase": 66,
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "01_ANALYSIS\\input_hash_audit.json",
+      "sha256": "f28c3d7cb62e302b58cf8c62732db326b41eb1f7a4561a9818679c3b04f44ca7",
+      "bytes": 5343
+    },
+    {
+      "path": "02_REPORTS\\PHASE_66_SUMMARY.json",
+      "sha256": "7ab1f574a077b9db91f28f5d431b3d0be0a61d7a26ce7dfd8d45d0676cb1bf90",
+      "bytes": 633
+    },
+    {
+      "path": "02_REPORTS\\PHASE_66_REPORT.md",
+      "sha256": "cf8cd12725c3860ba6441c220ebd7e81a97b6ce35188eb7b31af44b7076e7d25",
+      "bytes": 1420
+    }
+  ],
+  "failure_count": 0
+}

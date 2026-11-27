@@ -1,0 +1,32 @@
+{
+  "PHASE_06": {
+    "manifest_entries": 22,
+    "valid": 22,
+    "invalid": 0,
+    "missing": []
+  },
+  "PHASE_07": {
+    "manifest_entries": 29,
+    "valid": 29,
+    "invalid": 0,
+    "missing": []
+  },
+  "PHASE_09": {
+    "manifest_entries": 12,
+    "valid": 12,
+    "invalid": 0,
+    "missing": []
+  },
+  "PHASE_10": {
+    "manifest_entries": 15,
+    "valid": 15,
+    "invalid": 0,
+    "missing": []
+  },
+  "PHASE_11": {
+    "manifest_entries": 15,
+    "valid": 15,
+    "invalid": 0,
+    "missing": []
+  }
+}

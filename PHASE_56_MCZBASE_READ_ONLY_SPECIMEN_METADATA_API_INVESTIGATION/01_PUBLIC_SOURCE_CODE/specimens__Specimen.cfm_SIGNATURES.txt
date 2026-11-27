@@ -1,0 +1,315 @@
+<!---
+specimens/Specimen.cfm
+
+Copyright 2019-2026 President and Fellows of Harvard College
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+--->
+<!--- this page checks that a provided guid or collection_object_id matches a visible record, then displays the 
+ top portion of the specimen summarys page, header, summary information/type bar, then the bulk of the body of the
+ specimen summarys page, then the footer.
+--->
+<cfif isDefined("url.result_id") and len(url.result_id) GT 0>
+	<cfset result_id = url.result_id>
+</cfif>
+<cfif isDefined("url.collection_object_id") and len(url.collection_object_id) GT 0>
+	<cfset collection_object_id = url.collection_object_id>
+</cfif>
+<cfif isDefined("url.guid") and len(url.guid) GT 0>
+	<cfset guid = url.guid>
+</cfif>
+
+<!--- (1) Check the provided guid or collection object id --->
+<!--- Set page title to reflect failure condition, if queries succeed it will be changed to reflect specimen record found --->
+<cfset pageTitle = "Specimen not found.">
+
+
+<cfif isdefined("collection_object_id")>
+	<cfoutput>
+		<cfquery name="c" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#">
+			select GUID 
+			from <cfif ucase(session.flatTableName) EQ "FLAT"> flat <cfelse> filtered_flat </cfif>
+			where collection_object_id = <cfqueryparam value="#collection_object_id#" cfsqltype="CF_SQL_DECIMAL">
+		</cfquery>
+		<cfif isDefined("result_id") and len(result_id) GT 0>
+			<!--- Use 308 to preserve result_id post parameter see: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/308  --->
+			<cfheader statuscode="308" statustext="Permanent Redirect">
+		<cfelseif isDefined("old") and len(old) GT 0>
+			<!--- Use 308 to preserve old post parameter see: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/308  --->
+			<cfheader statuscode="308" statustext="Permanent Redirect">
+		<cfelse>
+			<cfheader statuscode="301" statustext="Moved permanently">
+		</cfif>
+		<cfset guid = c.GUID>
+		<cfheader name="Location" value="/guid/#guid#">
+		<cfabort>
+	</cfoutput>
+</cfif>
+<cfif isdefined("guid")>
+	<cfset pageTitle = "Specimen not found: #guid#">
+	<!---  Lookup the GUID, handling several possible variations --->
+
+	<!---  Redirect from explicit Specimen Detail page to  to /guid/ --->
+	<cfif cgi.script_name contains "/specimens/Specimen.cfm">
+		<cfif isDefined("result_id") and len(result_id) GT 0>
+			<!--- Use 308 to preserve result_id post parameter see: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/308  --->
+			<cfheader statuscode="308" statustext="Permanent Redirect">
+		<cfelseif isDefined("old") and len(old) GT 0>
+			<!--- Use 308 to preserve old post parameter see: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/308  --->
+			<cfheader statuscode="308" statustext="Permanent Redirect">
+		<cfelse>
+			<cfheader statuscode="301" statustext="Moved permanently">
+		</cfif>
+		<cfheader name="Location" value="/guid/#guid#">
+		<cfabort>
+	</cfif>
+	
+	<!---  GUID is expected to be in the form institutioncode:collectioncode:catalognumber --->
+	<cfif guid contains ":">
+		<cfquery name="c" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#" result="cresult">
+			select collection_object_id 
+			from <cfif ucase(session.flatTableName) EQ "FLAT"> flat <cfelse> filtered_flat </cfif>
+			WHERE
+				upper(guid) = <cfqueryparam value='#ucase(guid)#' cfsqltype="CF_SQL_VARCHAR">
+		</cfquery>
+	<cfelseif guid contains " ">
+		<!--- TODO: Do we want to continue supporting guid={collection catalognumber}? --->
+		<!--- TODO: NOTE: Existing MCZbase code is broken without trim on cn. --->
+		<cfset spos=find(" ",reverse(guid))>
+		<cfset cc=left(guid,len(guid)-spos)>
+		<cfset cn=trim(right(guid,spos))>
+		<cfquery name="c" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#" result="cresult">
+			select collection_object_id 
+			from
+				cataloged_item 
+				left join collection on cataloged_item.collection_id = collection.collection_id 
+			WHERE
+				cat_num = <cfqueryparam cfsqltype="CF_SQL_VARCHAR" value="#cn#"> 
+				AND lower(collection.collection) = <cfqueryparam value='#lcase(cc)#' cfsqltype="CF_SQL_VARCHAR" >
+		</cfquery>
+	</cfif>
+	<cfif not isDefined("cresult") OR cresult.recordcount EQ 0>
+		<!--- Record for this GUID was not found ---> 
+		<cfinclude template="/errors/404.cfm">
+		<cfabort>
+	<cfelse>
+		<!--- Record for this GUID was found, make the collection_object_id available to obtain specimen record summarys. ---> 
+		<cfoutput query="c">
+			<cfset collection_object_id=c.collection_object_id>
+		</cfoutput>
+	</cfif>
+<cfelse>
+	<cfinclude template="/errors/404.cfm">
+	<cfabort>
+</cfif>
+
+<!--- Check to see if the user is logged in and has the role coldfusion_user, granted to internal users --->
+<cfif isdefined("session.roles") and listfindnocase(session.roles,"coldfusion_user")>
+	<cfset oneOfUs = 1>
+<cfelse>
+	<cfset oneOfUs = 0>
+</cfif>
+<cfquery name="check" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#">
+	SELECT 
+		concatEncumbranceDetails(<cfqueryparam cfsqltype="CF_SQL_DECIMAL" value="#collection_object_id#">) encumbranceDetail
+	FROM DUAL
+</cfquery>
+
+<!--- (2) Look up summary and type information on the specimen for the html header, this isn't reloaded, so can come from flat --->
+<cfquery name="header" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#">
+ 	SELECT 
+		collection,
+		scientific_name,
+		full_taxon_name,
+		higher_geog,
+		spec_locality,
+		typestatusplain,
+		typestatuswords,
+		imageurl
+	FROM
+		<cfif ucase(session.flatTableName) EQ "FLAT"> flat <cfelse> filtered_flat </cfif>
+	WHERE
+		collection_object_id = <cfqueryparam cfsqltype="CF_SQL_DECIMAL" value="#collection_object_id#">
+</cfquery>
+<!--- check for mixed collection --->
+<cfset variables.isMixed = false>
+<cfquery name="checkMixed" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#">
+	SELECT 
+		count(identification.collection_object_id) ct
+	FROM
+		<cfif ucase(session.flatTableName) EQ "FLAT"> flat <cfelse> filtered_flat </cfif> flatTable
+		join coll_object on flatTable.collection_object_id = coll_object.collection_object_id
+		join specimen_part on coll_object.collection_object_id = specimen_part.derived_from_cat_item
+		join identification on specimen_part.collection_object_id = identification.collection_object_id
+	WHERE
+		flatTable.collection_object_id = <cfqueryparam cfsqltype="CF_SQL_DECIMAL" value="#collection_object_id#">
+</cfquery>
+<cfif checkMixed.ct GT 0>
+	<cfset variables.isMixed = true>
+</cfif>
+
+<!--- Include the templates that contains functions used to load portions of this page --->
+<cfinclude template="/specimens/component/public.cfc">
+<cfinclude template="/media/component/search.cfc" runOnce="true"><!--- ? unused ? removed ? --->
+<cfinclude template="/media/component/public.cfc" runOnce="true"><!--- getMediaBlockHtml --->
+<cfinclude template="/vocabularies/component/search.cfc" runOnce="true">
+<!--- Ahead of the header, so a record the user may not see shows its error page in this request: a forward
+	to it would start a second session for a client without a session cookie. --->
+<cfset variables.specimenRefusal = { page = "" }>
+<cfset summaryHeadingBlock = getSummaryHeaderHTML(collection_object_id = "#collection_object_id#", refusal = variables.specimenRefusal)>
+<cfif len(variables.specimenRefusal.page) GT 0>
+	<cfinclude template="#variables.specimenRefusal.page#">
+	<cfabort>
+</cfif>
+
+<!--- (3) Display the page header ---> 
+<!--- Successfully found a specimen, set the pageTitle plus page metadata and call the header to reflect this ---> 
+<cfset addedMetaDescription="Specimen Record for: #guid# in the #header.collection# collection; #header.scientific_name#; #header.higher_geog#; #header.spec_locality#; #header.typestatusplain#">
+<cfset addedKeywords=",#header.full_taxon_name#,#header.higher_geog#,#header.typestatuswords#">
+<cfset pageTitle = "MCZbase #guid# specimen record">
+<cfset pageHasContainers = "true"><!--- for containers/js/containers.js's openContainerPickerDialog/loadPlacementWarningBadge, used by the Edit Parts dialog's Container field --->
+<cfinclude template="/shared/_header.cfm">
+<link rel="stylesheet" href="/containers/css/containers.css"><!--- for the container-role-badge classes used by the Part Container Placement dialog's proxy badges --->
+
+<!--- load javascript libraries for the page --->
+<script type='text/javascript' src='/media/js/media.js'></script>
+<script type="text/javascript" src="/localities/js/collectingevents.js"></script>
+<cfif isdefined("session.roles") AND listfindnocase(session.roles,"coldfusion_user")>
+	<script type="text/javascript" src="/specimens/js/specimens.js"></script>
+	<script type="text/javascript" src="/containers/js/containers.js"></script>
+</cfif>
+<cfif isdefined("session.roles") AND listfindnocase(session.roles,"manage_transactions")>
+	<script type="text/javascript" src="/transactions/js/transactions.js"></script>
+</cfif>
+
+<cfif not isdefined("session.sdmapclass") or len(session.sdmapclass) is 0>
+	<cfset session.sdmapclass='tinymap'>
+</cfif>
+
+<!--- (4) Display the summary/type bar for the record, obtained above --->
+<cfoutput>
+<main id="content">
+<div id="specimenDetailsPageContent">
+<div id="specimenSummaryHeaderDiv">
+#summaryHeadingBlock#
+</div>
+</cfoutput>
+
+<!--- (5) Bulk of the specimen page (formerly in SpecimenDetail_body) --->
+
+<!--- query getCatalogedItem is needed for determining what is public and what is partitioned --->
+<cfquery name="getCatalogedItem" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#">
+	SELECT 
+		cataloged_item.collection_object_id,
+		cataloged_item.collection_cde,
+		cataloged_item.cat_num,
+		cataloged_item.collecting_event_id,
+		collection.institution_acronym,
+		concatEncumbranceDetails(cataloged_item.collection_object_id) encumbranceDetail
+	FROM
+		cataloged_item
+		join collection on cataloged_item.collection_id = collection.collection_id
+	WHERE
+		cataloged_item.collection_object_id = <cfqueryparam value="#collection_object_id#" cfsqltype="CF_SQL_DECIMAL">
+</cfquery>
+<cfif getCatalogedItem.recordcount EQ 0>
+	<cfthrow message = "Error: Unable to find cataloged_item.collection_object_id = '#encodeForHtml(collection_object_id)#'">
+</cfif>
+<cfif getCatalogedItem.recordcount GT 1>
+	<cfthrow message = "Error: multiple rows returned from query 'getCatalogedItem' for cataloged_item.collection_object_id = '#encodeForHtml(collection_object_id)#'">
+</cfif>
+<cfif getCatalogedItem.encumbranceDetail contains "mask record" and oneOfUs neq 1>
+	<!--- it shouldn't be possible to reach this check, as it is preceeded by a query on session.flattablename which has the same effect --->
+	<cfthrow message="Record masked.">
+</cfif>
+<cfset guid = "#getCatalogedItem.institution_acronym#:#getCatalogedItem.collection_cde#:#getCatalogedItem.cat_num#">
+<cfif oneOfUs NEQ 1 AND Findnocase("mask parts", getCatalogedItem.encumbranceDetail)>
+	<cfset partCount="">
+<cfelse>
+	<cfquery name="countParts" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#">
+		SELECT
+			count(specimen_part.collection_object_id) ct
+		FROM
+			specimen_part
+		WHERE
+			specimen_part.derived_from_cat_item = <cfqueryparam cfsqltype="CF_SQL_DECIMAL" value="#getCatalogedItem.collection_object_id#"> 
+	</cfquery>
+	<cfset partCount=#countParts.ct#>
+</cfif>
+
+<cfoutput>
+	<!--- public.js provides functions available for everyone, edit.js provides functions that support editing ---->
+	<script type="text/javascript" src="/specimens/js/public.js"></script> 
+	<cfif isdefined("session.roles") and listfindnocase(session.roles,"manage_specimens")>
+		<script type="text/javascript" src="/specimens/js/edit.js"></script> 
+	</cfif>
+   <cfif isdefined("session.username") AND len(session.username) gt 0>
+		<script>
+			function reloadAnnotations() { 
+				loadAnnotations(#getCatalogedItem.collection_object_id#,'annotationsCardBody');
+			}
+
+		</script>
+	</cfif>
+	<cfif isdefined("session.roles") and listfindnocase(session.roles,"manage_specimens")>
+		<!--- user can edit the specimen record --->
+		<!--- scripts for reloading sections of pages after edits, use as callabcks on edit dialogs --->
+		<script>
+			var triggerHeadingReload = false;
+			var triggerPageReload = false;
+			function reloadPage() { 
+				if (triggerPageReload) {
+					$("##specimenDetailsPageContent").html("<h2 class=h3>Reloading page...</h2>");
+					window.location.reload();
+				}
+			}
+			function reloadHeadingBar() { 
+				// invoke specimen/component/public function to reload summary header section.
+				// called from several other sections where data shown in summary may be changed.
+				loadSummaryHeaderHTML(#getCatalogedItem.collection_object_id#,"specimenSummaryHeaderDiv");
+			} 
+			function reloadCatalog() { 
+				reloadHeadingBar();
+				reloadTransactions();
+			}
+			function reloadSpecimenMedia() { 
+				// if accordionMedia exists, reload its content, if it does not, reload the page.
+				if ($("##accordionMedia").length) {
+					// invoke specimen/component/public.cfc function getMediaHTML via ajax with relationship_type shows  and repopulate the specimen media block.
+					loadMedia(#getCatalogedItem.collection_object_id#,'specimenMediaCardBody');
+					// Update media count
+					updateMediaCounts(#getCatalogedItem.collection_object_id#,'specimenMediaCount');
+					reloadLedger();
+				} else {
+					$("##editControlsBlock").html("<h2 class=h3>Reloading page...</h2>");
+					triggerPageReload = true;
+					reloadPage();
+				}
+			}
+			function reloadIdentifiers() { 
+				// invoke specimen/component/public.cfc function getIdentifiersHTML via ajax and repopulate the identifiers block.
+				loadIdentifiers(#getCatalogedItem.collection_object_id#,'identifiersCardBody');
+			}
+			function reloadIdentifications() { 
+				// invoke specimen/component/public.cfc function getIdentificationsHTML via ajax and repopulate the identification block.
+				loadIdentifications(#getCatalogedItem.collection_object_id#,'identificationsCardBody');
+				reloadHeadingBar();
+			}
+			function reloadCitations() { 
+				// replace the citations block via ajax.
+				loadCitations(#getCatalogedItem.collection_object_id#,'citationsCardBody');
+				// replace the citation media block via ajax.
+				loadCitationMedia(#getCatalogedItem.collection_object_id#,'citationMediaBlock');
+				reloadHeadingBar();
+	

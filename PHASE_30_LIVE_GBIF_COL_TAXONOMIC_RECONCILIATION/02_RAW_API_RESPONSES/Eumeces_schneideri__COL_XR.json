@@ -1,0 +1,361 @@
+{
+  "name": "Eumeces schneideri",
+  "checklist": "COL_XR",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Eumeces+schneideri&checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:38:02.164209+00:00",
+  "response": {
+    "usage": {
+      "key": "88SH2",
+      "name": "Eumeces schneideri Boulenger, 1887",
+      "canonicalName": "Eumeces schneideri",
+      "authorship": "Boulenger, 1887",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "SYNONYM",
+      "genericName": "Eumeces",
+      "specificEpithet": "schneideri",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Eumeces</i> <i>schneideri</i> Boulenger, 1887"
+    },
+    "acceptedUsage": {
+      "key": "3CD49",
+      "name": "Eumeces schneiderii (Daudin, 1802)",
+      "canonicalName": "Eumeces schneiderii",
+      "authorship": "(Daudin, 1802)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "genericName": "Eumeces",
+      "specificEpithet": "schneiderii",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Eumeces</i> <i>schneiderii</i> (Daudin, 1802)"
+    },
+    "classification": [
+      {
+        "key": "CS5HF",
+        "name": "Eukaryota",
+        "rank": "DOMAIN"
+      },
+      {
+        "key": "N",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "CH2",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "8V4V3",
+        "name": "Vertebrata",
+        "rank": "SUBPHYLUM"
+      },
+      {
+        "key": "8V4V5",
+        "name": "Gnathostomata",
+        "rank": "INFRAPHYLUM"
+      },
+      {
+        "key": "8VVWB",
+        "name": "Osteichthyes",
+        "rank": "PARVPHYLUM"
+      },
+      {
+        "key": "9CK8W",
+        "name": "Tetrapoda",
+        "rank": "MEGACLASS"
+      },
+      {
+        "key": "RP",
+        "name": "Reptilia",
+        "rank": "CLASS"
+      },
+      {
+        "key": "45C",
+        "name": "Squamata",
+        "rank": "ORDER"
+      },
+      {
+        "key": "V7J5V",
+        "name": "Autarchoglossa",
+        "rank": "SUBORDER"
+      },
+      {
+        "key": "G43",
+        "name": "Scincidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "8GLZD",
+        "name": "Scincinae",
+        "rank": "SUBFAMILY"
+      },
+      {
+        "key": "4FWZ",
+        "name": "Eumeces",
+        "rank": "GENUS"
+      },
+      {
+        "key": "3CD49",
+        "name": "Eumeces schneiderii",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 98,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=0; score=114; nextMatch=4",
+      "timeTaken": 10,
+      "alternatives": [
+        {
+          "usage": {
+            "key": "3CD49",
+            "name": "Eumeces schneiderii (Daudin, 1802)",
+            "canonicalName": "Eumeces schneiderii",
+            "authorship": "(Daudin, 1802)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Eumeces",
+            "specificEpithet": "schneiderii",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Eumeces</i> <i>schneiderii</i> (Daudin, 1802)"
+          },
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "9CK8W",
+              "name": "Tetrapoda",
+              "rank": "MEGACLASS"
+            },
+            {
+              "key": "RP",
+              "name": "Reptilia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "45C",
+              "name": "Squamata",
+              "rank": "ORDER"
+            },
+            {
+              "key": "V7J5V",
+              "name": "Autarchoglossa",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "G43",
+              "name": "Scincidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "8GLZD",
+              "name": "Scincinae",
+              "rank": "SUBFAMILY"
+            },
+            {
+              "key": "4FWZ",
+              "name": "Eumeces",
+              "rank": "GENUS"
+            },
+            {
+              "key": "3CD49",
+              "name": "Eumeces schneiderii",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 95,
+            "note": "Similarity: name=100; authorship=0; classification=-2; rank=6; status=1; score=105",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "LEAST_CONCERN",
+              "statusCode": "LC",
+              "sourceId": "157289"
+            }
+          ],
+          "synonym": false,
+          "left": 2406654,
+          "right": 2406664
+        },
+        {
+          "usage": {
+            "key": "3CDCN",
+            "name": "Eumelus schneideri Kuwert, 1898",
+            "canonicalName": "Eumelus schneideri",
+            "authorship": "Kuwert, 1898",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Eumelus",
+            "specificEpithet": "schneideri",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Eumelus</i> <i>schneideri</i> Kuwert, 1898"
+          },
+          "acceptedUsage": {
+            "key": "75SBF",
+            "name": "Passalus (Mitrorhinus) schneideri (Kuwert, 1898)",
+            "canonicalName": "Passalus schneideri",
+            "authorship": "(Kuwert, 1898)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Passalus",
+            "infragenericEpithet": "Mitrorhinus",
+            "specificEpithet": "schneideri",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Passalus</i> (<i>Mitrorhinus</i>) <i>schneideri</i> (Kuwert, 1898)"
+          },
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "RT",
+              "name": "Arthropoda",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "L2655",
+              "name": "Hexapoda",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "H6",
+              "name": "Insecta",
+              "rank": "CLASS"
+            },
+            {
+              "key": "C2L",
+              "name": "Coleoptera",
+              "rank": "ORDER"
+            },
+            {
+              "key": "DDHNW",
+              "name": "Polyphaga",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "L2PGK",
+              "name": "Staphyliniformia",
+              "rank": "SERIES_ZOOLOGY"
+            },
+            {
+              "key": "KVT23",
+              "name": "Scarabaeoidea",
+              "rank": "SUPERFAMILY"
+            },
+            {
+              "key": "626BW",
+              "name": "Passalidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "8RYRG",
+              "name": "Passalinae",
+              "rank": "SUBFAMILY"
+            },
+            {
+              "key": "8RYTS",
+              "name": "Passalini",
+              "rank": "TRIBE"
+            },
+            {
+              "key": "63LCS",
+              "name": "Passalus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "8FBG",
+              "name": "Mitrorhinus",
+              "rank": "SUBGENUS"
+            },
+            {
+              "key": "75SBF",
+              "name": "Passalus schneideri",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 69,
+            "note": "Similarity: name=65; authorship=0; classification=-2; rank=6; status=0; score=69",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true,
+          "left": 599925,
+          "right": 599925
+        }
+      ],
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 11,
+        "nameParse": 1,
+        "luceneMatch": 10
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "NOT_EVALUATED",
+        "statusCode": "NE"
+      }
+    ],
+    "synonym": true,
+    "left": 2406654,
+    "right": 2406664
+  }
+}

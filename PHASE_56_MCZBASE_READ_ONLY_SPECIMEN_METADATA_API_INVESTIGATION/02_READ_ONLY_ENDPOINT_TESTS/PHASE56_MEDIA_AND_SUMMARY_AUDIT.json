@@ -1,0 +1,122 @@
+[
+  {
+    "catalog_number": "843621",
+    "method": "getSummaryHeaderHTML",
+    "status": 200,
+    "bytes": 1704,
+    "summary_text": "MCZ Entomology 843621 Monomorium Date Collected: [date unknown] prior to 2013-12-31 Asia: Syria | Bahr Ataibe occurrenceID: https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843621"
+  },
+  {
+    "catalog_number": "843621",
+    "method": "getMediaCounts",
+    "status": 200,
+    "bytes": 38,
+    "media_counts": [
+      {
+        "shows": 0,
+        "ledger": 0,
+        "documents": 0
+      }
+    ]
+  },
+  {
+    "catalog_number": "843622",
+    "method": "getSummaryHeaderHTML",
+    "status": 200,
+    "bytes": 1704,
+    "summary_text": "MCZ Entomology 843622 Monomorium Date Collected: [date unknown] prior to 2013-12-31 Asia: Syria | Bahr Ataibe occurrenceID: https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843622"
+  },
+  {
+    "catalog_number": "843622",
+    "method": "getMediaCounts",
+    "status": 200,
+    "bytes": 38,
+    "media_counts": [
+      {
+        "shows": 0,
+        "ledger": 0,
+        "documents": 0
+      }
+    ]
+  },
+  {
+    "catalog_number": "843623",
+    "method": "getSummaryHeaderHTML",
+    "status": 200,
+    "bytes": 1704,
+    "summary_text": "MCZ Entomology 843623 Monomorium Date Collected: [date unknown] prior to 2013-12-31 Asia: Syria | Bahr Ataibe occurrenceID: https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843623"
+  },
+  {
+    "catalog_number": "843623",
+    "method": "getMediaCounts",
+    "status": 200,
+    "bytes": 38,
+    "media_counts": [
+      {
+        "shows": 0,
+        "ledger": 0,
+        "documents": 0
+      }
+    ]
+  },
+  {
+    "catalog_number": "843624",
+    "method": "getSummaryHeaderHTML",
+    "status": 200,
+    "bytes": 1704,
+    "summary_text": "MCZ Entomology 843624 Monomorium Date Collected: [date unknown] prior to 2013-12-31 Asia: Syria | Bahr Ataibe occurrenceID: https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843624"
+  },
+  {
+    "catalog_number": "843624",
+    "method": "getMediaCounts",
+    "status": 200,
+    "bytes": 38,
+    "media_counts": [
+      {
+        "shows": 0,
+        "ledger": 0,
+        "documents": 0
+      }
+    ]
+  },
+  {
+    "catalog_number": "843625",
+    "method": "getSummaryHeaderHTML",
+    "status": 200,
+    "bytes": 1704,
+    "summary_text": "MCZ Entomology 843625 Monomorium Date Collected: [date unknown] prior to 2013-12-31 Asia: Syria | Bahr Ataibe occurrenceID: https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843625"
+  },
+  {
+    "catalog_number": "843625",
+    "method": "getMediaCounts",
+    "status": 200,
+    "bytes": 38,
+    "media_counts": [
+      {
+        "shows": 0,
+        "ledger": 0,
+        "documents": 0
+      }
+    ]
+  },
+  {
+    "catalog_number": "843626",
+    "method": "getSummaryHeaderHTML",
+    "status": 200,
+    "bytes": 1704,
+    "summary_text": "MCZ Entomology 843626 Monomorium Date Collected: [date unknown] prior to 2013-12-31 Asia: Syria | Bahr Ataibe occurrenceID: https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843626"
+  },
+  {
+    "catalog_number": "843626",
+    "method": "getMediaCounts",
+    "status": 200,
+    "bytes": 38,
+    "media_counts": [
+      {
+        "shows": 0,
+        "ledger": 0,
+        "documents": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "phase": 33,
+  "completed_utc": "2026-11-26T10:52:33.352340+00:00",
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "candidate_sites_audited": 57,
+  "phase20_occurrence_link_rows": 8495,
+  "unique_gbif_ids": 8495,
+  "source_taxon_site_link_rows": 32,
+  "source_claims_contextualised": 15,
+  "source_claim_to_site_rows": 33,
+  "upstream_manifests_verified": 7,
+  "upstream_files_verified": 83,
+  "upstream_manifest_failures": 0,
+  "key_limitations": [
+    "Source-level claims are not automatically taxon-specific; exact source_id joins are contextual only.",
+    "GBIF point-in-polygon records do not georeference historical literature localities or prove present occupancy.",
+    "Phase20 occurrence extract lacks decimal coordinates, so spatial intersections cannot be independently recomputed.",
+    "Occurrence counts are not abundance estimates; repeated records and datasets may be non-independent.",
+    "Field authorisation, access permissions and safety remain unresolved/not approved where indicated.",
+    "Phase32 taxonomic decisions remain pending; no accepted-name decisions or site links were changed."
+  ],
+  "safeguards": [
+    "No upstream files modified",
+    "All 57 candidate IDs preserved",
+    "No priority ranking recalculated",
+    "No field approval inferred",
+    "No source-country evidence transferred across borders"
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/6399022893",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:26.906476+00:00",
+  "data": {
+    "key": 6399022893,
+    "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+    "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "datasetCategory": [
+      "CitizenScience"
+    ],
+    "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+    "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "publishingCountry": "US",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-19T00:42:59.795+00:00",
+    "lastParsed": "2026-11-19T20:20:22.315+00:00",
+    "crawlId": 615,
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/676235573/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/676235573",
+          "http://purl.org/dc/terms/rightsHolder": "Ali Ali",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "676235573",
+          "http://purl.org/dc/terms/creator": "Ali Ali",
+          "http://purl.org/dc/terms/created": "2026-06-10T01:59:36-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/676235624/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/676235624",
+          "http://purl.org/dc/terms/rightsHolder": "Ali Ali",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "676235624",
+          "http://purl.org/dc/terms/creator": "Ali Ali",
+          "http://purl.org/dc/terms/created": "2026-06-10T01:59:47-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/676235711/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/676235711",
+          "http://purl.org/dc/terms/rightsHolder": "Ali Ali",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "676235711",
+          "http://purl.org/dc/terms/creator": "Ali Ali",
+          "http://purl.org/dc/terms/created": "2026-06-10T02:00:04-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "8KF7P",
+          "name": "Macrovipera lebetinus obtusa (Dwigubsky, 1832)",
+          "rank": "SUBSPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Dwigubsky, 1832)",
+          "genericName": "Macrovipera",
+          "specificEpithet": "lebetinus",
+          "infraspecificEpithet": "obtusa",
+          "formattedName": "<i>Macrovipera</i> <i>lebetinus</i> <i>obtusa</i> (Dwigubsky, 1832)"
+        },
+        "acceptedUsage": {
+          "key": "8KF7P",
+          "name": "Macrovipera lebetinus obtusa (Dwigubsky, 1832)",
+          "rank": "SUBSPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Dwigubsky, 1832)",
+          "genericName": "Macrovipera",
+          "specificEpithet": "lebetinus",
+          "infraspecificEpithet": "obtusa",
+          "formattedName": "<i>Macrovipera</i> <i>lebetinus</i> <i>obtusa</i> (Dwigubsky, 1832)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CH2",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "8V4V3",
+            "name": "Vertebrata",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "8V4V5",
+            "name": "Gnathostomata",
+            "rank": "INFRAPHYLUM"
+          },
+          {
+            "key": "8VVWB",
+            "name": "Osteichthyes",
+            "rank": "PARVPHYLUM"
+          },
+          {
+            "key": "9CK8W",
+            "name": "Tetrapoda",
+            "rank": "MEGACLASS"
+          },
+          {
+            "key": "RP",
+            "name": "Reptilia",
+            "rank": "CLASS"
+          },
+          {
+            "key": "45C",
+            "name": "Squamata",
+            "rank": "ORDER"
+          },
+          {
+            "key": "DJ4D3",
+            "name": "Serpentes",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "V7FVL",
+            "name": "Alethinophidia",
+            "rank": "INFRAORDER"
+          },
+          {
+            "key": "6273B",
+            "name": "Viperidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "87CPV",
+            "name": "Viperinae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "5JSH",
+            "name": "Macrovipera",
+            "rank": "GENUS"
+          },
+          {
+            "key": "72S8X",
+            "name": "Macrovipera lebetinus",
+            "rank": "SPECIES"
+          },
+          {
+            "key": "8KF7P",
+            "name": "Macrovipera lebetinus obtusa",
+            "rank": "SUBSPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "11170552",
+          "name": "Macrovipera lebetinus obtusa (Dwigubsky, 1832)",
+          "rank": "SUBSPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Dwigubsky, 1832)",
+          "genericName": "Macrovipera",
+          "specificEpithet": "lebetinus",
+          "infraspecificEpithet": "obtusa",
+          "formattedName": "<i>Macrovipera</i> <i>lebetinus</i> <i>obtusa</i> (Dwigubsky, 1832)"
+        },
+        "acceptedUsage": {
+          "key": "11170552",
+          "name": "Macrovipera lebetinus obtusa (Dwigubsky, 1832)",
+          "rank": "SUBSPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Dwigubsky, 1832)",
+          "genericName": "Macrovipera",
+          "specificEpithet": "lebetinus",
+          "infraspecificEpithet": "obtusa",
+          "formattedName": "<i>Macrovipera</i> <i>lebetinus</i> <i>obtusa</i> (Dwigubsky, 1832)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "44",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "11592253",
+            "name": "Squamata",
+            "rank": "CLASS"
+          },
+          {
+            "key": "5024",
+            "name": "Viperidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2444697",
+            "name": "Macrovipera",
+            "rank": "GENUS"
+          },
+          {
+            "key": "2444716",
+            "name": "Macrovipera lebetinus",
+            "rank": "SPECIES"
+          },
+          {
+            "key": "11170552",
+            "name": "Macrovipera lebetinus obtusa",
+            "rank": "SUBSPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 11170552,
+    "kingdomKey": 1,
+    "phylumKey": 44,
+    "classKey": 11592253,
+    "familyKey": 5024,
+    "genusKey": 2444697,
+    "speciesKey": 2444716,
+    "acceptedTaxonKey": 11170552,
+    "scientificName": "Macrovipera lebetinus obtusa (Dwigubsky, 1832)",
+    "scientificNameAuthorship": "(Dwigubsky, 1832)",
+    "acceptedScientificName": "Macrovipera lebetinus obtusa (Dwigubsky, 1832)",
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Viperidae",
+    "genus": "Macrovipera",
+    "species": "Macrovipera lebetinus",
+    "genericName": "Macrovipera",
+    "specificEpithet": "lebetinus",
+    "infraspecificEpithet": "obtusa",
+    "taxonRank": "SUBSPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "2026-06-09T23:17:49",
+    "decimalLatitude": 34.881962,
+    "decimalLongitude": 36.116886,
+    "coordinateUncertaintyInMeters": 28762.0,
+    "continent": "ASIA",
+    "stateProvince": "Tartus",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.14_1",
+        "name": "Tartus"
+      },
+      "level2": {
+        "gid": "SYR.14.4_1",
+        "name": "Safita"
+      }
+    },
+    "year": 2026,
+    "month": 6,
+    "day": 10,
+    "eventDate": "2026-06-10T01:59:36",
+    "startDayOfYear": 161,
+    "endDayOfYear": 161,
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_ID_NOT_FOUND"
+    ],
+    "modified": "2026-06-13T18:50:22.000+00:00",
+    "lastInterpreted": "2026-11-19T20:20:22.315+00:00",
+    "references": "https://www.inaturalist.org/observations/370175012",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "370175012"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/676235573",
+        "created": "2026-06-10T08:59:36.000+00:00",
+        "creator": "Ali Ali",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ali Ali",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/676235573/original.jpg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/676235624",
+        "created": "2026-06-10T08:59:47.000+00:00",
+        "creator": "Ali Ali",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ali Ali",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/676235624/original.jpg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/676235711",
+        "created": "2026-06-10T09:00:04.000+00:00",
+        "creator": "Ali Ali",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ali Ali",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/676235711/original.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetName": "iNaturalist research-grade observations",
+    "recordedBy": "Ali Ali",
+    "identifiedBy": "Ali Ali",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Squamata",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "rightsHolder": "Ali Ali",
+    "identifier": "370175012",
+    "informationWithheld": "Coordinate uncertainty increased to 28762m at the request of the observer",
+    "http://unknown.org/nick": "ali__ali",
+    "verbatimEventDate": "2026-06-10 01:59:36",
+    "http://unknown.org/crawl_attempt": "616",
+    "http://unknown.org/status": "not_reviewed",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Observations",
+    "verbatimLocality": "Syria",
+    "gbifID": "6399022893",
+    "occurrenceID": "https://www.inaturalist.org/observations/370175012",
+    "taxonID": "31043",
+    "http://unknown.org/captive_cultivated": "wild",
+    "catalogNumber": "370175012",
+    "institutionCode": "iNaturalist",
+    "eventTime": "01:59:36+03:00",
+    "identificationID": "828577841"
+  }
+}

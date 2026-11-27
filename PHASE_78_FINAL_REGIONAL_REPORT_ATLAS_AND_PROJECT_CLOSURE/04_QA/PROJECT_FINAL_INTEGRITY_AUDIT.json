@@ -1,0 +1,108 @@
+{
+  "project": "Biodiversity Observation Coverage and Spatial Monitoring Gaps in Syria and Jordan",
+  "created_utc": "2026-11-26T18:24:14.398974+00:00",
+  "status": "FINAL_INTEGRITY_AUDIT_PASS_WITH_SCOPE_LIMITATIONS",
+  "checks": {
+    "phase72_qa": true,
+    "phase73_qa": true,
+    "phase74_qa": true,
+    "phase75_qa": true,
+    "phase76_qa": true,
+    "phase77_qa": true,
+    "phase78_qa": true,
+    "phase72_csv_rows_equal_summary": true,
+    "phase72_csv_unique_count_equal_rows": true,
+    "docx_valid": true,
+    "technical_report_pdf_exists": true,
+    "regional_atlas_pdf_exists": true,
+    "atlas_figure_register_38": true,
+    "all_phase72_to77_manifests_verified": true,
+    "all_checks_pass": true
+  },
+  "phase_manifests": [
+    {
+      "phase": "72",
+      "manifest": "PHASE_72_SHA256_MANIFEST.json",
+      "exists": true,
+      "entries": 6,
+      "verified": true,
+      "failures": []
+    },
+    {
+      "phase": "73",
+      "manifest": "PHASE_73_SHA256_MANIFEST.json",
+      "exists": true,
+      "entries": 14,
+      "verified": true,
+      "failures": []
+    },
+    {
+      "phase": "74",
+      "manifest": "PHASE_74_SHA256_MANIFEST.json",
+      "exists": true,
+      "entries": 14,
+      "verified": true,
+      "failures": []
+    },
+    {
+      "phase": "75",
+      "manifest": "PHASE_75_SHA256_MANIFEST.json",
+      "exists": true,
+      "entries": 9,
+      "verified": true,
+      "failures": []
+    },
+    {
+      "phase": "76",
+      "manifest": "PHASE_76_SHA256_MANIFEST.json",
+      "exists": true,
+      "entries": 18,
+      "verified": true,
+      "failures": []
+    },
+    {
+      "phase": "77",
+      "manifest": "PHASE_77_SHA256_MANIFEST.json",
+      "exists": true,
+      "entries": 9,
+      "verified": true,
+      "failures": []
+    }
+  ],
+  "jordan_final_csv": {
+    "path": "PHASE_72_JORDAN_GBIF_PUBLIC_API_ACQUISITION\\02_NORMALISED\\GBIF_JORDAN_COORDINATE_RECORDS_PARTITIONED.csv.gz",
+    "rows_excluding_header": 193490,
+    "columns": 34,
+    "bytes": 9478409,
+    "sha256": "73217e6392609cedf9cc53e8834ed61e85b4449aab6ea3af74efe06aa8b020dc"
+  },
+  "earlier_jordan_csv_snapshot": {
+    "path": "PHASE_72_JORDAN_GBIF_PUBLIC_API_ACQUISITION\\02_NORMALISED\\GBIF_JORDAN_COORDINATE_RECORDS.csv.gz",
+    "rows_excluding_header": "UNREADABLE",
+    "sha256": "2aa64634d7bca863994d3419c48caba577979feeafdec2994a09a2b0d4af4097",
+    "disposition": "Superseded earlier intermediate snapshot; compressed stream is unreadable. Preserved unchanged for provenance, not used by final pipeline. The final partitioned CSV independently decompresses and contains 193,490 records.",
+    "read_error": "gzip decompression failed: invalid stored block lengths. File preserved unchanged and excluded from the final Phase 73–78 analysis; validated partitioned CSV is the source used by the final pipeline."
+  },
+  "final_pdfs_page_counts": {
+    "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\01_FINAL_REPORT\\FINAL_TECHNICAL_REPORT_SYRIA_JORDAN.pdf": 4,
+    "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\02_REGIONAL_ATLAS\\SYRIA_JORDAN_REGIONAL_SCIENTIFIC_ATLAS.pdf": 40
+  },
+  "atlas_figures": 38,
+  "regional_metrics": {
+    "syria_records": 78047,
+    "jordan_records_inside_country": 188939,
+    "jordan_grid_cells": 1136,
+    "jordan_cells_with_records": 643,
+    "jordan_cell_coverage_pct": 56.6,
+    "jordan_primary_candidates": 30,
+    "jordan_reserve_candidates": 23
+  },
+  "scientific_scope": [
+    "Observation-record coverage, not abundance or true species richness.",
+    "No-record cells are not confirmed species absences.",
+    "Jordan acquisition is a public API snapshot, not a registered GBIF bulk download and has no download DOI.",
+    "All desktop candidate sites remain unapproved; safety and permissions are unknown.",
+    "No field validation is documented.",
+    "MCZ email submission is recorded; recipient inbox delivery and institutional reply are not verified."
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "status": 410,
+  "url": "https://search.idigbio.org/v2/meta/fields/mediarecords",
+  "content_type": "text/plain; charset=utf-8",
+  "body_preview": "The legacy iDigBio API has been retired. Data remains available through https://idigbio.gbif.us and the GBIF API. \r\n"
+}

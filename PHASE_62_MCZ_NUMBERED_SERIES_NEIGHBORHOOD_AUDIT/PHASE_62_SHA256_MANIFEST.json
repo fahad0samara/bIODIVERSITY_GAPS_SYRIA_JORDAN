@@ -1,0 +1,31 @@
+{
+  "phase": "62",
+  "files": {
+    "00_CONTROL\\patch_regex.py": {
+      "sha256": "f48c7db64e0571f965308f44f8cb4aaefb02f47a652322cee03e2d9e3bf174e1",
+      "bytes": 487
+    },
+    "00_CONTROL\\run_phase62.py": {
+      "sha256": "a84fd37e6b56d94001626d718b532dfdfbc37cfc1edf5c3c3a342a2d09d6a3bd",
+      "bytes": 7172
+    },
+    "01_ANALYSIS\\input_hash_audit.json": {
+      "sha256": "15df22b812dff751e2aeac081767b371d59982b36512af0c2ce28cebf43b3ac6",
+      "bytes": 1595
+    },
+    "01_ANALYSIS\\numbered_series_record_crosswalk.csv": {
+      "sha256": "90c5ba15c42e5a1352792d42e5f30f5f37fa49e2999508f7137324529ed41f2a",
+      "bytes": 4583
+    },
+    "02_REPORTS\\PHASE_62_REPORT.md": {
+      "sha256": "6fb9b71e2ecc44ef0de496e914683196b322d43aa612e38a7b65c60119e7131c",
+      "bytes": 2318
+    },
+    "02_REPORTS\\PHASE_62_SUMMARY.json": {
+      "sha256": "9b51278cbb0319f1594b5a79592885692ba4ce31ab167709f7512ddeb01e9bcc",
+      "bytes": 1029
+    }
+  },
+  "file_count": 6,
+  "failures": 0
+}

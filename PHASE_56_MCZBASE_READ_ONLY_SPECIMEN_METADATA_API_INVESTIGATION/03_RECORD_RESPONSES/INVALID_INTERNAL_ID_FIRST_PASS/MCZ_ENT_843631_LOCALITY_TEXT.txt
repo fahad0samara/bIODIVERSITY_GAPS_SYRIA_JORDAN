@@ -1,0 +1,33 @@
+Continent:
+North America
+Country:
+Mexico
+State/Province:
+Durango
+Specimens with same Higher Geography
+Specimens from the same Locality
+Specimens from the same Collecting Event
+Specific Locality:
+El Salto, Durango
+Verbatim Locality:
+Mex., El Salto Durango
+Georeference:
+25.5661900°, -104.73408°
+(Error radius: 210m)
+By:
+John Mewherter
+on 2021-04-09 (Source: GEOLocate)
+Datum:
+WGS84
+Coordinates Entered As:
+decimal degrees
+Collecting Source:
+wild caught
+Collected On:
+1898-07-13
+Verbatim Date:
+Migrated as 13-Jul-1898
+Collectors:
+Nelson
+;
+N. J. Goldman

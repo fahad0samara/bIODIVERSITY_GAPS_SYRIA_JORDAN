@@ -1,0 +1,57 @@
+[
+  {
+    "name": "mcz_collection_policy",
+    "url": "https://www.mcz.harvard.edu/collection-management-policy",
+    "status": 403,
+    "bytes": 413,
+    "sha256": "218c95eb9abd51de36be5633973b55fca6aa8a27552ca37c6e17579da06bef4b",
+    "text_chars": 241,
+    "saved_html": "01_INSTITUTIONAL_POLICY/mcz_collection_policy.html",
+    "saved_text": "01_INSTITUTIONAL_POLICY/mcz_collection_policy.txt",
+    "contains_analog_record_terms": false
+  },
+  {
+    "name": "mcz_database",
+    "url": "https://www.mcz.harvard.edu/database",
+    "status": 403,
+    "bytes": 385,
+    "sha256": "4d79294b5fd89d141386701f49b5261b0a2fc38e99835b60ea3e3bd27f035d3c",
+    "text_chars": 221,
+    "saved_html": "01_INSTITUTIONAL_POLICY/mcz_database.html",
+    "saved_text": "01_INSTITUTIONAL_POLICY/mcz_database.txt",
+    "contains_analog_record_terms": false
+  },
+  {
+    "name": "mcz_entomology_collection",
+    "url": "https://www.mcz.harvard.edu/entomology-research-collection",
+    "status": 403,
+    "bytes": 415,
+    "sha256": "f022e461c39ca18f97f3ff12d4c157d22f9131c889e74a9cc34595533c07a305",
+    "text_chars": 243,
+    "saved_html": "02_ENTOMOLOGY_COLLECTION/mcz_entomology_collection.html",
+    "saved_text": "02_ENTOMOLOGY_COLLECTION/mcz_entomology_collection.txt",
+    "contains_analog_record_terms": true
+  },
+  {
+    "name": "mcz_entomology_policies",
+    "url": "https://www.mcz.harvard.edu/entomology-collection-policies",
+    "status": 403,
+    "bytes": 415,
+    "sha256": "0485ca428af68aed819b2b7dc06c7069bdd84c42ac130df12dcc7bd2db533a6b",
+    "text_chars": 243,
+    "saved_html": "02_ENTOMOLOGY_COLLECTION/mcz_entomology_policies.html",
+    "saved_text": "02_ENTOMOLOGY_COLLECTION/mcz_entomology_policies.txt",
+    "contains_analog_record_terms": true
+  },
+  {
+    "name": "mcz_contact",
+    "url": "https://www.mcz.harvard.edu/contact",
+    "status": 403,
+    "bytes": 384,
+    "sha256": "1b1bc16e2c30c6c3c4224d6a04d4d0e7f431dc4707f6048f6577612e958da32a",
+    "text_chars": 220,
+    "saved_html": "03_CONTACT_AND_ARCHIVAL_ROUTE/mcz_contact.html",
+    "saved_text": "03_CONTACT_AND_ARCHIVAL_ROUTE/mcz_contact.txt",
+    "contains_analog_record_terms": false
+  }
+]

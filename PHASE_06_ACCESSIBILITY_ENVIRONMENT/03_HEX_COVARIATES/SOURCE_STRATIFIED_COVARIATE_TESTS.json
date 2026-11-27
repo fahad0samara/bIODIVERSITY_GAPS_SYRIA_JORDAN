@@ -1,0 +1,62 @@
+{
+  "created_utc": "2026-11-26T06:12:44.827066+00:00",
+  "results": [
+    {
+      "outcome": "record_count",
+      "covariate": "osm_road_density_km_per_100km2",
+      "n_cells": 2289,
+      "spearman_rho": 0.6002627265209428,
+      "nominal_p": 3.678149197571408e-224
+    },
+    {
+      "outcome": "record_count",
+      "covariate": "worldpop_2020_mean_density_people_km2",
+      "n_cells": 2260,
+      "spearman_rho": 0.6173282259597073,
+      "nominal_p": 1.507894515395692e-237
+    },
+    {
+      "outcome": "observation_records",
+      "covariate": "osm_road_density_km_per_100km2",
+      "n_cells": 2289,
+      "spearman_rho": 0.45821662640377786,
+      "nominal_p": 3.3162262931252725e-119
+    },
+    {
+      "outcome": "observation_records",
+      "covariate": "worldpop_2020_mean_density_people_km2",
+      "n_cells": 2260,
+      "spearman_rho": 0.46420261232545273,
+      "nominal_p": 3.6561417042773155e-121
+    },
+    {
+      "outcome": "specimen_material_records",
+      "covariate": "osm_road_density_km_per_100km2",
+      "n_cells": 2289,
+      "spearman_rho": 0.4972674163497899,
+      "nominal_p": 2.876245762618626e-143
+    },
+    {
+      "outcome": "specimen_material_records",
+      "covariate": "worldpop_2020_mean_density_people_km2",
+      "n_cells": 2260,
+      "spearman_rho": 0.5214167068529685,
+      "nominal_p": 8.661315982812908e-158
+    },
+    {
+      "outcome": "unclassified_occurrence_records",
+      "covariate": "osm_road_density_km_per_100km2",
+      "n_cells": 2289,
+      "spearman_rho": 0.6190406009756863,
+      "nominal_p": 2.82648277306795e-242
+    },
+    {
+      "outcome": "unclassified_occurrence_records",
+      "covariate": "worldpop_2020_mean_density_people_km2",
+      "n_cells": 2260,
+      "spearman_rho": 0.642759271806104,
+      "nominal_p": 1.237665583878814e-263
+    }
+  ],
+  "warning": "Nominal p-values are descriptive only and likely anti-conservative because hexagons are spatially autocorrelated. These are unadjusted bivariate rank correlations, not causal effects or a bias-correction model."
+}

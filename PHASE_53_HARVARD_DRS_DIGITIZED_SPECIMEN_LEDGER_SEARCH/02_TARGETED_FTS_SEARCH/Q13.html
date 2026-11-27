@@ -1,0 +1,513 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Christiansen Lebanon' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 1 - 10 of 27862</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Lebanon&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Lebanon&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Lebanon&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Lebanon&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Lebanon&page=2787'>2787</a></li>
+      <li class='next'><a href='/fts/search?query=Christiansen%20Lebanon&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 1 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14272112?n=106' target='_blank'>Harvard University. Museum of Comparative Zoology. Bulletin of the Museum of Comparative Zoology at Harvard College. v.113 (1955).  106</a></h3>
+        <!-- Score 10.435577392578125 -->
+        <div class='result_context' style='clear:both'>Gosswald and Goetsch 
+both report that the species occasionally enters houses. 
+
+Ecological data accompanying the <b>Lebanon</b> series previously 
+mentioned are of interest because of the peripheral origin of 
+these series (see under distribution). Dr. <b>Christiansen</b> collected 
+the Wadi Jahhnam workers in a valley bottom well shaded by 
+
+
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 2 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14272112?n=94' target='_blank'>Harvard University. Museum of Comparative Zoology. Bulletin of the Museum of Comparative Zoology at Harvard College. v.113 (1955).  94</a></h3>
+        <!-- Score 9.569022178649902 -->
+        <div class='result_context' style='clear:both'>Near East records are also 
+included here for convenience. 
+
+TURKEY: Istanbul (K. <b>Christiansen</b> leg.; MCZ) ; Ankara 
+(turcicus Santschi syntypes) ; Kars (C. Kosswig leg. and Coll., 
+MCZ). <b>LEBANON</b>: mountain above the Kammouha Plain, 3 
+series at 1500 meters and 3 at 1800 meters (<b>Christiansen</b> leg.; 
+MCZ). </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 3 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:18591764?n=348' target='_blank'>Tijdschrift voor entomologie. 119.d. (1976).  348</a></h3>
+        <!-- Score 8.963035583496094 -->
+        <div class='result_context' style='clear:both'>Thoracic sternites 
+without setae. 
+
+The species described by <b>Christiansen</b>, recorded from several localities in the 
+<b>Lebanon</b>, would differ from thermophilus by a pair of blunt sensory setae on abd^, a 
+faint subdivision in the distal part of the tibiotarsus, a small ocellus D, and by 
+having the longest setae on the abdomen three times longer than shortest ones. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 4 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:17966444?n=27' target='_blank'>Harvard University. Museum of Comparative Zoology. Annual report of the director of the Museum of Comparative Zoology at Harvard College.. 1959/1960. (1961).  27</a></h3>
+        <!-- Score 8.746267318725586 -->
+        <div class='result_context' style='clear:both'>Mexican snakeflies (Neuroptera: Raphidiodea) . By F. M. Car- 
+penter. Pp. 52-58. 1959. 
+
+The Collembola of <b>Lebanon</b> and western Syria. Part III : family 
+Isotomidae. By K. <b>Christiansen</b>. Pp. 59-80. 1959. 
+
+The Indo-Australian species of the ant genus Strumigenys Fr. 
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 5 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:18591764?n=384' target='_blank'>Tijdschrift voor entomologie. 119.d. (1976).  384</a></h3>
+        <!-- Score 8.601417541503906 -->
+        <div class='result_context' style='clear:both'>An ecological study on Collembola of West Bengal (India). — Ree. 
+Zool. Survey India 66 (1/4): 81 — 101. 
+
+<b>Christiansen</b>, K., 1958. The Collembola of <b>Lebanon</b> and Western Syria. Part II. Families Cyphoderidae 
+and Oncopoduridae. — Psyche, Cambr. 64 (3): 77 — 89</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 6 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41483263?n=430' target='_blank'>Missouri State Medical Association. Missouri medicine. 93  (1996).  430</a></h3>
+        <!-- Score 8.381889343261719 -->
+        <div class='result_context' style='clear:both'>Hasan 
+
+206 
+
+Cline, Merle A 
+
+125 
+
+Houston 
+
+
+Kansas City 
+
+
+Chouinard, Michael P 
+
+202 
+
+Cline, Patricia W 
+
+125 
+
+Sikeston 
+
+
+Kansas City 
+
+
+Christ, Martin H 
+
+030 
+
+Clothiaux, Pierre L 
+
+082 
+
+St. Joseph 
+
+
+Springfield 
+
+
+<b>Christiansen</b>, Sidney G 
+
+030 
+
+Clouse, John W 
+
+082 
+
+St. Joseph 
+
+
+Springfield 
+
+
+<b>Christiansen</b>, Stephen D 082 
+
+Coates, James G 
+
+002 
+
+Springfield 
+
+
+St. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 7 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HUL.ARCH:30166022?n=402' target='_blank'>1953-1954. Museum of Comparative Zoology. page 400. 402</a></h3>
+        <!-- Score 8.354165077209473 -->
+        <div class='result_context' style='clear:both'>George Arnold; and large collections of ants and
+other insects from <b>Lebanon</b> and Turkey from Dr. Kenneth
+<b>Christiansen</b>.
+The mollusk department received from Mr. D. Thaanum
+of Honolulu his vast collection of Hawaiian land shells numbering over 5,0oo lots and considerably more than ioo,ooo
+specimens. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 8 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:17966233?n=15' target='_blank'>Harvard University. Museum of Comparative Zoology. Annual report of the director of the Museum of Comparative Zoology at Harvard College.. 1953/1954.  15</a></h3>
+        <!-- Score 8.288942337036133 -->
+        <div class='result_context' style='clear:both'>George Arnold; and large collections of ants and 
+other insects from <b>Lebanon</b> and Turkey from Dr. Kenneth 
+<b>Christiansen</b>. 
+
+The mollusk department received from Mr. D. Thaanum 
+of Honolulu his vast collection of Hawaiian land shells num- 
+bering over 5,000 lots and considerably more than 100,000 
+specimens. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 9 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41542554?n=56' target='_blank'>Missouri State Medical Association. Missouri medicine. 90:no.8-12  (1993:Aug.-Dec.).  56</a></h3>
+        <!-- Score 8.157400131225586 -->
+        <div class='result_context' style='clear:both'>Charles 
+
+189 
+
+Case, Wm F 
+
+Kansas City 
+
+125 
+
+Charles, Elaine Z 
+
+St. Louis 
+
+190 
+
+<b>Christiansen</b>, Sidney G 
+
+St. Joseph 
+
+030 
+
+Cantor, Harvey E 
+
+St. Louis 
+
+190 
+
+Casement, Brian A 
+
+Kansas City 
+
+125 
+
+Charles, Francois 
+
+St Louis 
+
+190 
+
+<b>Christiansen</b>, Stephen D 
+
+Springfield 
+
+082 
+
+Canty, Eugene J 
+
+St. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 10 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41246962?n=446' target='_blank'>Missouri State Medical Association. Missouri medicine. 94  (1997).  446</a></h3>
+        <!-- Score 8.13786506652832 -->
+        <div class='result_context' style='clear:both'>Louis 
+
+<b>Christiansen</b>, Stephen D. 
+
+Springfield 
+
+082 
+
+Cardwell, Daniel R. 
+
+Bolivar 
+
+066 
+
+Casey, Eliot C. 
+
+St. Louis 
+
+190 
+
+Charles, Francois 190 
+
+St. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Lebanon&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Lebanon&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Lebanon&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Lebanon&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Lebanon&page=2787'>2787</a></li>
+      <li class='next'><a href='/fts/search?query=Christiansen%20Lebanon&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

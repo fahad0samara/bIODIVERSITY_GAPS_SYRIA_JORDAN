@@ -1,0 +1,285 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/5904952550",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:50.844028+00:00",
+  "data": {
+    "key": 5904952550,
+    "datasetKey": "5ec402f8-fc72-41e0-bc29-8451d920db3c",
+    "publishingOrgKey": "be281c7f-7c79-4152-886d-306804ad4d8c",
+    "installationKey": "17a83780-3060-4851-9d6f-029d5fcb81c9",
+    "hostingOrganizationKey": "fbca90e3-8aed-48b1-84e3-369afbd000ce",
+    "publishingCountry": "IE",
+    "protocol": "EML",
+    "lastCrawled": "2026-11-25T20:44:38.411+00:00",
+    "lastParsed": "2026-11-25T20:46:15.081+00:00",
+    "crawlId": 120,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Aristolochia paecilantha Boiss.",
+          "http://rs.tdwg.org/dwc/terms/family": "Aristolochiaceae",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "current",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "57471F96-E84E-4A0E-9CAB-2BA68291575C"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "GQ55",
+          "name": "Aristolochia paecilantha Boiss.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Boiss.",
+          "genericName": "Aristolochia",
+          "specificEpithet": "paecilantha",
+          "formattedName": "<i>Aristolochia</i> <i>paecilantha</i> Boiss."
+        },
+        "acceptedUsage": {
+          "key": "GQ55",
+          "name": "Aristolochia paecilantha Boiss.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Boiss.",
+          "genericName": "Aristolochia",
+          "specificEpithet": "paecilantha",
+          "formattedName": "<i>Aristolochia</i> <i>paecilantha</i> Boiss."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "623FG",
+            "name": "Piperales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "6QB",
+            "name": "Aristolochiaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "KTXK7",
+            "name": "Aristolochieae",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "32XC",
+            "name": "Aristolochia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "GQ55",
+            "name": "Aristolochia paecilantha",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "SCIENTIFIC_NAME_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "3589355",
+          "name": "Aristolochia paecilantha Boiss.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Boiss.",
+          "genericName": "Aristolochia",
+          "specificEpithet": "paecilantha",
+          "formattedName": "<i>Aristolochia</i> <i>paecilantha</i> Boiss."
+        },
+        "acceptedUsage": {
+          "key": "3589355",
+          "name": "Aristolochia paecilantha Boiss.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Boiss.",
+          "genericName": "Aristolochia",
+          "specificEpithet": "paecilantha",
+          "formattedName": "<i>Aristolochia</i> <i>paecilantha</i> Boiss."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "404",
+            "name": "Piperales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "3066",
+            "name": "Aristolochiaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2873978",
+            "name": "Aristolochia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "3589355",
+            "name": "Aristolochia paecilantha",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "SCIENTIFIC_NAME_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 3589355,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 404,
+    "familyKey": 3066,
+    "genusKey": 2873978,
+    "speciesKey": 3589355,
+    "acceptedTaxonKey": 3589355,
+    "scientificName": "Aristolochia paecilantha Boiss.",
+    "scientificNameAuthorship": "Boiss.",
+    "acceptedScientificName": "Aristolochia paecilantha Boiss.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Piperales",
+    "family": "Aristolochiaceae",
+    "genus": "Aristolochia",
+    "species": "Aristolochia paecilantha",
+    "genericName": "Aristolochia",
+    "specificEpithet": "paecilantha",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.51307,
+    "decimalLongitude": 36.30958,
+    "coordinateUncertaintyInMeters": 23160.0,
+    "continent": "ASIA",
+    "stateProvince": "Damascus Governorate",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "higherGeography": "Asia|Middle East|Syria",
+    "year": 1855,
+    "month": 6,
+    "day": 12,
+    "eventDate": "1855-06-12",
+    "startDayOfYear": 163,
+    "endDayOfYear": 163,
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "SCIENTIFIC_NAME_ID_NOT_FOUND"
+    ],
+    "modified": "2026-10-31T12:51:27.000+00:00",
+    "lastInterpreted": "2026-11-25T20:46:15.081+00:00",
+    "references": "https://data.tcdherbarium.org/TCD0123897",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "2A87766B-95BC-469D-B980-11D200079591"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "identifier": "https://iiif.tcdherbarium.org/TCD0123897.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "fe0e0214-7806-44f6-b9da-c2d3212dcf71",
+    "collectionKey": "6c9e21de-37d9-4f86-b326-e237637cf936",
+    "isInCluster": true,
+    "recordedBy": "Kotschy, C.G.T.",
+    "preparations": "Herbarium Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "associatedOccurrences": "on the same sheet: https://data.tcdherbarium.org/TCD0123895 | on the same sheet: https://data.tcdherbarium.org/TCD0123896",
+    "identifier": "2A87766B-95BC-469D-B980-11D200079591",
+    "recordNumber": "234",
+    "eventID": "B1176FEB-AEBA-48EA-83B6-1D4E40899F47",
+    "acceptedNameUsage": "Aristolochia paecilantha Boiss.",
+    "institutionID": "https://scientific-collections.gbif.org/institution/fe0e0214-7806-44f6-b9da-c2d3212dcf71",
+    "scientificNameID": "https://list.worldfloraonline.org/wfo-0000548152",
+    "nomenclaturalCode": "ICN",
+    "verbatimEventDate": "12 June 1855",
+    "http://unknown.org/crawl_attempt": "120",
+    "georeferenceProtocol": "Georeferenced from the locality description",
+    "locality": "Damascus",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "gbifID": "5904952550",
+    "occurrenceID": "2A87766B-95BC-469D-B980-11D200079591",
+    "type": "PhysicalObject",
+    "catalogNumber": "TCD0123897",
+    "locationRemarks": "In umbrosis sepium ad aquaeductus alt. 4000 ped. (In the shady hedges at the aqueduct, at an altitude of 4000 feet.)",
+    "institutionCode": "TCD",
+    "locationID": "C30B808D-AF4E-458A-A08E-E6507519663F",
+    "namePublishedIn": "Diagn. Pl. Orient. 12: 104 (1853)",
+    "ownerInstitutionCode": "TCD",
+    "collectionID": "https://scientific-collections.gbif.org/collection/6c9e21de-37d9-4f86-b326-e237637cf936",
+    "identificationID": "57471F96-E84E-4A0E-9CAB-2BA68291575C"
+  }
+}

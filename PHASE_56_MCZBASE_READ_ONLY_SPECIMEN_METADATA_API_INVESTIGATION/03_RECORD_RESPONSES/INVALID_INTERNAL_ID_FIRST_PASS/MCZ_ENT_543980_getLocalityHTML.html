@@ -1,0 +1,385 @@
+ 
+						<div class="col-12 col-md-5 float-right px-1">
+							<div id="map-wrapper-51959" class="tinymap tinymap-3col">
+								
+									 
+									
+									<img id="static-map-51959" src="https&#x3a;&#x2f;&#x2f;mczbase.mcz.harvard.edu&#x2f;cache&#x2f;static_maps&#x2f;locality-51959-3col.png" alt="Map of specimen collection locality 51959" class="static-map">
+									
+									<div id="mapdiv_51959" class="interactive-map" aria-label="Google Map of specimen collection location"></div>
+								
+							</div>
+							
+							
+							<script>
+								(function() {
+									var localityId = "51959";
+									var lat = 41.5775000000;
+									var lng = -71.5381000000;
+									var staticImg  = document.getElementById("static-map-" + localityId);
+									var mapDiv = document.getElementById("mapdiv_" + localityId);
+									var loaded = false;
+		
+									function loadInteractiveMap() {
+										if (loaded) return;
+										loaded = true;
+		
+										mapDiv.style.display = "block";
+										if (staticImg) {
+											staticImg.style.opacity = "0.0"; // optional fade-out
+										}
+		
+										var script = document.createElement("script");
+										script.src = "https://maps.googleapis.com/maps/api/js?key=AIzaSyA_5l6amT1fF5oXUaJ5J9rIX7OKeLZcNO0&libraries=geometry&callback=initLocalityMap_" + localityId;
+										script.async = true;
+										document.head.appendChild(script);
+									}
+		
+									window["initLocalityMap_" + localityId] = function() {
+									var center = { lat: lat, lng: lng };
+		
+									var mapOptions = {
+										  zoom: 10,
+										  center: new google.maps.LatLng(lat, lng),
+										  mapTypeId: google.maps.MapTypeId.ROADMAP,
+										  panControl: false,
+										  scaleControl: true,
+										  fullscreenControl: true,
+										  zoomControl: true
+									};
+									var map = new google.maps.Map(mapDiv, mapOptions);
+									var bounds = new google.maps.LatLngBounds();
+									var georefs  = null;
+									var georefsBounds;
+									var georefsLoaded = false;
+									var polygonLoaded = false;
+									var higherLoaded = false;
+									var uncertaintypoly = null;
+									var errorcircle = null;
+									var enclosingpoly = null;
+									var uncertaintyPolygonArray = [];
+									var enclosingPolygonArray = [];
+								
+								// ---- 1) Accepted / not‑accepted georefs from GeoJSON ----
+								$.getJSON("/localities/component/georefUtilities.cfc", {
+									method : "getGeorefsGeoJSON",
+									locality_id : localityId,
+									returnformat: "json"
+								},
+								function (result) {
+									if (result) {
+										map.data.addGeoJson(result, { idPropertyName: "id" } );
+										map.data.setStyle(function(feature) {
+											var accepted = feature.getProperty('accepted');
+											var determiner = feature.getProperty('determiner');
+											var loc = feature.getProperty('spec_locality');
+											var opacity = 1.0;
+											var label= '';
+											var icon;
+											var zindex;
+											var title;
+											if (accepted == 'Yes') {
+												zindex = 15;
+												opacity = 1.0;
+												title = 'Accepted.';
+											} else {
+												label  = { text: 'n' };
+												icon   = '/shared/images/map_pin_grey.png';
+												opacity = 0.6;
+												zindex  = 3;
+												title   = 'Not Accepted.';
+											}
+											title = title + ' ' + loc + ' Determiner: ' + determiner;
+											var style = {
+												zIndex : zindex,
+												opacity: opacity,
+												label  : label,
+												title  : title
+											};
+											if (accepted != 'Yes') {
+												style.icon = icon;
+											}
+											return style;
+										});
+										bounds = new google.maps.LatLngBounds(); 
+										map.data.forEach(function(feature){
+											feature.getGeometry().forEachLatLng(function(latlng){
+												bounds.extend(latlng);
+											});
+											var accepted = feature.getProperty('accepted');
+											if (accepted == 'Yes') {
+												feature.getGeometry().forEachLatLng(function(latlng){
+													georefs = latlng;
+												});
+											}
+										});
+										map.fitBounds(bounds);
+										georefsBounds  = bounds;
+										georefsLoaded  = true;
+										postLoadCheck();
+									}
+								});
+		
+								// ---- 2) Point‑radius uncertainty circle ----
+								$.getJSON("/localities/component/georefUtilities.cfc", {
+									method : "getPointRadiusJSON",
+									locality_id : localityId,
+									returnformat: "json"
+								  },
+								  function (result) {
+									if (result) { 
+									  var dec_lat = result.dec_lat;
+									  var dec_long = result.dec_long;
+									  var radius = result.coordinateuncertaintyinmeters;
+									  if (radius) { 
+										var c = new google.maps.LatLng(dec_lat,dec_long);
+										bounds.extend(c);
+										if (parseInt(radius) > 0){
+										  var circleoptn = {
+											strokeColor  : '#FF0000',
+											strokeOpacity: 0.8,
+											strokeWeight : 2,
+											fillColor : '#FF0000',
+											fillOpacity  : 0.15,
+											map : map,
+											center : c,
+											radius : parseInt(radius),
+											zIndex : -99
+										  };
+										  errorcircle = new google.maps.Circle(circleoptn);
+										  bounds.union(errorcircle.getBounds());
+										  map.fitBounds(bounds);
+										}
+									  }
+									}
+								  }
+								);
+		
+								// ---- 3) Footprint polygon (error region) ----
+								$.get("/localities/component/georefUtilities.cfc?returnformat=plain&method=getGeoreferenceErrorWKT&libraries=geometry&locality_id=" + localityId,
+									function(wkt) {
+										if (wkt.length > 0){
+											var regex   = /\(([^()]+)\)/g;
+											var RingsErr = [];
+											var results;
+											while( results = regex.exec(wkt) ) {
+												RingsErr.push( results[1] );
+											}
+											var uncertaintyPointsArray = [];
+											for (var i = 0; i < RingsErr.length; i++){
+												var lary = [];
+												var da   = RingsErr[i].split(",");
+												for (var j = 0; j < da.length; j++){
+													var xy = da[j].trim().split(" ");
+													var pt = new google.maps.LatLng(xy[1], xy[0]);
+													lary.push(pt);
+													bounds.extend(pt);
+												}
+												uncertaintyPointsArray.push(lary);
+											}
+									  uncertaintypoly = new google.maps.Polygon({
+										  paths : uncertaintyPointsArray,
+										  strokeColor : '#7412A4',
+										  strokeOpacity: 0.9,
+										  strokeWeight: 2,
+										  fillColor   : '#CF6FFF',
+										  fillOpacity : 0.35
+									  });
+											uncertaintypoly.setMap(map);
+											uncertaintyPolygonArray.push(uncertaintypoly);
+											if (bounds.getNorthEast().equals(bounds.getSouthWest())) {
+												var extendPoint1 = new google.maps.LatLng(bounds.getNorthEast().lat() + 0.05, bounds.getNorthEast().lng() + 0.05);
+												var extendPoint2 = new google.maps.LatLng(bounds.getNorthEast().lat() - 0.05, bounds.getNorthEast().lng() - 0.05);
+												bounds.extend(extendPoint1);
+												bounds.extend(extendPoint2);
+											}
+											if (bounds.getNorthEast().lat() > 89 || bounds.getSouthWest().lat() < -89) {
+												bounds = google.maps.LatLngBounds.MAX_BOUNDS;
+											}
+											map.fitBounds(bounds);
+										} else {
+											$("#mapdiv_" + localityId).addClass('noErrorWKT');
+										}
+										polygonLoaded = true;
+										postLoadCheck();
+									}
+								);
+		
+								// ---- 4) Enclosing higher geography polygon ----
+								$.get("/localities/component/georefUtilities.cfc?returnformat=plain&method=getContainingGeographyWKT&libraries=geometry&locality_id=" + localityId,
+								  function(wkt) {
+									if (wkt.length > 0){
+										var regex = /\(([^()]+)\)/g;
+										var Rings = [];
+										var results;
+										while( results = regex.exec(wkt) ) {
+											Rings.push( results[1] );
+										}
+										var enclosingPointsArray = [];
+										for (var i = 0; i < Rings.length; i++){
+											var lary = [];
+											var da   = Rings[i].split(",");
+											for (var j = 0; j < da.length; j++){
+												var xy = da[j].trim().split(" ");
+												var pt = new google.maps.LatLng(xy[1], xy[0]);
+												lary.push(pt);
+												bounds.extend(pt);
+											}
+											enclosingPointsArray.push(lary);
+										}
+										enclosingpoly = new google.maps.Polygon({
+											paths : enclosingPointsArray,
+											strokeColor : '#1E90FF',
+											strokeOpacity : 0.8,
+											strokeWeight : 2,
+											fillColor : '#1E90FF',
+											fillOpacity : 0.25
+										});
+										enclosingpoly.setMap(map);
+										enclosingPolygonArray.push(enclosingpoly);
+									} else {
+										$("#mapdiv_" + localityId).addClass('noWKT');
+									}
+									if (bounds.getNorthEast().equals(bounds.getSouthWest())) {
+										var extendPoint1 = new google.maps.LatLng(bounds.getNorthEast().lat() + 0.05, bounds.getNorthEast().lng() + 0.05);
+										var extendPoint2 = new google.maps.LatLng(bounds.getNorthEast().lat() - 0.05, bounds.getNorthEast().lng() - 0.05);
+										bounds.extend(extendPoint1);
+										bounds.extend(extendPoint2);
+									}
+									if (bounds.getNorthEast().lat() > 89 || bounds.getSouthWest().lat() < -89) {
+										bounds = google.maps.LatLngBounds.MAX_BOUNDS;
+									}
+									map.fitBounds(bounds);
+									higherLoaded = true;
+									postLoadCheck();
+								});
+										
+								// ---- 5) Boundary checks (inside polygons?) ----
+								function postLoadCheck() {
+									if (georefsLoaded && polygonLoaded && higherLoaded && georefs) {
+										var hasProblem = false;
+										for (var a = 0; a < enclosingPolygonArray.length; a++){
+											if (!google.maps.geometry.poly.containsLocation(georefs, enclosingPolygonArray[a])) {
+												hasProblem = true;
+												$("#mapMetadataUL").append(
+													"<li class='list-style-circle'>Georeference for locality is outside of enclosing higher geography.</li>"
+												);
+											}
+										}
+										for (var b = 0; b < uncertaintyPolygonArray.length; b++){
+											if (!google.maps.geometry.poly.containsLocation(georefs, uncertaintyPolygonArray[b])) {
+												hasProblem = true;
+												$("#mapMetadataUL").append(
+													"<li class='list-style-circle'>Georeference for locality is outside of Footprint Polygon.</li>"
+												);
+											}
+										}
+										if (hasProblem) {
+											$("#mapdiv_" + localityId).addClass('uglyGeoSPatData');
+										} else {
+											$("#mapdiv_" + localityId).addClass('niceGeoSPatData');
+											}
+										}
+									}
+								};
+								
+									
+									staticImg.addEventListener("mouseenter", loadInteractiveMap);
+									staticImg.addEventListener("click", loadInteractiveMap);
+								
+							})();
+						</script>
+					</div>
+				
+				<div class="col-12 col-md-7 px-0 float-left">
+					<ul class="sd list-unstyled row mx-0 px-2 py-1 mb-0">
+						
+							<li class="list-group-item col-5 col-xl-4 px-0 font-weight-lessbold">Continent:</li>
+							<li class="list-group-item col-7 col-xl-8 px-0">North America</li>
+						
+							<li class="list-group-item col-5 col-xl-4 px-0 font-weight-lessbold">Country:</li>
+							<li class="list-group-item col-7 col-xl-8 px-0">United States</li>
+						
+							<li class="list-group-item col-5 col-xl-4 px-0 font-weight-lessbold">State/Province:</li>
+							<li class="list-group-item col-7 col-xl-8 px-0">Rhode Island</li>
+						
+							<li class="list-group-item col-5 col-xl-4 px-0 font-weight-lessbold"><em>County:</em></li>
+							<li class="list-group-item col-7 col-xl-8 px-0">Washington</li>
+						
+							<li class="list-group-item col-12 px-0 font-weight-lessbold">dwc:highergeographyID:</li>
+							
+							<li class="list-group-item col-12 px-0">
+								http://vocab.getty.edu/tgn/1002996 <a href='https://www.getty.edu/vow/TGNFullDisplay?find=&place=&nation=&english=Y&subjectid=1002996'><img src='/shared/images/linked_data.png' height='15' width='15' alt='linked data icon'></a>
+							</li>
+						
+					</ul>
+					
+					<div class="w-100 float-left">
+						<span class="px-2 float-left pt-0 pb-1"><a class="small90" href="/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==North America: United States: Rhode Island: Washington" title="See other specimens with this Higher Geography">Specimens with same Higher Geography</a></span>
+					</div>
+					<div class="w-100 float-left">
+						<span class="px-2 float-left pt-0 pb-1"><a class="small90" href="/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=USA%3ARhode+Island%2CWashington+Co.%2CExeter%2C+entrance+to+Ladd+School%20(51959)&searchId1=51959" title="See other specimens with this Locality">Specimens from the same Locality</a></span>
+					</div>
+					
+					
+					<div class="w-100 float-left">
+						<span class="float-left px-2 pb-1"><a class="small90" href="/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=USA%3ARhode+Island%2CWashington+Co.%2CExeter%2C+entrance+to+Ladd+School%201985-04-16%20(64607)&searchId1=64607" title="See other specimens from this collecting event">Specimens from the same Collecting Event</a></span>
+					</div>
+				</div>
+				<div class="col-12 float-left px-0">
+					<ul class="sd list-unstyled bg-light row mx-0 px-2 pt-1 mb-0 border-top">
+						
+							<li class="list-group-item col-5 col-xl-5 px-0 font-weight-lessbold">Specific Locality: </li>
+							<li class="list-group-item col-7 col-xl-7 pl-2 pr-0 last">USA:Rhode Island,Washington Co.,Exeter, entrance to Ladd School</li>
+						
+							<li class="list-group-item col-5 col-xl-5 px-0 font-weight-lessbold">Verbatim Locality: </li>
+							<li class="list-group-item col-7 col-xl-7 pl-2 pr-0">USA:Rhode Island,Washington County,Exeter,entrance to Ladd School</li>
+						
+							<li class="list-group-item col-5 col-xl-5 px-0 font-weight-lessbold">Georeference: </li>
+							
+							<li class="list-group-item col-7 col-xl-7 pl-2 pr-0">
+								41.5775000&#176;, -71.538100&#176; 
+								
+									(Error radius: 0.773mi) 
+								
+								<span class="d-block small mb-0 pb-0"> By: <a href='/agents/Agent.cfm?agent_id=2491'>Jonathan Polensvaig</a> on 2005-02-10 (Source: Alexandria Digital Library Gazetteer)</span>
+							</li>
+
+							
+								<li class="list-group-item col-5 col-xl-5 px-0 font-weight-lessbold">Datum: </li>
+								<li class="list-group-item col-7 col-xl-7 pl-2 pr-0">WGS84</li>
+							
+								<li class="list-group-item col-5 col-xl-5 px-0 font-weight-lessbold">Radial of Feature: </li>
+								<li class="list-group-item col-7 col-xl-7 pl-2 pr-0">1242.413568 m</li>
+							
+								<li class="list-group-item col-5 col-xl-5 px-0 font-weight-lessbold">Coordinates Entered As: </li>
+								<li class="list-group-item col-7 col-xl-7 pl-2 pr-0">
+									decimal degrees 
+								</li>
+							
+							<li class="list-group-item col-5 col-xl-5 px-0 font-weight-lessbold">Collecting Source: </li>
+							<li class="list-group-item col-7 col-xl-7 pl-2 pr-0">wild caught</li>
+						
+								<li class="list-group-item col-5 col-xl-5 px-0 font-weight-lessbold">Collected On: </li>
+							
+							<li class="list-group-item col-7 col-xl-7 pl-2 pr-0">1985-04-16</li>
+						
+							<li class="list-group-item col-5 col-xl-5 px-0 font-weight-lessbold">Verbatim Date: </li>
+							<li class="list-group-item col-7 col-xl-7 pl-2 pr-0">16/4/1985-16/4/1985</li>
+						
+							<li class="list-group-item col-5 col-xl-5 px-0">
+								
+								<span class="my-0 font-weight-lessbold">Collector: </span>
+								
+							</li>
+							
+								<li class="list-group-item col-7 col-xl-7 pl-2 pr-0 font-weight-lessbold"><a href='/agents/Agent.cfm?agent_id=3213'>Judith A. Blake</a></li>
+							
+					</ul>
+				</div>
+				
+				<div class="w-100 float-left px-2">
+					<div class="col-12 px-0 py-1 small90 font-weight-lessbold border-top-gray"> </div>
+					
+				</div>
+			

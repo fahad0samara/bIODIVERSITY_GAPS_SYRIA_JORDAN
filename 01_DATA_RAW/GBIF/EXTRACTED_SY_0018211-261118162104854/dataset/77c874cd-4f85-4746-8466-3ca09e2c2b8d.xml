@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="77c874cd-4f85-4746-8466-3ca09e2c2b8d"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.5281/zenodo.4272771</alternateIdentifier>
+        <alternateIdentifier>9543</alternateIdentifier>
+        <alternateIdentifier>77c874cd-4f85-4746-8466-3ca09e2c2b8d</alternateIdentifier>
+        <alternateIdentifier>10.15468/yetwqb</alternateIdentifier>
+        <alternateIdentifier>urn:lsid:zoobank.org:pub:A431893C-11D8-4480-ABE1-BB65A823C734</alternateIdentifier>
+        <alternateIdentifier>FFA9993F8F6FA775FFA8F0753C46FFF4</alternateIdentifier>
+        <title>Identity of species-group taxa of the Western Palaearctic Clytrini (Coleoptera: Chrysomelidae) described by Maurice Pic and Louis Kocher</title>
+        <creator>
+            <individualName>
+                <givenName>Jan</givenName>
+                <surName>Bezdċk</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Renato</givenName>
+                <surName>Regalin</surName>
+            </individualName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>felipe</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <pubDate>
+                2015-10-15
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Bezdċk, Jan, Regalin, Renato (2015): Identity of species-group taxa of the Western Palaearctic Clytrini (Coleoptera: Chrysomelidae) described by Maurice Pic and Louis Kocher. Acta Entomologica Musei Nationalis Pragae (suppl.) 55: 1-114, DOI: 10.5281/zenodo.4272771</para><para>Abstract. The species-group taxa of the Western Palaearctic Clytrini described by Maurice Pic (132 taxa) and Louis Kocher (11 taxa) are reviewed. The primary type specimens of almost all taxa were examined. The following new taxonomical changes are proposed: Chilotomina maroccana (Pic, 1936), comb. nov. (from Smaragdina) &amp;#61; Ch. erberi Warcha Ł owski, 2000, syn. nov.; Clytra atraphaxidis atraphaxidis (Pallas, 1773) &amp;#61; C. atraphaxidis var. nigromaculata Pic, 1897, syn. nov.; Clytra duodecimmaculata (Fabricius, 1775) &amp;#61; C. bicoloriceps Pic, 1933, syn. nov.; Clytra deþciens Heyden, 1892 &amp;#61; C. nigrocincta var. graeca Pic, 1915, syn. nov. &amp;#61; C. nigrocincta var. multipunctata Pic, 1920, syn. nov. &amp;#61; C. nigrocincta var. subinterrupta Pic, 1920, syn. nov.; Coptocephala destinoi Fairmaire, 1884 &amp;#61; C. fallaciosa var. tambei Pic, 1942, syn. nov.; Coptocephala massiliensis Pic, 1914, stat. nov. &amp;#61; C. linnaeana Petitpierre &amp; Alonso-Zarazaga, 2000, syn. nov.; Coptocephala perrisi (Desbrochers des Loges, 1870), comb. nov. (from Tituboea) &amp;#61; C. kerimii Fairmaire, 1875, syn. nov. &amp;#61; C. bleusei Pic, 1897, syn. nov. &amp;#61; C. sexstigma Pic, 1918, syn. nov. &amp;#61; C. kerimi f. rubriceps Roubal, 1948, syn. nov. &amp;#61; C. holoxantha Peyerimhoff, 1949, syn. nov. &amp;#61; C. schrammi Kocher, 1959, syn. nov.; Coptocephala sefrensis Pic, 1897 &amp;#61; C. metalliconotata Pic, 1933, syn. nov. &amp;#61; C. metalliconotata var. theryi Pic, 1936, syn. nov. &amp;#61; C. rotroui Kocher, 1969, syn. nov.; Labidostomis centrisculpta Pic, 1920 &amp;#61; L. alaiensis Pic, 1920, syn. nov.; Lachnaia (Barathraea) straminipennis (Lucas, 1845) &amp;#61; Barathraea octomaculata Pic, 1895, syn. nov. &amp;#61; Lachnea separata Pic, 1897, syn. nov.; Otiothraea rotroui (Kocher, 1961), comb. nov. (from Cheilotoma); Smaragdina afþnis manicata (Lacordaire, 1848) &amp;#61; Gynandrophthalma manicata Lefèvre, 1872, syn. nov. &amp;#61; Chilotoma reyi var. lucidipes Pic, 1897, syn. nov.; Smaragdina persica (Pic, 1911) &amp;#61; S. mirabilis Romantsov, 2012, syn. nov.; Smaragdina scutellaris (Lefèvre, 1872) &amp;#61; S. furthi Erber &amp; Medvedev, 1999, syn. nov. &amp;#61; S. jordanica Medvedev &amp; Katbeh-Bader, 2002, syn. nov.; Smaragdina xanthaspis (Germar, 1824) &amp;#61; Cyaniris bicoloripes Pic, 1922, syn. nov.; Tituboea arabica (Olivier, 1808) &amp;#61; T. mokattamensis Pic, 1912, syn. nov. &amp;#61; T. subabbreviata Pic, 1912, syn. nov. &amp;#61; T. subabbreviata var. notaticeps Pic, 1912, syn. nov. &amp;#61; T. subabbreviata var. robustior Pic, 1912, syn. nov. &amp;#61; T. subabbreviata var. bisbinotata Pic, 1912, syn. nov.; Tituboea atriceps Pic, 1924, stat. nov. &amp;#61; Antipa minor var. decemmaculata Pic, 1937, syn. nov. &amp;#61; Antipa israelita Medvedev, 1992, syn. nov.; Tituboea biguttata (Olivier, 1791) &amp;#61; Antipa bicoloripes Pic, 1942, syn. nov.; Tituboea cingulata (Lefèvre, 1883) &amp;#61; Antipa arabica var. donceeli Pic, 1929, syn. nov.; Tituboea lefevrei (Pic, 1894), comb. nov. (from Coptocephala) &amp;#61; Antipa arabica var. palaestina Pic, 1929, syn. nov. &amp;#61; A. chikatunovi Lopatin, 1995, syn. nov.; Tituboea mecheriensis Pic, 1895, stat. nov. &amp;#61; T. octopunctata var. hypomelaena Bedel, 1921, syn. nov. &amp;#61; T. tredecimpunctata var. kocheri Pic, 1949, syn. nov. &amp;#61; Macrolenes janczyki Cobos, 1956, syn. nov. &amp;#61; Antipa urikkana Tomov, 1983, syn. nov.; Tituboea paykullii (Lacordaire, 1848) &amp;#61; Antipa testaceipes Pic, 1939, syn. nov. &amp;#61; A. hirsutula Kocher, 1959, syn. nov.; Tituboea saadensis (Pic, 1894) &amp;#61; Coptocephala volatica Normand, 1949, syn. nov. &amp;#61; C. adrarensis Pic, 1942, syn. nov. &amp;#61; Antipa reymondi Kocher, 1956, syn. nov.; Tituboea tredecimpunctata (Desbrochers des Loges, 1870) &amp;#61; T. peyerimhofþ Pic, 1902, syn. nov. Moreover, Coptocephala rubicunda var. massiliensis Pic, 1914, Antipa arabica var. lacordairei Pic, 1929, Titubaea minor var. atriceps Pic, 1924 and Titubaea octopunctata var. mecheriensis Pic, 1895 are elevated to species rank. Coptocephala dilatipes Pic, 1923, whose status was doubtful for many decades, is conħrmed as a valid species. Seven species: Coptocephala dilatipes Pic, 1923; C. normandi Pic, 1914; Tituboea atriceps Pic, 1924; T. lacordairei (Pic, 1929); T. lefevrei (Pic, 1894); T. saadensis (Pic, 1894) and T. testaceiventris Pic, 1913 are redescribed. A lectotype is designated for Clythra perrisi Desbrochers des Loges, 1870. The following varieties are treated as unavailable infrasubspeciħc entities as they were described in papers containing also descriptions of subspecies: Antipa biguttata var. legionis Kocher, 1959; Clytra atraphaxidis var. quinquemaculata Pic, 1920; C. nigrocincta var. cyprica Pic, 1918; C. nigrocincta var. multipunctata Pic, 1920; C. nigrocincta var. subinterrupta Pic, 1920; C. novempunctata var. juncta Pic, 1920; C. valerianae var. drurei Pic, 1920; C. valerianae var. subjuncta Pic, 1920; Coptocephala melanocephala var. andalusiaca Pic, 1918; C. melanocephala var. espanoli Pic, 1933; C. melanocephala var. theryi Pic, 1918; C. rubicunda var. dalmatina Pic, 1918; C. sexstigma var. impressiceps Pic, 1918; Labidostomis arcuata var. arisi Pic, 1920; L. centromaculata var. lineata Pic, 1920; L. centromaculata var. obliterata Pic, 1920; L. centromaculata var. suturella Pic, 1920; L. elegans var. inhumeralis Pic, 1920; L. hybrida var. atlasica Kocher, 1959; L. rufomarginata var. reymondi Kocher, 1959; Titubaea chobauti var. semijuncta Pic, 1918 and T. macropus var. armeniaca Pic, 1918. Infrasubspeciħc Lachnaea lucidicollis var. peyerimhofþ Kocher, 1953 was validated with original authorship by CODINA PADILLA (1958) who adopted L. peyerimhofþ as a species name. Infrasubspeciħc Coptocephala kerimi var. rubriceps Pic, 1916 and Labidostomis elegans var. luristanica Pic, 1920 were validated by ROUBAL (1948) and WARCHA Ł OWSKI (2004) with new authorships. The publication year is corrected for Camptolenes cingulata Lefèvre, 1883 (not 1884) and Gynandrophthalma vaulogeri Pic, 1894 (not 1895). The identities of Tituboea fasciaticeps (Pic, 1929) and T. minor Fairmaire, 1894 are uncertain, and because the deposition of their type specimens is unknown, we treat them as nomina dubia. Because Kocher ̓ s collection of Clytrini (now part of the private collection of Pierre Jolivet) comprises some type specimens of Kocher ̓ s contemporaries Maurice Antoine and Antonio Cobos whose deposition was unknown, their list is also presented. We provide new distribution records for the following countries: Iraq, Israel, Jordan, Morocco, Oman, Saudi Arabia, Syria, and Tunisia.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>new synonymy</keyword>
+            <keyword>Cryptocephalinae</keyword>
+            <keyword>Chrysomelidae</keyword>
+            <keyword>Maurice Pic</keyword>
+            <keyword>Clytrini</keyword>
+            <keyword>Coleoptera</keyword>
+            <keyword>Louis Kocher</keyword>
+            <keyword>lectotype designation</keyword>
+            <keyword>new combination</keyword>
+            <keyword>taxonomy</keyword>
+            <keyword>western Palaearctic Region</keyword>
+            <keyword>redescription</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/FFA9993F8F6FA775FFA8F0753C46FFF4</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/FFA9993F8F6FA775FFA8F0753C46FFF4.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:41Z</dateStamp>
+                <citation>Bezdċk J, Regalin R, felipe (2015). Identity of species-group taxa of the Western Palaearctic Clytrini (Coleoptera: Chrysomelidae) described by Maurice Pic and Louis Kocher. Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.5281/zenodo.4272771 accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="de5a61e2-ef59-450d-be70-fcb241a2d567"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/mqbnga</alternateIdentifier>
+        <alternateIdentifier>https://data.freshwaterbiodiversity.eu/ipt/resource?r=fwm_29_aphaniidae</alternateIdentifier>
+        <title>Fish Occurrence Database of the Family Aphaniidae</title>
+        <creator>
+            <individualName>
+                <givenName>Baran</givenName>
+                <surName>Yogurtcuoglu</surName>
+            </individualName>
+            <organizationName>Hacettepe University</organizationName>
+            <positionName>Scientist</positionName>
+            <address>
+                <city>Ankara</city>
+                <postalCode>06800</postalCode>
+                <country>TURKEY</country>
+            </address>
+            <phone>+90-0-312-297-8039</phone>
+            <electronicMailAddress>yokbaran@gmail.com</electronicMailAddress>
+            <onlineUrl>http://www.biology.hacettepe.edu.tr/tr/doc_dr_baran_yogurtcuoglu-96</onlineUrl>
+            <userId directory="http://orcid.org/">0000-0001-8144-6191</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Joerg</givenName>
+                <surName>Freyhof</surName>
+            </individualName>
+            <organizationName>Museum fuer Naturkunde</organizationName>
+            <address>
+                <city>Berlin</city>
+                <country>GERMANY</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-6762-8615</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Baran</givenName>
+                <surName>Yogurtcuoglu</surName>
+            </individualName>
+            <organizationName>Hacettepe University</organizationName>
+            <positionName>Scientist</positionName>
+            <address>
+                <city>Ankara</city>
+                <country>TURKEY</country>
+            </address>
+            <phone>+90-0-312-297-8039</phone>
+            <electronicMailAddress>yokbaran@gmail.com</electronicMailAddress>
+            <onlineUrl>http://www.biology.hacettepe.edu.tr/tr/doc_dr_baran_yogurtcuoglu-96</onlineUrl>
+            <userId directory="http://orcid.org/">0000-0001-8144-6191</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Baran</givenName>
+                <surName>Yogurtcuoglu</surName>
+            </individualName>
+            <organizationName>Hacettepe University</organizationName>
+            <positionName>Scientist</positionName>
+            <address>
+                <city>Ankara</city>
+                <postalCode>06800</postalCode>
+                <country>TURKEY</country>
+            </address>
+            <phone>+90-0-312-297-8039</phone>
+            <electronicMailAddress>yokbaran@gmail.com</electronicMailAddress>
+            <onlineUrl>http://www.biology.hacettepe.edu.tr/tr/doc_dr_baran_yogurtcuoglu-96</onlineUrl>
+            <userId directory="http://orcid.org/">0000-0001-8144-6191</userId>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Joerg</givenName>
+                <surName>Freyhof</surName>
+            </individualName>
+            <organizationName>Museum fuer Naturkunde</organizationName>
+            <positionName>Scientist</positionName>
+            <address>
+                <city>Berlin</city>
+                <country>GERMANY</country>
+            </address>
+            <electronicMailAddress>Joerg.Freyhof@mfn.berlin</electronicMailAddress>
+            <userId directory="http://orcid.org/">0000-0002-6762-8615</userId>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <pubDate>
+                2020-06-15
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            The database contains 1064 geo-referenced distribution data of fish species of all genera within the family Aphaniidae. The data has been partially downloaded from GBIF, and has been quality checked and is now being uploaded again by providing additional data from published scientific and grey literature as well as from site scale records.
+
+Detailed metadata can be found in the Freshwater Metadatabase (http://data.freshwaterbiodiversity.eu/metadb/bf_mdb_view.php?entryID&amp;#61;FWM_29) and in the Freshwater Metadata Journal (https://doi.org/10.15504/fmj.2020.48).
+        </abstract>
+        <keywordSet>
+            <keyword>rivers</keyword>
+            <keyword>wetlands</keyword>
+            <keyword>generalfreshwater</keyword>
+            <keyword>site records</keyword>
+            <keyword>Aphaniidae</keyword>
+            <keyword>GBIF</keyword>
+            <keyword>taxonomy</keyword>
+            <keyword>lakes</keyword>
+            <keyword>coastalareas</keyword>
+            <keywordThesaurus>N/A</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Biological Classification</keyword>
+            <keyword>Biosphere</keyword>
+            <keywordThesaurus>http://gcmd.nasa.gov/User/difguide/</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Geoscientific Information</keyword>
+            <keyword>Inland Waters</keyword>
+            <keyword>Biota</keyword>
+            <keyword>Location</keyword>
+            <keywordThesaurus>http://gcmd.nasa.gov/User/difguide/iso_topics.html</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <additionalInfo>
+            <para>Detailed metadata can be found in the Freshwater Metadatabase (http://data.freshwaterbiodiversity.eu/metadb/bf_mdb_view.php?entryID=FWM_29) and in the Freshwater Metadata Journal (https://doi.org/10.15504/fmj.2020.48).</para>
+        </additionalInfo>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">http://data.freshwaterbiodiversity.eu/metadb/showfmjarticle.php?dbcode=FWM_29</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://data.freshwaterbiodiversity.eu/ipt/archive.do?r=fwm_29_aphaniidae</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Global coverage</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-6.967</westBoundingCoordinate>
+                    <eastBoundingCoordinate>69.717</eastBoundingCoordinate>
+                    <northBoundingCoordinate>45.783</northBoundingCoordinate>
+                    <southBoundingCoordinate>7.967</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1877
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2020
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Fish</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Baran</givenName>
+                <surName>Yogurtcuoglu</surName>
+            </individualName>
+            <organizationName>Department of Biology, Beytepe, Hacettepe University</organizationName>
+            <positionName>Scientist</positionName>
+            <address>
+                <city>Ankara</city>
+                <postalCode>06800</postalCode>
+                <country>TURKEY</country>
+            </address>
+            <phone>+90-0-312-297-8039</phone>
+            <electronicMailAddress>yokbaran@gmail.com</electronicMailAddress>
+            <onlineUrl>http://www.biology.hacettepe.edu.tr/tr/doc_dr_baran_yogurtcuoglu-96</onlineUrl>
+            <userId directory="http://orcid.org/">0000-0001-8144-6191</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Commonly used series of methods steps regarding fish (e.g. sampling, identification, data management).</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>data from sampling, international &amp; national projects, general data compilation, literature survey</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>data from sampling, international &amp; national projects, general data compilation, literature survey</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>Many of the occurrence data were controlled by the barcoding results of Geiger et al. (2014) as well as our own unpublished molecular data.</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+            <project >
+                <title>no specific project</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Baran</givenName>
+                    <surName>Yogurtcuoglu</surName>
+                    </individualName>
+            <userId directory="http://orcid.org/">0000-0001-8144-6191</userId>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <abstract>
+                    <para>Some of the data that come from sampling have been collected by national and international projects that were funded by ministries, research institutes or universities.</para>
+                </abstract>
+                <funding>
+                    <para></para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:49Z</dateStamp>
+                <citation>Yogurtcuoglu B, Freyhof J (2020). Fish Occurrence Database of the Family Aphaniidae. BioFresh. Occurrence dataset https://doi.org/10.15468/mqbnga accessed via GBIF.org on 2026-11-26.</citation>
+                <bibliography>
+                <citation identifier="https://doi.org/NN">Freyhof, J. &amp; Yogurtcuoglu, B. , 2020. A proposal for a new generic structure of the killifish family Aphaniidae, with the description of Aphaniops teimorii (Teleostei: Cyprinodontiformes). Zootaxa. (in press)</citation>
+                </bibliography>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

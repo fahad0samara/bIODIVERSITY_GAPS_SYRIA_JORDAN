@@ -1,0 +1,57 @@
+[
+  {
+    "name": "repository",
+    "url": "https://hollisarchives.lib.harvard.edu/repositories/mcz",
+    "status": 202,
+    "final_url": "https://hollisarchives.lib.harvard.edu/repositories/mcz",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "text_chars": 0,
+    "relevant_links": [],
+    "title_preview": ""
+  },
+  {
+    "name": "christiansen",
+    "url": "https://hollisarchives.lib.harvard.edu/repositories/mcz/resources?q%5B%5D=Christiansen",
+    "status": 202,
+    "final_url": "https://hollisarchives.lib.harvard.edu/repositories/mcz/resources?q%5B%5D=Christiansen",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "text_chars": 0,
+    "relevant_links": [],
+    "title_preview": ""
+  },
+  {
+    "name": "entomology",
+    "url": "https://hollisarchives.lib.harvard.edu/repositories/mcz/resources?q%5B%5D=Entomology",
+    "status": 202,
+    "final_url": "https://hollisarchives.lib.harvard.edu/repositories/mcz/resources?q%5B%5D=Entomology",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "text_chars": 0,
+    "relevant_links": [],
+    "title_preview": ""
+  },
+  {
+    "name": "field_notes",
+    "url": "https://hollisarchives.lib.harvard.edu/repositories/mcz/resources?q%5B%5D=field+notes",
+    "status": 202,
+    "final_url": "https://hollisarchives.lib.harvard.edu/repositories/mcz/resources?q%5B%5D=field+notes",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "text_chars": 0,
+    "relevant_links": [],
+    "title_preview": ""
+  },
+  {
+    "name": "specimen_ledger",
+    "url": "https://hollisarchives.lib.harvard.edu/repositories/mcz/resources?q%5B%5D=specimen+ledger",
+    "status": 202,
+    "final_url": "https://hollisarchives.lib.harvard.edu/repositories/mcz/resources?q%5B%5D=specimen+ledger",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "text_chars": 0,
+    "relevant_links": [],
+    "title_preview": ""
+  }
+]

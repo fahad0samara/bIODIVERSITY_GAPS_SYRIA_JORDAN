@@ -1,0 +1,235 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/1706038231",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:19.679069+00:00",
+  "data": {
+    "key": 1706038231,
+    "datasetKey": "9368f520-0e2d-11de-b8e6-b8a03c50a862",
+    "publishingOrgKey": "24c3dc90-822b-11d8-b7ed-b8a03c50a862",
+    "installationKey": "834a30a5-9170-415c-8411-ea85db9157fb",
+    "hostingOrganizationKey": "17fba53b-3c1b-4689-82e1-4d66ad4f445c",
+    "publishingCountry": "PL",
+    "protocol": "EML",
+    "lastCrawled": "2026-11-26T01:35:51.399+00:00",
+    "lastParsed": "2026-11-26T01:36:29.986+00:00",
+    "crawlId": 391,
+    "extensions": {},
+    "basisOfRecord": "LIVING_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "426Q",
+          "name": "Daucus L.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "formattedName": "<i>Daucus</i> L."
+        },
+        "acceptedUsage": {
+          "key": "426Q",
+          "name": "Daucus L.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "formattedName": "<i>Daucus</i> L."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "B7VXH",
+            "name": "Apiales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "6KC",
+            "name": "Apiaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "J5W",
+            "name": "Apioideae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "VC2R8",
+            "name": "Scandiceae",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "VC9GP",
+            "name": "Daucinae",
+            "rank": "SUBTRIBE"
+          },
+          {
+            "key": "426Q",
+            "name": "Daucus",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "3034740",
+          "name": "Daucus L.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "formattedName": "<i>Daucus</i> L."
+        },
+        "acceptedUsage": {
+          "key": "3034740",
+          "name": "Daucus L.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "formattedName": "<i>Daucus</i> L."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1351",
+            "name": "Apiales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "6720",
+            "name": "Apiaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3034740",
+            "name": "Daucus",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 3034740,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 1351,
+    "familyKey": 6720,
+    "genusKey": 3034740,
+    "acceptedTaxonKey": 3034740,
+    "scientificName": "Daucus L.",
+    "scientificNameAuthorship": "L.",
+    "acceptedScientificName": "Daucus L.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Apiales",
+    "family": "Apiaceae",
+    "genus": "Daucus",
+    "taxonRank": "GENUS",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.91,
+    "decimalLongitude": 35.95,
+    "coordinateUncertaintyInMeters": 8000.0,
+    "elevation": 645.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.11_1",
+        "name": "Lattakia"
+      },
+      "level2": {
+        "gid": "SYR.11.3_1",
+        "name": "Latakia"
+      }
+    },
+    "year": 1999,
+    "month": 7,
+    "day": 29,
+    "eventDate": "1999-07-29",
+    "startDayOfYear": 210,
+    "endDayOfYear": 210,
+    "issues": [
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "INSTITUTION_MATCH_NONE"
+    ],
+    "modified": "2017-10-06T19:11:56.797+00:00",
+    "lastInterpreted": "2026-11-26T01:36:29.986+00:00",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "POL030254013"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "preparations": "field collection",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "POL030254013",
+    "institutionID": "IHAR",
+    "http://unknown.org/crawl_attempt": "391",
+    "institutionCode": "IHAR",
+    "locality": "Kassab, Latakia 65N",
+    "ownerInstitutionCode": "IHAR",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "gbifID": "1706038231",
+    "occurrenceID": "POL030254013"
+  }
+}

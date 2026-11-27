@@ -1,0 +1,23 @@
+{
+  "phase": 67,
+  "status": "PASS",
+  "files_hashed": 2,
+  "manifest_verified": true,
+  "gmail_send_operation": "SUCCESS",
+  "gmail_message_id": "1a218c7e89052067",
+  "gmail_metadata_retrieval": "VERIFIED",
+  "gmail_label_ids": [
+    "SENT"
+  ],
+  "sender": "fahadsamara17@gmail.com",
+  "to": [
+    "mcz_entomology@fas.harvard.edu",
+    "mcz_collections_operations@oeb.harvard.edu"
+  ],
+  "cc": [
+    "mayrlib@oeb.harvard.edu"
+  ],
+  "external_message_submitted": true,
+  "recipient_inbox_delivery_verified": false,
+  "reply_received": false
+}

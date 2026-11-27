@@ -1,0 +1,44 @@
+{
+  "phase": 23,
+  "phase_name": "Literature Abstract Screening and Regional Evidence Triage",
+  "created_utc": "2026-11-26T08:09:03.439411+00:00",
+  "title_candidate_rows": 156,
+  "unique_openalex_works": 156,
+  "metadata_fetch_success": 156,
+  "metadata_fetch_errors": 0,
+  "abstracts_available": 52,
+  "abstract_taxon_exact_matches": 43,
+  "screening_class_counts": {
+    "NO_ABSTRACT_AVAILABLE": 95,
+    "ABSTRACT_TAXON_NO_REGIONAL_SIGNAL": 35,
+    "REGIONAL_SIGNAL_NO_EXACT_TAXON_IN_ABSTRACT": 10,
+    "NO_EXACT_TAXON_OR_REGION_SIGNAL": 7,
+    "ABSTRACT_TAXON_AND_STRONG_REGIONAL_SIGNAL": 6,
+    "ABSTRACT_TAXON_AND_BROAD_REGIONAL_SIGNAL": 2,
+    "BROAD_REGION_SIGNAL_NO_EXACT_TAXON_IN_ABSTRACT": 1
+  },
+  "regional_taxon_match_candidate_rows": 8,
+  "regional_taxon_match_unique_taxa": 7,
+  "open_access_pdf_review_candidates": 0,
+  "taxa_with_any_regional_taxon_match": 7,
+  "ecological_traits_verified": 0,
+  "iucn_assessments_verified": 0,
+  "full_text_downloaded": 0,
+  "upstream_manifest_entries": {
+    "20": 11,
+    "21": 12,
+    "22": 15
+  },
+  "upstream_manifest_failures_before": {
+    "20": 0,
+    "21": 0,
+    "22": 0
+  },
+  "upstream_manifest_failures_after": {
+    "20": 0,
+    "21": 0,
+    "22": 0
+  },
+  "status": "PARTIAL_AUTOMATED_ABSTRACT_SCREEN_ONLY",
+  "limitations": "OpenAlex abstracts are metadata summaries, not necessarily primary sources. Automated exact-name/region/keyword flags require manual full-text and locality review. Open-access PDF links are queued only; no PDF was downloaded or redistributed. No habitat, diet, range, threat status or site occupancy is asserted."
+}

@@ -1,0 +1,29 @@
+{
+  "phase": 21,
+  "phase_name": "Taxonomic Reconciliation and Conservation Evidence Readiness",
+  "created_utc": "2026-11-26T08:01:18.671307+00:00",
+  "source_site_taxon_rows": 3396,
+  "unique_source_taxon_keys": 2262,
+  "site_taxon_rows_with_colxr": 3396,
+  "colxr_checklist": "Catalogue of Life eXtended Release",
+  "colxr_checklist_key": "7ddf754f-d193-4cc9-b351-99906754a03b",
+  "colxr_api": "https://api.gbif.org/v2/species/match",
+  "colxr_match_status_counts": {
+    "MATCHED": 1992,
+    "REVIEW_MATCH": 200,
+    "SYNONYM_MATCH_REVIEW": 66,
+    "NO_MATCH": 4
+  },
+  "taxonomic_review_queue_taxa": 270,
+  "iucn_independently_verified_taxa": 0,
+  "iucn_limitation": "IUCN API requires a registered API key; none was available or used. GBIF category fields are unverified leads only.",
+  "phase20_manifest_entries_before": 11,
+  "phase20_failures_before": 0,
+  "phase20_manifest_entries_after": 11,
+  "phase20_failures_after": 0,
+  "interpretation": "COL XR name reconciliation is not expert taxonomic validation or ecological evidence. Historical GBIF records do not prove current occupancy, abundance, habitat use, or absence.",
+  "status": "PASS_WITH_TAXONOMIC_AND_IUCN_LIMITATIONS",
+  "ecological_trait_evidence_status": "NOT_ASSESSED_IN_PHASE21",
+  "ecological_trait_records_verified": 0,
+  "scope_clarification": "Phase 21 performs taxonomic reconciliation and establishes a conservation verification queue. It does not yet validate habitat, diet, reproduction, or regional ecological traits; these require a separate ecological evidence phase."
+}

@@ -1,0 +1,220 @@
+{
+  "name": "Varanus griseus",
+  "checklist": "COL_XR",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Varanus+griseus&checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:38:04.014125+00:00",
+  "response": {
+    "usage": {
+      "key": "7FFVK",
+      "name": "Varanus griseus (Daudin, 1803)",
+      "canonicalName": "Varanus griseus",
+      "authorship": "(Daudin, 1803)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Varanus",
+      "specificEpithet": "griseus",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Varanus</i> <i>griseus</i> (Daudin, 1803)"
+    },
+    "classification": [
+      {
+        "key": "CS5HF",
+        "name": "Eukaryota",
+        "rank": "DOMAIN"
+      },
+      {
+        "key": "N",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "CH2",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "8V4V3",
+        "name": "Vertebrata",
+        "rank": "SUBPHYLUM"
+      },
+      {
+        "key": "8V4V5",
+        "name": "Gnathostomata",
+        "rank": "INFRAPHYLUM"
+      },
+      {
+        "key": "8VVWB",
+        "name": "Osteichthyes",
+        "rank": "PARVPHYLUM"
+      },
+      {
+        "key": "9CK8W",
+        "name": "Tetrapoda",
+        "rank": "MEGACLASS"
+      },
+      {
+        "key": "RP",
+        "name": "Reptilia",
+        "rank": "CLASS"
+      },
+      {
+        "key": "45C",
+        "name": "Squamata",
+        "rank": "ORDER"
+      },
+      {
+        "key": "V7J5V",
+        "name": "Autarchoglossa",
+        "rank": "SUBORDER"
+      },
+      {
+        "key": "6273W",
+        "name": "Varanidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "85WS",
+        "name": "Varanus",
+        "rank": "GENUS"
+      },
+      {
+        "key": "7FFVK",
+        "name": "Varanus griseus",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; nextMatch=5",
+      "timeTaken": 9,
+      "alternatives": [
+        {
+          "usage": {
+            "key": "7FG9F",
+            "name": "Varanus tristis Schlegel, 1839",
+            "canonicalName": "Varanus tristis",
+            "authorship": "Schlegel, 1839",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Varanus",
+            "specificEpithet": "tristis",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Varanus</i> <i>tristis</i> Schlegel, 1839"
+          },
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "9CK8W",
+              "name": "Tetrapoda",
+              "rank": "MEGACLASS"
+            },
+            {
+              "key": "RP",
+              "name": "Reptilia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "45C",
+              "name": "Squamata",
+              "rank": "ORDER"
+            },
+            {
+              "key": "V7J5V",
+              "name": "Autarchoglossa",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "6273W",
+              "name": "Varanidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "85WS",
+              "name": "Varanus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "7FG9F",
+              "name": "Varanus tristis",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 10,
+            "note": "Similarity: name=5; authorship=0; classification=-2; rank=6; status=1; score=10",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "LEAST_CONCERN",
+              "statusCode": "LC",
+              "sourceId": "83779050"
+            }
+          ],
+          "synonym": false,
+          "left": 2408454,
+          "right": 2408456
+        }
+      ],
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 9,
+        "nameParse": 0,
+        "luceneMatch": 9
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "LEAST_CONCERN",
+        "statusCode": "LC",
+        "sourceId": "62252"
+      }
+    ],
+    "environments": [
+      "TERRESTRIAL"
+    ],
+    "synonym": false,
+    "left": 2408424,
+    "right": 2408429
+  }
+}

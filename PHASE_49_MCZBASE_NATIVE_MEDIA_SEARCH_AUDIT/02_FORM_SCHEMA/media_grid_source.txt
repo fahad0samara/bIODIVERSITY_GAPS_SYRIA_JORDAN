@@ -1,0 +1,33 @@
+1156: 							
+1157: 							{ name: 'remarks', type: 'string' },
+1158: 							{ name: 'spectrometer', type: 'string' },
+1159: 							{ name: 'light_source', type: 'string' },
+1160: 							{ name: 'spectrometer_reading_location', type: 'string' },
+1161: 							{ name: 'height', type: 'string' },
+1162: 							{ name: 'width', type: 'string' },
+1163: 							{ name: 'preview_uri', type: 'string' },
+1164: 							{ name: 'media_uri', type: 'string' }
+1165: 						],
+1166: 						updaterow: function (rowid, rowdata, commit) {
+1167: 							commit(true);
+1168: 						},
+1169: 						root: 'mediaRecord',
+1170: 						id: 'media_id',
+1171: 						url: '/media/component/search.cfc?' + $('#searchForm').serialize(),
+1172: 						timeout: 60000,  // units not specified, miliseconds? 
+1173: 						loadError: function(jqXHR, textStatus, error) { 
+1174: 							$("#overlay").hide();
+1175: 							handleFail(jqXHR,textStatus,error,"running media search");
+1176: 						},
+1177: 						async: true
+1178: 					};
+1179: 			
+1180: 					var dataAdapter = new $.jqx.dataAdapter(search);
+1181: 					var initRowDetails = function (index, parentElement, gridElement, datarecord) {
+1182: 						// could create a dialog here, but need to locate it later to hide/show it on row details opening/closing and not destroy it.
+1183: 						var details = $($(parentElement).children()[0]);
+1184: 						details.html("<div id='rowDetailsTarget" + index + "'></div>");
+1185: 			
+1186: 						createRowDetailsDialog('searchResultsGrid','rowDetailsTarget',datarecord,index);
+1187: 						// Workaround, expansion sits below row in zindex.
+1188: 						var maxZIndex = getMaxZIndex();

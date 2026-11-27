@@ -1,0 +1,43 @@
+{
+  "phase": "80",
+  "independent_verification": "PASS",
+  "manifest_checks": [
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_80_EXECUTIVE_PRESENTATION\\01_PRESENTATION\\SYRIA_JORDAN_BIODIVERSITY_EXECUTIVE_BRIEFING_AR.pptx",
+      "exists": true,
+      "bytes_match": true,
+      "sha256_match": true
+    },
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_80_EXECUTIVE_PRESENTATION\\03_QA_AND_MANIFEST\\PHASE_80_QA.json",
+      "exists": true,
+      "bytes_match": true,
+      "sha256_match": true
+    },
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_80_EXECUTIVE_PRESENTATION\\03_QA_AND_MANIFEST\\build_phase80_presentation.py",
+      "exists": true,
+      "bytes_match": true,
+      "sha256_match": true
+    },
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_80_EXECUTIVE_PRESENTATION\\README.md",
+      "exists": true,
+      "bytes_match": true,
+      "sha256_match": true
+    },
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_80_EXECUTIVE_PRESENTATION\\03_QA_AND_MANIFEST\\verify_phase80_independently.py",
+      "exists": true,
+      "bytes_match": true,
+      "sha256_match": true
+    }
+  ],
+  "slide_count": 13,
+  "embedded_media_count": 11,
+  "pptx_zip_test": "PASS",
+  "slide_2_has_correct_total": true,
+  "slide_2_old_incorrect_total_absent": true,
+  "limitations_mentioned": true,
+  "next_steps_mentioned": true
+}

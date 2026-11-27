@@ -1,0 +1,37 @@
+{
+  "created_utc": "2026-11-26T06:06:02.349129+00:00",
+  "scope": "Phase 05 source stratification deliverables and exact Phase 04 spatial grid input",
+  "files_count": 6,
+  "files": [
+    {
+      "path": "PHASE_05_SOURCE_BIAS_STRATIFICATION\\00_CONTROL\\build_phase05_manifest.py",
+      "bytes": 1188,
+      "sha256": "5e2591c6c5714fd1f241018d4be93eae61e0fece0f534efd613a6c42df67f1b7"
+    },
+    {
+      "path": "PHASE_05_SOURCE_BIAS_STRATIFICATION\\01_SOURCE_STRATIFICATION\\build_source_bias_maps.py",
+      "bytes": 6323,
+      "sha256": "d2657adc34d947eaaf6ceff5a9f89db5f821f99d0346a81937b8f19ed37bf189"
+    },
+    {
+      "path": "PHASE_05_SOURCE_BIAS_STRATIFICATION\\01_SOURCE_STRATIFICATION\\HEX_SOURCE_BIAS_PROFILE.csv",
+      "bytes": 210011,
+      "sha256": "bbeb3007a76556ef861350df0eb80bcea92aaaf999b4913638bf7602f63f34c2"
+    },
+    {
+      "path": "PHASE_05_SOURCE_BIAS_STRATIFICATION\\01_SOURCE_STRATIFICATION\\SOURCE_BIAS_STRATIFICATION_REPORT.md",
+      "bytes": 853,
+      "sha256": "bec5a7fb84fa5f9a66e0b7a1ba583c638730b33daffdab46daf080e9ffd088b8"
+    },
+    {
+      "path": "PHASE_05_SOURCE_BIAS_STRATIFICATION\\01_SOURCE_STRATIFICATION\\SOURCE_BIAS_STRATIFICATION_SUMMARY.json",
+      "bytes": 1308,
+      "sha256": "417000abfb30294f14f091b9559100e6f10e204704363a30621a6f52f955af14"
+    },
+    {
+      "path": "PHASE_04_SPATIAL_COVERAGE_EXPLORATION\\01_HEX_COVERAGE\\SYRIA_GBIF_10KM_HEX_COVERAGE.gpkg",
+      "bytes": 815104,
+      "sha256": "88fa3019ed3f4c46928a07122c6c9c694d54a28446b20998d12b6bc0404e8ed0"
+    }
+  ]
+}

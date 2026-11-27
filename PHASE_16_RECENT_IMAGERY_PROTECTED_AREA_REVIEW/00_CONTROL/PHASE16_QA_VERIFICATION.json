@@ -1,0 +1,36 @@
+{
+  "status": "PASS_WITH_COVERAGE_AND_LEGAL_REVIEW_LIMITATIONS",
+  "candidate_rows": 57,
+  "unique_candidate_ids": 57,
+  "sites_with_sentinel2_scene_footprint": 51,
+  "sites_without_scene_footprint": 6,
+  "protected_area_features_retrieved": 120,
+  "sites_with_polygon_or_point_review_flags": 5,
+  "candidate_gpkg_invalid_geometries": 0,
+  "all_permissions_unknown": true,
+  "all_safety_unknown": true,
+  "all_sites_not_approved": true,
+  "phase15_manifest_post": {
+    "files": 11,
+    "failures": [],
+    "all_pass": true
+  },
+  "sites_requiring_protected_area_followup": [
+    "SY-P13-039",
+    "SY-P13-031",
+    "SY-P13-056",
+    "SY-P13-046",
+    "SY-P13-010"
+  ],
+  "sites_without_scene_in_bounded_catalogue_query": [
+    "SY-P13-040",
+    "SY-P13-007",
+    "SY-P13-012",
+    "SY-P13-026",
+    "SY-P13-003",
+    "SY-P13-030"
+  ],
+  "scene_catalogue_result_cap": 100,
+  "habitat_interpretation": "Preview imagery only; no pixel-level habitat classification or formal visual suitability decision.",
+  "protected_area_intersections_confirmed": 0
+}

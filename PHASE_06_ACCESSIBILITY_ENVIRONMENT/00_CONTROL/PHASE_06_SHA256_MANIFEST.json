@@ -1,0 +1,118 @@
+{
+  "created_utc": "2026-11-26T06:13:22.087156+00:00",
+  "scope": "Phase 06 acquisition, processing, covariates, QA, report and generated maps",
+  "files_count": 22,
+  "total_bytes": 671547396,
+  "files": [
+    {
+      "path": "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\00_CONTROL\\build_phase06_manifest.py",
+      "bytes": 1140,
+      "sha256": "9f9cfd4f7a53e802c75884e4b3210df75026903973ec6c50d24430f9fe8f675d"
+    },
+    {
+      "path": "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\00_CONTROL\\PHASE_06_QA_VERIFICATION.json",
+      "bytes": 445,
+      "sha256": "f938ccec35fa07df61cc77a338da6203f3b08a1b5a9139b85809e8a7cd996ec3"
+    },
+    {
+      "path": "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\00_CONTROL\\verify_phase06.py",
+      "bytes": 1843,
+      "sha256": "2da2318017d8209a2fb5286937a14802a6f6bfb020e7e5dfe6d9cef5bbed222b"
+    },
+    {
+      "path": "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\01_ACQUISITION\\acquire_accessibility_data.py",
+      "bytes": 2642,
+      "sha256": "dcf210abdbe6a37dd5515489255e48b9fad4278149ae5aeb8fece66f85cb056e"
+    },
+    {
+      "path": "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\01_ACQUISITION\\PHASE06_ACQUISITION_LOG.json",
+      "bytes": 1944,
+      "sha256": "e9acdc5f856d840d9d988b4ebf447a7caaefda74f4d489a032981854a2557729"
+    },
+    {
+      "path": "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\01_ACQUISITION\\syr_pd_2020_1km.tif",
+      "bytes": 1195457,
+      "sha256": "1e2f69d5b572e81b18ce5f137eaa38e872a28ce5c2709fb292bee63db38c095f"
+    },
+    {
+      "path": "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\01_ACQUISITION\\syria-latest-free.gpkg.zip",
+      "bytes": 208651290,
+      "sha256": "bae19597418874645199d71b8d0f602f082d4cf6cdc8b29eeec3bc3f71c6f6e2"
+    },
+    {
+      "path": "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\02_PROCESSING\\build_hex_accessibility_covariates.py",
+      "bytes": 7007,
+      "sha256": "baad9a9355fcfc5dfe8121507816ac6a3fa6917d1811955392d0033f98d9f074"
+    },
+    {
+      "path": "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\02_PROCESSING\\evaluate_spatial_accessibility_associations.py",
+      "bytes": 2041,
+      "sha256": "0cbec90b7a819cde81bf0af60e260a8556c276e32a3e56e07b5755425c1483d3"
+    },
+    {
+      "path": "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\02_PROCESSING\\inspect_osm_and_population.py",
+      "bytes": 985,
+      "sha256": "beb787b5fe1705269dd922a6ed51c9461337c04f5e7cf0dbe19cde754106a713"
+    },
+    {
+      "path": "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\02_PROCESSING\\source_stratified_covariate_tests.py",
+      "bytes": 1486,
+      "sha256": "6be568d3aa1a89fa2ce8a7af499b402855a404fc0bfe8a40f61526e30edf0152"
+    },
+    {
+      "path": "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\02_PROCESSING\\syria_osm_latest.gpkg",
+      "bytes": 458285056,
+      "sha256": "f16121b28ff07b50c3a3fded08c9370782a7bbcee56594bfb967e5c7d0e17fd1"
+    },
+    {
+      "path": "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\03_HEX_COVARIATES\\ACCESSIBILITY_ENVIRONMENT_COVARIATE_SUMMARY.json",
+      "bytes": 1289,
+      "sha256": "a63451653ff21d811900f5f0e8695a17c85b38ade607e46044d3b8fa619b82ed"
+    },
+    {
+      "path": "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\03_HEX_COVARIATES\\SOURCE_STRATIFIED_COVARIATE_TESTS.csv",
+      "bytes": 894,
+      "sha256": "1dd7868960e5cae657edd7d3fef57407d2c73747c899792e505226c98a58c4b2"
+    },
+    {
+      "path": "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\03_HEX_COVARIATES\\SOURCE_STRATIFIED_COVARIATE_TESTS.json",
+      "bytes": 2118,
+      "sha256": "50f32e7c506c2f359d576e60554b21d30ce7d298f252597f89647b9f6b81c44c"
+    },
+    {
+      "path": "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\03_HEX_COVARIATES\\SPATIAL_ACCESSIBILITY_ASSOCIATION_SUMMARY.json",
+      "bytes": 2158,
+      "sha256": "b60780a7f2b1104b23b43b083358579b736371f4a5712eabfe003981783f9021"
+    },
+    {
+      "path": "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\03_HEX_COVARIATES\\SPATIAL_ACCESSIBILITY_ASSOCIATIONS.csv",
+      "bytes": 945,
+      "sha256": "6c44be13bb8a50882aee741e246f2a525273ebbf42d08d43440e8333d6b9627a"
+    },
+    {
+      "path": "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\03_HEX_COVARIATES\\SYRIA_GBIF_HEX_ACCESSIBILITY_ENVIRONMENT_COVARIATES.csv",
+      "bytes": 422448,
+      "sha256": "efaf9b9fcdbb063289b5fd0d0774626b1ea8e98d207129a0cc053fc6585ed62a"
+    },
+    {
+      "path": "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\03_HEX_COVARIATES\\SYRIA_GBIF_HEX_ACCESSIBILITY_ENVIRONMENT_COVARIATES.gpkg",
+      "bytes": 937984,
+      "sha256": "827eb4778c04fda3d87a1bb4db22852ff908c1c2054544954c56d4435856a3cf"
+    },
+    {
+      "path": "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\PHASE_06_REPORT.md",
+      "bytes": 5179,
+      "sha256": "502a15f3b849e6fc3ee89fdc7c6439bbf2b220d24ff0d1d0cec2507b0e10a299"
+    },
+    {
+      "path": "04_MAPS\\SYRIA_GBIF_10KM_HEX_OSM_ROAD_DENSITY.png",
+      "bytes": 1028135,
+      "sha256": "17c1c160457c2f4bbcb136540101fc1e3f66913e040bacaedd029ab068d790e9"
+    },
+    {
+      "path": "04_MAPS\\SYRIA_GBIF_10KM_HEX_WORLDPOP_DENSITY.png",
+      "bytes": 994910,
+      "sha256": "9a19c69f30704c66f5b59b0e1a46bb6a32922be688b85528485f556b7ebc9c80"
+    }
+  ]
+}

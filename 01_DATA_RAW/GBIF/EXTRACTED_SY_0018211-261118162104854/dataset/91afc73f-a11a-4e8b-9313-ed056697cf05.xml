@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="91afc73f-a11a-4e8b-9313-ed056697cf05"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/jdyzsd</alternateIdentifier>
+        <title>Estonian University of Life Sciences Institute of Agricultural and Environmental Sciences Department of Plant Protection</title>
+        <creator>
+            <individualName>
+                <givenName>Kadri</givenName>
+                <surName>Pärtel</surName>
+            </individualName>
+            <positionName>Curator</positionName>
+            <electronicMailAddress>kadri.partel@emu.ee</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-3162-8269</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Kadri</givenName>
+                <surName>Pärtel</surName>
+            </individualName>
+            <positionName>Curator</positionName>
+            <electronicMailAddress>kadri.partel@emu.ee</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-3162-8269</userId>
+        </metadataProvider>
+        <language>ENGLISH</language>
+        <abstract>
+            In 1922 the Phytopathological Experimental Station at the Tartu University was established by the professor of botany Feodor Bucholtz (1872-1924) and later taken over by Professor Elmar Leppik (Lepik). The mycological collection was necessary for determination of local plant diseases and it started with a purchase of ca 2500 specimens of microfungi collected by A. Bäumler mainly in Slovakia. Later the collection was supplemented with local material and by acquisitions and donations from several European countries, with exsiccates and specimens for comparison. The most notable European mycologists represented in the collection are E. Kari, A. Kirulis, K. Linkola, F. Petrak, J Smarods, K. Stares and others. The collection also includes the herbarium of F. Bucholtz (almost 5,000 specimens) and the fungi collected by E. Lep(p)ik largely from Estonia in 1922 – 1944. In the last half-century Anne-Liis Sõmermaa and others have added fungi gathered from Estonia. Exciccates from elsewhere account for about half of about 23,000 collection specimens. Comprehensive historical review of the collection was compiled by E. Parmasto (2011).
+        </abstract>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://kogud.emu.ee/?p=2&amp;id=10</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://s3.hpc.ut.ee/plutof-public/original/98daa725-df9e-47c6-909f-11763669e7c2.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Kadri</givenName>
+                <surName>Pärtel</surName>
+            </individualName>
+            <positionName>Curator</positionName>
+            <electronicMailAddress>kadri.partel@emu.ee</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-3162-8269</userId>
+        </contact>
+
+            <project >
+                <title></title>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para></para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:38Z</dateStamp>
+                <citation>Pärtel K. Estonian University of Life Sciences Institute of Agricultural and Environmental Sciences Department of Plant Protection. Estonian University of Life Sciences. Occurrence dataset https://doi.org/10.15468/jdyzsd accessed via GBIF.org on 2026-11-26.</citation>
+                <resourceLogoUrl>https://s3.hpc.ut.ee/plutof-public/original/17bdf701-97e7-4e58-8078-749754675d15.jpg</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

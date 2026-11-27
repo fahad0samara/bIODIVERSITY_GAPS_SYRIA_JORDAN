@@ -1,0 +1,277 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/5758906028",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:51.779374+00:00",
+  "data": {
+    "key": 5758906028,
+    "datasetKey": "5ec402f8-fc72-41e0-bc29-8451d920db3c",
+    "publishingOrgKey": "be281c7f-7c79-4152-886d-306804ad4d8c",
+    "installationKey": "17a83780-3060-4851-9d6f-029d5fcb81c9",
+    "hostingOrganizationKey": "fbca90e3-8aed-48b1-84e3-369afbd000ce",
+    "publishingCountry": "IE",
+    "protocol": "EML",
+    "lastCrawled": "2026-11-25T20:44:38.411+00:00",
+    "lastParsed": "2026-11-25T20:46:09.042+00:00",
+    "crawlId": 120,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Polypodium australe Fée",
+          "http://rs.tdwg.org/dwc/terms/family": "Polypodiaceae",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "current",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "C2D9A7B1-549F-45B9-8969-A4193B82629C"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "785L5",
+          "name": "Polypodium australe Fée",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Fée",
+          "genericName": "Polypodium",
+          "specificEpithet": "australe",
+          "formattedName": "<i>Polypodium</i> <i>australe</i> Fée"
+        },
+        "acceptedUsage": {
+          "key": "77TDC",
+          "name": "Polypodium cambricum L.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "genericName": "Polypodium",
+          "specificEpithet": "cambricum",
+          "formattedName": "<i>Polypodium</i> <i>cambricum</i> L."
+        },
+        "taxonomicStatus": "AMBIGUOUS_SYNONYM",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "GV",
+            "name": "Polypodiopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "3VL",
+            "name": "Polypodiales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "627JZ",
+            "name": "Polypodiaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "B8X4C",
+            "name": "Polypodioideae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "63MZ9",
+            "name": "Polypodium",
+            "rank": "GENUS"
+          },
+          {
+            "key": "77TDC",
+            "name": "Polypodium cambricum",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "SCIENTIFIC_NAME_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "7127221",
+          "name": "Polypodium australe Fée",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Fée",
+          "genericName": "Polypodium",
+          "specificEpithet": "australe",
+          "formattedName": "<i>Polypodium</i> <i>australe</i> Fée"
+        },
+        "acceptedUsage": {
+          "key": "5274944",
+          "name": "Polypodium cambricum L.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "genericName": "Polypodium",
+          "specificEpithet": "cambricum",
+          "formattedName": "<i>Polypodium</i> <i>cambricum</i> L."
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "7228684",
+            "name": "Polypodiopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "392",
+            "name": "Polypodiales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "2368",
+            "name": "Polypodiaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2650111",
+            "name": "Polypodium",
+            "rank": "GENUS"
+          },
+          {
+            "key": "5274944",
+            "name": "Polypodium cambricum",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "SCIENTIFIC_NAME_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 7127221,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 7228684,
+    "orderKey": 392,
+    "familyKey": 2368,
+    "genusKey": 2650111,
+    "speciesKey": 5274944,
+    "acceptedTaxonKey": 5274944,
+    "scientificName": "Polypodium australe Fée",
+    "scientificNameAuthorship": "Fée",
+    "acceptedScientificName": "Polypodium cambricum L.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Polypodiales",
+    "family": "Polypodiaceae",
+    "genus": "Polypodium",
+    "species": "Polypodium cambricum",
+    "genericName": "Polypodium",
+    "specificEpithet": "australe",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "SYNONYM",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.51307,
+    "decimalLongitude": 36.30958,
+    "coordinateUncertaintyInMeters": 23160.0,
+    "continent": "ASIA",
+    "stateProvince": "Damascus Governorate",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "higherGeography": "Asia|Middle East|Syria",
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "RECORDED_DATE_INVALID",
+      "SCIENTIFIC_NAME_ID_NOT_FOUND"
+    ],
+    "modified": "2026-03-19T04:30:01.000+00:00",
+    "lastInterpreted": "2026-11-25T20:46:09.042+00:00",
+    "references": "https://data.tcdherbarium.org/TCD0142521",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "FBFB62C4-2720-493B-BA07-801EB70FC534"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "identifier": "https://iiif.tcdherbarium.org/TCD0142521.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "fe0e0214-7806-44f6-b9da-c2d3212dcf71",
+    "collectionKey": "6c9e21de-37d9-4f86-b326-e237637cf936",
+    "isInCluster": false,
+    "recordedBy": "Gaillardot, C.",
+    "preparations": "Herbarium Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Polypodiopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "FBFB62C4-2720-493B-BA07-801EB70FC534",
+    "recordNumber": "351",
+    "eventID": "BFFC94CC-B551-4661-96C0-EC0AD192989E",
+    "institutionID": "https://scientific-collections.gbif.org/institution/fe0e0214-7806-44f6-b9da-c2d3212dcf71",
+    "scientificNameID": "https://list.worldfloraonline.org/wfo-0001111832",
+    "nomenclaturalCode": "ICN",
+    "http://unknown.org/crawl_attempt": "120",
+    "georeferenceProtocol": "Georeferenced from the locality description",
+    "locality": "Damascus",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "gbifID": "5758906028",
+    "occurrenceID": "FBFB62C4-2720-493B-BA07-801EB70FC534",
+    "type": "PhysicalObject",
+    "catalogNumber": "TCD0142521",
+    "locationRemarks": "Prope ur tem Damascum (Near Damascus)",
+    "institutionCode": "TCD",
+    "locationID": "C30B808D-AF4E-458A-A08E-E6507519663F",
+    "namePublishedIn": "Mém. Foug., 5. Gen. Filic. 236, t.20A, f.2 (1852)",
+    "ownerInstitutionCode": "TCD",
+    "collectionID": "https://scientific-collections.gbif.org/collection/6c9e21de-37d9-4f86-b326-e237637cf936",
+    "identificationID": "C2D9A7B1-549F-45B9-8969-A4193B82629C"
+  }
+}

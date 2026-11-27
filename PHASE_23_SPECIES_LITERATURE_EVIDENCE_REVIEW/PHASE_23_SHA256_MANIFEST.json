@@ -1,0 +1,78 @@
+{
+  "phase": 23,
+  "algorithm": "SHA-256",
+  "manifest_self_excluded": true,
+  "file_count": 14,
+  "files": [
+    {
+      "path": "00_CONTROL/finalize_phase23.py",
+      "sha256": "e36e8f25387a87c6bc39b100942455a21afcc1bdd3bae0a257be51d4e62635c9",
+      "size_bytes": 7920
+    },
+    {
+      "path": "00_CONTROL/inspect_phase23_inputs.py",
+      "sha256": "45430f2b6b0f1370d96d44484de11f839ff826e4829314b9137a2ab86480df1c",
+      "size_bytes": 1797
+    },
+    {
+      "path": "00_CONTROL/PHASE23_QA.json",
+      "sha256": "a0b70e595ae9e4c2c3fbde52afc5ecfac7939ed3a6de5822113e1f2e9db00ebc",
+      "size_bytes": 896
+    },
+    {
+      "path": "00_CONTROL/run_phase23.py",
+      "sha256": "eeb35dac9f6e3e365766fbb60efc7eeae85bf44d4738189cf23edf5dd4cb81c2",
+      "size_bytes": 11262
+    },
+    {
+      "path": "01_BIBLIOGRAPHY/PHASE23_DEDUPLICATED_BIBLIOGRAPHY.csv",
+      "sha256": "cb5a97968f8a0a9fa325348e45525383ad2d6ccb2d2777782f5caccebeea7b29",
+      "size_bytes": 6628251
+    },
+    {
+      "path": "01_BIBLIOGRAPHY/PHASE23_SOURCE_ROW_TO_REFERENCE_CROSSWALK.csv",
+      "sha256": "5160dc4f1566e860d5ed5ccebd7876777c83419f405297a0226fb0dd556d2251",
+      "size_bytes": 6838094
+    },
+    {
+      "path": "02_METADATA_ENRICHMENT/PHASE23_CROSSREF_RAW_CACHE.jsonl",
+      "sha256": "dc4ddbef1d48c95a4c7e32107a9b1a212de38187031febeba3005a5e63890a01",
+      "size_bytes": 3672191
+    },
+    {
+      "path": "02_METADATA_ENRICHMENT/PHASE23_REFERENCE_METADATA_ENRICHED.csv",
+      "sha256": "cb5a97968f8a0a9fa325348e45525383ad2d6ccb2d2777782f5caccebeea7b29",
+      "size_bytes": 6628251
+    },
+    {
+      "path": "03_REGIONAL_SCREENING/PHASE23_REGIONAL_KEYWORD_SCREENING.csv",
+      "sha256": "85bac792722cf1588637496b5545bebd1208ac8e3d6c2c894d0396cbb0ddfd5a",
+      "size_bytes": 6964577
+    },
+    {
+      "path": "03_REGIONAL_SCREENING/PHASE23_REGIONAL_REVIEW_QUEUE.csv",
+      "sha256": "184abd274487a1971bdc967ff5eb4e251c4762ffe3001544f1c2321984c9798b",
+      "size_bytes": 100967
+    },
+    {
+      "path": "04_TAXON_EVIDENCE/PHASE23_TAXON_REFERENCE_REGIONAL_EVIDENCE.csv",
+      "sha256": "b5eb8e9aeae513a9484b7e7db49902716be091ff4b8b5649de45decfb5c04084",
+      "size_bytes": 7341160
+    },
+    {
+      "path": "05_REPORTS/PHASE23_SOURCE_REGISTER.csv",
+      "sha256": "fb80e7af333958c279284b9f7fae93726310b7f8ad12710a0981a792561d0cef",
+      "size_bytes": 1130
+    },
+    {
+      "path": "05_REPORTS/PHASE23_SUMMARY.json",
+      "sha256": "a53829744336c501c7f0b0a363d9cc38bc91670acffe43caf1337249be3b3237",
+      "size_bytes": 1739
+    },
+    {
+      "path": "05_REPORTS/PHASE_23_REPORT.md",
+      "sha256": "2144859d8419420263302e000ac2062f27cadf78d3f9f370e630acf945628bba",
+      "size_bytes": 2540
+    }
+  ]
+}

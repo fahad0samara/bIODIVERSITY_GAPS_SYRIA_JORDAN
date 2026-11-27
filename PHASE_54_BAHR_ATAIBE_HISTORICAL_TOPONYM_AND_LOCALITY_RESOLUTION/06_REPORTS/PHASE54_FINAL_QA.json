@@ -1,0 +1,22 @@
+{
+  "phase": 54,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "checks": {
+    "five_primary_pdfs_downloaded_and_extracted": true,
+    "two_gazetteer_records_captured": true,
+    "lake_and_village_separated": true,
+    "1952_and_1953_events_separated": true,
+    "135c_not_georeferenced": true,
+    "no_upstream_manifest_failures": true,
+    "no_upstream_phase_modified": true,
+    "no_candidate_or_priority_changes": true,
+    "no_external_contact_sent": true
+  },
+  "upstream_phase53_files_audited": 94,
+  "upstream_phase53_failures": 0,
+  "limitations": [
+    "Kumerloeve 1975 workstation request returned HTML, not PDF; its printed-page-189 text was verified from public web PDF extraction.",
+    "Historical lake outline is seasonal and provisional; gazetteer points are not specimen coordinates.",
+    "1952 and 1953 specimens are separate taxa and collections, not the MCZ 135-c ant records."
+  ]
+}

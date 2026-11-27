@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="ed3dff78-fb73-4b77-909a-b78f9ef78d34"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/xmrfet</alternateIdentifier>
+        <alternateIdentifier>https://www.gbif.se/ipt/resource?r=gnm-verte</alternateIdentifier>
+        <alternateIdentifier>http://www.gbif.se/ipt/resource?r=gnm-verte</alternateIdentifier>
+        <alternateIdentifier>ed3dff78-fb73-4b77-909a-b78f9ef78d34</alternateIdentifier>
+        <alternateIdentifier>14391</alternateIdentifier>
+        <title>Vertebrates of the Gothenburg Natural History Museum (GNM)</title>
+        <creator>
+            <individualName>
+                <givenName>Christian</givenName>
+                <surName>Isenvadh</surName>
+            </individualName>
+            <organizationName>Gothenburg Natural History Museum</organizationName>
+            <positionName>System administrator</positionName>
+            <address>
+                <city>Göteborg</city>
+                <country>SWEDEN</country>
+            </address>
+            <electronicMailAddress>christian.isenvadh@vgregion.se</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Charlotte</givenName>
+                <surName>Jonsson</surName>
+            </individualName>
+            <organizationName>Gothenburg Natural History Museum</organizationName>
+            <positionName>Administrator</positionName>
+            <address>
+                <city>Gothenburg</city>
+                <country>SWEDEN</country>
+            </address>
+            <electronicMailAddress>charlotte.g.jonsson@vgregion.se</electronicMailAddress>
+        </metadataProvider>
+        <pubDate>
+                2026-11-23
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This database contains specimens of vertebrates from the Gothenburg Natural History Museum, collected from the early 1800&amp;#39;s to present. New specimens are added continuously. Most of the birds and mammals are preserved as skins, while most fishes, amphibians and reptiles are preserved in alcohol. There are however, both wet and dry preserved specimens of a wide array of taxa from the entire world. The collections also include eggs and skeletons.
+The collection contains in total slightly less than 63 000 specimens, of which about half are birds. Fishes, amphibians &amp; reptiles, and mammals are represented by roughly 10 000 specimens each. The bone collection contains about 18 000 skeletons, and the egg collection approximately 10 000 broods of which more than 1000 includes egg from common cuckoo, Cuculus canorus.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">http://www.gnm.se/en/Vastarvet---natural-and-cultural-heritage-in-West-Sweden/Subsites/Goteborgs-Naturhistoriska-Museum/Facts/Facts---visningssida/?btid=episerver_59450</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://www.gbif.se/ipt/archive.do?r=gnm-verte</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>The collection consists of specimens from the entire globe, but with main focus on the southwest region of Sweden.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-78.171861</westBoundingCoordinate>
+                    <eastBoundingCoordinate>88</eastBoundingCoordinate>
+                    <northBoundingCoordinate>72.17</northBoundingCoordinate>
+                    <southBoundingCoordinate>-37.92</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1037-06-24
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2926-02-28
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Pisces, Amphibia, Reptilia, Aves and Mammalia.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Agnatha</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Uploaded</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Chondrichthyes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Acanthodii</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Chordata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Myxini</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Aves</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Reptilia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Leptocardii</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Perciformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Mammalia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Anaspida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Amphibia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Sarcopterygii</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Synapsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Chondrichtyes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Uploaded</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Animalia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Osteostraci</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Pteraspidomorphi</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Cyclostomata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Actinopterygii</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Placodermi</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Reptiia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Osteichthyes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Cephalaspidomorphi</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>weekly</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Christian</givenName>
+                <surName>Isenvadh</surName>
+            </individualName>
+            <organizationName>Gothenburg Natural History Museum</organizationName>
+            <positionName>System administrator</positionName>
+            <address>
+                <city>Göteborg</city>
+                <country>SWEDEN</country>
+            </address>
+            <electronicMailAddress>christian.isenvadh@vgregion.se</electronicMailAddress>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Charlotte</givenName>
+                <surName>Jonsson</surName>
+            </individualName>
+            <organizationName>Gothenburg Natural History Museum</organizationName>
+            <positionName>Administrator</positionName>
+            <address>
+                <city>Gothenburg</city>
+                <country>SWEDEN</country>
+            </address>
+            <electronicMailAddress>charlotte.g.jonsson@vgregion.se</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:03Z</dateStamp>
+                <citation>Isenvadh C, Jonsson C (2026). Vertebrates of the Gothenburg Natural History Museum (GNM). Version 4.58. Gothenburg Natural History Museum (GNM). Occurrence dataset https://doi.org/10.15468/xmrfet accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

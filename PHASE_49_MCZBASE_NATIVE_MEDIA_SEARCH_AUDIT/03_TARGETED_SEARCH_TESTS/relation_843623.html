@@ -1,0 +1,1473 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+	
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-11397952-1"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'UA-11397952-1');
+	</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="MCZbase, the database of the natural science collections of the Museum of Comparative Zoology, Harvard University. ">
+
+<meta name="keywords" content="museum, collection, management, system ">
+<meta name="author" content="Museum of Comparative Zoology, Harvard University">
+<link rel="SHORTCUT ICON" href="/shared/images/favicon.ico">
+
+<title>Search Media | MCZbase</title>
+
+
+
+<link rel="stylesheet" href="/lib/bootstrap/bootstrap-4.6.2-dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/styles/jqx.base.css">
+<link rel="stylesheet" href="/lib/jquery-ui-1.14.1/jquery-ui.min.css">
+<link rel="stylesheet" href="/lib/fontawesome/fontawesome-free-5.5.0-web/css/all.css"><!-- Provides account, magnifier, and cog icons-->
+
+
+
+<link rel="stylesheet" href="/shared/css/header_footer_styles.css?v=20240805172452">
+
+<link rel="stylesheet" href="/shared/css/bootstrap_override.css?v=20261030193637">
+<link rel="stylesheet" href="/shared/css/customstyles_jquery-ui.css?v=20261020204043">
+<script type="text/javascript" src="/lib/jquery/jquery-3.7.1.min.js"></script> 
+<script type="text/javascript" src="/lib/jquery-ui-1.14.1/jquery-ui.js"></script> 
+ 
+<script type="text/javascript" src="/lib/bootstrap/bootstrap-4.6.2-dist/js/bootstrap.bundle.min.js"></script> 
+ 
+ 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxcore.js"></script>
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxdata.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxbuttons.js"></script>
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxscrollbar.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxmenu.js"></script>
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxdata.export.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.js"></script>  
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.filter.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.edit.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.sort.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.selection.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.export.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.storage.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxcombobox.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.pager.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.grouping.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.aggregates.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.columnsresize.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxgrid.columnsreorder.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxwindow.js"></script>
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/globalization/globalize.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxlistbox.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxdropdownlist.js"></script>
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxdraw.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxchart.core.js"></script>
+
+	 
+	 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxdatetimeinput.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxdate.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxslider.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxpanel.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxinput.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxdragdrop.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxcalendar.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxtree.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxinput.js"></script> 
+	<script type="text/javascript" src="/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/jqxexport.js"></script> 
+	 
+
+
+<script type="text/javascript" src="/shared/js/shared-scripts.js?v=20261123214933"></script>
+
+
+
+
+
+<script type="text/javascript" src="/shared/js/media-zoom.js?v=20261023213734"></script>
+<link rel="stylesheet" href="/shared/css/media_zoom.css?v=20261023213734">
+
+
+	<script type="text/javascript" src="/media/js/media.js?v=20261022180839"></script>
+	
+</head>
+<body class="default">
+
+
+<header id="header" class="border-bottom">
+	<a href="#content" class="sr-only sr-only-focusable btn-link mx-3 d-block px-2 py-1" aria-label="Skip to main content" title="skip navigation">Skip to main content</a>
+	
+	<div class="branding clearfix bg-black">
+		<a href="http://www.harvard.edu/" aria-label="Harvard University HARVARD.EDU">
+			<span class="branding-left justify-content-start"><img class="shield mr-1" src="/shared/images/Harvard_shield-University.png" alt="Harvard University Shield"><span class="d-inline-block parent">Harvard University</span></span>
+			<span class="branding-right justify-content-end font-weight-bold"> HARVARD.EDU</span>
+		</a>
+	</div>
+	<div class="navbar justify-content-start navbar-expand-md navbar-expand-sm navbar-harvard harvard_banner border-bottom border-dark"> 
+		
+		
+		<ul class="navbar col-11 col-sm-7 col-md-7 col-lg-8 p-0 m-0" style="background-color: #a51c30; ">
+			<li class="nav-item mcz2"> <a href="https://www.mcz.harvard.edu" target="_blank" rel="noreferrer" style="color: #FFFFFF;" >Museum of Comparative Zoology</a> </li>
+			<li class="nav-item mczbase my-1 py-0"> <a href="/" target="_blank" style="color: #FFFFFF" ><span style='font-size: 1.1rem;'>MCZ</span><span class='headerCollectionTextSmall' >BASE</span><span class='headerCollectionText'>:The Database of the Zoological Collections</span></a> </li>
+		</ul>
+		<ul class="navbar col-12 col-sm-5 col-md-5 col-lg-4 p-0 m-0 d-flex justify-content-end">
+			<li class="nav-item d-flex align-content-end"> <a href="https://www.mcz.harvard.edu" aria-label="link to MCZ website"> <img class="mcz_logo_krono" src="/shared/images/mcz_logo_white_left.png" width="160" alt="MCZ Kronosaurus logo with link to website"></a> </li>
+		</ul>
+	</div>
+	<noscript>
+	<div class="container-fluid bg-light">
+		<div class="row">
+			<div class="col-12 pb-2">
+				<h1 class="h2 text-center text-danger mt-5 mt-md-3">MCZbase requires Javascript to function.</h1>
+				
+					<form name="logIn" method="post" action="/login.cfm" class="m-0 form-login float-right">
+						<input type="hidden" name="action" value="signIn">
+						<div class="login-form" id="header_login_form_div">
+							<label for="username" class="sr-only"> Username:</label>
+							<input type="text" name="username" id="username" placeholder="username" autocomplete="username" class="loginButtons" style="width:100px;">
+							<label for="password" class="mr-1 sr-only"> Password:</label>
+							<input type="password" id="password" name="password" autocomplete="off" placeholder="password" class="loginButtons" style="width: 80px;">
+							<input type="submit" value="Log In" id="login" class="btn-primary loginButtons">
+						</div>
+					</form>
+				
+				<nav class="navbar navbar-expand-sm navbar-light bg-light p-0">
+					
+					<ul class="navbar-nav mx-auto">
+						<li class="nav-item"> <a class="nav-link mr-2" href="/SpecimensHTML.cfm">Minimal Specimen Search</a></li>
+						<li class="nav-item"><a class="nav-link mr-2" href="/specimens/browseSpecimens.cfm?target=noscript">Browse Data</a></li>
+						<li class="nav-item"><a class="nav-link mr-2" href="https://mcz.harvard.edu/database">About MCZbase</a></li>
+						<li class="nav-item"><a class="nav-link mr-2" href="/info/HowToCite.cfm">Citing MCZbase</a></li>
+					</ul>
+				</nav>
+			</div>
+		</div>
+	</div>
+	</noscript>
+	<div class="container-fluid bg-light px-0" style="display: none;" id="mainMenuContainer">
+		 
+		
+		
+		<script>
+			// Keyboard shortcut for Search
+			document.addEventListener ("keydown", function (evt) {
+				if (evt.altKey && evt.key === "m") {
+					evt.preventDefault();
+					evt.stopPropagation();
+					$('#searchDropdown').click();	
+					$('#specimenMenuItem').focus();	
+					return false;
+				}
+			});
+		</script>
+	
+		<nav class="navbar navbar-light bg-transparent navbar-expand-lg py-0" id="main_nav">
+			<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar_toplevel_div" aria-controls="navbar_toplevel_div" aria-expanded="false" aria-label="Toggle navigation"> <span class="navbar-toggler-icon"></span> </button>
+			<div class="collapse navbar-collapse" id="navbar_toplevel_div">
+				<ul class="navbar-nav nav-fill mr-auto">
+					
+					<li class="nav-item dropdown"> 
+						<a class="nav-link dropdown-toggle px-3 text-left" href="#" id="searchDropdown1" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Search shorcut=alt+m" title="Search (Alt+m)" >Search</a>
+						<ul class="dropdown-menu border-0 shadow" aria-labelledby="searchDropdown1">
+							<li> 	
+								<a class="dropdown-item " href="/Specimens.cfm">Specimens</a>
+								<a class="dropdown-item" id="specimenMenuItem" href="/SpecimenSearch.cfm">Specimens (old)</a>
+								<a class="dropdown-item" href="/Taxa.cfm">Taxonomy</a>
+								<a class="dropdown-item" href="/media/findMedia.cfm">Media</a>
+								<a class="dropdown-item" href="/MediaSearch.cfm">Media (old)</a>
+								
+									<a class="dropdown-item" href="/showLocality.cfm">Places</a>
+									
+								<a class="dropdown-item" target="_top" href="/Agents.cfm">Agents</a>
+								<a class="dropdown-item" href="/Publications.cfm">Publications</a>
+								<a class="dropdown-item" href="/Projects.cfm">Projects</a>
+								
+							 </li>
+						</ul>
+					</li>
+					
+						<li class="nav-item dropdown"> 
+							<a class="nav-link dropdown-toggle px-3 text-left" href="#" id="searchDropdown2" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Search shorcut=alt+m" title="Search (Alt+m)" >Browse</a>
+							<ul class="dropdown-menu border-0 shadow" aria-labelledby="searchDropdown2" style="min-width: 14em; border-radius: .2rem;">
+								<li> 	
+									<a class="dropdown-item" href="/specimens/browseSpecimens.cfm">Browse Specimens</a>
+									
+										<a class="dropdown-item" href="/grouping/index.cfm">Featured Collections</a>
+									
+									<a class="dropdown-item" href="/collections/index.cfm">Holdings</a>
+									
+								 </li>
+							</ul>
+						</li>
+					
+						<li class="nav-item dropdown"> <a class="nav-link dropdown-toggle px-3 text-left" href="#" id="helpDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Help</a>
+							<ul class="dropdown-menu border-0 shadow" aria-labelledby="helpDropdown">
+								
+								<a class="dropdown-item" href="https://mcz.harvard.edu/database">About MCZbase</a>
+								<a class="dropdown-item" href="/info/HowToCite.cfm">Citing MCZbase</a>
+								<a class="dropdown-item" href="/vocabularies/ControlledVocabulary.cfm">Controlled Vocabularies</a>
+								
+									<a class="dropdown-item" href="/specimens/viewSpecimenSearchMetadata.cfm?action=search&execute=true&method=getcf_spec_search_cols&access_role=PUBLIC">Specimen Search Builder Help</a>
+								
+								<a class="dropdown-item" href="/collections/index.cfm">Holdings</a>
+								
+								<a class="dropdown-item" href="/info/api.cfm">API</a>
+								
+							</ul>
+						</li>
+					
+				</ul>
+				<ul class="navbar-nav ml-auto">
+					
+			
+				</ul>
+			</div>
+			
+				<form name="logIn" method="post" action="/login.cfm" class="m-0 form-login">
+					<input type="hidden" name="action" value="signIn">
+					<input type="hidden" name="mode" value="">
+					<input type="hidden" name="gotopage" value="&#x2f;media&#x2f;findMedia.cfm&#x3f;execute&#x3d;true&amp;method&#x3d;getMedia&amp;related_cataloged_item&#x3d;MCZ&#x25;3AEnt&#x25;3A843623&amp;media_relationship_type&#x3d;ANY&#x2b;cataloged_item&amp;media_type&#x3d;image">
+					<div class="login-form" id="header_login_form_div">
+						<label for="username" class="sr-only"> Username:</label>
+						<input type="text" name="username" id="username" placeholder="username" class="loginfields d-inline loginButtons loginfld1">
+						<label for="password" class="mr-1 sr-only"> Password:</label>
+						<input type="password" id="password" name="password" autocomplete="off" placeholder="password" class="loginButtons loginfields d-inline loginfld2">
+						<input type="submit" value="Log In" id="login" class="btn-primary loginButtons" onClick="logIn.action.value='signIn';submit();">
+						<input type="submit" value="Register" class="btn-primary loginButtons" id="create_account" onClick="logIn.action.value='loginForm';logIn.mode.value='register';submit();">
+					</div>
+				</form>
+			
+		</nav>
+	</div>
+	 
+	<script>
+		document.getElementById("mainMenuContainer").style.display = "block";	
+	</script> 
+</header>
+<script type="text/javascript">
+//	/** add active class when selected--makes the link of the menu bar item different color when active */
+//	var url = window.location;
+//	
+//	//makes selected menu header have darker text
+//	$('a.dropdown-item').filter(function() { return this.href == url; }).parentsUntil('li.nav-item>a.nav-link').addClass('active');
+//	//makes selected dropdown option have different background --#deebec
+//	//$('ul.navbar-nav li a').filter(function() { return this.href == url; }).addClass('active');
+//	
+//	//prevents double click/bubbling behavior on menu
+//	$('.dropdown-toggle').click(function(e) {
+//	e.preventDefault();
+//	e.stopPropagation();
+//
+//	return false;
+//	});
+$(document).ready(function() {
+	$('.navbar-nav a[href*=".cfm"]').each(function() {
+		if (String(location).includes($(this).attr('href'))) {
+			//$('a.nav-link.active').removeAttr('aria-current');
+			$('ul.navbar-nav li.active').removeClass('active');
+			$('a.nav-link.active').removeClass('active');
+			$(this).parentsUntil('ul.navbar-nav li.active').addClass('active');
+			$(this).addClass('active');
+			// WARNING: Do Not overwrite document.title here, it is set above composing the pageTitle parameter with text common to all MCZbase pages.
+		}
+	});
+});
+
+</script>
+
+
+<div id="overlaycontainer" style="position: relative;"> 
+	
+	
+		<main id="content">
+			
+			<button id="show-wiki" class="btn btn-xs btn-dark help-btnSp-SearchWiki btnSp-shim mr-4 border-0">Show Help</button>
+			<button id="hide-wiki" class="btn btn-xs btn-dark help-btnSp-SearchWiki btnSp-shim mr-4 border-0">Hide Help</button>
+		
+			<section class="container-fluid" role="search">
+				<div class="row mx-0 mb-3">
+					<div class="d-flex flex-wrap mb-0 mx-0 mr-md-3 mr-xl-4 ml-xl-3">
+						<div class="search-box mt-4">
+						<div class="search-box-header">
+							<h1 class="h3 text-white w-75" id="formheading">Find Media Records</h1>
+						</div>
+							
+							                            <script>
+								$(document).ready(function() {
+									
+									$("#collected_date").datepicker({ dateFormat: 'yy-mm-dd'});
+									$("#to_collected_date").datepicker({ dateFormat: 'yy-mm-dd'});
+								});
+							</script>
+
+							<div id="searchFormDiv">
+								<form name="searchForm" id="searchForm">
+								<div class="col-12 px-2">
+									<input type="hidden" name="method" value="getMedia">
+									<fieldset class="bg-light border-default field-set rounded px-2 pb-2 mt-3 mx-2">
+										<legend class="h6 mb-0 px-3 border-default field-set-legend w-auto bg-teal">Core Media Search Fields</legend> 
+										<div class="form-row">
+											
+											<div class="col-12 col-md-3 col-xl-3">
+												<label for="media_uri">Media URI</label>
+												<input type="text" id="media_uri" name="media_uri" value="">
+											</div>
+											<div class="col-12 col-md-3 col-xl-2">
+												<label for="media_id">Media ID</label>
+												<input type="text" id="media_id" name="media_id" value="" pattern="[0-9,]+" aria-describedby="media_id_help">
+												<span id="media_id_help" class="sr-only">media_id is the numeric primary key for the media record.</span>
+											</div>
+											<div class="col-12 col-md-3 col-xl-2">
+												<label for="media_type">Media Type</label>
+												<select id="media_type" name="media_type">
+													<option></option>
+													
+														<option value="3D model" >3D model</option>
+													
+														<option value="audio" >audio</option>
+													
+														<option value="image" selected='true'>image</option>
+													
+														<option value="spectrometer data" >spectrometer data</option>
+													
+														<option value="text" >text</option>
+													
+														<option value="video" >video</option>
+													
+														<option value="!3D model" >not 3D model</option>
+													
+														<option value="!audio" >not audio</option>
+													
+														<option value="!image" >not image</option>
+													
+														<option value="!spectrometer data" >not spectrometer data</option>
+													
+														<option value="!text" >not text</option>
+													
+														<option value="!video" >not video</option>
+													
+												</select>
+											</div>
+											<div class="col-12 col-md-3 col-xl-2">
+												<label for="mime_type">MIME Type</label>
+												
+												<select id="mime_type" name="mime_type" multiple="true">
+													<option></option>
+													
+														<option value="application/pdf" >application/pdf</option>
+													
+														<option value="application/vnd.ms-excel" >application/vnd.ms-excel</option>
+													
+														<option value="application/zip" >application/zip</option>
+													
+														<option value="audio/mpeg" >audio/mpeg</option>
+													
+														<option value="image/dng" >image/dng</option>
+													
+														<option value="image/jpeg" >image/jpeg</option>
+													
+														<option value="image/png" >image/png</option>
+													
+														<option value="image/tiff" >image/tiff</option>
+													
+														<option value="image/x-nikon-nef" >image/x-nikon-nef</option>
+													
+														<option value="model/vrml" >model/vrml</option>
+													
+														<option value="text/csv" >text/csv</option>
+													
+														<option value="text/html" >text/html</option>
+													
+														<option value="video/avi" >video/avi</option>
+													
+														<option value="video/mp4" >video/mp4</option>
+													
+												</select>
+												<script>
+													$(document).ready(function () {
+														$("#mime_type").jqxComboBox({  multiSelect: true, width: '100%', height: '20px',enableBrowserBoundsDetection: true });  
+														mczMakeComboBoxAccessible("mime_type", "MIME Type");
+														
+													});
+												</script>
+											</div>
+											
+											
+										</div>
+									</fieldset>
+									<fieldset class="bg-light border-default field-set rounded px-2 pb-2 mt-2 mx-2">
+										<legend class="h6 mb-0 px-3 border-default field-set-legend w-auto bg-teal">Media Storage/Location</legend> 
+										<div class="form-row">
+											
+											<div class="col-12 col-md-1">
+												<label for="protocol">Protocol</label>
+												<select id="protocol" name="protocol" class="data-entry-select">
+													<option></option>
+													
+													<option value="http" >http://</option>
+													
+													<option value="https" >https://</option>
+													
+													<option value="httphttps" >http or https</option>
+													
+													<option value="NULL" >NULL</option>
+												</select>
+											</div>
+											<div class="col-12 col-md-2">
+												<label for="hostname">Host</label>
+												<input type="text" id="hostname" name="hostname" value="">
+												<script>
+													$(document).ready(function() {
+														makeMediaURIPartAutocomplete("hostname","hostname");
+													});
+												</script>
+											</div>
+											<div class="col-12 col-md-2">
+												<label for="path">Path</label>
+												<input type="text" id="path" name="path" value="">
+												<script>
+													$(document).ready(function() {
+														makeMediaURIPartAutocomplete("path","path");
+													});
+												</script>
+											</div>
+											<div class="col-12 col-md-2 col-xl-3">
+												<label for="filename">Filename</label>
+												<input type="text" id="filename" name="filename" value="">
+												<script>
+													$(document).ready(function() {
+														makeMediaURIPartAutocomplete("filename","filename");
+													});
+												</script>
+											</div>
+											<div class="col-12 col-md-2 col-xl-1">
+												<label for="extension">Extension</label>
+												
+												<select id="extension" name="extension" multiple="true" style="height: 22px !important;">
+													<option></option>
+													
+														<option value=".jpg" >.jpg (4)</option>
+													
+														<option value=".pdf" >.pdf (2)</option>
+													
+														<option value="asp" >asp (1)</option>
+													
+														<option value="avi" >avi (9)</option>
+													
+														<option value="CO;2" >CO;2 (4)</option>
+													
+														<option value="csv" >csv (25)</option>
+													
+														<option value="docx" >docx (2)</option>
+													
+														<option value="full" >full (6)</option>
+													
+														<option value="htm" >htm (4)</option>
+													
+														<option value="html" >html (24)</option>
+													
+														<option value="JPEG" >JPEG (1)</option>
+													
+														<option value="jpeg" >jpeg (4690)</option>
+													
+														<option value="jpg" >jpg (361938)</option>
+													
+														<option value="JPG" >JPG (234039)</option>
+													
+														<option value="jpgh" >jpgh (1)</option>
+													
+														<option value="MOV" >MOV (1)</option>
+													
+														<option value="mp3" >mp3 (5)</option>
+													
+														<option value="mp4" >mp4 (31)</option>
+													
+														<option value="MP4" >MP4 (1)</option>
+													
+														<option value="nef" >nef (1219)</option>
+													
+														<option value="nex" >nex (1)</option>
+													
+														<option value="PA4" >PA4 (1)</option>
+													
+														<option value="PDF" >PDF (25)</option>
+													
+														<option value="pdf" >pdf (8783)</option>
+													
+														<option value="php" >php (79)</option>
+													
+														<option value="PNG" >PNG (1)</option>
+													
+														<option value="png" >png (699)</option>
+													
+														<option value="tif" >tif (22694)</option>
+													
+														<option value="tiff" >tiff (29)</option>
+													
+														<option value="txt" >txt (5)</option>
+													
+														<option value="wrl" >wrl (225)</option>
+													
+														<option value="xls" >xls (9)</option>
+													
+														<option value="xlsx" >xlsx (108)</option>
+													
+														<option value="zip" >zip (33)</option>
+													
+													<option value="Select All">Select All</option>
+													<option value="NULL">NULL</option>
+													<option value="NOT NULL">NOT NULL</option>
+												</select>
+												<script>
+													$(document).ready(function () {
+														$("#extension").jqxComboBox({  multiSelect: true, height: '20px', width: '100%', enableBrowserBoundsDetection: true });  
+														mczMakeComboBoxAccessible("extension", "Extension");
+														
+														$("#extension").jqxComboBox().on('select', function (event) {
+															var args = event.args;
+															if (args) {
+																var item = args.item;
+																if (item.label == 'Select All') { 
+																	for (i=0;i<args.index;i++) { 
+																		$("#extension").jqxComboBox('selectIndex', i);
+																	}
+																	$("#extension").jqxComboBox('unselectIndex', args.index);
+																}
+															}
+														});
+													});
+												</script>
+											</div>
+											<div class="col-12 col-md-3 col-xl-3">
+												<label for="original_filename">Original File</label>
+												<span class="text-secondary small">(</span><button type="button" class="rules" onclick="var e=document.getElementById('original_filename');e.value='='+e.value;" 	aria-label="prefix with equals sign for exact match search">
+													=
+												</button>, 
+												<button type="button" class="rules" onclick="var e=document.getElementById('original_filename');e.value='NULL';" 
+													aria-label="set original file to NULL">
+													Null
+												</button>, 
+												<button type="button" class="rules" onclick="var e=document.getElementById('original_filename');e.value='NOT NULL';" 
+													aria-label="set original file to NOT NULL for any value">
+													Any
+												</button><span class="text-secondary small">)</span>
+												<input type="text" id="original_filename" name="original_filename" value="">
+											</div>
+										</div>
+									</fieldset>
+									<fieldset class="bg-light border-default field-set rounded px-2 pb-2 mt-2 mx-2">
+										<legend class="h6 mb-0 px-3 border-default field-set-legend w-auto bg-teal">Media Metadata</legend> 
+										<div class="form-row">
+											
+											
+											<div class="col-12 col-md-3 col-xl-3">
+												 <label for="description">Description</label>
+												<span class="text-secondary small">(</span><button type="button" class="rules" onclick="var e=document.getElementById('description');e.value='NULL';" 
+													aria-label="set description to NULL">
+													Null
+												</button><span id="descrNull_help" class="sr-only">Click NULL to find media records without a relationship</span>, 
+												<button type="button" class="rules" onclick="var e=document.getElementById('description');e.value='NOT NULL';" 
+													aria-label="set description to NOT NULL to find any records with a description">
+													Any
+												</button><span class="text-secondary small">)</span>
+												<input type="text" id="description" name="description" value="">
+											</div>
+											
+											<div class="col-12 col-md-3 col-xl-2">
+												<label for="keywords">Keywords</label>
+												<span class="text-secondary small">(</span> |, -, *, ""<span class="text-secondary small">) </span>
+												<input type="text" id="keywords" name="keywords" value="">
+											</div>
+										
+											<div class="col-12 col-md-3 col-xl-2">
+												<label for="subject">Subject</label>
+													<span class="text-secondary small">(</span><button type="button" class="rules" onclick="var e=document.getElementById('subject');e.value='NULL';" 
+													aria-label="set subject to NULL">
+													Null
+												</button>, 
+												<button type="button" class="rules" onclick="var e=document.getElementById('subject');e.value='NOT NULL';" 
+													aria-label="set subject to NOT NULL for any record with a subject">
+													Any
+												</button><span class="text-secondary small">)</span>
+												<input type="text" id="subject" name="subject" value="">
+												<script>
+													$(document).ready(function() {
+														makeMediaLabelAutocomplete("subject","subject");
+													});
+												</script>
+											</div>
+										
+											<div class="col-12 col-md-3 col-xl-2">
+												<label for="aspect">Aspect</label> 
+												<span class="text-secondary small">(</span><button type="button" class="rules" onclick="var e=document.getElementById('aspect');e.value='='+e.value;"
+													aria-label="prefix aspect with equals for exact match">
+													=
+												</button>, 
+												<button type="button" class="rules" onclick="var e=document.getElementById('aspect');e.value='NULL';"
+													aria-label="set aspect to NULL">
+													Null
+												</button>, 
+												<button type="button" class="rules" onclick="var e=document.getElementById('aspect');e.value='NOT NULL';"
+													aria-label="set aspect to not null for records with any aspect">Any</button><span class="text-secondary small">)</span>
+												<input type="text" id="aspect" name="aspect" value="">
+												<script>
+													$(document).ready(function() {
+														makeAspectAutocomplete("aspect");
+													});
+												</script>
+											</div>
+											<div class="col-12 col-md-4 col-xl-3">
+												<label for="height">Height </label>
+												<span class="text-secondary small">(</span><button type="button" class="rules" onclick="var e=document.getElementById('height');e.value='>'+e.value;"
+													aria-label="prefix with greater than to search for larger than provided value">
+													&gt;
+												</button>, 
+												<button type="button" class="rules" onclick="var e=document.getElementById('height');e.value='<'+e.value;"
+													aria-label="prefix with less than sign to search for smaller than provided value">
+													&lt;
+												</button>, 
+												<button type="button" class="rules" onclick="var e=document.getElementById('height');e.value='NULL';"
+													aria-label="set height to NULL to find media records without a height">
+													Null
+												</button>, 
+												<button type="button" class="rules" onclick="var e=document.getElementById('height');e.value='NOT NULL';"
+													aria-label="set height to NOT NULL to find media records with any height">
+													Any
+												</button><span class="text-secondary small">)</span>
+												<input type="text" id="height" name="height" value="">
+											</div>
+											
+											<div class="col-12 col-md-4 col-xl-3">
+												<label for="width">Width </label>
+												<span class="text-secondary small">(</span><button type="button" class="rules" onclick="var e=document.getElementById('width');e.value='>'+e.value;"
+													aria-label="prefix with greater than to search for larger than provided value">
+													&gt;
+												</button>, 
+												<button type="button" class="rules" onclick="var e=document.getElementById('width');e.value='<'+e.value;"
+													aria-label="prefix with less than to search for smaller than provided value">
+													&lt;
+												</button>, 
+												<button type="button" class="rules" onclick="var e=document.getElementById('width');e.value='NULL';"
+													aria-label="set width to NULL to find media records without a width">
+													Null
+												</button>, 
+												<button type="button" class="rules" onclick="var e=document.getElementById('width');e.value='NOT NULL';"
+													aria-label="set width to NOT NULL to find media records with any width">
+													Any
+												</button><span class="text-secondary small">)</span>
+												<input type="text" id="width" name="width" value="" >
+											</div>
+											
+											<div class="col-12 col-md-4 col-xl-3">
+												<label for="light_source">Light Source </label>
+												<button type="button" class="rules" onclick=" $('#light_source').autocomplete('search','%%%'); return false;" 
+													aria-label="open pick list"> 
+													(&#8595;) 
+												</button>
+												<span class="text-secondary small">(</span><button type="button" class="rules" onclick="var e=document.getElementById('light_source');e.value='='+e.value;" 
+													aria-label="prefix with equals for exact match">
+													=
+												</button>, 
+												<button type="button" class="rules" onclick="var e=document.getElementById('light_source');e.value='NULL';" 
+													aria-label="set light source to NULL">
+													Null
+												</button>, 
+												<button type="button" class="rules" onclick="var e=document.getElementById('light_source');e.value='NOT NULL';"
+													aria-label="set light source to NOT NULL to find media records with any light source">
+													Any
+												</button><span class="text-secondary small">)</span>
+												<input type="text" id="light_source" name="light_source" value="">
+												<script>
+													$(document).ready(function() {
+														makeMediaLabelAutocomplete("light_source","light source");
+													});
+												</script>
+											</div>
+											
+											<div class="col-12 col-md-4 col-xl-3">
+												<label for="preview_uri">Preview URI</label>
+												<input type="text" id="preview_uri" name="preview_uri" value="">
+											</div>
+											
+											<div class="col-12 col-md-3 col-xl-3">
+												<label for="remarks">Remarks</label> 
+												<span class="text-secondary small">(</span><button type="button" class="rules" onclick="var e=document.getElementById('remarks');e.value='NULL';"
+													aria-label="set remarks to NULL to find media records without remarks">
+													Null
+												</button>, 
+												<button type="button" class="rules" onclick="var e=document.getElementById('remarks');e.value='NOT NULL';"
+													aria-label="set remarks to NOT NULL to find media records with any remarks">
+													Any
+												</button><span class="text-secondary small">)</span>
+												<input type="text" id="remarks" name="remarks" value="">
+											</div>
+											
+											<div class="col-12 col-md-5 col-xl-4">
+												<div class="form-row mx-0">
+													<div class="w-100">
+														<label for="media_label_type">Any Other Label </label>
+														<span class="text-secondary small">(</span><button type="button" class="rules" onclick="var e=document.getElementById('media_label_value');e.value='='+e.value;" 
+															aria-label="prefix with equals sign for exact match search">
+															=
+														</button>, 
+														<button type="button" class="rules" onclick="var e=document.getElementById('media_label_value');e.value='NULL';" 
+															aria-label="set any other label to NULL">
+															Null
+														</button>, 
+														<button type="button" class="rules" onclick="var e=document.getElementById('media_label_value');e.value='NOT NULL';" 
+															aria-label="set any other label to not null to find records with the selected label type">
+															Any
+														</button>
+														<span class="text-secondary small">)</span>
+													</div>
+													
+													<select id="media_label_type" name="media_label_type" class="col-6">
+														<option></option>
+														
+															<option value="ac:resourceCreationTechnique" >ac:resourceCreationTechnique</option>
+														
+															<option value="dcterms:identifier" >dcterms:identifier</option>
+														
+															<option value="spectrometer" >spectrometer</option>
+														
+															<option value="spectrometer reading location" >spectrometer reading location</option>
+														
+															<option value="size per pixel (μm)" >size per pixel (μm)</option>
+														
+													</select>
+													<label for="media_label_value" class="sr-only">Any Other Label value</label>
+													<input type="text" id="media_label_value" name="media_label_value" class="col-6" value="">
+													<script>
+														$(document).ready(function() {
+															makeAnyMediaLabelAutocomplete("media_label_value","media_label_type");
+														});
+													</script>
+												</div>
+											</div>
+											<div class="col-12 col-md-4 col-xl-3">
+												<label for="md5hash">MD5 Hash</label>
+												<span class="text-secondary small">(</span><button type="button" class="rules" onclick="var e=document.getElementById('md5hash');e.value='='+e.value;"
+													aria-label="prefix with equals for exact match">
+													=
+												</button>,
+												<button type="button" class="rules" onclick="var e=document.getElementById('md5hash');e.value='NULL';"
+													aria-label="set MD5 Hash to NULL to find media records without an MD5 hash">
+													Null
+												</button>, 
+												<button type="button" class="rules" onclick="var e=document.getElementById('md5hash');e.value='NOT NULL';"
+													aria-label="set md5 hash to not null to find media records with any md5hash">
+													Any
+												</button><span class="text-secondary small">)</span>
+												<input type="text" id="md5hash" name="md5hash" value="">
+											</div>
+											
+										</div>
+									</fieldset>
+									<fieldset class="bg-light border-default field-set rounded px-2 pb-2 mt-2 mx-2">
+										<legend class="h6 mb-0 px-3 border-default field-set-legend w-auto bg-teal">Credit/Ownership</legend> 
+										<div class="form-row mx">
+											
+											
+											<div class="col-12 col-md-4 col-xl-3">
+												<div class="form-row mx-0">
+												<label for="created_by_agent_name" id="created_by_agent_name_label" class="data-entry-label mb-0 pb-0 small">Created By Agent
+													<span id="created_by_agent_view" class="h5 d-inline">&nbsp;&nbsp;&nbsp;&nbsp;</span> 
+												</label>
+												<div class="input-group">
+													<div class="input-group-prepend">
+														<span class="input-group-text smaller bg-lightgreen" id="created_by_agent_name_icon"><i class="fa fa-user" aria-hidden="true"></i></span> 
+													</div>
+													<input type="text" name="created_by_agent_name" id="created_by_agent_name" class="w-auto h-auto form-control rounded-right data-entry-input form-control-sm" value="">
+													<input type="hidden" name="created_by_agent_id" id="created_by_agent_id" value="">
+												</div>
+												</div>
+											</div>
+											<script>
+												$(document).ready(function() {
+													$(makeConstrainedRichAgentPicker('created_by_agent_name', 'created_by_agent_id', 'created_by_agent_name_icon', 'created_by_agent_view', '','media_creator_agent'));
+												});
+											</script>
+											
+											
+												<div class="col-12 col-md-5 col-xl-3">
+												<div class="date d-flex flex-wrap  mb-0 mb-md-0 rounded px-0 justify-content-left" style="padding-top: 1px; padding-bottom: 1px;">
+													<label class="w-100 px-1" for="made_date">Made Date <span class="text-secondary">(yyyy or yyyy-mm-dd)</span></label>
+													<input name="made_date" id="made_date" type="text" class="datetimeinput data-entry-input col-4 px-1 py-0" 
+														placeholder="start date" 
+														value="">
+													
+													<div class=" text-center px-3 px-xl-2"><small>to</small></div>
+													<label for="to_made_date" class="sr-only">Made Date, end</label>
+													<input type="text" name="to_made_date" id="to_made_date" value="" 
+														class="datetimeinput col-4 w-100 px-1 py-0" placeholder="end date"> 
+												</div>
+											</div>
+											
+										</div>
+									</fieldset>
+									<fieldset class="bg-light border-default field-set rounded px-1 pb-2 mt-2 mx-2">
+									<legend class="h6 mb-0 px-3 border-default field-set-legend w-auto bg-teal">Relationships to Other Records</legend> 
+										<div class="form-row mx-0">
+											<div class="col-12 col-md-6 col-xl-4">
+												<input type="hidden" id="collection_object_id" name="collection_object_id" value="">
+												
+												<label for="related_cataloged_item">Shows Cataloged Item</label>
+												<span class="text-secondary small">(</span><button type="button" class="rules" onclick="var e=document.getElementById('related_cataloged_item');e.value='NOT NULL';" aria-describedby="showcatitemAny_help" aria-label="use the Any prefix for NOT NULL to find media records with a relationship to another record">
+													Any
+												</button><span id="showcatitemAny_help" class="sr-only">use the ANY prefix for NOT NULL to find media records with a relationship to another record</span>, 
+												<span class="text-secondary small">comma separated list</span><span class="text-secondary small">)</span>
+												<input type="text" name="related_cataloged_item" value="MCZ&#x3a;Ent&#x3a;843623" id="related_cataloged_item" placeholder="MCZ:Coll:nnnnn" onchange="$('#collection_object_id').val('');">
+											</div>
+											<div class="col-12 col-md-6 col-xl-4">
+												<div class="w-100">
+													<label for="media_relationship_type">Relationship</label>
+													<span class="text-secondary small">(</span><button type="button" class="rules" onclick="var e=document.getElementById('media_relationship_value');e.value='NULL';"
+														aria-label="set relationship to NULL">
+														Null
+													</button>, 
+													<button type="button" class="rules" onclick="var e=document.getElementById('media_relationship_value');e.value='NOT NULL';"
+														aria-label="set relationship to NOT NULL">
+														Any
+													</button><span class="text-secondary small">)</span>
+												</div> 
+												
+												<select id="media_relationship_type" name="media_relationship_type" class="float-left d-inline col-6">
+													<option></option>
+													
+														<option value="ANY cataloged_item" selected='true'>ANY cataloged_item</option>
+													
+														<option value="ledger entry for cataloged_item" >ledger entry for cataloged_item</option>
+													
+														<option value="physical object created by agent" >physical object created by agent</option>
+													
+														<option value="related to media" >related to media</option>
+													
+														<option value="shows agent" >shows agent</option>
+													
+														<option value="shows collecting_event" >shows collecting_event</option>
+													
+														<option value="shows container" >shows container</option>
+													
+														<option value="shows handwriting of agent" >shows handwriting of agent</option>
+													
+														<option value="shows locality" >shows locality</option>
+													
+														<option value="shows project" >shows project</option>
+													
+														<option value="shows publication" >shows publication</option>
+													
+														<option value="shows specimen_part" >shows specimen_part</option>
+													
+														<option value="shows underscore_collection" >shows underscore_collection</option>
+													
+														<option value="transcript for audio media" >transcript for audio media</option>
+													
+												</select>
+												<label for="media_relationship_value" class="sr-only">Relationship value</label>
+												<input type="text" id="media_relationship_value" name="media_relationship_value" class="float-left d-inline col-6" value="">
+												<input type="hidden" id="media_relationship_id" name="media_relationship_id" value="">
+												<script>
+													$(document).ready(function() {
+														$('#media_relationship_type').change(function() {
+															makeAnyMediaRelationAutocomplete("media_relationship_value","media_relationship_type","media_relationship_id");
+														});
+													});
+												</script>
+											</div>
+											<div class="col-12 col-md-6 col-xl-4">
+												<div class="w-100">
+													<label for="media_relationship_type_1">Relationship</label>
+													<span class="text-secondary small">(</span><button type="button" class="rules" onclick="var e=document.getElementById('media_relationship_value_1');e.value='NULL';"
+														aria-label="set relationship to NULL">
+														Null
+													</button>, 
+													<button type="button" class="rules" onclick="var e=document.getElementById('media_relationship_value_1');e.value='NOT NULL';"
+														aria-label="set relationship to not null for any relationship">
+														Any
+													</button><span class="text-secondary small">)</span>
+												</div>
+												
+												<select id="media_relationship_type_1" name="media_relationship_type_1" class="float-left d-inline col-6">
+													<option></option>
+													
+														<option value="ANY cataloged_item" >ANY cataloged_item</option>
+													
+														<option value="ledger entry for cataloged_item" >ledger entry for cataloged_item</option>
+													
+														<option value="physical object created by agent" >physical object created by agent</option>
+													
+														<option value="related to media" >related to media</option>
+													
+														<option value="shows agent" >shows agent</option>
+													
+														<option value="shows collecting_event" >shows collecting_event</option>
+													
+														<option value="shows container" >shows container</option>
+													
+														<option value="shows handwriting of agent" >shows handwriting of agent</option>
+													
+														<option value="shows locality" >shows locality</option>
+													
+														<option value="shows project" >shows project</option>
+													
+														<option value="shows publication" >shows publication</option>
+													
+														<option value="shows specimen_part" >shows specimen_part</option>
+													
+														<option value="shows underscore_collection" >shows underscore_collection</option>
+													
+														<option value="transcript for audio media" >transcript for audio media</option>
+													
+												</select>
+												<label for="media_relationship_value_1" class="sr-only">Second relationship value</label>
+												<input type="text" id="media_relationship_value_1" name="media_relationship_value_1" class="col-6 float-left d-inline" value="">
+												<input type="hidden" id="media_relationship_id_1" name="media_relationship_id_1" value="">
+												<script>
+													$(document).ready(function() {
+														$('#media_relationship_type_1').change(function() {
+															makeAnyMediaRelationAutocomplete("media_relationship_value_1","media_relationship_type_1","media_relationship_id_1");
+														});
+													});
+												</script>
+											</div>
+
+											<div class="col-12 mr-auto row mx-0">
+												<div class="col-12 col-md-4">
+													
+												</div>
+												<div class="col-12 col-md-4">
+													
+												</div>
+												<div class="col-12 col-md-4">
+													
+												</div>
+											</div>
+										</div>
+									</fieldset>
+									<div class="col-12 mt-1">
+										<button class="btn-xs btn-primary px-2 my-2 mr-1" id="searchButton" type="submit" aria-label="Search for media">Search<span class="fa fa-search pl-1"></span></button>
+										<button type="reset" class="btn-xs btn-warning my-2 mr-1" aria-label="Reset search form to inital values" onclick="">Reset</button>
+										<button type="button" class="btn-xs btn-warning my-2 mr-1" aria-label="Start a new media search with a clear form" onclick="window.location.href='https://mczbase.mcz.harvard.edu/media/findMedia.cfm';" >New Search</button>
+										
+									</div>
+								</div>
+								</form>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+		
+			
+			<section class="container-fluid">
+				<div class="row mx-0 pr-md-3">
+					<div class="col-12 mb-5 px-0 pl-md-0 pl-xl-3 pr-xl-2">
+						<div class="row my-0 jqx-widget-header border p-1 mx-0">
+							<h1 class="h4 pt-0 mb-2 ml-2 ml-md-3">Results: 
+								<span class="pr-2 font-weight-normal" id="resultCount"></span> 
+								<span id="resultLink" class="font-weight-normal pr-2"></span>
+							</h1>
+							<div id="showhide" class=""></div>
+							<div id="saveDialogButton" class=""></div>
+							<div id="saveDialog"></div>
+							<div id="columnPickDialog">
+								<div class="container-fluid">
+									<div class="row">
+										<div class="col-12 col-md-6">
+											<div id="columnPick" class="px-1"></div>
+										</div>
+										<div class="col-12 col-md-6">
+											<div id="columnPick1" class="px-1"></div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div id="columnPickDialogButton"></div>
+			
+							<div id="resultDownloadButtonContainer"></div>
+							<div id="selectModeContainer" class="ml-3" style="display: none;" >
+								<script>
+									function changeSelectMode(){
+										var selmode = $("#selectMode").val();
+										$("#searchResultsGrid").jqxGrid({selectionmode: selmode});
+										if (selmode=="none") { 
+											$("#searchResultsGrid").jqxGrid({enableBrowserSelection: true});
+										} else {
+											$("#searchResultsGrid").jqxGrid({enableBrowserSelection: false});
+										}
+									};
+								</script>
+								<label class="data-entry-label d-inline w-auto mt-1" for="selectMode">Grid Select:</label>
+								<select class="data-entry-select d-inline w-auto mt-1" id="selectMode" onChange="changeSelectMode();">
+									
+									<option selected value="none">Text</option>
+									
+									<option  value="singlecell">Single Cell</option>
+									
+									<option  value="singlerow">Single Row</option>
+									
+									<option  value="multiplerowsextended">Multiple Rows (click, drag, release)</option>
+									
+									<option  value="multiplecellsadvanced">Multiple Cells (click, drag, release)</option>
+								</select>
+							</div>
+							<output id="actionFeedback" class="btn btn-xs btn-transparent my-1 px-2 mx-1 border-0"></output>
+						</div>
+						<div class="row mx-0 mt-0"> 
+							
+							<div id="searchResultsGrid" class="jqxGrid" role="table" aria-label="Search Results Table"></div>
+							<div id="enableselection"></div>
+						</div>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<script>
+			window.columnHiddenSettings = new Object();
+			
+
+			// prevent on columnreordered event from causing save of grid column order when loading order from persistance store
+			var columnOrderLoading = 0
+	
+			
+	
+			function loadColumnOrder(gridId) { 
+				
+					return null;
+				
+			} 
+	
+			
+
+			var linkIdCellRenderer = function (row, columnfield, value, defaulthtml, columnproperties) {
+				var rowData = jQuery("#searchResultsGrid").jqxGrid('getrowdata',row);
+				return '<span style="margin-top: 8px; float: ' + columnproperties.cellsalign + '; "><a target="_blank" href="/media/' + rowData['media_id'] + '">'+value+'</a></span>';
+			};
+			var licenceCellRenderer = function (row, columnfield, value, defaulthtml, columnproperties) {
+				var rowData = jQuery("#searchResultsGrid").jqxGrid('getrowdata',row);
+				var luri = rowData['license_uri'];
+				if (luri != "") { 
+					return '<span style="margin-top: 8px; float: ' + columnproperties.cellsalign + '; "><a target="_blank" href="' + luri + '">'+value+'</a></span>';
+				} else { 
+					return '<span style="margin-top: 8px; float: ' + columnproperties.cellsalign + '; ">'+value+'</span>';
+				}
+			};
+			var thumbCellRenderer = function (row, columnfield, value, defaulthtml, columnproperties) {
+				var rowData = jQuery("#searchResultsGrid").jqxGrid('getrowdata',row);
+				var puri = rowData['preview_uri'];
+				var muri = rowData['media_uri'];
+				var alt = rowData['ac_description'];
+				if (puri != "") { 
+					return '<span style="margin-top: 0px; float: ' + columnproperties.cellsalign + '; "><a class="pl-0" target="_blank" href="'+ muri + '"><img src="'+puri+'" alt="'+alt+'" width="100%"></a></span>';
+				} else { 
+					return '<span style="margin-top: 8px; float: ' + columnproperties.cellsalign + '; ">'+value+'</span>';
+				}
+			};
+			// cell renderer for media_uri when size has a width of greater than 50,000 px.
+			function mediaUriCellRenderer(row, columnfield, value, defaulthtml, columnproperties, rowdata) {
+			if (!value) {
+				return "";
+			}
+
+				// Basic escaping to avoid unsafe HTML
+				var safeValue = $('<div/>').text(value).html();
+
+				// If width is not defined or not a number, treat as 0
+				var width = parseInt(rowdata.width, 10) || 0;
+				
+				var linkClass = (width > 50000) ? 'text-dark' : 'btn-link';
+
+				// Base link markup
+				var attrs = 'href="' + safeValue + '" target="_blank" rel="noopener" class="' + linkClass +'"';
+
+				// If very large image, add tooltip + aria-label
+				if (width > 50000) {
+					var tooltipText = 'NOTE: this file is extremely large, and cannot be opened at original resolution on most computer hardware. ' +
+						'However, the pyramidal structure of the file also contains several downsampled versions. ' +
+						'To access these using ImageJ, open the image as a Hyperstack, and select an appropriate resolution ' +
+						'in the &quot;Bio-Formats Series Options&quot; dialog.';
+
+					attrs += ' title="' + tooltipText + '" aria-label="' + tooltipText + '"';
+				}
+
+				return '<a ' + attrs + '>' + safeValue + '</a>';
+			}
+	
+			$(document).ready(function() {
+				/* Setup date time input controls */
+				$(".datetimeinput").datepicker({ 
+					defaultDate: null,
+					changeMonth: true,
+					changeYear: true,
+					dateFormat: 'yy-mm-dd', /* ISO Date format, yy is 4 digit year */
+					buttonImageOnly: true,
+					buttonImage: "/shared/images/calendar_icon.png",
+					showOn: "button"
+				});
+
+				/* Setup jqxgrid for Search */
+				$('#searchForm').bind('submit', function(evt){
+					evt.preventDefault();
+			
+					$("#overlay").show();
+			
+					$("#searchResultsGrid").replaceWith('<div id="searchResultsGrid" class="jqxGrid" style="z-index: 1;"></div>');
+					$('#resultCount').html('');
+					$('#resultLink').html('');
+					$('#showhide').html('');
+					$('#saveDialogButton').html('');
+					$('#selectModeContainer').hide();
+					$('#actionFeedback').html('');
+			
+					var search =
+					{
+						datatype: "json",
+						datafields:
+						[
+							{ name: 'media_id', type: 'string' },
+							
+							{ name: 'credit', type: 'string' },
+							{ name: 'license_uri', type: 'string' },
+							{ name: 'license_display', type: 'string' },
+							{ name: 'media_type', type: 'string' },
+							{ name: 'mime_type', type: 'string' },
+							{ name: 'protocol', type: 'string' },
+							{ name: 'host', type: 'string' },
+							{ name: 'path', type: 'string' },
+							{ name: 'filename', type: 'string' },
+							{ name: 'extension', type: 'string' },
+							{ name: 'creator', type: 'string' },
+							{ name: 'owner', type: 'string' },
+							{ name: 'credit', type: 'string' },
+							{ name: 'dc_rights', type: 'string' },
+							{ name: 'relations', type: 'string' },
+							{ name: 'ac_description', type: 'string' },
+							{ name: 'aspect', type: 'string' },
+							{ name: 'description', type: 'string' },
+							{ name: 'made_date', type: 'string' },
+							{ name: 'subject', type: 'string' },
+							{ name: 'original_filename', type: 'string' },
+							
+							{ name: 'remarks', type: 'string' },
+							{ name: 'spectrometer', type: 'string' },
+							{ name: 'light_source', type: 'string' },
+							{ name: 'spectrometer_reading_location', type: 'string' },
+							{ name: 'height', type: 'string' },
+							{ name: 'width', type: 'string' },
+							{ name: 'preview_uri', type: 'string' },
+							{ name: 'media_uri', type: 'string' }
+						],
+						updaterow: function (rowid, rowdata, commit) {
+							commit(true);
+						},
+						root: 'mediaRecord',
+						id: 'media_id',
+						url: '/media/component/search.cfc?' + $('#searchForm').serialize(),
+						timeout: 60000,  // units not specified, miliseconds? 
+						loadError: function(jqXHR, textStatus, error) { 
+							$("#overlay").hide();
+							handleFail(jqXHR,textStatus,error,"running media search");
+						},
+						async: true
+					};
+			
+					var dataAdapter = new $.jqx.dataAdapter(search);
+					var initRowDetails = function (index, parentElement, gridElement, datarecord) {
+						// could create a dialog here, but need to locate it later to hide/show it on row details opening/closing and not destroy it.
+						var details = $($(parentElement).children()[0]);
+						details.html("<div id='rowDetailsTarget" + index + "'></div>");
+			
+						createRowDetailsDialog('searchResultsGrid','rowDetailsTarget',datarecord,index);
+						// Workaround, expansion sits below row in zindex.
+						var maxZIndex = getMaxZIndex();
+						$(parentElement).css('z-index',maxZIndex - 1); // will sit just behind dialog
+					}
+			
+					$("#searchResultsGrid").jqxGrid({
+						width: '100%',
+						autoheight: 'true',
+						autorowheight: 'true',
+						rowsheight: 83,
+						source: dataAdapter,
+						filterable: true,
+						sortable: true,
+						pageable: true,
+						editable: false,
+						enablemousewheel: true,
+						pagesize: '50',
+						pagesizeoptions: ['5','50','100'],
+						showaggregates: true,
+						columnsresize: true,
+						autoshowfiltericon: true,
+						autoshowcolumnsmenubutton: false,
+						autoshowloadelement: false,  // overlay acts as load element for form+results
+						columnsreorder: true,
+						groupable: true,
+						selectionmode: 'none',
+						enablebrowserselection: true,
+						altrows: true,
+						showtoolbar: false,
+
+						columns: [
+							{text: 'ID', datafield: 'media_id', width:100, hideable: true, hidden: getColHidProp('media_id', false), cellsrenderer: linkIdCellRenderer },
+							{text: 'Preview URI', datafield: 'preview_uri', width: 100, hidable: true, hidden: getColHidProp('preview_uri', false), cellsrenderer: thumbCellRenderer },
+							
+							{text: 'Media Type', datafield: 'media_type', width: 100, hidable: true, hidden: getColHidProp('media_type', false) },
+							{text: 'Mime Type', datafield: 'mime_type', width: 100, hidable: true, hidden: getColHidProp('mime_type', false) },
+							{text: 'Protocol', datafield: 'protocol', width: 80, hidable: true, hidden: getColHidProp('protocol', true) },
+							{text: 'Host', datafield: 'host', width: 80, hidable: true, hidden: getColHidProp('host', true) },
+							{text: 'Path', datafield: 'path', width: 80, hidable: true, hidden: getColHidProp('path', true) },
+							{text: 'Filename', datafield: 'filename', width: 100, hidable: true, hidden: getColHidProp('filename', true) },
+							{text: 'Extension', datafield: 'extension', width: 80, hidable: true, hidden: getColHidProp('extension', true) },
+							{text: 'Aspect', datafield: 'aspect', width: 100, hidable: true, hidden: getColHidProp('aspect', false) },
+							{text: 'Description', datafield: 'description', width: 140, hidable: true, hidden: getColHidProp('description', false) },
+							{text: 'Made Date', datafield: 'made_date', width: 100, hidable: true, hidden: getColHidProp('made_date', true) },
+							{text: 'Subject', datafield: 'subject', width: 100, hidable: true, hidden: getColHidProp('subject', true) },
+							{text: 'Original Filename', datafield: 'original_filename', width: 120, hidable: true, hidden: getColHidProp('original_filename', false) },
+							
+							{text: 'Remarks', datafield: 'remarks', width: 100, hidable: true, hidden: getColHidProp('remarks', true) },
+							{text: 'Spectrometer', datafield: 'spectrometer', width: 100, hidable: true, hidden: getColHidProp('spectrometer', true) },
+							{text: 'Light Source', datafield: 'light_source', width: 100, hidable: true, hidden: getColHidProp('light_source', true) },
+							{text: 'Spectrometer Reading Location', datafield: 'spectrometer_reading_location', width: 100, hidable: true, hidden: getColHidProp('spectrometer_reading_location', true) },
+							{text: 'height', datafield: 'height', width: 80, hidable: true, hidden: getColHidProp('height', false) },
+							{text: 'width', datafield: 'width', width: 80, hidable: true, hidden: getColHidProp('width', false) },
+							{text: 'Creator', datafield: 'creator', width: 100, hidable: true, hidden: getColHidProp('creator', true) },
+							{text: 'Owner', datafield: 'owner', width: 100, hidable: true, hidden: getColHidProp('owner', true) },
+							{text: 'Credit', datafield: 'credit', width: 100, hidable: true, hidden: getColHidProp('credit', true) },
+							{text: 'DC:rights', datafield: 'dc_rights', width: 100, hidable: true, hidden: getColHidProp('dc_rights', true) },
+							{text: 'License', datafield: 'license_display', width: 100, hidable: true, hidden: getColHidProp('license_display', true), cellsrenderer: licenceCellRenderer },
+							{text: 'Relations', datafield: 'relations', width: 200, hidable: true, hidden: getColHidProp('relations', true) },
+							{text: 'Alt Text', datafield: 'ac_description', width: 200, hidable: true, hidden: getColHidProp('ac_description', true) },
+							{text: 'Media URI', datafield: 'media_uri', hideable: true, hidden: getColHidProp('media_uri', false), cellsrenderer: mediaUriCellRenderer }
+						],
+						rowdetails: true,
+						rowdetailstemplate: {
+							rowdetails: "<div style='margin: 10px;'>Row Details</div>",
+							rowdetailsheight: 1 // row details will be placed in popup dialog
+						},
+						initrowdetails: initRowDetails
+					});
+					
+					$("#searchResultsGrid").on("bindingcomplete", function(event) {
+						// add a link out to this search, serializing the form as http get parameters
+						$('#resultLink').html('<a href="/media/findMedia.cfm?execute=true&' + $('#searchForm :input').filter(function(index,element){return $(element).val()!='';}).serialize() + '">Link to this search</a>');
+						$('#showhide').html('<button class="my-2 border rounded" title="hide search form" onclick=" toggleAnySearchForm(\'searchFormDiv\',\'searchFormToggleIcon\'); "><i id="searchFormToggleIcon" class="fas fa-eye-slash"></i></button>');
+						gridLoaded('searchResultsGrid','media record');
+						loadColumnOrder('searchResultsGrid');
+					});
+					$('#searchResultsGrid').on('rowexpand', function (event) {
+						//  Create a content div, add it to the detail row, and make it into a dialog.
+						var args = event.args;
+						var rowIndex = args.rowindex;
+						var datarecord = args.owner.source.records[rowIndex];
+						createRowDetailsDialog('searchResultsGrid','rowDetailsTarget',datarecord,rowIndex);
+					});
+					$('#searchResultsGrid').on('rowcollapse', function (event) {
+						// remove the dialog holding the row details
+						var args = event.args;
+						var rowIndex = args.rowindex;
+						$("#searchResultsGridRowDetailsDialog" + rowIndex ).dialog("destroy");
+					});
+				});
+				/* End Setup jqxgrid for Search ******************************/
+
+				// If requested in uri, execute search immediately.
+				
+					$('#searchForm').submit();
+				
+			}); /* End document.ready */
+
+
+			
+
+			function gridLoaded(gridId, searchType) { 
+				
+					// race condtions between grid creation and lookup of column visibities may have caused grid to be created with default columns.
+					setColumnVisibilities(window.columnHiddenSettings,'searchResultsGrid');
+				
+				if (Object.keys(window.columnHiddenSettings).length == 0) { 
+					window.columnHiddenSettings = getColumnVisibilities('searchResultsGrid');		
+					
+				}
+				$("#overlay").hide();
+				var now = new Date();
+				var nowstring = now.toISOString().replace(/[^0-9TZ]/g,'_');
+				var filename = searchType.replace(/[ ]/g,'_') + '_results_' + nowstring + '.csv';
+				// display the number of rows found
+				var datainformation = $('#' + gridId).jqxGrid('getdatainformation');
+				var rowcount = datainformation.rowscount;
+				if (rowcount == 1) {
+					$('#resultCount').html('Found ' + rowcount + ' ' + searchType);
+				} else { 
+					$('#resultCount').html('Found ' + rowcount + ' ' + searchType + 's');
+				}
+				// set maximum page size
+				if (rowcount > 100) { 
+					$('#' + gridId).jqxGrid({ pagesizeoptions: ['5','50', '100', rowcount],pagesize: 50});
+				} else if (rowcount > 50) { 
+					$('#' + gridId).jqxGrid({ pagesizeoptions: ['5','50', rowcount],pagesize:50});
+				} else { 
+					$('#' + gridId).jqxGrid({ pageable: false });
+				}
+				// add a control to show/hide columns
+				var columns = $('#' + gridId).jqxGrid('columns').records;
+				var halfcolumns = Math.round(columns.length/2);
+				var columnListSource = [];
+				for (i = 1; i < halfcolumns; i++) {
+					var text = columns[i].text;
+					var datafield = columns[i].datafield;
+					var hideable = columns[i].hideable;
+					var hidden = columns[i].hidden;
+					var show = ! hidden;
+					if (hideable == true) { 
+						var listRow = { label: text, value: datafield, checked: show };
+						columnListSource.push(listRow);
+					}
+				} 
+				$("#columnPick").jqxListBox({ source: columnListSource, autoHeight: true, width: '260px', checkboxes: true });
+				$("#columnPick").on('checkChange', function (event) {
+					$("#" + gridId).jqxGrid('beginupdate');
+					if (event.args.checked) {
+						$("#" + gridId).jqxGrid('showcolumn', event.args.value);
+					} else {
+						$("#" + gridId).jqxGrid('hidecolumn', event.args.value);
+					}
+					$("#" + gridId).jqxGrid('endupdate');
+				});
+				var columnListSource1 = [];
+				for (i = halfcolumns; i < columns.length; i++) {
+					var text = columns[i].text;
+					var datafield = columns[i].datafield;
+					var hideable = columns[i].hideable;
+					var hidden = columns[i].hidden;
+					var show = ! hidden;
+					if (hideable == true) { 
+						var listRow = { label: text, value: datafield, checked: show };
+						columnListSource1.push(listRow);
+					}
+				} 
+				$("#columnPick1").jqxListBox({ source: columnListSource1, autoHeight: true, width: '260px', checkboxes: true });
+				$("#columnPick1").on('checkChange', function (event) {
+					$("#" + gridId).jqxGrid('beginupdate');
+					if (event.args.checked) {
+						$("#" + gridId).jqxGrid('showcolumn', event.args.value);
+					} else {
+						$("#" + gridId).jqxGrid('hidecolumn', event.args.value);
+					}
+					$("#" + gridId).jqxGrid('endupdate');
+				});
+				$("#columnPickDialog").dialog({ 
+					height: 'auto', 
+					width: 'auto',
+					adaptivewidth: true,
+					title: 'Show/Hide Columns',
+					autoOpen: false,
+					modal: true, 
+					reszable: true, 
+					buttons: { 
+						
+						Ok: function(){ 
+							window.columnHiddenSettings = getColumnVisibilities('searchResultsGrid');		
+							
+							$(this).dialog("close"); 
+						}
+					},
+					open: function (event, ui) { 
+						var maxZIndex = getMaxZIndex();
+						// force to lie above the jqx-grid-cell and related elements, see z-index workaround below
+						$('.ui-dialog').css({'z-index': maxZIndex + 4 });
+						$('.ui-widget-overlay').css({'z-index': maxZIndex + 3 });
+					} 
+				});
+				$("#columnPickDialogButton").html(
+					"<button id='columnPickDialogOpener' onclick=\" $('#columnPickDialog').dialog('open'); \" class='btn btn-xs btn-secondary px-2 mx-1 my-2' style='padding-top: 1px !important; padding-bottom: 1px !important;'>Show/Hide Columns</button>"
+				);
+
+				
+
+				// workaround for menu z-index being below grid cell z-index when grid is created by a loan search.
+				// likewise for the popup menu for searching/filtering columns, ends up below the grid cells.
+				var maxZIndex = getMaxZIndex();
+				$('.jqx-grid-cell').css({'z-index': maxZIndex + 1});
+				$('.jqx-grid-group-cell').css({'z-index': maxZIndex + 1});
+				$('.jqx-menu-wrapper').css({'z-index': maxZIndex + 2});
+				$('#resultDownloadButtonContainer').html('<button id="loancsvbutton" class="btn btn-xs btn-secondary px-2 mx-1 my-2" style="padding-top:1px !important; padding-bottom: 1px !important;" aria-label="Export results to csv" onclick=" exportGridToCSV(\'searchResultsGrid\', \''+filename+'\'); " >Export to CSV</button>');
+				$('#selectModeContainer').show();
+			}
+		</script> 
+	
+	<div id="overlay" style="position: absolute; top:0px; left:0px; width: 100%; height: 100%; background: rgba(0,0,0,0.5); opacity: 0.99; display: none; z-index: 2;">
+		<div class="jqx-rc-all jqx-fill-state-normal" style="position: absolute; left: 50%; top: 25%; width: 10em; height: 2.4em;line-height: 2.4em; padding: 5px; color: ##333333; border-color: ##898989; border-style: solid; margin-left: -5em; opacity: 1;">
+			<div class="jqx-grid-load" style="float: left; overflow: hidden; height: 32px; width: 32px;"></div>
+			<div style="float: left; display: block; margin-left: 1em;" >Searching...</div>
+		</div>
+	</div>
+</div>
+<script src="/shared/js/wikiDrawer.js"></script>
+
+				<div id="wikiDrawer" class="wiki-drawer border">
+					<div class="d-flex justify-content-between align-items-center p-3 border-bottom">
+						
+							<div class="mb-0 h5" id="wiki-content-title">Help Article</div>
+						
+						<button type="button" class="close" id="closeWikiDrawer" aria-label="Close" onClick="closeWikiDrawer();">
+							<span aria-hidden="true">&times;</span>
+						</button>
+					</div>
+					<div id="wiki-content" class="p-3 overflow-hidden"></div>
+				</div>
+
+				
+				<script>
+					initWikiDrawer({
+						targetWikiPage: "Search\x20Media",
+						canEdit: false
+					});
+				</script>
+			
+<footer class="footer">
+	<div class="fixed-bottom bg-inverse">
+		
+			<div class="row mx-0 helplinks bg-light border-top">
+				<div class="col-sm-12 col-md-4 text-center">
+					<a href="https://mcz.harvard.edu/acknowledgment-harmful-content" class="policy_link" aria-label="acknowledgment of harmful content">Acknowledgment of Harmful Content</a>
+				</div>
+				<div class="col-sm-12 col-md-4 text-center">
+					<a href="/info/HowToCite.cfm" class="policy_link" aria-label="How to cite MCZbase">How to Cite MCZbase</a>
+				</div>
+				<div class="col-sm-12 col-md-4 text-center">
+					<a href="/info/bugs.cfm" aria-label="feedback/report errors" target="_blank">Feedback&#8202;/&#8202;Report Errors</a>
+				</div>
+			</div>
+			<div class="row copyright_background">
+				<div class="col-8 col-md-5 col-lg-4 col-xl-3 pl-4 pr-0 mx-auto">
+					<img alt="Harvard Museum of Comparative Zoology Logo" class="media-element file-default file-os-files-medium col-12 pl-4 pr-0" src="/shared/images/harvard_museum.png">
+					<div class="agreements text-center small mt-0">
+						<a href="https://mcz.harvard.edu/privacy-policy" class="policy_link d-inline-block px-2" aria-label="privacy">Privacy</a> 
+						<a href="https://mcz.harvard.edu/user-agreement" class="policy_link d-inline-block px-2" aria-label="user agreement">User Agreement</a> 
+					
+					</div>
+				</div>
+			</div>
+			<div class="branding-container">
+				<div class="copyright-bottom text-center">
+					<small>
+						
+							Copyright &#x24B8; 2026 The President and Fellows of Harvard College.&nbsp; 
+						
+						<a href="http://accessibility.harvard.edu/" class="text-white" aria-label="accessibility">Accessibility</a> | <a href="http://www.harvard.edu/reporting-copyright-infringements" class="text-white" aria-label="report copyright infringement">Report Copyright Infringement</a>
+					</small> 
+				</div>
+			</div>
+		
+	</div>
+</footer>
+<a id="back2Top" title="Back to top" href="#">&#10148;</a>
+</body>
+</html>

@@ -1,0 +1,290 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/4027142175",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:17.561991+00:00",
+  "data": {
+    "key": 4027142175,
+    "datasetKey": "2b044aa9-1a9a-413e-8b18-ed09da575d3f",
+    "publishingOrgKey": "cc483d69-50e9-4463-8eb6-41fc459fa485",
+    "installationKey": "5f02b486-8869-418b-88ba-1819001f1da7",
+    "hostingOrganizationKey": "0870a77b-587c-4369-a8ed-bc3d347b8e1c",
+    "publishingCountry": "EE",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-10-30T08:51:58.528+00:00",
+    "lastParsed": "2026-11-05T18:21:50.080+00:00",
+    "crawlId": 286,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/MeasurementOrFact": [
+        {
+          "http://rs.tdwg.org/dwc/terms/measurementType": "Sex",
+          "http://rs.tdwg.org/dwc/terms/measurementValue": "Female"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/measurementType": "Transformation stage",
+          "http://rs.tdwg.org/dwc/terms/measurementValue": "Adult"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "sex": "Female",
+    "lifeStage": "Adult",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "T48Z5",
+          "name": "Spinolia dournovii (Radoszkovsky, 1866)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Radoszkovsky, 1866)",
+          "genericName": "Spinolia",
+          "specificEpithet": "dournovii",
+          "formattedName": "<i>Spinolia</i> <i>dournovii</i> (Radoszkovsky, 1866)"
+        },
+        "acceptedUsage": {
+          "key": "T48Z5",
+          "name": "Spinolia dournovii (Radoszkovsky, 1866)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Radoszkovsky, 1866)",
+          "genericName": "Spinolia",
+          "specificEpithet": "dournovii",
+          "formattedName": "<i>Spinolia</i> <i>dournovii</i> (Radoszkovsky, 1866)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "HYM",
+            "name": "Hymenoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "KZPW7",
+            "name": "Apocrita",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "KZMNP",
+            "name": "Aculeata",
+            "rank": "INFRAORDER"
+          },
+          {
+            "key": "4Y3",
+            "name": "Chrysidoidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "87J",
+            "name": "Chrysididae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "9GTSK",
+            "name": "Chrysidinae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "DGWTL",
+            "name": "Chrysidini",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "T48XZ",
+            "name": "Spinolia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "T48Z5",
+            "name": "Spinolia dournovii",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "8820241",
+          "name": "Spinolia dournovi (Radoszkowski, 1866)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Radoszkowski, 1866)",
+          "genericName": "Spinolia",
+          "specificEpithet": "dournovi",
+          "formattedName": "<i>Spinolia</i> <i>dournovi</i> (Radoszkowski, 1866)"
+        },
+        "acceptedUsage": {
+          "key": "8820241",
+          "name": "Spinolia dournovi (Radoszkowski, 1866)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Radoszkowski, 1866)",
+          "genericName": "Spinolia",
+          "specificEpithet": "dournovi",
+          "formattedName": "<i>Spinolia</i> <i>dournovi</i> (Radoszkowski, 1866)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1457",
+            "name": "Hymenoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "7903",
+            "name": "Chrysididae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3258461",
+            "name": "Spinolia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "8820241",
+            "name": "Spinolia dournovi",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_FUZZY"
+        ]
+      }
+    },
+    "taxonKey": 8820241,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 1457,
+    "familyKey": 7903,
+    "genusKey": 3258461,
+    "speciesKey": 8820241,
+    "acceptedTaxonKey": 8820241,
+    "scientificName": "Spinolia dournovi (Radoszkowski, 1866)",
+    "scientificNameAuthorship": "(Radoszkowski, 1866)",
+    "acceptedScientificName": "Spinolia dournovi (Radoszkowski, 1866)",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Hymenoptera",
+    "family": "Chrysididae",
+    "genus": "Spinolia",
+    "species": "Spinolia dournovi",
+    "genericName": "Spinolia",
+    "specificEpithet": "dournovi",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.51306,
+    "decimalLongitude": 36.29194,
+    "coordinateUncertaintyInMeters": 10000.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "year": 1955,
+    "month": 3,
+    "day": 28,
+    "eventDate": "1955-03-28",
+    "startDayOfYear": 87,
+    "endDayOfYear": 87,
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "INSTITUTION_MATCH_FUZZY"
+    ],
+    "modified": "2025-01-12T16:18:01.000+00:00",
+    "lastInterpreted": "2026-11-05T18:21:50.080+00:00",
+    "references": "https://app.plutof.ut.ee/specimen/view/1676544",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "SPE1676544"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "24cd25cb-cdd9-4d7e-9a3c-0345fc23395c",
+    "collectionKey": "dbc0a132-5aaa-4b09-a49d-16a4a2aaf20d",
+    "isInCluster": false,
+    "recordedBy": "A. Mochi",
+    "identifiedBy": "Franco Strumia",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "rightsHolder": "Villu Soon",
+    "identifier": "SPE1676544",
+    "eventID": "https://app.plutof.ut.ee/event/view/7057524",
+    "http://unknown.org/crawl_attempt": "286",
+    "locality": "d. Damasco",
+    "county": "Damascus Governorate",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "municipality": "Damascus",
+    "collectionCode": "TUZ",
+    "gbifID": "4027142175",
+    "occurrenceID": "1676544",
+    "catalogNumber": "TUZ031795",
+    "institutionCode": "TU",
+    "collectionID": "https://scientific-collections.gbif.org/collection/dbc0a132-5aaa-4b09-a49d-16a4a2aaf20d",
+    "identificationID": "16305373"
+  }
+}

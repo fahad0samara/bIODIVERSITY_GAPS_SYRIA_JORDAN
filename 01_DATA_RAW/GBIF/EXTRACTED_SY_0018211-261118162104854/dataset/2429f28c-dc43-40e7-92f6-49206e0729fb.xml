@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="2429f28c-dc43-40e7-92f6-49206e0729fb"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/zmnk0m</alternateIdentifier>
+        <alternateIdentifier>http://ipt.sanbi.org.za/iptsanbi/resource?r=iziko_invertebrate</alternateIdentifier>
+        <title>FBIP:IZIKO-UCT:Historical Survey (1930-1980)</title>
+        <creator>
+            <individualName>
+                <givenName>Albe</givenName>
+                <surName>Bosman</surName>
+            </individualName>
+            <organizationName>Iziko South African Museum</organizationName>
+            <positionName>Collections Manager: Ichthyology</positionName>
+            <address>
+                <deliveryPoint>Iziko South African Museum, 25 Queen Victoria street</deliveryPoint>
+                <city>Cape Town</city>
+                <administrativeArea>Western Cape</administrativeArea>
+                <postalCode>8000</postalCode>
+                <country>SOUTH_AFRICA</country>
+            </address>
+            <phone>0832599130</phone>
+            <electronicMailAddress>abosman@iziko.org.za</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Albe</givenName>
+                <surName>Bosman</surName>
+            </individualName>
+            <organizationName>Iziko South African Museum</organizationName>
+            <positionName>Collections Manager: Ichthyology</positionName>
+            <address>
+                <deliveryPoint>Iziko South African Museum, 25 Queen Victoria street</deliveryPoint>
+                <city>Cape Town</city>
+                <administrativeArea>Western Cape</administrativeArea>
+                <postalCode>8000</postalCode>
+                <country>SOUTH_AFRICA</country>
+            </address>
+            <phone>0832599130</phone>
+            <electronicMailAddress>abosman@iziko.org.za</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Ya&apos;qub</givenName>
+                <surName>Ebrahim</surName>
+            </individualName>
+            <electronicMailAddress>y.ebrahim@sanbi.org.za</electronicMailAddress>
+            <role>USER</role>
+        </associatedParty>
+        <pubDate>
+                2017-09-28
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            Around the 1930’s Stevenson and Day along with the University of Cape Town (UCT) started up the UCT ecological survey project which aimed to create a reference collection of the biodiversity along the southern African coastline and various other localities around the world (e.g. Beaufort shelf transect Alaska, Madagascar, etc.) (Griffiths et al. 2010). Initially the survey/project was conducted along the shoreline of southern Africa (estimated collection areas: 36). The survey/project was later expanded to surveying the estuaries of southern Africa (estimated collection areas: 17). The survey/project was completed by conducting deeper water trawls and dredges of the west, south and east coast of southern Africa. It is important to note that each collection area contains various collection sites, for example False Bay (collection area) contains an estimated 856 collection sites. The reference collection and registers were donated to the IZIKO South African museum in the 1960’s by UCT. Numerous amounts of literature have been published by using the data in the registers (Barnard 1951, Stock &amp; Day 1959, Stock &amp; Day 1962, Griffiths 1974, Blaber 1974 and Griffiths et al. 2010). Currently there are a number of taxanomic projects underway, that rely on the data contained within the registers. By making the data available in a sensible electronic format will greatly improve the time taken to complete current and future projects that rely on the registers for data. Along with the reference specimen collection it also contains a vast number of observational records, which could potentially provide a massive historical database of species occurrences dating back to more than forty years ago. Datasets such as these could potentially give us greater insights into the effects of global change on biodiversity (Chapman 2005, Chapman 2010).
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://orphans.gbif.org/ZA/2429f28c-dc43-40e7-92f6-49206e0729fb.264.zip</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Point data given in spreadsheet</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1930
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                1980
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankValue></taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Albe</givenName>
+                <surName>Bosman</surName>
+            </individualName>
+            <organizationName>Iziko South African Museum</organizationName>
+            <positionName>Collections Manager: Ichthyology</positionName>
+            <address>
+                <deliveryPoint>Iziko South African Museum, 25 Queen Victoria street</deliveryPoint>
+                <city>Cape Town</city>
+                <administrativeArea>Western Cape</administrativeArea>
+                <postalCode>8000</postalCode>
+                <country>SOUTH_AFRICA</country>
+            </address>
+            <phone>0832599130</phone>
+            <electronicMailAddress>abosman@iziko.org.za</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>-</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>-</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Various methods used, outlined in the spreadsheet</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>Some georeferencing was done, needs further verification of georeferences and taxonomic verification.</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:23Z</dateStamp>
+                <citation>Bosman A (2017). FBIP:IZIKO-UCT:Historical Survey (1930-1980). South African National Biodiversity Institute. Occurrence dataset https://doi.org/10.15468/zmnk0m accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

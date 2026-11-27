@@ -1,0 +1,52 @@
+{
+  "phase": 54,
+  "title": "Bahr Ataibe Historical Toponym and Locality Resolution",
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "execution_date": "2026-11-26",
+  "target_group": "Six MCZ Ent 843621–843626, GBIF genus-level Monomorium records with source locality string Bahr Ataibe 135-c; Christiansen leg. Syria.",
+  "primary_pdfs_downloaded": 5,
+  "primary_pdfs_text_extracted": 5,
+  "gazetteer_pages_downloaded": 2,
+  "source_manifest_upstream_files": 94,
+  "upstream_phase53_hash_failures": 0,
+  "historical_events": 6,
+  "toponym_variants_reviewed": 8,
+  "lake_geonames": {
+    "id": 162763,
+    "name": "Buḩayrat al ‘Utaybah",
+    "lat": 33.52516,
+    "lon": 36.63128,
+    "feature": "intermittent lake"
+  },
+  "village_geonames": {
+    "id": 162764,
+    "name": "‘Utaybah",
+    "lat": 33.485064,
+    "lon": 36.608595,
+    "feature": "populated place"
+  },
+  "lake_village_distance_km": 4.93,
+  "key_findings": [
+    "Kment & Jindra 2005 records one Coranus aegyptius male from Bahr Ataibe environs, 7–10 April 1952, K. Christiansen, AUB collection, NMPC; the authors tentatively equate it with Bahrat-el-Atēbe near Damascus.",
+    "Hoberlandt 1983 records Patapius spinosus, 18 males and 27 females, from Bahr Ataibe, 7–10 April 1953, locality no. 235-c, K. Christiansen.",
+    "Burton & Drake 1872 distinguish the northern Atêbe basin from the village Utaybah on the western plain and challenge certain map labels.",
+    "Guthe/Fischer 1889 describe Bahrat el-âtebe as a periodic basin whose outline was based on Porter and was provisional; lake extent changes with rainfall and season.",
+    "GeoNames represents the lake and village as separate feature records approximately 4.93 km apart.",
+    "Christiansen 1958 records K. Christiansen collecting at Latakia and NW Tripoli Province in 1952–1953, corroborating regional fieldwork but not linking those collections to MCZ 135-c."
+  ],
+  "unresolved": [
+    "No original label, date, specimen image or ledger page was recovered for the six MCZ 135-c records.",
+    "No specimen-level coordinate can be assigned from the historical lake or village gazetteer points.",
+    "The exact historical shoreline and collection micro-locality remain unquantified."
+  ],
+  "no_changes": {
+    "taxonomic_assignments": true,
+    "MCZ_catalogue_identity": true,
+    "135c_specimen_date": true,
+    "specimen_coordinates": true,
+    "candidate_site_links": true,
+    "priority_ranking": true,
+    "field_authorisation": true,
+    "external_contact_sent": false
+  }
+}

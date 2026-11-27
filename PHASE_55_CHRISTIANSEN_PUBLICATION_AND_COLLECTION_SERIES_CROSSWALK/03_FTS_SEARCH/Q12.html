@@ -1,0 +1,409 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Bahr Atibe July 10 1953' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 1 - 10 of 3547260</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Bahr%20Atibe%20July%2010%201953&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Bahr%20Atibe%20July%2010%201953&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Bahr%20Atibe%20July%2010%201953&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahr%20Atibe%20July%2010%201953&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahr%20Atibe%20July%2010%201953&page=354726'>354726</a></li>
+      <li class='next'><a href='/fts/search?query=Bahr%20Atibe%20July%2010%201953&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 1 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:38327710?n=29' target='_blank'>Elera  Casto de  1852-. Catálogo sistemático de toda la fauna de Filipinas conocida hasta el presente  y á la vez el de la colección zoológica del Museo de PP. Dominicos del Colegio-universidad de Sto. Tomás de Manila  escrito con motivo de la Exposición Regional Filipina. v.2 (1895).  29</a></h3>
+        <!-- Score 10.872777938842773 -->
+        <div class='result_context' style='clear:both'>
+
+
+S 7 H leander, Rttssi. N. v. (M S. T.) 
+
+Ross Faun. Etr. I. i 7 (jo, p. 202; <b>Atibe</b> , loe. cit. p. 198; Shar- 
+pe. loe. cit. p. 662; Baer. loe. cit. p. 8. 
+
+Hab. Filipinas; Europa, Africa. 
+
+2S H. var. rufulus, <b>Atibé</b>. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 2 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL.HOUGH:32781529?n=32' target='_blank'>Houghton Library. Houghton Library accession books, 1941-2001. 1976-1977. Volume 1. Index, 76-1 - 76-1029, 76H, 76T, 76Z.  32</a></h3>
+        <!-- Score 10.60981559753418 -->
+        <div class='result_context' style='clear:both'>﻿	Volumes purchased from Locker & Wögenstein Antiquariat Buchhandlung A-1010 Wien 1 Annagasse 5 Austria rec'd: <b>July</b> 1976 Lincoln fund
+*76-67 *GC9.B1485.912e	<b>Bahr</b>, Hermann, 1863-1934. Essays. Leipzig, 1912. First edition. $17.00
+*76-68 *GC9.B1485.D913h	Das Hermann-<b>Bahr</b>-Buch. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 3 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:13893611?n=582' target='_blank'>v. 1. CHAPTER XX. page 502. 582</a></h3>
+        <!-- Score 10.57673454284668 -->
+        <div class='result_context' style='clear:both'>One branch passes near Jebel Salahiyah, and along 
+the northern side of the city, 2 whilst the southern is directed 
+into eight different channels, 3 which, after watering the city 
+and fertilizing its extensive gardens, re-unite a little beyond ; 
+and the trunk, probably the Abana, or Amana, 4 is joined by 
+the northern branch, possibly the Pharpar, 6 which has also 
+been greatly diminished by irrigation. 6 Shortly afterwards, 
+the trunk enters the marshes and Lake of <b>Bahr</b>-el-Merdj 
+<b>Atibe</b>, receiving just previously on its southern side the 
+Nahr-el-Berde, and another tributary, the Awaadj Kisweh. 
+The former descends from the district of Rasheia in two 
+branches, which unite at the foot of Jebel Rabusieh, from 
+whence the trunk makes a tortuous course; first eastward 
+i 
+O', 
+1 Edrisi, p. 350, tome V., Recueil de Voyages, &c. 
+3 Plurimi tamen Damascum ex epoto riguis amne Chrysorrhoa fertilem. — 
+Pliny, lib. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 4 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL.HOUGH:32784367?n=60' target='_blank'>Houghton Library. Houghton Library accession books, 1941-2001. 1978-1979. Volume 1. 78-1 - 78-1568.  60</a></h3>
+        <!-- Score 10.501937866210938 -->
+        <div class='result_context' style='clear:both'>﻿*78-216 *GC9.I&636.A953s	Volumes purchased from Steinbach Buch-und Kunstantiquariat Salmannsdorfer Str. 64 1190 Wien 19 Austria rec'd: <b>July</b> 1978 Lincoln fund Strich, Christian, ed. Der Autorenabend; Dichteranekdoten von Rabelais bis Thomas Mann... Zürich [<b>1953</b>]. first edition. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 5 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14400146?n=516' target='_blank'>Harvard University. Museum of Comparative Zoology. Bulletin of the Museum of Comparative Zoology at Harvard College. v.83 (1939).  516</a></h3>
+        <!-- Score 10.035417556762695 -->
+        <div class='result_context' style='clear:both'>Coll., 61: no. 7, p. 12, 31 <b>July</b> 1913). 
+Cobus vaughani Lydekker, The Field (London), 108: 693, 20 Oct. 1906. Wau, 
+
+<b>Bahr</b>-el-Ghazal, Anglo-Egyptian Sudan, 28° <b>10</b>' E., 7° 30' N. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 6 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:38327710?n=619' target='_blank'>Elera  Casto de  1852-. Catálogo sistemático de toda la fauna de Filipinas conocida hasta el presente  y á la vez el de la colección zoológica del Museo de PP. Dominicos del Colegio-universidad de Sto. Tomás de Manila  escrito con motivo de la Exposición Regional Filipina. v.2 (1895).  619</a></h3>
+        <!-- Score 10.017837524414062 -->
+        <div class='result_context' style='clear:both'>. , 16 
+
+bihamatus, Aubé. . . » 
+
+Ieander, Rossi. . ■ . 17 
+
+var. rufulus, <b>Atibe</b>. . » 
+
+var. confussus, Bohem. » 
+philippinensis, Weh nc- 
+
+ke. -» 
+
+le\eillei , Regimb. . . » 
+
+vittatus, Fabr. ... » 
+
+var. bipunctatus, Wehm. » 
+luzonicus, <b>Atibe</b>. . . » 
+
+Gén. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 7 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34693211?n=41' target='_blank'>AUTHOR AND TITLE LISTING. page 29. 41</a></h3>
+        <!-- Score 9.97951602935791 -->
+        <div class='result_context' style='clear:both'><b>Bahr</b>, Hermann. Dialog vom Tragischen. Berlin, 1904. 51537.48.1100 
+<b>Bahr</b>, Hermann. Dora. Berlin, 1893. 
+<b>Bahr</b>, Hermann. Drut. 3. Aufl. Berlin, 1910. 50556.11.24 
+<b>Bahr</b>, Hermann. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 8 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:2798538?n=14' target='_blank'>INHALT. page XII. 14</a></h3>
+        <!-- Score 9.857353210449219 -->
+        <div class='result_context' style='clear:both'>Heuglin's Bericht über seine und Dr. Steudner's Reise von Chartum den <b>Bahr</b> el Abiad und 
+<b>Bahr</b> Ghasal hinauf bis zum See Beq , 
+25. Januar his 20. März 1863. 
+Seite 
+Seite 
+Der Kanal zwischen <b>Bahr</b> Ghasal und Ben.- See . . , (147) 
+Ausrüstung der Tinne'schen Expedition, Abfahrt von Chartum (142) 
+Aufnahme des Stromlaufes, Instrumente . . • ■ •(!</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 9 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.COUNT:1161658?n=746' target='_blank'>2. AFRICA. DIVISION I. CHAPTER XI.  EAST AFRICA.—THE COAST REGION, THE SOUTH AND EAST  CENTRAL REGIONS. page 667. 746</a></h3>
+        <!-- Score 9.595958709716797 -->
+        <div class='result_context' style='clear:both'>During the dry season at Mombasa 
+(November to April), " trees lose their leaves, the grasses perish, 
+the earth cracks, the air becomes exceedingly dry, the sun blazes 
+furiously, and a deadly haze overhangs all" (New). 1 At Zanzibar 
+the mean annual temperature is 20 0, 7 C. ; the coldest month is 
+<b>July</b> (25°-2), and the warmest is February (28°*1). At Tete, in 
+lat. 16° <b>10</b>' S., the annual mean is 26°'7; that of <b>July</b>, the coldest 
+month, 22°-5; and that of November, which is the warmest month, 
+28°-7 C. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 10 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL.HOUGH:33734540?n=5' target='_blank'>Heinonen, Riita Helena, 1975. Correspondence. Balanchine, George. George Balanchine archive, 1924-1989. MS Thr 411 (795). Houghton Library, Harvard University, Cambridge, Mass.  5</a></h3>
+        <!-- Score 9.561767578125 -->
+        <div class='result_context' style='clear:both'>﻿List of quaiifications, record.
+MARGARTHA von <b>BAHR</b>
+
+Studies:	Leutsche Schule Helsinki  Opera Ballet School Helsinki  Opera Ballet School Paris ( adagio classes )  Aleksander Wolinin  School Paris  Ballet Theatre School Hew York  Govent Garden School London  Benesh Choreologi School London  Anna Horthcout School London  Kierov Choreograpic School Leningrad
+
+Margaretha von <b>Bahr</b> was nominated as a Primaballerina year 1947.
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Bahr%20Atibe%20July%2010%201953&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Bahr%20Atibe%20July%2010%201953&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Bahr%20Atibe%20July%2010%201953&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahr%20Atibe%20July%2010%201953&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahr%20Atibe%20July%2010%201953&page=354726'>354726</a></li>
+      <li class='next'><a href='/fts/search?query=Bahr%20Atibe%20July%2010%201953&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

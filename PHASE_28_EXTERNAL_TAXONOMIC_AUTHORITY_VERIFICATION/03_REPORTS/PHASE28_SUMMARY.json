@@ -1,0 +1,63 @@
+{
+  "phase": 28,
+  "input_rows": 18,
+  "authority_register_rows": 18,
+  "manual_review_rows": 4,
+  "status_counts": {
+    "SPECIES_NAME_SUPPORTED": 2,
+    "ACCEPTED_NAME_SUPPORTED": 4,
+    "UNRESOLVED_HISTORICAL_COMBINATION": 1,
+    "ACCEPTED_NAME_SUPPORTED_WITH_CONCEPT_CAVEAT": 1,
+    "ACCEPTED_NAME_REVALIDATED": 1,
+    "UNRESOLVED_NAME": 1,
+    "SPELLING_OR_COMBINATION_VARIANT": 1,
+    "DOCUMENTED_SYNONYM": 1,
+    "NEW_SPECIES_DESCRIPTION_SUPPORTED": 4,
+    "ACCEPTED_NAME_AND_REGIONAL_REVISION_SUPPORTED": 1,
+    "TAXON_NAME_VALID_BUT_LEVANT_RECORDS_REJECTED": 1
+  },
+  "upstream_checks": [
+    {
+      "phase": "PHASE_20_SITE_LEVEL_TAXONOMIC_LINKAGE",
+      "entries": 11,
+      "failures": []
+    },
+    {
+      "phase": "PHASE_21_SPECIES_ECOLOGICAL_EVIDENCE",
+      "entries": 12,
+      "failures": []
+    },
+    {
+      "phase": "PHASE_22_ECOLOGICAL_TRAITS_AND_REGIONAL_EVIDENCE",
+      "entries": 21,
+      "failures": []
+    },
+    {
+      "phase": "PHASE_24_REGIONAL_LITERATURE_VERIFICATION",
+      "entries": 23,
+      "failures": []
+    },
+    {
+      "phase": "PHASE_25_HISTORICAL_EVIDENCE_RECONCILIATION",
+      "entries": 4,
+      "failures": []
+    },
+    {
+      "phase": "PHASE_26_TAXONOMIC_SYNONYM_RECONCILIATION",
+      "entries": 5,
+      "failures": []
+    },
+    {
+      "phase": "PHASE_27_UNRESOLVED_TAXON_EVIDENCE_INVESTIGATION",
+      "entries": 4,
+      "failures": []
+    }
+  ],
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "limitations": [
+    "Name verification is not specimen re-identification or current occupancy evidence.",
+    "No fuzzy matching or automatic site linkage.",
+    "Cyrtopodion scaber and Trapelus pallidus remain unresolved; Eumeces schneideri requires spelling/combination review.",
+    "Lacon graecus is not accepted as Levant occurrence evidence by the 2019 revision."
+  ]
+}

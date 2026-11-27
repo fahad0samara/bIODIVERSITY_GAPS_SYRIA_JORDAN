@@ -1,0 +1,52 @@
+[
+  {
+    "url": "https://nrs.harvard.edu/urn-3:FMUS.MCZ:16948886?n=189",
+    "status": 202,
+    "final_url": "https://viewer.lib.harvard.edu/viewer/URN-3:FMUS.MCZ:16948886?n=189",
+    "bytes": 0,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "file": "ENDPOINT_1.bin",
+    "snippet": ""
+  },
+  {
+    "url": "https://nrs.harvard.edu/urn-3:FMUS.MCZ:16948886",
+    "status": 202,
+    "final_url": "https://viewer.lib.harvard.edu/viewer/URN-3:FMUS.MCZ:16948886",
+    "bytes": 0,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "file": "ENDPOINT_2.bin",
+    "snippet": ""
+  },
+  {
+    "url": "https://pds.lib.harvard.edu/pds/view/16948886",
+    "status": 404,
+    "final_url": "https://pds.lib.harvard.edu/pds/view/16948886",
+    "bytes": 277,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "b738f9cb83bed9b2738f59924323e680311a8fb7e79558200c5abf2d621ae7fa",
+    "file": "ENDPOINT_3.bin",
+    "snippet": "<!DOCTYPE html><html><head><title>Resource Not Found</title><link rel=\"stylesheet\" href=\"/stylesheets/style.css\"></head><body><h1>Resource Not Found</h1><p>No resource was found for ID &quot;16948886&quot;. It may have been removed or the ID may be incorrect.</p></body></html>"
+  },
+  {
+    "url": "https://ids.lib.harvard.edu/ids/view/16948886",
+    "status": 404,
+    "final_url": "https://ids.lib.harvard.edu/ids/view/16948886",
+    "bytes": 209,
+    "content_type": "application/json; charset=utf-8",
+    "sha256": "95e59c1b0b78ecf20538b03e5f1268f6571f681a3615df4419fc6c7d221b3d50",
+    "file": "ENDPOINT_4.bin",
+    "snippet": ""
+  },
+  {
+    "url": "https://fds.lib.harvard.edu/fds/deliver/16948886",
+    "status": 404,
+    "final_url": "https://mps.lib.harvard.edu/assets/file/16948886",
+    "bytes": 31,
+    "content_type": "application/json; charset=utf-8",
+    "sha256": "56a0817a3be07ca313cda843dba59c0d3e3dff2b4287a81226bcdefb0cc7b74b",
+    "file": "ENDPOINT_5.bin",
+    "snippet": ""
+  }
+]

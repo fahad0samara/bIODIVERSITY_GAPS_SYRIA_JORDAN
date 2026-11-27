@@ -1,0 +1,293 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/476555234",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:27.098364+00:00",
+  "data": {
+    "key": 476555234,
+    "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+    "publishingOrgKey": "b4640710-8e03-11d8-b956-b8a03c50a862",
+    "networkKeys": [
+      "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+      "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+    ],
+    "installationKey": "b0f5183c-5ed0-47f4-b75f-65e0c1036cb5",
+    "hostingOrganizationKey": "b4640710-8e03-11d8-b956-b8a03c50a862",
+    "publishingCountry": "US",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-31T18:54:24.430+00:00",
+    "lastParsed": "2026-11-05T14:09:40.016+00:00",
+    "crawlId": 745,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Rana ridibunda",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "migration",
+          "http://rs.tdwg.org/dwc/terms/identifiedBy": "Catalog",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "52331",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Catalog/1996"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Rana esculeuta ribibunda",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "migration",
+          "http://rs.tdwg.org/dwc/terms/identifiedBy": "Catalog",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "52332",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Catalog/1996"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "individualCount": 1,
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "7938M",
+          "name": "Rana ridibunda Pallas, 1771",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Pallas, 1771",
+          "genericName": "Rana",
+          "specificEpithet": "ridibunda",
+          "formattedName": "<i>Rana</i> <i>ridibunda</i> Pallas, 1771"
+        },
+        "acceptedUsage": {
+          "key": "76CHR",
+          "name": "Pelophylax ridibundus (Pallas, 1771)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Pallas, 1771)",
+          "genericName": "Pelophylax",
+          "specificEpithet": "ridibundus",
+          "formattedName": "<i>Pelophylax</i> <i>ridibundus</i> (Pallas, 1771)"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CH2",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "8V4V3",
+            "name": "Vertebrata",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "8V4V5",
+            "name": "Gnathostomata",
+            "rank": "INFRAPHYLUM"
+          },
+          {
+            "key": "8VVWB",
+            "name": "Osteichthyes",
+            "rank": "PARVPHYLUM"
+          },
+          {
+            "key": "9CK8W",
+            "name": "Tetrapoda",
+            "rank": "MEGACLASS"
+          },
+          {
+            "key": "PH",
+            "name": "Amphibia",
+            "rank": "CLASS"
+          },
+          {
+            "key": "PW",
+            "name": "Anura",
+            "rank": "ORDER"
+          },
+          {
+            "key": "FJM",
+            "name": "Ranidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "6KDF",
+            "name": "Pelophylax",
+            "rank": "GENUS"
+          },
+          {
+            "key": "76CHR",
+            "name": "Pelophylax ridibundus",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2426662",
+          "name": "Rana ridibunda Pallas, 1771",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Pallas, 1771",
+          "genericName": "Rana",
+          "specificEpithet": "ridibunda",
+          "formattedName": "<i>Rana</i> <i>ridibunda</i> Pallas, 1771"
+        },
+        "acceptedUsage": {
+          "key": "2426661",
+          "name": "Pelophylax ridibundus (Pallas, 1771)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Pallas, 1771)",
+          "genericName": "Pelophylax",
+          "specificEpithet": "ridibundus",
+          "formattedName": "<i>Pelophylax</i> <i>ridibundus</i> (Pallas, 1771)"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "44",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "131",
+            "name": "Amphibia",
+            "rank": "CLASS"
+          },
+          {
+            "key": "952",
+            "name": "Anura",
+            "rank": "ORDER"
+          },
+          {
+            "key": "6746",
+            "name": "Ranidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2426629",
+            "name": "Pelophylax",
+            "rank": "GENUS"
+          },
+          {
+            "key": "2426661",
+            "name": "Pelophylax ridibundus",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 2426662,
+    "kingdomKey": 1,
+    "phylumKey": 44,
+    "classKey": 131,
+    "orderKey": 952,
+    "familyKey": 6746,
+    "genusKey": 2426629,
+    "speciesKey": 2426661,
+    "acceptedTaxonKey": 2426661,
+    "scientificName": "Rana ridibunda Pallas, 1771",
+    "scientificNameAuthorship": "Pallas, 1771",
+    "acceptedScientificName": "Pelophylax ridibundus (Pallas, 1771)",
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "order": "Anura",
+    "family": "Ranidae",
+    "genus": "Pelophylax",
+    "species": "Pelophylax ridibundus",
+    "genericName": "Rana",
+    "specificEpithet": "ridibunda",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "SYNONYM",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.51253,
+    "decimalLongitude": 36.27802,
+    "coordinatePrecision": 1e-05,
+    "coordinateUncertaintyInMeters": 10000.0,
+    "continent": "ASIA",
+    "stateProvince": "Rif Dimashq Governorate",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "higherGeography": "Asia: Syria: Rif Dimashq Governorate",
+    "georeferencedBy": "Brendan Haley",
+    "issues": [
+      "INSTITUTION_MATCH_FUZZY",
+      "COLLECTION_MATCH_FUZZY"
+    ],
+    "modified": "2024-12-20T16:10:12.000+00:00",
+    "lastInterpreted": "2026-11-05T14:09:40.016+00:00",
+    "references": "http://mczbase.mcz.harvard.edu/guid/MCZ:Herp:A-6812",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "MCZ:Herp:A-6812"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "1cfca87c-083e-4d67-8e60-cb7d311f6058",
+    "collectionKey": "b2a3198c-ca1b-40e5-890f-46b4021d623b",
+    "isInCluster": false,
+    "otherCatalogNumbers": "muse location number=ZA6812",
+    "identifiedBy": "Catalog",
+    "preparations": "whole animal (ethanol)",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Amphibia",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "rightsHolder": "President and Fellows of Harvard College",
+    "identifier": "MCZ:Herp:A-6812",
+    "institutionID": "b4640710-8e03-11d8-b956-b8a03c50a862",
+    "nomenclaturalCode": "ICZN",
+    "verbatimEventDate": "[no verbatim date data]",
+    "http://unknown.org/crawl_attempt": "746",
+    "georeferenceProtocol": "GEOLocate",
+    "georeferenceVerificationStatus": "verified by MCZ collection",
+    "locality": "Damascus",
+    "verbatimCoordinateSystem": "decimal degrees",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Herp",
+    "verbatimLocality": "Damascus",
+    "gbifID": "476555234",
+    "occurrenceID": "MCZ:Herp:A-6812",
+    "catalogNumber": "A-6812",
+    "disposition": "unknown",
+    "institutionCode": "MCZ",
+    "ownerInstitutionCode": "Museum of Comparative Zoology, Harvard University",
+    "identificationRemarks": "| original ledger entry notes: \"Exch. with British Mus.\"",
+    "higherClassification": "Animalia Chordata Amphibia Lissamphibia Anura Ranoidea Ranidae Rana ridibunda",
+    "georeferenceSources": "GEOLocate batch georeferencing, 2019-03-25"
+  }
+}

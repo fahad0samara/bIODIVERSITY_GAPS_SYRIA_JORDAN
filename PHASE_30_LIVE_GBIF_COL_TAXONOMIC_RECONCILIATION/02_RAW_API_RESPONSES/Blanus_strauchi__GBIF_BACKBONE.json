@@ -1,0 +1,77 @@
+{
+  "name": "Blanus strauchi",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Blanus+strauchi&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:37:52.693513+00:00",
+  "response": {
+    "usage": {
+      "key": "2473227",
+      "name": "Blanus strauchi (Bedriaga, 1884)",
+      "canonicalName": "Blanus strauchi",
+      "authorship": "(Bedriaga, 1884)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Blanus",
+      "specificEpithet": "strauchi",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Blanus</i> <i>strauchi</i> (Bedriaga, 1884)"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "44",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "11592253",
+        "name": "Squamata",
+        "rank": "CLASS"
+      },
+      {
+        "key": "7564408",
+        "name": "Blanidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "2473221",
+        "name": "Blanus",
+        "rank": "GENUS"
+      },
+      {
+        "key": "2473227",
+        "name": "Blanus strauchi",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; singleMatch=5",
+      "timeTaken": 7,
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 7,
+        "nameParse": 0,
+        "luceneMatch": 7
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "LEAST_CONCERN",
+        "statusCode": "LC",
+        "sourceId": "200115910"
+      }
+    ],
+    "synonym": false
+  }
+}

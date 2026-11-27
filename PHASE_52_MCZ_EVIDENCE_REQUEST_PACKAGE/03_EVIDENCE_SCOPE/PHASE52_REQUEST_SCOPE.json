@@ -1,0 +1,26 @@
+{
+  "phase": 52,
+  "request_type": "draft_only",
+  "recipients": {
+    "entomology": "mcz_entomology@fas.harvard.edu",
+    "collections_operations": "mcz_collections_operations@oeb.harvard.edu",
+    "library_archives": "mayrlib@oeb.harvard.edu"
+  },
+  "target_count": 6,
+  "requested_material": [
+    "original specimen labels and images",
+    "register/ledger/accession/transaction records",
+    "field notebooks, collecting lists and correspondence",
+    "original date/collector/verbatim locality/series number",
+    "existing locality georeference provenance",
+    "documented relation or non-relation of 135-c, 235-b, 235-c"
+  ],
+  "explicit_exclusions": [
+    "no request for specimen loan",
+    "no request for physical handling",
+    "no request to infer a coordinate where none is documented",
+    "no presumption that 135-c, 235-b and 235-c are the same series"
+  ],
+  "sent": false,
+  "external_contact_requires_user_authorization": true
+}

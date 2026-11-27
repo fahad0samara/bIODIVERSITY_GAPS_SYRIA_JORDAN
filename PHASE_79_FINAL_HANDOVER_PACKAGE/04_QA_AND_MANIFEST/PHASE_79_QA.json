@@ -1,0 +1,36 @@
+{
+  "phase": 79,
+  "status": "PASS",
+  "created_utc": "2026-11-26T18:30:30.683738+00:00",
+  "required_files_exist": {
+    "PHASE_79_FINAL_HANDOVER_PACKAGE\\README.md": true,
+    "PHASE_79_FINAL_HANDOVER_PACKAGE\\01_EXECUTIVE_HANDOVER\\EXECUTIVE_HANDOVER_AR.md": true,
+    "PHASE_79_FINAL_HANDOVER_PACKAGE\\01_EXECUTIVE_HANDOVER\\EXECUTIVE_HANDOVER_AR.docx": true,
+    "PHASE_79_FINAL_HANDOVER_PACKAGE\\02_DELIVERABLES_REGISTER\\FINAL_DELIVERABLES_REGISTER.csv": true,
+    "PHASE_79_FINAL_HANDOVER_PACKAGE\\03_LIMITATIONS_AND_NEXT_ACTIONS\\LIMITATIONS_AND_NEXT_ACTIONS_AR.md": true,
+    "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\01_FINAL_REPORT\\FINAL_TECHNICAL_REPORT_SYRIA_JORDAN.pdf": true,
+    "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\01_FINAL_REPORT\\FINAL_TECHNICAL_REPORT_SYRIA_JORDAN.docx": true,
+    "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\02_REGIONAL_ATLAS\\SYRIA_JORDAN_REGIONAL_SCIENTIFIC_ATLAS.pdf": true,
+    "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\02_REGIONAL_ATLAS\\REGIONAL_ATLAS_FIGURE_REGISTER.csv": true
+  },
+  "executive_docx_valid": true,
+  "deliverables_register_rows": 10,
+  "atlas_figures_referenced": 38,
+  "source_phase78_qa_pass": true,
+  "source_final_audit_pass": true,
+  "key_metrics_confirmed": {
+    "syria_records": 78047,
+    "syria_grid_cells": 2289,
+    "syria_cells_with_records": 1237,
+    "jordan_api_records": 193490,
+    "jordan_records_inside_country": 188939,
+    "jordan_grid_cells": 1136,
+    "jordan_cells_with_records": 643,
+    "syria_primary_candidates": 30,
+    "syria_reserve_candidates": 27,
+    "jordan_primary_candidates": 30,
+    "jordan_reserve_candidates": 23
+  },
+  "scientific_scope_note": "Desktop occurrence-record coverage assessment; no-record cells are not absences; candidates are not field-approved.",
+  "pass": true
+}

@@ -1,0 +1,82 @@
+{
+  "phase": 50,
+  "algorithm": "SHA-256",
+  "file_count": 15,
+  "files": [
+    {
+      "path": "00_CONTROL\\acquire_phase50_sources.py",
+      "size_bytes": 1987,
+      "sha256": "7c4be89dfb2da181e7213a44508fd1c2446d50adb70cab38eab43b418d327150"
+    },
+    {
+      "path": "00_CONTROL\\finalize_phase50.py",
+      "size_bytes": 8180,
+      "sha256": "255c3ff71ea23360f4d5f3d1dff72240529fa1c4be212f3c486d6f1bf2a44813"
+    },
+    {
+      "path": "01_INSTITUTIONAL_POLICY\\mcz_collection_policy.html",
+      "size_bytes": 413,
+      "sha256": "218c95eb9abd51de36be5633973b55fca6aa8a27552ca37c6e17579da06bef4b"
+    },
+    {
+      "path": "01_INSTITUTIONAL_POLICY\\mcz_collection_policy.txt",
+      "size_bytes": 245,
+      "sha256": "1dc5134432b978d7d935cd750d76c32f1e5672fe053b4bb46744bb830430cca1"
+    },
+    {
+      "path": "01_INSTITUTIONAL_POLICY\\mcz_database.html",
+      "size_bytes": 385,
+      "sha256": "4d79294b5fd89d141386701f49b5261b0a2fc38e99835b60ea3e3bd27f035d3c"
+    },
+    {
+      "path": "01_INSTITUTIONAL_POLICY\\mcz_database.txt",
+      "size_bytes": 225,
+      "sha256": "542be4641391a7b3f0671c152bc13b9f166d0e246b2bec841249eea3e4cdd9c0"
+    },
+    {
+      "path": "02_ENTOMOLOGY_COLLECTION\\mcz_entomology_collection.html",
+      "size_bytes": 415,
+      "sha256": "f022e461c39ca18f97f3ff12d4c157d22f9131c889e74a9cc34595533c07a305"
+    },
+    {
+      "path": "02_ENTOMOLOGY_COLLECTION\\mcz_entomology_collection.txt",
+      "size_bytes": 247,
+      "sha256": "00a449155673f002fbed9dad6fb3bac5c2f83eef63556fa723266ea5bc139b5f"
+    },
+    {
+      "path": "02_ENTOMOLOGY_COLLECTION\\mcz_entomology_policies.html",
+      "size_bytes": 415,
+      "sha256": "0485ca428af68aed819b2b7dc06c7069bdd84c42ac130df12dcc7bd2db533a6b"
+    },
+    {
+      "path": "02_ENTOMOLOGY_COLLECTION\\mcz_entomology_policies.txt",
+      "size_bytes": 247,
+      "sha256": "fa784d753935a22fd85fb3c75bf5c38621b508ee8e67688ec271feec457cb626"
+    },
+    {
+      "path": "03_CONTACT_AND_ARCHIVAL_ROUTE\\mcz_contact.html",
+      "size_bytes": 384,
+      "sha256": "1b1bc16e2c30c6c3c4224d6a04d4d0e7f431dc4707f6048f6577612e958da32a"
+    },
+    {
+      "path": "03_CONTACT_AND_ARCHIVAL_ROUTE\\mcz_contact.txt",
+      "size_bytes": 224,
+      "sha256": "588927663533ca9b51e384ad093d60bae10fc9a21845df9b17a1599a6486f534"
+    },
+    {
+      "path": "04_REPORTS\\PHASE50_FINAL_QA.json",
+      "size_bytes": 3012,
+      "sha256": "fcbef662282aba27fbaefe867ac366c43e8d2662122dd1310ee427bf05eaab33"
+    },
+    {
+      "path": "04_REPORTS\\PHASE50_SOURCE_ACQUISITION.json",
+      "size_bytes": 2216,
+      "sha256": "0aca9dcf129f2a9e7cd619fc3b3a7eb22a7551bc259cce8ea1625882d9f83eac"
+    },
+    {
+      "path": "04_REPORTS\\PHASE_50_REPORT.md",
+      "size_bytes": 3867,
+      "sha256": "5f6614a5e96befbf422e6adaa78fb1117e8414e255371b88ee6366a80a83e8eb"
+    }
+  ]
+}

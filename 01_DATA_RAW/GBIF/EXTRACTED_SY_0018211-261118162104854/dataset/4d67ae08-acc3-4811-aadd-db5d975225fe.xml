@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="4d67ae08-acc3-4811-aadd-db5d975225fe"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/8jdhay</alternateIdentifier>
+        <alternateIdentifier>147872</alternateIdentifier>
+        <alternateIdentifier>2F13FFBAFFF96343FF9CC03456275945</alternateIdentifier>
+        <title>Palaearctic Osmia bees of the subgenera Allosmia and Neosmia (Megachilidae Osmiini): biology, taxonomy and key to species</title>
+        <creator>
+            <individualName>
+                <givenName>Andreas</givenName>
+                <surName>Müller</surName>
+            </individualName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>plazi</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Magnolia Press</organizationName>
+            <address>
+                <deliveryPoint>St. Lukes 1346</deliveryPoint>
+                <city>Auckland</city>
+                <country>NEW_ZEALAND</country>
+            </address>
+            <electronicMailAddress>magnolia@mapress.com</electronicMailAddress>
+            <onlineUrl>https://www.mapress.com/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2022-09-19
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Müller, Andreas (2022): Palaearctic Osmia bees of the subgenera Allosmia and Neosmia (Megachilidae Osmiini): biology, taxonomy and key to species. Zootaxa 5188 (3): 201-232, DOI: 10.11646/zootaxa.5188.3.1</para><para>Abstract</para><para>Osmia (Allosmia) and O. (Neosmia) are two closely related Palaearctic osmiine bee subgenera (Megachilidae, Megachilinae, Osmiini) comprising eleven and ten species, respectively. Analysis of female pollen loads revealed that the representatives of O. (Allosmia) and O. (Neosmia) are pollen generalists collecting pollen on up to 13 and 17 plant families, respectively. The species of both subgenera exclusively nest in empty snail shells and use chewed leaves as main nest building material, often in combination with fragments of mollusc shells and densely packed small particles, such as small stones, earth crumbs or plant fibers, which are used to barricade the nests. The taxonomic revision of the two subgenera revealed the existence of two undescribed species, O. (Allosmia) gemina spec. nov. from the southern Levant and O. (Neosmia) nigrocalcaribus spec. nov. from the Maghreb. Osmia fossoria Pérez, 1890 syn. nov. and O. decorata Morawitz, 1886 syn. nov. are newly synonymized with O. (Allosmia) lhotelleriei Pérez, 1887 and O. (Allosmia) melanura Morawitz, 1871, respectively, whereas the former synonymization of O. (Neosmia) rosea Friese, 1920 with O. scutispina Gribodo, 1894 is rejected. Osmia (Neosmia) purpurata Ducke, 1899 is regarded as a nomen dubium. Osmia (Allosmia) soror Pérez, 1896 and O. (Neosmia) secunda Peters, 1977 are treated as species rather than as subspecies of O. rufohirta Latreille, 1811 and O. tingitana Benoist, 1969, respectively, due to clear morphological gaps and partly sympatric occurrence. Identification keys for all species of the two subgenera are given.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>nesting behaviour</keyword>
+            <keyword>Anthophila</keyword>
+            <keyword>Hymenoptera</keyword>
+            <keyword>helicophilous</keyword>
+            <keyword>host-plant choice</keyword>
+            <keyword>Apiformes</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/2F13FFBAFFF96343FF9CC03456275945</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/2F13FFBAFFF96343FF9CC03456275945.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:55Z</dateStamp>
+                <citation>Müller A, plazi (2022). Palaearctic Osmia bees of the subgenera Allosmia and Neosmia (Megachilidae Osmiini): biology, taxonomy and key to species. Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.15468/8jdhay accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

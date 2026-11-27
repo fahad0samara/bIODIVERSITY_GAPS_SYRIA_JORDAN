@@ -1,0 +1,53 @@
+{
+  "phase": 32,
+  "algorithm": "SHA-256",
+  "manifest_self_excluded": true,
+  "file_count": 9,
+  "files": [
+    {
+      "path": "00_CONTROL/run_phase32.py",
+      "bytes": 15662,
+      "sha256": "bdfc011871b7f799622c7bb321ed78b1ebb874002b74b329a5fb3ec4812d2234"
+    },
+    {
+      "path": "00_CONTROL/verify_phase32.py",
+      "bytes": 3874,
+      "sha256": "e76a29c3e6e7773e941958921853780bded8180c8bf4f50a9e209b25d67e71fd"
+    },
+    {
+      "path": "01_TAXON_REVIEW/PHASE32_EIGHT_TAXON_REVIEW_REGISTER.csv",
+      "bytes": 9916,
+      "sha256": "8355c7637bb66bfe863e3a81f8565dcc6fc0485fb9ebd4319f7c1bf0afebbb25"
+    },
+    {
+      "path": "02_SOURCE_AUTHORITY_EVIDENCE/PHASE32_AUTHORITY_EVIDENCE_INDEX.csv",
+      "bytes": 5259,
+      "sha256": "27badf685356f99ef96e850fa91768f36d14f61852254d5c085498c7c91bcecc"
+    },
+    {
+      "path": "03_DECISION_REGISTER/PHASE32_AUTHOR_DECISION_REGISTER.csv",
+      "bytes": 2848,
+      "sha256": "17e6af8b179bfa1e641465c0dc24217e56ace9940d04d8005f5710b2b3ea4b1c"
+    },
+    {
+      "path": "04_REPORTS/PHASE32_FINAL_QA.json",
+      "bytes": 843,
+      "sha256": "72109ca282ac6ac271839b936668a79f9716fe89eec00825d0d35033f3121208"
+    },
+    {
+      "path": "04_REPORTS/PHASE32_SUMMARY.json",
+      "bytes": 1788,
+      "sha256": "55ba9fbdb5fe617f3a4c18b5def9dac4e47952545a1ec4d5fe52312894a7eaf5"
+    },
+    {
+      "path": "04_REPORTS/PHASE32_UPSTREAM_MANIFEST_AUDIT.json",
+      "bytes": 983,
+      "sha256": "de07e35d82d601c8d9bf5167a13558da225fc7a5be3da3cf0cda2e9a6067a5be"
+    },
+    {
+      "path": "04_REPORTS/PHASE_32_REPORT.md",
+      "bytes": 8815,
+      "sha256": "bc43b0f076ba9d8f3ef3f30582addcff34c3ede0dfc0ca0aa5652658664e82bf"
+    }
+  ]
+}

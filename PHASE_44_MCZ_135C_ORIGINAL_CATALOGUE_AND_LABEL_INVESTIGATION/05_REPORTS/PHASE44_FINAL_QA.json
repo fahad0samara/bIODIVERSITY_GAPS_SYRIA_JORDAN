@@ -1,0 +1,20 @@
+{
+  "phase": 44,
+  "execution_utc": "2026-11-26T12:31:10.762385+00:00",
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "records_reviewed": 6,
+  "unique_catalogue_numbers": 6,
+  "direct_MCZbase_http_403": 6,
+  "direct_MCZbase_http_200": 0,
+  "original_label_images_acquired": 0,
+  "media_links_from_direct_pages": 0,
+  "GBIF_media_count_phase43": 0,
+  "phase43_manifest_entries": 8,
+  "phase43_manifest_verified": 8,
+  "phase43_manifest_failures": 0,
+  "coordinate_changes": 0,
+  "candidate_reassignments": 0,
+  "priority_changes": 0,
+  "field_authorizations": 0,
+  "interpretation": "HTTP 403 is an access restriction, not evidence that the specimen or its image does not exist. All six identities remain unresolved."
+}

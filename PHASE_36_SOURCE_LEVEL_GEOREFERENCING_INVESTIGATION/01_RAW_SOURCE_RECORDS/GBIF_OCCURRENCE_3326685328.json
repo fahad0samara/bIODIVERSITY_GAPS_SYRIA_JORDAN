@@ -1,0 +1,291 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/3326685328",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:20.034754+00:00",
+  "data": {
+    "key": 3326685328,
+    "datasetKey": "f534f8bf-b84c-4412-bfee-536c000528c6",
+    "publishingOrgKey": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "installationKey": "2a3f6a56-7591-4f05-8c4c-a1bb77aa4ea6",
+    "hostingOrganizationKey": "6c4a0bb0-2a4d-11d8-aa2d-b8a03c50a862",
+    "publishingCountry": "ES",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-29T09:29:58.028+00:00",
+    "lastParsed": "2026-11-05T15:42:55.557+00:00",
+    "crawlId": 119,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "ferruginea",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Caloplaca ferruginea",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "1",
+          "http://rs.tdwg.org/dwc/terms/genus": "Caloplaca",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "8194DB03-8AA9-4268-AE57-08C873EBBCF7",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Stored under name"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "ferruginea",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Huds.) Th.Fr.",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Caloplaca ferruginea (Huds.) Th.Fr.",
+          "http://rs.tdwg.org/dwc/terms/genus": "Caloplaca",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "A5610187-78E1-4439-9BB5-0184EBF9106C",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Single label. Notes: sensu Magnusson"
+        }
+      ],
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpg",
+          "http://purl.org/dc/terms/identifier": "http://www.ibb.csic.es/herbari/JPEG/Werner/BC977782.jpg",
+          "http://purl.org/dc/terms/title": "Caloplaca ferruginea - BC977782",
+          "http://purl.org/dc/terms/rightsHolder": "© Institut Botànic de Barcelona (IBB, CSIC-Ajuntament de Barcelona)",
+          "http://purl.org/dc/terms/creator": "Diana Muñiz",
+          "http://purl.org/dc/terms/created": "26/06/2020",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "PZVT",
+          "name": "Caloplaca ferruginea (Huds.) Th. Fr.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Huds.) Th. Fr.",
+          "genericName": "Caloplaca",
+          "specificEpithet": "ferruginea",
+          "formattedName": "<i>Caloplaca</i> <i>ferruginea</i> (Huds.) Th. Fr."
+        },
+        "acceptedUsage": {
+          "key": "68MF2",
+          "name": "Blastenia ferruginea (Huds.) A. Massal.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Huds.) A. Massal.",
+          "genericName": "Blastenia",
+          "specificEpithet": "ferruginea",
+          "formattedName": "<i>Blastenia</i> <i>ferruginea</i> (Huds.) A. Massal."
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "F",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "SM",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "DM",
+            "name": "Lecanoromycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "474",
+            "name": "Teloschistales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "GZ3",
+            "name": "Teloschistaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "62FSK",
+            "name": "Blastenia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "68MF2",
+            "name": "Blastenia ferruginea",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2610103",
+          "name": "Caloplaca ferruginea (Huds.) Th.Fr.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Huds.) Th.Fr.",
+          "genericName": "Caloplaca",
+          "specificEpithet": "ferruginea",
+          "formattedName": "<i>Caloplaca</i> <i>ferruginea</i> (Huds.) Th.Fr."
+        },
+        "acceptedUsage": {
+          "key": "7087492",
+          "name": "Blastenia ferruginea (Huds.) A.Massal.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Huds.) A.Massal.",
+          "genericName": "Blastenia",
+          "specificEpithet": "ferruginea",
+          "formattedName": "<i>Blastenia</i> <i>ferruginea</i> (Huds.) A.Massal."
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "5",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "95",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "180",
+            "name": "Lecanoromycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1050",
+            "name": "Teloschistales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "8368",
+            "name": "Teloschistaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "7251265",
+            "name": "Blastenia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "7087492",
+            "name": "Blastenia ferruginea",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 2610103,
+    "kingdomKey": 5,
+    "phylumKey": 95,
+    "classKey": 180,
+    "orderKey": 1050,
+    "familyKey": 8368,
+    "genusKey": 7251265,
+    "speciesKey": 7087492,
+    "acceptedTaxonKey": 7087492,
+    "scientificName": "Caloplaca ferruginea (Huds.) Th.Fr.",
+    "scientificNameAuthorship": "(Huds.) Th.Fr.",
+    "acceptedScientificName": "Blastenia ferruginea (Huds.) A.Massal.",
+    "kingdom": "Fungi",
+    "phylum": "Ascomycota",
+    "order": "Teloschistales",
+    "family": "Teloschistaceae",
+    "genus": "Blastenia",
+    "species": "Blastenia ferruginea",
+    "genericName": "Caloplaca",
+    "specificEpithet": "ferruginea",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "SYNONYM",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.8423,
+    "decimalLongitude": 35.9865,
+    "coordinateUncertaintyInMeters": 8000.0,
+    "elevation": 1200.0,
+    "elevationAccuracy": 0.0,
+    "continent": "ASIA",
+    "stateProvince": "Al lādhiqīyah",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.11_1",
+        "name": "Lattakia"
+      },
+      "level2": {
+        "gid": "SYR.11.3_1",
+        "name": "Latakia"
+      }
+    },
+    "year": 1938,
+    "month": 8,
+    "day": 27,
+    "eventDate": "1938-08-27",
+    "startDayOfYear": 239,
+    "endDayOfYear": 239,
+    "issues": [
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "INSTITUTION_MATCH_NONE"
+    ],
+    "modified": "2020-06-26T11:38:45.000+00:00",
+    "lastInterpreted": "2026-11-05T15:42:55.557+00:00",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "A7062AC0-85AD-480A-BCE6-F6A22B5CCBF1"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpg",
+        "title": "Caloplaca ferruginea - BC977782",
+        "created": "2020-06-26T00:00:00.000+00:00",
+        "creator": "Diana Muñiz",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "© Institut Botànic de Barcelona (IBB, CSIC-Ajuntament de Barcelona)",
+        "identifier": "http://www.ibb.csic.es/herbari/JPEG/Werner/BC977782.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetID": "doi:10.15470/gufuyr",
+    "datasetName": "Institut Botanic de Barcelona (IBB-CSIC-ICUB), BC-Lichen-Werner",
+    "recordedBy": "R.G. Werner",
+    "preparations": "Herbarium specimen",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Lecanoromycetes",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "A7062AC0-85AD-480A-BCE6-F6A22B5CCBF1",
+    "habitat": "dans le cedretum du vessant Est, sur Quercus",
+    "institutionID": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "verbatimEventDate": "27/08/1938",
+    "http://unknown.org/crawl_attempt": "148",
+    "locality": "Alaouites, Monts Ansariéh, Cedretum près de Slenfé, vessant Est",
+    "collectionCode": "BC-Lichen-Werner",
+    "gbifID": "3326685328",
+    "occurrenceID": "A7062AC0-85AD-480A-BCE6-F6A22B5CCBF1",
+    "type": "Collection",
+    "catalogNumber": "BC-Lichen-Werner-977782",
+    "institutionCode": "BC",
+    "fieldNotes": "Lichenes libano-syriaci",
+    "identificationRemarks": "Stored under name"
+  }
+}

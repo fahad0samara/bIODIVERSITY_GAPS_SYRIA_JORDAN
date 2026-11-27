@@ -1,0 +1,24 @@
+{
+  "phase": 33,
+  "completed_utc": "2026-11-26T10:52:48.530793+00:00",
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "checks": {
+    "57_site_rows": true,
+    "57_unique_candidate_ids": true,
+    "all_phase13_candidate_ids_preserved": true,
+    "all_32_phase29_links_contextualised": true,
+    "8495_occurrence_quality_rows": true,
+    "gbif_ids_unique_in_link_extract": true,
+    "all_7_upstream_manifests_clean": true,
+    "no_site_authorisation_inferred": true,
+    "phase32_decisions_remain_pending": true
+  },
+  "upstream_manifest_files_verified": 83,
+  "phase33_hash_failures": [],
+  "limitations": [
+    "No coordinates in Phase20 occurrence extract; spatial linkage not independently recomputed",
+    "Source-level claims are contextual, not assumed taxon-specific",
+    "No abundance, current occupancy, field permission or safety clearance inferred"
+  ],
+  "phase33_manifest_files": 11
+}

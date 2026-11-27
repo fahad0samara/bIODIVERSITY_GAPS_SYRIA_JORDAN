@@ -1,0 +1,228 @@
+{
+  "name": "Ophisops elegans",
+  "checklist": "COL_XR",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Ophisops+elegans&checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:38:03.071850+00:00",
+  "response": {
+    "usage": {
+      "key": "6SQ3T",
+      "name": "Ophisops elegans Ménétries, 1832",
+      "canonicalName": "Ophisops elegans",
+      "authorship": "Ménétries, 1832",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Ophisops",
+      "specificEpithet": "elegans",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Ophisops</i> <i>elegans</i> Ménétries, 1832"
+    },
+    "classification": [
+      {
+        "key": "CS5HF",
+        "name": "Eukaryota",
+        "rank": "DOMAIN"
+      },
+      {
+        "key": "N",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "CH2",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "8V4V3",
+        "name": "Vertebrata",
+        "rank": "SUBPHYLUM"
+      },
+      {
+        "key": "8V4V5",
+        "name": "Gnathostomata",
+        "rank": "INFRAPHYLUM"
+      },
+      {
+        "key": "8VVWB",
+        "name": "Osteichthyes",
+        "rank": "PARVPHYLUM"
+      },
+      {
+        "key": "9CK8W",
+        "name": "Tetrapoda",
+        "rank": "MEGACLASS"
+      },
+      {
+        "key": "RP",
+        "name": "Reptilia",
+        "rank": "CLASS"
+      },
+      {
+        "key": "45C",
+        "name": "Squamata",
+        "rank": "ORDER"
+      },
+      {
+        "key": "V7J5V",
+        "name": "Autarchoglossa",
+        "rank": "SUBORDER"
+      },
+      {
+        "key": "6258X",
+        "name": "Lacertidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "68YR",
+        "name": "Ophisops",
+        "rank": "GENUS"
+      },
+      {
+        "key": "6SQ3T",
+        "name": "Ophisops elegans",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; nextMatch=5",
+      "timeTaken": 9,
+      "alternatives": [
+        {
+          "usage": {
+            "key": "74JH8",
+            "name": "Ohisops elegans Khalaf, 1961",
+            "canonicalName": "Ohisops elegans",
+            "authorship": "Khalaf, 1961",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Ohisops",
+            "specificEpithet": "elegans",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Ohisops</i> <i>elegans</i> Khalaf, 1961"
+          },
+          "acceptedUsage": {
+            "key": "6SQ3T",
+            "name": "Ophisops elegans Ménétries, 1832",
+            "canonicalName": "Ophisops elegans",
+            "authorship": "Ménétries, 1832",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Ophisops",
+            "specificEpithet": "elegans",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Ophisops</i> <i>elegans</i> Ménétries, 1832"
+          },
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "9CK8W",
+              "name": "Tetrapoda",
+              "rank": "MEGACLASS"
+            },
+            {
+              "key": "RP",
+              "name": "Reptilia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "45C",
+              "name": "Squamata",
+              "rank": "ORDER"
+            },
+            {
+              "key": "V7J5V",
+              "name": "Autarchoglossa",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "6258X",
+              "name": "Lacertidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "68YR",
+              "name": "Ophisops",
+              "rank": "GENUS"
+            },
+            {
+              "key": "6SQ3T",
+              "name": "Ophisops elegans",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=-10; authorship=0; classification=-2; rank=6; status=0; score=-6",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true,
+          "left": 2404346,
+          "right": 2404365
+        }
+      ],
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 9,
+        "nameParse": 0,
+        "luceneMatch": 9
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "LEAST_CONCERN",
+        "statusCode": "LC",
+        "sourceId": "157279"
+      }
+    ],
+    "synonym": false,
+    "left": 2404346,
+    "right": 2404365
+  }
+}

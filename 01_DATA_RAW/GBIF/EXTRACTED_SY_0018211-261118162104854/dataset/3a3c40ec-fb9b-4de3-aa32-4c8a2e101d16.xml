@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="3a3c40ec-fb9b-4de3-aa32-4c8a2e101d16"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.5281/zenodo.21276581</alternateIdentifier>
+        <alternateIdentifier>3a3c40ec-fb9b-4de3-aa32-4c8a2e101d16</alternateIdentifier>
+        <alternateIdentifier>10.15468/d4gx9q</alternateIdentifier>
+        <alternateIdentifier>https://ipt.inbo.be/resource?r=armenian_gull</alternateIdentifier>
+        <alternateIdentifier>https://www.movebank.org/cms/webapp?gwt_fragment=page=studies,path=study4194049025</alternateIdentifier>
+        <title>ARMENIAN_GULL - Armenian gulls (Larus armenicus, Laridae) breeding in Sevan National Park and Lake Arpi National Park (Armenia)</title>
+        <creator>
+            <individualName>
+                <givenName>Siranush</givenName>
+                <surName>Tumanyan</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Hans</givenName>
+                <surName>Matheve</surName>
+            </individualName>
+            <userId directory="https://orcid.org/">0000-0002-0570-8556</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Reinoud A.</givenName>
+                <surName>Allaert</surName>
+            </individualName>
+            <userId directory="https://orcid.org/">0000-0002-6122-496X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Peter</givenName>
+                <surName>Desmet</surName>
+            </individualName>
+            <userId directory="https://orcid.org/">0000-0002-8442-8025</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sanne</givenName>
+                <surName>Govaert</surName>
+            </individualName>
+            <userId directory="https://orcid.org/">0000-0002-8939-1305</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Frederick</givenName>
+                <surName>Verbruggen</surName>
+            </individualName>
+            <userId directory="https://orcid.org/">0000-0002-7958-0719</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Luc</givenName>
+                <surName>Lens</surName>
+            </individualName>
+            <userId directory="https://orcid.org/">0000-0002-0241-2215</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Peter</givenName>
+                <surName>Desmet</surName>
+            </individualName>
+            <electronicMailAddress>peter.desmet@inbo.be</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-8442-8025</userId>
+        </metadataProvider>
+        <pubDate>
+                2026-07-17
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para><emphasis>ARMENIAN_GULL - Armenian gulls (Larus armenicus, Laridae) breeding in Sevan National Park and Lake Arpi National Park (Armenia)</emphasis> is a bird tracking dataset published by the <ulink url="https://ecobird.ugent.be/"><citetitle>Centre for Research on Ecology, Cognition and Behaviour of Birds</citetitle></ulink> at Ghent University and the <ulink url="https://www.inbo.be/en"><citetitle>Research Institute for Nature and Forest (INBO)</citetitle></ulink>. It contains animal tracking data for the project/study <emphasis>ARMENIAN_GULL</emphasis>, using trackers developed by Interrex (<ulink url="http://www.interrex-tracking.com"><citetitle>http://www.interrex-tracking.com</citetitle></ulink>). The study has been operational since 2024. In total 40 individuals of Armenian gull (<emphasis>Larus armenicus</emphasis>) have been tagged in or near their breeding area in Sevan National Park and Lake Arpi National Park. The main goal of the study is to improve ecological knowledge of this data-deficient species and to promote its use as a flagship species for raising awareness of biodiversity conservation. Data are automatically synced with Movebank and from there periodically archived on Zenodo (see <ulink url="https://github.com/inbo/bird-tracking"><citetitle>https://github.com/inbo/bird-tracking</citetitle></ulink>).</para><para>This dataset was collected with financial and logistic support from Interrex-tracking.com and the Centre for Research on Ecology, Cognition and Behaviour of Birds (ECoBird, Ghent University, Belgium).</para><para>Data have been standardized to Darwin Core using the <ulink url="https://inbo.github.io/movepub/"><citetitle>movepub</citetitle></ulink> R package and are downsampled to the first GPS position per hour. The original data are available in Tumanyan et al. (2026, <ulink url="https://doi.org/10.5281/zenodo.21276581"><citetitle>https://doi.org/10.5281/zenodo.21276581</citetitle></ulink>), a deposit of Movebank study <ulink url="https://www.movebank.org/cms/webapp?gwt_fragment&#61;page&#61;studies,path&#61;study4194049025"><citetitle>4194049025</citetitle></ulink>.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>gps tracking</keyword>
+            <keyword>altitude</keyword>
+            <keyword>Interrex</keyword>
+            <keyword>frictionlessdata</keyword>
+            <keyword>animal movement</keyword>
+            <keyword>animal tracking</keyword>
+            <keyword>temperature</keyword>
+            <keyword>Movebank</keyword>
+            <keyword>birds</keyword>
+            <keyword>biologging</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://www.movebank.org/cms/webapp?gwt_fragment=page=studies,path=study4194049025</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.inbo.be/archive.do?r=armenian_gull</url>
+            </online>
+        </distribution>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unknown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Peter</givenName>
+                <surName>Desmet</surName>
+            </individualName>
+            <electronicMailAddress>peter.desmet@inbo.be</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-8442-8025</userId>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:08Z</dateStamp>
+                <citation>Tumanyan S, Matheve H, Allaert R A, Desmet P, Govaert S, Verbruggen F, Lens L (2026). ARMENIAN_GULL - Armenian gulls (Larus armenicus, Laridae) breeding in Sevan National Park and Lake Arpi National Park (Armenia). Version 1.1. Ghent University. Occurrence dataset https://doi.org/10.5281/zenodo.21276581 accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

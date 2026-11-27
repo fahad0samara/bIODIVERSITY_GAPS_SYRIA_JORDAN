@@ -1,0 +1,143 @@
+{
+  "retrieved_utc": "2026-11-26T05:01:17.318562+00:00",
+  "api": "https://api.gbif.org/v1/occurrence/search",
+  "countries": {
+    "SY": {
+      "country_code": "SY",
+      "country_name": "Syria",
+      "all_records": {
+        "count": 171706,
+        "http_status": 200,
+        "facets": []
+      },
+      "records_with_coordinates": {
+        "count": 98792,
+        "http_status": 200,
+        "facets": []
+      },
+      "coordinate_records_with_basis_facets": {
+        "count": 98792,
+        "http_status": 200,
+        "facets": [
+          {
+            "field": "BASIS_OF_RECORD",
+            "counts": [
+              {
+                "name": "HUMAN_OBSERVATION",
+                "count": 40252
+              },
+              {
+                "name": "OCCURRENCE",
+                "count": 29666
+              },
+              {
+                "name": "PRESERVED_SPECIMEN",
+                "count": 13474
+              },
+              {
+                "name": "MATERIAL_SAMPLE",
+                "count": 6343
+              },
+              {
+                "name": "LIVING_SPECIMEN",
+                "count": 4801
+              },
+              {
+                "name": "MACHINE_OBSERVATION",
+                "count": 3591
+              },
+              {
+                "name": "MATERIAL_CITATION",
+                "count": 592
+              },
+              {
+                "name": "FOSSIL_SPECIMEN",
+                "count": 73
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "JO": {
+      "country_code": "JO",
+      "country_name": "Jordan",
+      "all_records": {
+        "count": 226610,
+        "http_status": 200,
+        "facets": []
+      },
+      "records_with_coordinates": {
+        "count": 193440,
+        "http_status": 200,
+        "facets": []
+      },
+      "coordinate_records_with_basis_facets": {
+        "count": 193440,
+        "http_status": 200,
+        "facets": [
+          {
+            "field": "BASIS_OF_RECORD",
+            "counts": [
+              {
+                "name": "HUMAN_OBSERVATION",
+                "count": 165344
+              },
+              {
+                "name": "OCCURRENCE",
+                "count": 10631
+              },
+              {
+                "name": "PRESERVED_SPECIMEN",
+                "count": 8974
+              },
+              {
+                "name": "MACHINE_OBSERVATION",
+                "count": 4843
+              },
+              {
+                "name": "MATERIAL_SAMPLE",
+                "count": 1412
+              },
+              {
+                "name": "MATERIAL_CITATION",
+                "count": 1352
+              },
+              {
+                "name": "LIVING_SPECIMEN",
+                "count": 735
+              },
+              {
+                "name": "FOSSIL_SPECIMEN",
+                "count": 149
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "notes": [
+    "Counts are live GBIF API search results, not a downloaded occurrence dataset.",
+    "Country-filter totals and coordinate-filter totals are different measures.",
+    "GBIF country filter is not a substitute for spatial point-in-polygon validation.",
+    "Counts may change as GBIF records are added, corrected or removed."
+  ],
+  "python_environment": {
+    "python_version": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "pandas": true,
+      "geopandas": true,
+      "shapely": true,
+      "pyproj": true,
+      "rasterio": true,
+      "requests": true,
+      "matplotlib": true,
+      "scipy": true,
+      "fiona": false,
+      "pyogrio": true,
+      "folium": true
+    }
+  }
+}

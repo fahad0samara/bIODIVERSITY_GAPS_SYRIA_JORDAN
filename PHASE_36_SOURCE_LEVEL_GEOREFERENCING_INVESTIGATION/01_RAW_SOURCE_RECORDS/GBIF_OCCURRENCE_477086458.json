@@ -1,0 +1,292 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/477086458",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:27.233649+00:00",
+  "data": {
+    "key": 477086458,
+    "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+    "publishingOrgKey": "b4640710-8e03-11d8-b956-b8a03c50a862",
+    "networkKeys": [
+      "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+      "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+    ],
+    "installationKey": "b0f5183c-5ed0-47f4-b75f-65e0c1036cb5",
+    "hostingOrganizationKey": "b4640710-8e03-11d8-b956-b8a03c50a862",
+    "publishingCountry": "US",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-31T18:54:24.430+00:00",
+    "lastParsed": "2026-11-05T14:17:16.610+00:00",
+    "crawlId": 745,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Sphincterochila candidissima hierochuntina",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "migration",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "669885"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "individualCount": 3,
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "4YZB8",
+          "name": "Sphincterochila candidissima (Draparnaud, 1801)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Draparnaud, 1801)",
+          "genericName": "Sphincterochila",
+          "specificEpithet": "candidissima",
+          "formattedName": "<i>Sphincterochila</i> <i>candidissima</i> (Draparnaud, 1801)"
+        },
+        "acceptedUsage": {
+          "key": "4YZB8",
+          "name": "Sphincterochila candidissima (Draparnaud, 1801)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Draparnaud, 1801)",
+          "genericName": "Sphincterochila",
+          "specificEpithet": "candidissima",
+          "formattedName": "<i>Sphincterochila</i> <i>candidissima</i> (Draparnaud, 1801)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "M2L",
+            "name": "Mollusca",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "7NF3Y",
+            "name": "Gastropoda",
+            "rank": "CLASS"
+          },
+          {
+            "key": "7NVXJ",
+            "name": "Heterobranchia",
+            "rank": "SUBCLASS"
+          },
+          {
+            "key": "CFV7Q",
+            "name": "Euthyneura",
+            "rank": "INFRACLASS"
+          },
+          {
+            "key": "7VBDS",
+            "name": "Tectipleura",
+            "rank": "SUBTERCLASS"
+          },
+          {
+            "key": "7NVXY",
+            "name": "Eupulmonata",
+            "rank": "SUPERORDER"
+          },
+          {
+            "key": "7NW29",
+            "name": "Helicoidei",
+            "rank": "INFRAORDER"
+          },
+          {
+            "key": "7NL53",
+            "name": "Sphincterochilidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "7NY69",
+            "name": "Sphincterochilinae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "7PH7G",
+            "name": "Sphincterochila",
+            "rank": "GENUS"
+          },
+          {
+            "key": "4YZB8",
+            "name": "Sphincterochila candidissima",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "4565979",
+          "name": "Sphincterochila candidissima (Draparnaud, 1801)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Draparnaud, 1801)",
+          "genericName": "Sphincterochila",
+          "specificEpithet": "candidissima",
+          "formattedName": "<i>Sphincterochila</i> <i>candidissima</i> (Draparnaud, 1801)"
+        },
+        "acceptedUsage": {
+          "key": "4565979",
+          "name": "Sphincterochila candidissima (Draparnaud, 1801)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Draparnaud, 1801)",
+          "genericName": "Sphincterochila",
+          "specificEpithet": "candidissima",
+          "formattedName": "<i>Sphincterochila</i> <i>candidissima</i> (Draparnaud, 1801)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "52",
+            "name": "Mollusca",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "225",
+            "name": "Gastropoda",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1456",
+            "name": "Stylommatophora",
+            "rank": "ORDER"
+          },
+          {
+            "key": "3244275",
+            "name": "Sphincterochilidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "4407784",
+            "name": "Sphincterochila",
+            "rank": "GENUS"
+          },
+          {
+            "key": "4565979",
+            "name": "Sphincterochila candidissima",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      }
+    },
+    "taxonKey": 4565979,
+    "kingdomKey": 1,
+    "phylumKey": 52,
+    "classKey": 225,
+    "orderKey": 1456,
+    "familyKey": 3244275,
+    "genusKey": 4407784,
+    "speciesKey": 4565979,
+    "acceptedTaxonKey": 4565979,
+    "scientificName": "Sphincterochila candidissima (Draparnaud, 1801)",
+    "scientificNameAuthorship": "(Draparnaud, 1801)",
+    "acceptedScientificName": "Sphincterochila candidissima (Draparnaud, 1801)",
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "order": "Stylommatophora",
+    "family": "Sphincterochilidae",
+    "genus": "Sphincterochila",
+    "species": "Sphincterochila candidissima",
+    "genericName": "Sphincterochila",
+    "specificEpithet": "candidissima",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.51253,
+    "decimalLongitude": 36.27802,
+    "coordinatePrecision": 1e-05,
+    "coordinateUncertaintyInMeters": 9004.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "higherGeography": "Asia: Syria",
+    "georeferencedBy": "Jeremy Kisala",
+    "issues": [
+      "TAXON_MATCH_HIGHERRANK",
+      "INSTITUTION_MATCH_FUZZY",
+      "COLLECTION_MATCH_FUZZY"
+    ],
+    "modified": "2024-12-20T16:13:50.000+00:00",
+    "lastInterpreted": "2026-11-05T14:17:16.610+00:00",
+    "references": "http://mczbase.mcz.harvard.edu/guid/MCZ:Mala:144756",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "MCZ:Mala:144756"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "1cfca87c-083e-4d67-8e60-cb7d311f6058",
+    "collectionKey": "66df5945-b2fd-4136-8566-1d085c3213fe",
+    "isInCluster": false,
+    "recordedBy": "Emil Kornis",
+    "preparations": "shell (dry)",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Gastropoda",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "rightsHolder": "President and Fellows of Harvard College",
+    "identifier": "MCZ:Mala:144756",
+    "institutionID": "b4640710-8e03-11d8-b956-b8a03c50a862",
+    "nomenclaturalCode": "ICZN",
+    "verbatimEventDate": "[no verbatim date data]",
+    "http://unknown.org/crawl_attempt": "746",
+    "georeferenceProtocol": "GEOLocate",
+    "georeferenceVerificationStatus": "verified by MCZ collection",
+    "locality": "Damascus",
+    "verbatimCoordinateSystem": "decimal degrees",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Mala",
+    "verbatimLocality": "Syria, Damascus",
+    "gbifID": "477086458",
+    "occurrenceID": "MCZ:Mala:144756",
+    "catalogNumber": "144756",
+    "disposition": "in collection",
+    "institutionCode": "MCZ",
+    "ownerInstitutionCode": "Museum of Comparative Zoology, Harvard University",
+    "identificationRemarks": "Entered from ledger.",
+    "higherClassification": "Animalia Mollusca Gastropoda Stylommatophora Elasmognatha Helicacea Sphincterochilidae Sphincterochila candidissima hierochuntina",
+    "georeferenceSources": "GEOLocate"
+  }
+}

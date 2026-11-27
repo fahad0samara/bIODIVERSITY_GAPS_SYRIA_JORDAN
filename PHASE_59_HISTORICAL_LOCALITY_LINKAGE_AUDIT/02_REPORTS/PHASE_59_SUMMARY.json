@@ -1,0 +1,9 @@
+{
+  "phase": 59,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "target_linkage": "UNRESOLVED",
+  "context_records": 42,
+  "inputs_audited": 7,
+  "changes_to_evidence": false,
+  "contact_sent": false
+}

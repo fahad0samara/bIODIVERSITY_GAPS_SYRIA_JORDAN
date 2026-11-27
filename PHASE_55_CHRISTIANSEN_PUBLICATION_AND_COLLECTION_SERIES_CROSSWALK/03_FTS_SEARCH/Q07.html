@@ -1,0 +1,435 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='K Christiansen 1953' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 1 - 10 of 1536679</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%201953&page=2'>2</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%201953&page=3'>3</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%201953&page=4'>4</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%201953&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%201953&page=153668'>153668</a></li>
+      <li class='next'><a href='/fts/search?query=K%20Christiansen%201953&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 1 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HLS.LIBR:30403762?n=651' target='_blank'>Bulletin Officiel du Congo Belge. 14ᵉ Année, nos. 1-12 . Bruxelles, 1921. Harvard Law School Library. p. 641. 651</a></h3>
+        <!-- Score 9.767112731933594 -->
+        <div class='result_context' style='clear:both'>-J.-J., contremaître des Ponts et Chaussées ; Lindell, <b>K</b>.-H., lieutenant; Vallo, G.-C.-E.-C.-E., capitaine-commandant ; Yerhaert, R.-L.-S., sous-lieutenant auxiliaire.
+Une raie :
+MM. Baptiste, L., maître-armurier; <b>Christiansen</b>, H., mécanicien de P0 classe; Crayhex, fl.</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 2 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:HMS.COUNT:101190927?n=89' target='_blank'>Chester M. Pierce papers, 1950-2015 (inclusive). H MS c523. NASA - Psychological, Sociological, and Habitability Issues of Long-Duration Space Missions, 1985 January Box 10, Folder 23. Harvard Medical Library, Francis A. Countway Library of Medicine, Harvard University, Boston, Mass.  89</a></h3>
+        <!-- Score 9.681172370910645 -->
+        <div class='result_context' style='clear:both'>Homans, G.C. (1950). The human group. New York: Harcourt,
+Brace. :
+
+Homans, G.C. (<b>1953</b>). Status among clerical workers. Human
+Organization, 12, 5-10.
+
+Homans, G.C. (1974). Social behavior: Its elementary forms
+(rev. ed.). </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 3 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:16846363?n=65' target='_blank'>Fitch  Henry Sheldon  1909-. Variation in clutch and litter size in New World reptiles. (1985).  65</a></h3>
+        <!-- Score 9.348163604736328 -->
+        <div class='result_context' style='clear:both'>The rough 
+earth snake (Virginia striatula): ecology of a 
+Texas population. Southwestern Nat., 20: 
+467-478. 
+
+
+
+Clark, H. <b>1953</b>. Eggs, egg-laying and incubation of 
+the snake Elaphe cmorxi (Baird and Girard). 
+Copeia, <b>1953</b>:90-92. 
+
+Clark, R. F. 1949. Snakes of the hill parishes of 
+Louisiana. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 4 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:15774853?n=537' target='_blank'>Brigham Young University. Great Basin naturalist memoirs. 13:v.A. (1992).  537</a></h3>
+        <!-- Score 9.024930000305176 -->
+        <div class='result_context' style='clear:both'>C. et al. 1989; Mozolev- 
+skaya, Lebede\'a, & Galasexa 1979; Mulock & 
+<b>Christiansen</b> 1986; Mustaparta et al. 1984; 
+Naumann-Etienne 1978a; Nef 1989; Niemever 
+1985b; Niemever, Schroder, & Watzek 1983; Nie- 
+mever & Watzek 1977; Novak, V 1967, 1972a; 
+Novak, V. & Svihra 1970; Nunberg 1950a: 138; 
+Nuorteva 19.56c: 23; Okstad 1979b; OSullivan 
+1979; Ozols, G. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 5 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:15774853?n=541' target='_blank'>Brigham Young University. Great Basin naturalist memoirs. 13:v.A. (1992).  541</a></h3>
+        <!-- Score 8.981328010559082 -->
+        <div class='result_context' style='clear:both'>M. 1968; 1384-1389; Furniss. M. M. 
+& Livingston 1979: 370; Furniss, M. M., Solheim, 
+& <b>Christiansen</b> 1988:430; Gabler 1947b; 113- 
+115, 1953a: 55-62; Gahan 1938; Ga! et ill. 1985; 
+Galoux 1947b, 1947c, 1947d. 1948a; Gauss 1954a: 
+423; Gauss & Wellenstein 1950; Gaxelis, Jakaitis, 
+& \iilenta 1984; Ga\elis & Wilenta 1976; Georgi- 
+jevic 1962; Gescliwind 1918:387-395; Giraud 
+1872; Giraud & Laboulbene 1877: 414. 427-428: 
+Giric 1963; Graham. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 6 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:899975?n=346' target='_blank'>NAVNEREGISTER. page 340. 346</a></h3>
+        <!-- Score 8.830672264099121 -->
+        <div class='result_context' style='clear:both'>Christensen, R. V., 181. 
+Borehsenius, H., 26, 28, 34, 36, 70, 181. <b>Christiansen</b>, F. Melius, 280. 
+Borchsenius, J. W., 82, 181. <b>Christiansen</b>, 11. J., 154. 
+Borgersen, Axel, 165. <b>Christiansen</b>, Lars, 280. 
+Borrevik, B. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 7 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:HMS.COUNT:101320322?n=593' target='_blank'>Chester M. Pierce papers, 1950-2015 (inclusive). H MS c523. Polar Research Board (1-2 of 3), 1980-1986 Box 11, Folder 16-17. Harvard Medical Library, Francis A. Countway Library of Medicine, Harvard University, Boston, Mass.  593</a></h3>
+        <!-- Score 8.768940925598145 -->
+        <div class='result_context' style='clear:both'>Wilson, Joseph
+Wintrob, R.M.
+Wolber, Teresa
+
+Wotton, K.A.
+
+Young, T.K.
+
+Zachau-<b>Christiansen</b> B.
+
+271
+
+38, 83
+
+sie
+
+169
+
+182
+
+16
+
+90
+
+ELS
+
+ 
+
+ 
+
+ 
+
+ 
+ </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 8 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34690604?n=103' target='_blank'>AUTHOR AND TITLE LISTING. page 93. 103</a></h3>
+        <!-- Score 8.696477890014648 -->
+        <div class='result_context' style='clear:both'>Hanau, 1902. 
+<b>Christiansen</b>, Broder. Das Gesicht unserer Zeit. Phil 5066.234 
+..... wwiwik uuewj c. 
+Miinchen, 1931. 
+<b>Christiansen</b>, Broder. Der neue Gott. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 9 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:15741844?n=230' target='_blank'>Brigham Young University. The Great Basin naturalist. 41. (1981).  230</a></h3>
+        <!-- Score 8.645829200744629 -->
+        <div class='result_context' style='clear:both'>210 
+
+
+
+Great Basin Naturalist 
+
+
+
+Vol. 41, No. 2 
+
+
+
+one cave record from Texas (<b>Christiansen</b> and 
+Bellinger 1980:437). 
+
+Onychiurus ramosus Folsom, <b>K</b>. <b>Christiansen</b> 
+det., troglophile. 
+
+Whiterocks Cave, on moist rat dung. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 10 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:HMS.COUNT:101189859?n=355' target='_blank'>Chester M. Pierce papers, 1950-2015 (inclusive). H MS c523. NASA[National Aeronautics and Space Administration] - Living Aloft: Human Requirements for Extended Spaceflight, 1965 August Box 10, Folder 21. Harvard Medical Library, Francis A. Countway Library of Medicine, Harvard University, Boston, Mass.  355</a></h3>
+        <!-- Score 8.64371395111084 -->
+        <div class='result_context' style='clear:both'>.,
+vol. 160, no. 9, March 3, 1956, pp. 755-760.
+
+Chinn, H. I.; and Smith, P. <b>K</b>.: Motion Sickness. Pharmacol. Rev.,
+vol. 7, <b>1953</b>, pp. 33-82.
+
+Christian, J. J.: Endocrine Adaptive Mechanisms and the Physiologi-
+cal Regulation of Population Growth. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%201953&page=2'>2</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%201953&page=3'>3</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%201953&page=4'>4</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%201953&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%201953&page=153668'>153668</a></li>
+      <li class='next'><a href='/fts/search?query=K%20Christiansen%201953&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

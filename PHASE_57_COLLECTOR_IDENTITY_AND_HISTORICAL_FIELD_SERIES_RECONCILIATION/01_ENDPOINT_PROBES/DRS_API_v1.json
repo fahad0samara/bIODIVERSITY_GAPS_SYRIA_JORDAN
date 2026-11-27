@@ -1,0 +1,5 @@
+{
+  "label": "DRS API v1",
+  "url": "https://api.repository.library.harvard.edu/v1/search?q=Christiansen",
+  "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api.repository.library.harvard.edu\\', port=443): Max retries exceeded with url: /v1/search?q=Christiansen (Caused by NameResolutionError(\"HTTPSConnection(host=\\'api.repository.library.harvard.edu\\', port=443): Failed to resolve \\'api.repository.library.harvard.edu\\' ([Errno 11001] getaddrinfo failed)\"))'))"
+}

@@ -1,0 +1,125 @@
+{
+  "name": "Triturus vittatus",
+  "checklist": "COL_XR",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Triturus+vittatus&checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:37:51.412992+00:00",
+  "response": {
+    "usage": {
+      "key": "595G9",
+      "name": "Triturus vittatus (Gray in Janyns, 1835)",
+      "canonicalName": "Triturus vittatus",
+      "authorship": "(Gray in Janyns, 1835)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "SYNONYM",
+      "genericName": "Triturus",
+      "specificEpithet": "vittatus",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Triturus</i> <i>vittatus</i> (Gray in Janyns, 1835)"
+    },
+    "acceptedUsage": {
+      "key": "6SLSK",
+      "name": "Ommatotriton vittatus (Gray in Janyns, 1835)",
+      "canonicalName": "Ommatotriton vittatus",
+      "authorship": "(Gray in Janyns, 1835)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "genericName": "Ommatotriton",
+      "specificEpithet": "vittatus",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Ommatotriton</i> <i>vittatus</i> (Gray in Janyns, 1835)"
+    },
+    "classification": [
+      {
+        "key": "CS5HF",
+        "name": "Eukaryota",
+        "rank": "DOMAIN"
+      },
+      {
+        "key": "N",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "CH2",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "8V4V3",
+        "name": "Vertebrata",
+        "rank": "SUBPHYLUM"
+      },
+      {
+        "key": "8V4V5",
+        "name": "Gnathostomata",
+        "rank": "INFRAPHYLUM"
+      },
+      {
+        "key": "8VVWB",
+        "name": "Osteichthyes",
+        "rank": "PARVPHYLUM"
+      },
+      {
+        "key": "9CK8W",
+        "name": "Tetrapoda",
+        "rank": "MEGACLASS"
+      },
+      {
+        "key": "PH",
+        "name": "Amphibia",
+        "rank": "CLASS"
+      },
+      {
+        "key": "W3",
+        "name": "Caudata",
+        "rank": "ORDER"
+      },
+      {
+        "key": "626WX",
+        "name": "Salamandridae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "K6F",
+        "name": "Pleurodelinae",
+        "rank": "SUBFAMILY"
+      },
+      {
+        "key": "67ZK",
+        "name": "Ommatotriton",
+        "rank": "GENUS"
+      },
+      {
+        "key": "6SLSK",
+        "name": "Ommatotriton vittatus",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 98,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=0; score=114; singleMatch=5",
+      "timeTaken": 8,
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 8,
+        "nameParse": 0,
+        "luceneMatch": 8
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "NOT_EVALUATED",
+        "statusCode": "NE"
+      }
+    ],
+    "synonym": true,
+    "left": 2328701,
+    "right": 2328708
+  }
+}

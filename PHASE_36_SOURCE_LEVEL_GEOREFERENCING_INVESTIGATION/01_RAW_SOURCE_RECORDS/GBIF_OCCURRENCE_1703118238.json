@@ -1,0 +1,253 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/1703118238",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:16.223748+00:00",
+  "data": {
+    "key": 1703118238,
+    "datasetKey": "f534f8bf-b84c-4412-bfee-536c000528c6",
+    "publishingOrgKey": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "installationKey": "2a3f6a56-7591-4f05-8c4c-a1bb77aa4ea6",
+    "hostingOrganizationKey": "6c4a0bb0-2a4d-11d8-aa2d-b8a03c50a862",
+    "publishingCountry": "ES",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-29T09:29:58.028+00:00",
+    "lastParsed": "2026-11-05T15:42:44.945+00:00",
+    "crawlId": 119,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "syriacum",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "Werner",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Thelidium syriacum Werner",
+          "http://rs.tdwg.org/dwc/terms/genus": "Thelidium",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "47F9257C-AD92-43AB-81EA-22B4EF49E586",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Original label"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "syriacum",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "Werner",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Thelidium syriacum Werner",
+          "http://rs.tdwg.org/dwc/terms/genus": "Thelidium",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "487189EF-8F00-4DBB-BEB8-0E542F872A10",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+          "http://rs.tdwg.org/dwc/terms/typeStatus": "Tipo",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Last label. Notes: Bull.Soc.Bot.Fr. 110 (7-8): 313 (1963)"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "7VKG",
+          "name": "Thelidium A.Massal.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "A.Massal.",
+          "formattedName": "<i>Thelidium</i> A.Massal."
+        },
+        "acceptedUsage": {
+          "key": "7VKG",
+          "name": "Thelidium A.Massal.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "A.Massal.",
+          "formattedName": "<i>Thelidium</i> A.Massal."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "F",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "SM",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "BD",
+            "name": "Eurotiomycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "4B4",
+            "name": "Verrucariales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "HT9",
+            "name": "Verrucariaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "7VKG",
+            "name": "Thelidium",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2596738",
+          "name": "Thelidium A.Massal., 1855",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "A.Massal., 1855",
+          "formattedName": "<i>Thelidium</i> A.Massal., 1855"
+        },
+        "acceptedUsage": {
+          "key": "2596738",
+          "name": "Thelidium A.Massal., 1855",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "A.Massal., 1855",
+          "formattedName": "<i>Thelidium</i> A.Massal., 1855"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "5",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "95",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "178",
+            "name": "Eurotiomycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1043",
+            "name": "Verrucariales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "4841",
+            "name": "Verrucariaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2596738",
+            "name": "Thelidium",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      }
+    },
+    "taxonKey": 2596738,
+    "kingdomKey": 5,
+    "phylumKey": 95,
+    "classKey": 178,
+    "orderKey": 1043,
+    "familyKey": 4841,
+    "genusKey": 2596738,
+    "acceptedTaxonKey": 2596738,
+    "scientificName": "Thelidium A.Massal., 1855",
+    "scientificNameAuthorship": "A.Massal., 1855",
+    "acceptedScientificName": "Thelidium A.Massal., 1855",
+    "kingdom": "Fungi",
+    "phylum": "Ascomycota",
+    "order": "Verrucariales",
+    "family": "Verrucariaceae",
+    "genus": "Thelidium",
+    "taxonRank": "GENUS",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.8423,
+    "decimalLongitude": 35.9865,
+    "coordinateUncertaintyInMeters": 8000.0,
+    "elevation": 1250.0,
+    "elevationAccuracy": 50.0,
+    "continent": "ASIA",
+    "stateProvince": "Al lādhiqīyah",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.11_1",
+        "name": "Lattakia"
+      },
+      "level2": {
+        "gid": "SYR.11.3_1",
+        "name": "Latakia"
+      }
+    },
+    "year": 1938,
+    "month": 8,
+    "day": 27,
+    "eventDate": "1938-08-27",
+    "startDayOfYear": 239,
+    "endDayOfYear": 239,
+    "typeStatus": "Type",
+    "issues": [
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_MATCH_HIGHERRANK",
+      "INSTITUTION_MATCH_NONE"
+    ],
+    "modified": "2017-05-11T15:50:52.000+00:00",
+    "lastInterpreted": "2026-11-05T15:42:44.945+00:00",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "482C4B0F-F551-4E14-B5F5-68273C97A23D"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetID": "doi:10.15470/gufuyr",
+    "datasetName": "Institut Botanic de Barcelona (IBB-CSIC-ICUB), BC-Lichen-Werner",
+    "recordedBy": "R.G. Werner",
+    "preparations": "Herbarium specimen",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Eurotiomycetes",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "482C4B0F-F551-4E14-B5F5-68273C97A23D",
+    "habitat": "sur calcaire",
+    "institutionID": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "verbatimEventDate": "27/08/1938",
+    "http://unknown.org/crawl_attempt": "148",
+    "locality": "Alaouites, Monts Ansariéh, Cedretum près de Slenfé, vessant Est",
+    "collectionCode": "BC-Lichen-Werner",
+    "gbifID": "1703118238",
+    "occurrenceID": "482C4B0F-F551-4E14-B5F5-68273C97A23D",
+    "type": "Collection",
+    "catalogNumber": "BC-Lichen-Werner-959197",
+    "institutionCode": "BC",
+    "fieldNotes": "Lichenes libano-syriaci",
+    "identificationRemarks": "Last label. Notes: Bull.Soc.Bot.Fr. 110 (7-8): 313 (1963)"
+  }
+}

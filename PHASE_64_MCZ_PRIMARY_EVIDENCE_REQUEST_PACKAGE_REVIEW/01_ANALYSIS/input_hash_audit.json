@@ -1,0 +1,49 @@
+{
+  "phase": 64,
+  "inputs": [
+    {
+      "path": "PHASE_52_MCZ_EVIDENCE_REQUEST_PACKAGE\\02_REQUEST_DRAFTS\\MCZ_ENTOMOLOGY_ARCHIVAL_ENQUIRY_DRAFT.md",
+      "sha256": "a2ed44c1a668344239b76367ca0e2a597460560bdc3a4fa40410d6be8f653af0",
+      "bytes": 2537
+    },
+    {
+      "path": "PHASE_52_MCZ_EVIDENCE_REQUEST_PACKAGE\\03_EVIDENCE_SCOPE\\PHASE52_REQUEST_SCOPE.json",
+      "sha256": "ae2a03050b3a7af8f364d4a0f7f0a5f5d588852e75c8dcb58b21cfc313587611",
+      "bytes": 975
+    },
+    {
+      "path": "PHASE_52_MCZ_EVIDENCE_REQUEST_PACKAGE\\01_TARGET_SPECIMENS\\PHASE52_TARGET_SPECIMEN_REGISTER.csv",
+      "sha256": "80451fec350084715a474715eac0b59745d748812250b9197097b9a39d824dd0",
+      "bytes": 724
+    },
+    {
+      "path": "PHASE_52_MCZ_EVIDENCE_REQUEST_PACKAGE\\04_REPORTS\\PHASE_52_REPORT.md",
+      "sha256": "6266a07912b7e532d3756e9b23db50124adbec6cfcd101b2698baf93e819d76c",
+      "bytes": 1242
+    },
+    {
+      "path": "PHASE_52_MCZ_EVIDENCE_REQUEST_PACKAGE\\PHASE_52_SHA256_MANIFEST.json",
+      "sha256": "bb3e7f9bfb18c7caa855ab3504cc23a5b3972d62263f980051efec726589f3cc",
+      "bytes": 1204
+    },
+    {
+      "path": "PHASE_63_INDEPENDENT_135C_EVIDENCE_CORROBORATION_AUDIT\\02_REPORTS\\PHASE_63_REPORT.md",
+      "sha256": "0c0ab4588a6b04f5afa29cc4938f414a309a70f46f2906f2890a488eb416cc62",
+      "bytes": 1782
+    },
+    {
+      "path": "PHASE_63_INDEPENDENT_135C_EVIDENCE_CORROBORATION_AUDIT\\02_REPORTS\\PHASE_63_SUMMARY.json",
+      "sha256": "156c6fdd904c3494238b0e24af5982e08b224b59875ae10ee559b6d15decde8c",
+      "bytes": 75904
+    },
+    {
+      "path": "PHASE_63_INDEPENDENT_135C_EVIDENCE_CORROBORATION_AUDIT\\PHASE_63_SHA256_MANIFEST.json",
+      "sha256": "c40d3c1ffd6421d0c2c22db5d1ab4ab5963ef056c4e2246f8b1e291fa37bb53e",
+      "bytes": 886
+    }
+  ],
+  "phase52_sent": false,
+  "external_contact_requires_authorization": true,
+  "phase63_independent_corroboration": "No second independent specimen-level source has been established by this local corpus scan. Repeated occurrences across derivative phase reports and copied registers are not independent corroboration. MCZ Phase56 metadata remains the sole structured specimen/event source for the six targets in the audited material.",
+  "created_utc": "2026-11-26T16:46:20.000294+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "phase": 23,
+  "status": "PASS",
+  "checks": {
+    "phase22_manifest_valid_before": true,
+    "phase22_manifest_valid_after": true,
+    "phase22_manifest_entry_count_before": 21,
+    "phase22_manifest_entry_count_after": 21,
+    "phase22_manifest_file_list_unchanged": true,
+    "source_row_crosswalk_matches_input": true,
+    "deduplicated_reference_count_matches_summary": true,
+    "regional_screen_rows_match_deduplicated": true,
+    "review_queue_matches_summary": true,
+    "taxon_reference_links_match_input_rows": true,
+    "deduplicated_keys_unique": true,
+    "no_phase22_manifest_failures": true
+  },
+  "failed_checks": [],
+  "phase22_modified": false,
+  "phase22_manifest_failures": [],
+  "counts": {
+    "source_bibliography_rows": 33068,
+    "unique_reference_entities": 25981,
+    "regional_review_queue": 285,
+    "taxon_reference_links": 33068
+  }
+}

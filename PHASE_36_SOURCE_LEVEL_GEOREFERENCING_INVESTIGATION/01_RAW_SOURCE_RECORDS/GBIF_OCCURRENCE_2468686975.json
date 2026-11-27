@@ -1,0 +1,269 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/2468686975",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:17.322806+00:00",
+  "data": {
+    "key": 2468686975,
+    "datasetKey": "f534f8bf-b84c-4412-bfee-536c000528c6",
+    "publishingOrgKey": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "installationKey": "2a3f6a56-7591-4f05-8c4c-a1bb77aa4ea6",
+    "hostingOrganizationKey": "6c4a0bb0-2a4d-11d8-aa2d-b8a03c50a862",
+    "publishingCountry": "ES",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-29T09:29:58.028+00:00",
+    "lastParsed": "2026-11-05T15:42:52.804+00:00",
+    "crawlId": 119,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "lichenoides",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(L.) Zahlbr.",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Leptogium lichenoides (L.) Zahlbr.",
+          "http://rs.tdwg.org/dwc/terms/genus": "Leptogium",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "1206E13C-B60A-4DCF-B93C-69C3ED45CEEB",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Single label"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "lichenoides",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(L.) Zahlbr.",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Leptogium lichenoides (L.) Zahlbr.",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "1",
+          "http://rs.tdwg.org/dwc/terms/genus": "Leptogium",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "EC896128-9050-4C5E-825E-C917E7BE694C",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Stored under name"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "3TPMF",
+          "name": "Leptogium lichenoides (L.) Zahlbr.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) Zahlbr.",
+          "genericName": "Leptogium",
+          "specificEpithet": "lichenoides",
+          "formattedName": "<i>Leptogium</i> <i>lichenoides</i> (L.) Zahlbr."
+        },
+        "acceptedUsage": {
+          "key": "4W6HR",
+          "name": "Scytinium lichenoides (L.) Otálora, P.M. Jørg. & Wedin",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) Otálora, P.M. Jørg. & Wedin",
+          "genericName": "Scytinium",
+          "specificEpithet": "lichenoides",
+          "formattedName": "<i>Scytinium</i> <i>lichenoides</i> (L.) Otálora, P.M. Jørg. & Wedin"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "F",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "SM",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "DM",
+            "name": "Lecanoromycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "3S4",
+            "name": "Peltigerales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "8FF",
+            "name": "Collemataceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "63SZG",
+            "name": "Scytinium",
+            "rank": "GENUS"
+          },
+          {
+            "key": "4W6HR",
+            "name": "Scytinium lichenoides",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2600976",
+          "name": "Leptogium lichenoides (L.) Zahlbr.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) Zahlbr.",
+          "genericName": "Leptogium",
+          "specificEpithet": "lichenoides",
+          "formattedName": "<i>Leptogium</i> <i>lichenoides</i> (L.) Zahlbr."
+        },
+        "acceptedUsage": {
+          "key": "8532457",
+          "name": "Scytinium lichenoides (L.) Otálora, P.M.Jørg. & Wedin",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) Otálora, P.M.Jørg. & Wedin",
+          "genericName": "Scytinium",
+          "specificEpithet": "lichenoides",
+          "formattedName": "<i>Scytinium</i> <i>lichenoides</i> (L.) Otálora, P.M.Jørg. & Wedin"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "5",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "95",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "180",
+            "name": "Lecanoromycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1055",
+            "name": "Peltigerales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "8377",
+            "name": "Collemataceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "8599966",
+            "name": "Scytinium",
+            "rank": "GENUS"
+          },
+          {
+            "key": "8532457",
+            "name": "Scytinium lichenoides",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 2600976,
+    "kingdomKey": 5,
+    "phylumKey": 95,
+    "classKey": 180,
+    "orderKey": 1055,
+    "familyKey": 8377,
+    "genusKey": 8599966,
+    "speciesKey": 8532457,
+    "acceptedTaxonKey": 8532457,
+    "scientificName": "Leptogium lichenoides (L.) Zahlbr.",
+    "scientificNameAuthorship": "(L.) Zahlbr.",
+    "acceptedScientificName": "Scytinium lichenoides (L.) Otálora, P.M.Jørg. & Wedin",
+    "kingdom": "Fungi",
+    "phylum": "Ascomycota",
+    "order": "Peltigerales",
+    "family": "Collemataceae",
+    "genus": "Scytinium",
+    "species": "Scytinium lichenoides",
+    "genericName": "Leptogium",
+    "specificEpithet": "lichenoides",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "SYNONYM",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.8423,
+    "decimalLongitude": 35.9865,
+    "coordinateUncertaintyInMeters": 8000.0,
+    "elevation": 1200.0,
+    "elevationAccuracy": 0.0,
+    "continent": "ASIA",
+    "stateProvince": "Al lādhiqīyah",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.11_1",
+        "name": "Lattakia"
+      },
+      "level2": {
+        "gid": "SYR.11.3_1",
+        "name": "Latakia"
+      }
+    },
+    "year": 1938,
+    "month": 8,
+    "day": 27,
+    "eventDate": "1938-08-27",
+    "startDayOfYear": 239,
+    "endDayOfYear": 239,
+    "issues": [
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "INSTITUTION_MATCH_NONE"
+    ],
+    "modified": "2019-04-16T11:05:59.000+00:00",
+    "lastInterpreted": "2026-11-05T15:42:52.804+00:00",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "4AF64201-A548-4787-B486-AD83B2F62E62"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetID": "doi:10.15470/gufuyr",
+    "datasetName": "Institut Botanic de Barcelona (IBB-CSIC-ICUB), BC-Lichen-Werner",
+    "recordedBy": "R.G. Werner",
+    "preparations": "Herbarium specimen",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Lecanoromycetes",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "4AF64201-A548-4787-B486-AD83B2F62E62",
+    "habitat": "sur les mocetts.  Collema multfidum (Schaer). Röhl.",
+    "institutionID": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "verbatimEventDate": "27/08/1938",
+    "http://unknown.org/crawl_attempt": "148",
+    "locality": "Alaouites, Monts Ansariéh, Cedretum près de Slenfé, vessant Est",
+    "collectionCode": "BC-Lichen-Werner",
+    "gbifID": "2468686975",
+    "occurrenceID": "4AF64201-A548-4787-B486-AD83B2F62E62",
+    "type": "Collection",
+    "catalogNumber": "BC-Lichen-Werner-973603-2",
+    "institutionCode": "BC",
+    "fieldNotes": "Lichenes libano-syriaci",
+    "identificationRemarks": "Stored under name"
+  }
+}

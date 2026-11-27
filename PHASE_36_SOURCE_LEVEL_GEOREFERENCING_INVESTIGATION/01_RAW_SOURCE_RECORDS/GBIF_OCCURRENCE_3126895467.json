@@ -1,0 +1,261 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/3126895467",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:30.075999+00:00",
+  "data": {
+    "key": 3126895467,
+    "datasetKey": "4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+    "publishingOrgKey": "215fad6d-884d-4127-9635-fad209824cdf",
+    "networkKeys": [
+      "8e30b684-6a54-4aba-aa73-66201c2c736e"
+    ],
+    "installationKey": "19893c10-381e-4534-9bb8-6c37d03ad29e",
+    "hostingOrganizationKey": "3c5e4331-7f2f-4a8d-aa56-81ece7014fc8",
+    "publishingCountry": "AU",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-20T01:40:40.182+00:00",
+    "lastParsed": "2026-11-20T01:59:53.569+00:00",
+    "crawlId": 691,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "4S3B",
+          "name": "Gypsophila L.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "formattedName": "<i>Gypsophila</i> L."
+        },
+        "acceptedUsage": {
+          "key": "4S3B",
+          "name": "Gypsophila L.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "formattedName": "<i>Gypsophila</i> L."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "VW",
+            "name": "Caryophyllales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "7RZ",
+            "name": "Caryophyllaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "KV2NL",
+            "name": "Caryophylleae",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "KVBLF",
+            "name": "Gypsophilinae",
+            "rank": "SUBTRIBE"
+          },
+          {
+            "key": "4S3B",
+            "name": "Gypsophila",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "3085251",
+          "name": "Gypsophila L.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "formattedName": "<i>Gypsophila</i> L."
+        },
+        "acceptedUsage": {
+          "key": "3085251",
+          "name": "Gypsophila L.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "formattedName": "<i>Gypsophila</i> L."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "422",
+            "name": "Caryophyllales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "2518",
+            "name": "Caryophyllaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3085251",
+            "name": "Gypsophila",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 3085251,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 422,
+    "familyKey": 2518,
+    "genusKey": 3085251,
+    "acceptedTaxonKey": 3085251,
+    "scientificName": "Gypsophila L.",
+    "scientificNameAuthorship": "L.",
+    "acceptedScientificName": "Gypsophila L.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Caryophyllales",
+    "family": "Caryophyllaceae",
+    "genus": "Gypsophila",
+    "taxonRank": "GENUS",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.516667,
+    "decimalLongitude": 36.283333,
+    "coordinatePrecision": 0.0166666667,
+    "coordinateUncertaintyInMeters": 10000.0,
+    "continent": "ASIA",
+    "stateProvince": "Dimashq",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "year": 1846,
+    "month": 6,
+    "eventDate": "1846-06",
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_CONCEPT_ID_NOT_FOUND"
+    ],
+    "modified": "2021-05-07T12:44:57.000+00:00",
+    "lastInterpreted": "2026-11-20T01:59:53.569+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "fe07277a-4393-43be-a2e1-bca5f6dcd4d3"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "collectionKey": "7777d910-553a-45ac-b0e5-635261c1e992",
+    "isInCluster": false,
+    "recordedBy": "Boissier, P.E.",
+    "preparations": "Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [
+      {
+        "type": "WIKIDATA",
+        "value": "http://www.wikidata.org/entity/Q34430"
+      }
+    ],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "OCEANIA",
+    "rightsHolder": "Royal Botanic Gardens Board",
+    "eventID": "bc614897-b305-47c4-b205-2a0e87676b0b",
+    "habitat": "Colles.",
+    "institutionID": "https://scientific-collections.gbif.org/institution/70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "gbifID": "3126895467",
+    "type": "PhysicalObject",
+    "catalogNumber": "MEL 2500062A",
+    "vernacularName": "Gypsophila",
+    "institutionCode": "MEL",
+    "taxonConceptID": "https://id.biodiversity.org.au/taxon/apni/51432991",
+    "reproductiveCondition": "buds",
+    "identifier": "fe07277a-4393-43be-a2e1-bca5f6dcd4d3",
+    "recordNumber": "s.n.",
+    "nomenclaturalCode": "ICN",
+    "http://unknown.org/crawl_attempt": "691",
+    "http://unknown.org/taxonRankID": "6000",
+    "georeferenceProtocol": "GeoNames",
+    "verbatimSRS": "epsg:4326",
+    "locality": "Syria, Damasci colles et Eden.",
+    "verbatimCoordinateSystem": "degrees decimal minutes",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "verbatimLocality": "Syria, Damasci colles et Eden.",
+    "collectionCode": "MEL",
+    "occurrenceID": "fe07277a-4393-43be-a2e1-bca5f6dcd4d3",
+    "locationID": "d255da62-44c3-4680-a41d-6eb3d2e5e178",
+    "higherClassification": "Eukarya | Plantae | Viridaeplantae | Streptophyta | Embryophyta | Tracheophyta | Spermatophytina | Angiospermae | Magnoliopsida | Caryophyllales | Caryophyllaceae | Gypsophila",
+    "collectionID": "https://scientific-collections.gbif.org/collection/7777d910-553a-45ac-b0e5-635261c1e992",
+    "identificationID": "a5e41646-0fa7-4f21-88de-eb06bab9ebb6"
+  }
+}

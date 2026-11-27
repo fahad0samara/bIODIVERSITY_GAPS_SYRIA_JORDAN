@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="07dab60a-a61e-480e-b1e5-4edebb102469"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15470/ypcjkb</alternateIdentifier>
+        <shortName>UPOS VP</shortName>
+        <title>UPOS Herbarium – Vascular Plant Collection</title>
+        <creator>
+            <individualName>
+                <salutation>Dña.</salutation>
+                <givenName>Consolación</givenName>
+                <surName>Barciela Torres</surName>
+            </individualName>
+            <organizationName>Herbario Universidad Pablo de Olavide (UPOS)</organizationName>
+            <positionName>Technical Curator</positionName>
+            <address>
+                <city>Dos Hermanas</city>
+                <administrativeArea>Sevilla</administrativeArea>
+                <postalCode>41089</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <phone>+34665901192</phone>
+            <electronicMailAddress>upos_herbarium@upo.es</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <salutation>Dña.</salutation>
+                <givenName>Consolación</givenName>
+                <surName>Barciela Torres</surName>
+            </individualName>
+            <organizationName>Herbario Universidad Pablo de Olavide (UPOS)</organizationName>
+            <positionName>Technical Curator</positionName>
+            <address>
+                <deliveryPoint>Avenida Rectora Rosario Valpuesta, número 1. Edificio 23 Fausto Elhuyar y de Suvisa</deliveryPoint>
+                <city>Dos Hermanas</city>
+                <administrativeArea>Sevilla</administrativeArea>
+                <postalCode>41089</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <phone>+34665901192</phone>
+            <electronicMailAddress>upos_herbarium@upo.es</electronicMailAddress>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <salutation>D.</salutation>
+                <givenName>Pedro</givenName>
+                <surName>Jiménez Mejías</surName>
+            </individualName>
+            <organizationName>Herbario Universidad Pablo de Olavide (UPOS)</organizationName>
+            <positionName>Director and curator</positionName>
+            <address>
+                <deliveryPoint>Avenida Rectora Rosario Valpuesta, número 1. Edificio 23 Fausto Elhuyar y de Suvisa</deliveryPoint>
+                <city>Dos Hermanas</city>
+                <administrativeArea>Sevilla</administrativeArea>
+                <postalCode>41089</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <electronicMailAddress>pjimmej@upo.es</electronicMailAddress>
+        </metadataProvider>
+        <pubDate>
+                2026-06-09
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            <para>El conjunto de datos reúne registros de especímenes botánicos preservados en el Herbario UPOS, correspondientes principalmente a plantas vasculares de la Península Ibérica y regiones mediterráneas. La colección incluye una representación destacada de la familia Cyperaceae, especialmente del género Carex y taxones afines, así como numerosos registros de otros grupos de angiospermas y pteridofitos.Los datos asociados a cada ejemplar incluyen información taxonómica, geográfica, ecológica y de recolección, tales como identificación científica, localidad, coordenadas geográficas, fecha de colecta, hábitat, colectores y determinadores. El conjunto de datos está estructurado conforme a estándares internacionales de biodiversidad, facilitando su interoperabilidad, trazabilidad y reutilización científica.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.gbif.es/archive.do?r=upo-herbario</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>The UPOS Herbarium is primarily focused on the flora of the Iberian Peninsula, with particular emphasis on southwestern and central Iberia. The collections also include significant representation of Mediterranean regions and a broad diversity of European plant species. In addition, specialized collections of Cyperaceae encompass specimens from North, Central, and South America, East Asia, North, East, and Southern Africa, and New Zealand.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-124.63</westBoundingCoordinate>
+                    <eastBoundingCoordinate>178.32</eastBoundingCoordinate>
+                    <northBoundingCoordinate>78.22</northBoundingCoordinate>
+                    <southBoundingCoordinate>-54.85</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1879-08-06
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2026-02-13
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+        </coverage>
+        <purpose><para>This dataset documents the plant biodiversity preserved in the UPOS Herbarium, serving as a scientific resource for the study, conservation, and management of vascular plant diversity. It compiles specimen-based information derived from curated botanical collections, supporting taxonomic, systematic, ecological, and biogeographical research.The dataset aims to enhance the accessibility and interoperability of herbarium data by integrating digitised specimen records with standardized biodiversity information systems. It facilitates scientific research, teaching, and knowledge transfer in botany, while contributing to the long-term preservation and dissemination of plant biodiversity data, particularly from the Iberian Peninsula and other biogeographical regions represented in the collection.</para></purpose>
+        <acknowledgements><para>The UPOS Herbarium acknowledges the collaboration of researchers, technicians, students, and institutions that have contributed to the collection, identification, curation, digitisation, and documentation of the specimens and associated data included in this dataset.It also recognizes the support of Pablo de Olavide University and biodiversity initiatives and infrastructures that facilitate the preservation, interoperability, and international dissemination of scientific information on plant biodiversity, particularly through the Global Biodiversity Information Facility.</para></acknowledgements>
+        <maintenance>
+            <description>
+                <para>El conjunto de datos será objeto de mantenimiento y actualización periódica. Las tareas de mantenimiento incluirán:
+
+-incorporación de nuevos registros y especímenes,
+-revisión y actualización taxonómica,
+-corrección y validación de datos geográficos y metadatos asociados,
+-mejora de la calidad y estandarización de la información conforme a Darwin Core, 
+-actualización de imágenes y recursos digitales asociados,
+-y sincronización periódica con la plataforma GBIF mediante IPT.
+
+El mantenimiento será realizado por el equipo responsable del Herbario UPOS como parte de las actividades de curación y gestión de la colección científica.</para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <salutation>Dña.</salutation>
+                <givenName>Consolación</givenName>
+                <surName>Barciela Torres</surName>
+            </individualName>
+            <organizationName>Herbario Universidad Pablo de Olavide (UPOS)</organizationName>
+            <positionName>Technical Curator</positionName>
+            <address>
+                <deliveryPoint>Avenida Rectora Rosario Valpuesta, número 1. Edificio 23 Fausto Elhuyar y de Suvisa</deliveryPoint>
+                <city>Dos Hermanas</city>
+                <administrativeArea>Sevilla</administrativeArea>
+                <postalCode>41089</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <phone>+34665901192</phone>
+            <electronicMailAddress>upos_herbarium@upo.es</electronicMailAddress>
+        </contact>
+        <contact>
+            <individualName>
+                <salutation>D.</salutation>
+                <givenName>Pedro</givenName>
+                <surName>Jiménez Mejías</surName>
+            </individualName>
+            <organizationName>Herbario Universidad Pablo de Olavide (UPOS)</organizationName>
+            <positionName>Director and Scientific Curator</positionName>
+            <address>
+                <deliveryPoint>Avenida Rectora Rosario Valpuesta, número 1. Edificio 23 Fausto Elhuyar y de Suvisa</deliveryPoint>
+                <city>Dos Hermanas</city>
+                <administrativeArea>Sevilla</administrativeArea>
+                <postalCode>41089</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <electronicMailAddress>pjimmej@upo.es</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Pressing and drying
+Plant material is pressed and dried prior to incorporation into the herbarium.
+
+Digitisation
+Information recorded in the field notebook is entered into the local collection database using ELYSIA.
+
+Labelling and sheet preparation
+Labels are printed on sheets using a plotter, including the following information: taxonomy, country, province, county, locality, georeference, date, ecology, collectors, and determinations.
+
+Mounting
+Specimens are mounted on printed sheets (double A2 standard size, 42 × 59.4 cm, folded in half), which fully cover and protect the specimens.
+
+Disinfestation
+To eliminate insects, sheets are frozen at −20 °C for 72 hours. In addition, the herbarium facilities are periodically fumigated.
+
+Storage
+Specimens are stored in compact shelving cabinets and organised into three main taxonomic groups: pteridophytes, gymnosperms, and angiosperms. Within each group, specimens are arranged alphabetically by family, genus, and species.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>The UPOS Herbarium is primarily focused on the flora of the Iberian Peninsula, with particular emphasis on southwestern and central Iberia. The collections also include significant representation of Mediterranean regions and a broad diversity of European plant species. In addition, specialized collections of Cyperaceae encompass specimens from North, Central, and South America, East Asia, North, East, and Southern Africa, and New Zealand.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Most specimens in the collection were collected by researchers from the Botany Area of the Department of Molecular Biology and Biochemical Engineering at Pablo de Olavide University, as well as by members of the UPOS Herbarium staff. A smaller portion of the collection comes from exchanges or donations provided by other research centres or individual researchers.</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>All specimens preserved in the UPOS Herbarium have been identified by researchers from the Botany Area of the Department of Plant Biology at Pablo de Olavide University. Likewise, a substantial proportion of the material has subsequently undergone taxonomic revision within the context of regional floristic studies and systematic revisions. All nomenclatural or taxonomic updates are incorporated into the database and made available through datasets published in the Global Biodiversity Information Facility.
+
+Before publication in the Global Biodiversity Information Facility portal, datasets undergo a review process for the detection of digitisation errors. This quality control is carried out using the DarwinTest v3.3 tool (Pando et al., 2022), complemented by specific checks performed through database queries. These validations help identify potential issues in taxonomy, dates, geographic data, collectors, identifiers, and other relevant fields.
+
+All records of the UPOS Herbarium are subject to continuous curation and updating, with the aim of ensuring data quality, consistency, and compliance with international standards for biodiversity data management.</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:32Z</dateStamp>
+                <citation identifier="https://doi.org/10.15470/ypcjkb">Barciela Torres C, Jiménez Mejías P (2026). UPOS Herbarium – Vascular Plant Collection. Herbarium of Pablo de Olavide University (Seville). Occurrence dataset https://doi.org/10.15470/ypcjkb accessed via GBIF.org on 2026-11-26.</citation>
+                <collection>
+                    <parentCollectionIdentifier>NA</parentCollectionIdentifier>
+                    
+                    <collectionName>UPOS-Vascular Plants</collectionName>
+                </collection>
+                <specimenPreservationMethod>DRIED_AND_PRESSED</specimenPreservationMethod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

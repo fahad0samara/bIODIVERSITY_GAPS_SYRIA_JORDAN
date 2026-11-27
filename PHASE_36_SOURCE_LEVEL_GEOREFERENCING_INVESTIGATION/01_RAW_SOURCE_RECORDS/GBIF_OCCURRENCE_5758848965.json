@@ -1,0 +1,298 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/5758848965",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:50.254208+00:00",
+  "data": {
+    "key": 5758848965,
+    "datasetKey": "5ec402f8-fc72-41e0-bc29-8451d920db3c",
+    "publishingOrgKey": "be281c7f-7c79-4152-886d-306804ad4d8c",
+    "installationKey": "17a83780-3060-4851-9d6f-029d5fcb81c9",
+    "hostingOrganizationKey": "fbca90e3-8aed-48b1-84e3-369afbd000ce",
+    "publishingCountry": "IE",
+    "protocol": "EML",
+    "lastCrawled": "2026-11-25T20:44:38.411+00:00",
+    "lastParsed": "2026-11-25T20:45:54.087+00:00",
+    "crawlId": 120,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Anchusa strigosa Labill.",
+          "http://rs.tdwg.org/dwc/terms/family": "Boraginaceae",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "current",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "2EA62EC0-5A5E-4A95-9DB2-D7EFC0B406DB"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "B3LVQ",
+          "name": "Anchusa strigosa Labill.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Labill.",
+          "genericName": "Anchusa",
+          "specificEpithet": "strigosa",
+          "formattedName": "<i>Anchusa</i> <i>strigosa</i> Labill."
+        },
+        "acceptedUsage": {
+          "key": "5FL9Q",
+          "name": "Anchusa strigosa subsp. strigosa",
+          "rank": "SUBSPECIES",
+          "code": "BOTANICAL",
+          "genericName": "Anchusa",
+          "specificEpithet": "strigosa",
+          "infraspecificEpithet": "strigosa",
+          "formattedName": "<i>Anchusa</i> <i>strigosa</i> subsp. <i>strigosa</i>"
+        },
+        "taxonomicStatus": "AMBIGUOUS_SYNONYM",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "TW",
+            "name": "Boraginales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "622G7",
+            "name": "Boraginaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "BVBBM",
+            "name": "Boraginoideae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "KTZBJ",
+            "name": "Boragineae",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "KTZBL",
+            "name": "Boragininae",
+            "rank": "SUBTRIBE"
+          },
+          {
+            "key": "VHH",
+            "name": "Anchusa",
+            "rank": "GENUS"
+          },
+          {
+            "key": "DM36",
+            "name": "Anchusa strigosa",
+            "rank": "SPECIES"
+          },
+          {
+            "key": "5FL9Q",
+            "name": "Anchusa strigosa strigosa",
+            "rank": "SUBSPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "SCIENTIFIC_NAME_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "7785059",
+          "name": "Anchusa strigosa Labill.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Labill.",
+          "genericName": "Anchusa",
+          "specificEpithet": "strigosa",
+          "formattedName": "<i>Anchusa</i> <i>strigosa</i> Labill."
+        },
+        "acceptedUsage": {
+          "key": "8228145",
+          "name": "Anchusa strigosa subsp. strigosa",
+          "rank": "SUBSPECIES",
+          "code": "BOTANICAL",
+          "genericName": "Anchusa",
+          "specificEpithet": "strigosa",
+          "infraspecificEpithet": "strigosa",
+          "formattedName": "<i>Anchusa</i> <i>strigosa</i> subsp. <i>strigosa</i>"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "7226464",
+            "name": "Boraginales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "2498",
+            "name": "Boraginaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "5341194",
+            "name": "Anchusa",
+            "rank": "GENUS"
+          },
+          {
+            "key": "8192155",
+            "name": "Anchusa strigosa",
+            "rank": "SPECIES"
+          },
+          {
+            "key": "8228145",
+            "name": "Anchusa strigosa strigosa",
+            "rank": "SUBSPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "SCIENTIFIC_NAME_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 7785059,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 7226464,
+    "familyKey": 2498,
+    "genusKey": 5341194,
+    "speciesKey": 8192155,
+    "acceptedTaxonKey": 8228145,
+    "scientificName": "Anchusa strigosa Labill.",
+    "scientificNameAuthorship": "Labill.",
+    "acceptedScientificName": "Anchusa strigosa subsp. strigosa",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Boraginales",
+    "family": "Boraginaceae",
+    "genus": "Anchusa",
+    "species": "Anchusa strigosa",
+    "genericName": "Anchusa",
+    "specificEpithet": "strigosa",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "SYNONYM",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.51307,
+    "decimalLongitude": 36.30958,
+    "coordinateUncertaintyInMeters": 23160.0,
+    "continent": "ASIA",
+    "stateProvince": "Damascus Governorate",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "higherGeography": "Asia|Middle East|Syria",
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "RECORDED_DATE_INVALID",
+      "SCIENTIFIC_NAME_ID_NOT_FOUND"
+    ],
+    "modified": "2026-10-31T11:27:23.000+00:00",
+    "lastInterpreted": "2026-11-25T20:45:54.087+00:00",
+    "references": "https://data.tcdherbarium.org/TCD0076205",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "A3DED1F2-7DF0-445D-B73C-5A38A0C61DF7"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "identifier": "https://iiif.tcdherbarium.org/TCD0076205.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "fe0e0214-7806-44f6-b9da-c2d3212dcf71",
+    "collectionKey": "6c9e21de-37d9-4f86-b326-e237637cf936",
+    "isInCluster": false,
+    "recordedBy": "Gaillardot, C.",
+    "preparations": "Herbarium Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "associatedOccurrences": "on the same sheet: https://data.tcdherbarium.org/TCD0076206",
+    "identifier": "A3DED1F2-7DF0-445D-B73C-5A38A0C61DF7",
+    "recordNumber": "434",
+    "eventID": "B8A6672F-24F9-4F19-9A3E-717ED4940004",
+    "institutionID": "https://scientific-collections.gbif.org/institution/fe0e0214-7806-44f6-b9da-c2d3212dcf71",
+    "scientificNameID": "https://list.worldfloraonline.org/wfo-0000533781",
+    "nomenclaturalCode": "ICN",
+    "http://unknown.org/crawl_attempt": "120",
+    "georeferenceProtocol": "Georeferenced from the locality description",
+    "locality": "Damascus",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "gbifID": "5758848965",
+    "occurrenceID": "A3DED1F2-7DF0-445D-B73C-5A38A0C61DF7",
+    "type": "PhysicalObject",
+    "catalogNumber": "TCD0076205",
+    "locationRemarks": "Mezze prope u. Damascum (Mezze near Damascus)",
+    "institutionCode": "TCD",
+    "locationID": "C30B808D-AF4E-458A-A08E-E6507519663F",
+    "namePublishedIn": "Syr. Dec. iii. 7. t. 4.",
+    "ownerInstitutionCode": "TCD",
+    "collectionID": "https://scientific-collections.gbif.org/collection/6c9e21de-37d9-4f86-b326-e237637cf936",
+    "identificationID": "2EA62EC0-5A5E-4A95-9DB2-D7EFC0B406DB"
+  }
+}

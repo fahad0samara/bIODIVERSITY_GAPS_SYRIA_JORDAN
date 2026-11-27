@@ -1,0 +1,118 @@
+{
+  "name": "Lacon graecus",
+  "checklist": "COL_XR",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Lacon+graecus&checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:38:15.019356+00:00",
+  "response": {
+    "usage": {
+      "key": "PVSWT",
+      "name": "Lacon graecus (Candeze, 1857)",
+      "canonicalName": "Lacon graecus",
+      "authorship": "(Candeze, 1857)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Lacon",
+      "specificEpithet": "graecus",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Lacon</i> <i>graecus</i> (Candeze, 1857)"
+    },
+    "classification": [
+      {
+        "key": "CS5HF",
+        "name": "Eukaryota",
+        "rank": "DOMAIN"
+      },
+      {
+        "key": "N",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "RT",
+        "name": "Arthropoda",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "L2655",
+        "name": "Hexapoda",
+        "rank": "SUBPHYLUM"
+      },
+      {
+        "key": "H6",
+        "name": "Insecta",
+        "rank": "CLASS"
+      },
+      {
+        "key": "C2L",
+        "name": "Coleoptera",
+        "rank": "ORDER"
+      },
+      {
+        "key": "DDHNW",
+        "name": "Polyphaga",
+        "rank": "SUBORDER"
+      },
+      {
+        "key": "L233D",
+        "name": "Elateriformia",
+        "rank": "SERIES_ZOOLOGY"
+      },
+      {
+        "key": "KV8MR",
+        "name": "Elateroidea",
+        "rank": "SUPERFAMILY"
+      },
+      {
+        "key": "KV76N",
+        "name": "Elateridae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "DDPCN",
+        "name": "Agrypninae",
+        "rank": "SUBFAMILY"
+      },
+      {
+        "key": "DDPFT",
+        "name": "Agrypnini",
+        "rank": "TRIBE"
+      },
+      {
+        "key": "KVGBX",
+        "name": "Lacon",
+        "rank": "GENUS"
+      },
+      {
+        "key": "PVSWT",
+        "name": "Lacon graecus",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; singleMatch=5",
+      "timeTaken": 4,
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 4,
+        "nameParse": 0,
+        "luceneMatch": 4
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "NOT_EVALUATED",
+        "statusCode": "NE"
+      }
+    ],
+    "synonym": false,
+    "left": 566131,
+    "right": 566131
+  }
+}

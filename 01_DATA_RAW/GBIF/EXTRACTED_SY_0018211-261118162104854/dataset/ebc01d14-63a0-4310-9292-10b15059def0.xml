@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="ebc01d14-63a0-4310-9292-10b15059def0"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/rc9n6q</alternateIdentifier>
+        <alternateIdentifier>https://cloud.gbif.org/eca/resource?r=ngbb_herbarium</alternateIdentifier>
+        <shortName>NGBB</shortName>
+        <title>Nezahat Gökyiğit Botanic Garden (NGBB) Herbarium Specimens</title>
+        <creator>
+            <organizationName>Nezahat Gökyiğit Botanic Garden</organizationName>
+            <positionName>Originator</positionName>
+            <address>
+                <country>TURKEY</country>
+            </address>
+            <onlineUrl>http://www.ngbb.org.tr</onlineUrl>
+        </creator>
+        <pubDate>
+                2026-05-18
+        </pubDate>
+        <language>TURKISH</language>
+        <abstract>
+            <para>This dataset contains herbarium and carpological specimens preserved in the Herbarium of the Nezahat Gökyiğit Botanic Garden, Türkiye. The collection currently includes more than 20,000 specimens, mainly representing the vascular plant diversity of Türkiye. The oldest specimen in the collection was collected in Erzurum in 1859. The herbarium includes specimens collected and identified by important international botanists, including P.H. Davis and Huber-Morath, together with contributions from numerous Turkish botanists and collectors. Since 2012, the herbarium has also served as one of the main research and botanical illustration centers for the Illustrated Flora of Turkey (Resimli Türkiye Florası) Project, supporting both botanical researchers and scientific plant illustrators. The dataset provides taxonomic, geographic and collection information associated with preserved specimens. Digitization efforts for the herbarium collection are ongoing.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Botanical collection</keyword>
+            <keyword>Nezahat Gökyiğit Botanic Garden</keyword>
+            <keyword>Turkey</keyword>
+            <keyword>Anatolia</keyword>
+            <keyword>Herbarium specimens</keyword>
+            <keyword>Flora of Turkey</keyword>
+            <keyword>Anadolu</keyword>
+            <keyword>Digitized herbarium specimens</keyword>
+            <keyword>Plant specimens</keyword>
+            <keyword>Türkiye</keyword>
+            <keyword>NGBB</keyword>
+            <keyword>Nezahat Gökyiğit Botanik Bahçesi</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://herbaryum.ngbb.org.tr/index-en.html</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://cloud.gbif.org/eca/archive.do?r=ngbb_herbarium</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>The collection includes herbarium and carpological specimens with worldwide geographic coverage. Although the collection is mainly focused on the flora of Türkiye, it also contains specimens collected from different countries and regions across the globe.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+        </coverage>
+        <acknowledgements><para>We gratefully acknowledge the support of the Ali Nihat Gökyiğit Foundation for their financial and institutional support of the herbarium collection and data mobilization process.</para></acknowledgements>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Ramazan</givenName>
+                <surName>Yalçınkaya</surName>
+            </individualName>
+            <organizationName>Nezahat Gökyiğit Botanic Garden Herbarium (NGBB)</organizationName>
+            <positionName>Herbarium Curator</positionName>
+            <address>
+                <city>İstanbul</city>
+                <administrativeArea>Ataşehir</administrativeArea>
+                <country>TURKEY</country>
+            </address>
+            <electronicMailAddress>ramazanyalcinkaya@ngbb.org.tr</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:32Z</dateStamp>
+                <citation>Nezahat Gökyiğit Botanic Garden (2026). Nezahat Gökyiğit Botanic Garden (NGBB) Herbarium Specimens. Occurrence dataset https://doi.org/10.15468/rc9n6q accessed via GBIF.org on 2026-11-26.</citation>
+                <resourceLogoUrl>https://cloud.gbif.org/eca/logo.do?r=ngbb_herbarium</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

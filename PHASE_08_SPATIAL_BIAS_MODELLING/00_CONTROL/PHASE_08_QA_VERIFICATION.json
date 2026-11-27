@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-11-26T06:33:21.249631+00:00",
+  "model_targets": [
+    "record_count",
+    "observation_records",
+    "specimen_material_records",
+    "unclassified_occurrence_records"
+  ],
+  "oof_prediction_rows": 9156,
+  "hex_cells": 2289,
+  "folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "all_predictions_finite": true,
+  "phase07_manifest_files": 29,
+  "phase07_integrity_issues": [],
+  "overall": "PASS"
+}

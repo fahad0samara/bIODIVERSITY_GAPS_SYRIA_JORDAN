@@ -1,0 +1,324 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/6235199045",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:40.640409+00:00",
+  "data": {
+    "key": 6235199045,
+    "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+    "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "datasetCategory": [
+      "CitizenScience"
+    ],
+    "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+    "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "publishingCountry": "US",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-19T00:42:59.795+00:00",
+    "lastParsed": "2026-11-19T21:20:00.333+00:00",
+    "crawlId": 615,
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/641843971/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/641843971",
+          "http://purl.org/dc/terms/rightsHolder": "Ali Ali",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "641843971",
+          "http://purl.org/dc/terms/creator": "Ali Ali",
+          "http://purl.org/dc/terms/created": "2026-04-21T11:36:47Z",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/641844447/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/641844447",
+          "http://purl.org/dc/terms/rightsHolder": "Ali Ali",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "641844447",
+          "http://purl.org/dc/terms/creator": "Ali Ali",
+          "http://purl.org/dc/terms/created": "2026-04-21T14:36:47-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "LV7PX",
+          "name": "Arge smithi Blank, Taeger, Liston, Smith, Rasnitsyn, Shinohara, Heidemaa & Viitasaari, 2009",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Blank, Taeger, Liston, Smith, Rasnitsyn, Shinohara, Heidemaa & Viitasaari, 2009",
+          "genericName": "Arge",
+          "specificEpithet": "smithi",
+          "formattedName": "<i>Arge</i> <i>smithi</i> Blank, Taeger, Liston, Smith, Rasnitsyn, Shinohara, Heidemaa & Viitasaari, 2009"
+        },
+        "acceptedUsage": {
+          "key": "LV7PX",
+          "name": "Arge smithi Blank, Taeger, Liston, Smith, Rasnitsyn, Shinohara, Heidemaa & Viitasaari, 2009",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Blank, Taeger, Liston, Smith, Rasnitsyn, Shinohara, Heidemaa & Viitasaari, 2009",
+          "genericName": "Arge",
+          "specificEpithet": "smithi",
+          "formattedName": "<i>Arge</i> <i>smithi</i> Blank, Taeger, Liston, Smith, Rasnitsyn, Shinohara, Heidemaa & Viitasaari, 2009"
+        },
+        "taxonomicStatus": "PROVISIONALLY_ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "HYM",
+            "name": "Hymenoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "L2RCD",
+            "name": "Symphyta",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "5QG",
+            "name": "Tenthredinoidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "6PR",
+            "name": "Argidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "LV6W2",
+            "name": "Arge",
+            "rank": "GENUS"
+          },
+          {
+            "key": "LV7PX",
+            "name": "Arge smithi",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND",
+          "TAXON_MATCH_FUZZY"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "9077002",
+          "name": "Arge scita (Mocsary, 1880)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Mocsary, 1880)",
+          "genericName": "Arge",
+          "specificEpithet": "scita",
+          "formattedName": "<i>Arge</i> <i>scita</i> (Mocsary, 1880)"
+        },
+        "acceptedUsage": {
+          "key": "9077002",
+          "name": "Arge scita (Mocsary, 1880)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Mocsary, 1880)",
+          "genericName": "Arge",
+          "specificEpithet": "scita",
+          "formattedName": "<i>Arge</i> <i>scita</i> (Mocsary, 1880)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1457",
+            "name": "Hymenoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "7902",
+            "name": "Argidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "1249713",
+            "name": "Arge",
+            "rank": "GENUS"
+          },
+          {
+            "key": "9077002",
+            "name": "Arge scita",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 9077002,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 1457,
+    "familyKey": 7902,
+    "genusKey": 1249713,
+    "speciesKey": 9077002,
+    "acceptedTaxonKey": 9077002,
+    "scientificName": "Arge scita (Mocsary, 1880)",
+    "scientificNameAuthorship": "(Mocsary, 1880)",
+    "acceptedScientificName": "Arge scita (Mocsary, 1880)",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Hymenoptera",
+    "family": "Argidae",
+    "genus": "Arge",
+    "species": "Arge scita",
+    "genericName": "Arge",
+    "specificEpithet": "scita",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "2026-04-23T05:34:56",
+    "decimalLatitude": 34.910035,
+    "decimalLongitude": 36.103644,
+    "coordinateUncertaintyInMeters": 21438.0,
+    "continent": "ASIA",
+    "stateProvince": "Tartus",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.14_1",
+        "name": "Tartus"
+      },
+      "level2": {
+        "gid": "SYR.14.3_1",
+        "name": "Duraykish"
+      }
+    },
+    "year": 2026,
+    "month": 4,
+    "day": 21,
+    "eventDate": "2026-04-21T14:36:47",
+    "startDayOfYear": 111,
+    "endDayOfYear": 111,
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_MATCH_FUZZY",
+      "TAXON_ID_NOT_FOUND"
+    ],
+    "modified": "2026-04-24T17:10:49.000+00:00",
+    "lastInterpreted": "2026-11-19T21:20:00.333+00:00",
+    "references": "https://www.inaturalist.org/observations/351697720",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "351697720"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/641843971",
+        "created": "2026-04-21T11:36:47.000+00:00",
+        "creator": "Ali Ali",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ali Ali",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/641843971/original.jpg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/641844447",
+        "created": "2026-04-21T21:36:47.000+00:00",
+        "creator": "Ali Ali",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ali Ali",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/641844447/original.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetName": "iNaturalist research-grade observations",
+    "recordedBy": "Ali Ali",
+    "identifiedBy": "Andreas Taeger",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "rightsHolder": "Ali Ali",
+    "identifier": "351697720",
+    "http://unknown.org/nick": "ali__ali",
+    "verbatimEventDate": "2026-04-21 14:36:47",
+    "http://unknown.org/crawl_attempt": "616",
+    "http://unknown.org/status": "not_reviewed",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Observations",
+    "verbatimLocality": "Tartus, SY",
+    "gbifID": "6235199045",
+    "occurrenceID": "https://www.inaturalist.org/observations/351697720",
+    "taxonID": "1375394",
+    "http://unknown.org/captive_cultivated": "wild",
+    "catalogNumber": "351697720",
+    "institutionCode": "iNaturalist",
+    "eventTime": "14:36:47+03:00",
+    "occurrenceRemarks": "Taken by P900 macro mode",
+    "identificationID": "794232508"
+  }
+}

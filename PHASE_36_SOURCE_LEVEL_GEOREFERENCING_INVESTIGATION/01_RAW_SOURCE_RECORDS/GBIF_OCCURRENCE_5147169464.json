@@ -1,0 +1,263 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/5147169464",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:25.673479+00:00",
+  "data": {
+    "key": 5147169464,
+    "datasetKey": "0daed095-478a-4af6-abf5-18acb790fbb2",
+    "publishingOrgKey": "8edbbde0-055e-11d8-b850-b8a03c50a862",
+    "networkKeys": [
+      "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+      "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e",
+      "1f2c0cbe-40df-43f6-ba07-e76133e78c31"
+    ],
+    "installationKey": "a957a663-2f17-415f-b1c8-5cf6398df8ed",
+    "hostingOrganizationKey": "2053a639-84c3-4be5-b8bc-96b6d88a976c",
+    "publishingCountry": "US",
+    "protocol": "EML",
+    "lastCrawled": "2026-11-04T08:56:29.069+00:00",
+    "lastParsed": "2026-11-06T02:04:15.798+00:00",
+    "crawlId": 543,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "sex": "Indeterminate",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "623RM",
+          "name": "Felidae Fischer de Waldheim, 1817",
+          "rank": "FAMILY",
+          "code": "ZOOLOGICAL",
+          "authorship": "Fischer de Waldheim, 1817",
+          "formattedName": "<i>Felidae</i> Fischer de Waldheim, 1817"
+        },
+        "acceptedUsage": {
+          "key": "623RM",
+          "name": "Felidae Fischer de Waldheim, 1817",
+          "rank": "FAMILY",
+          "code": "ZOOLOGICAL",
+          "authorship": "Fischer de Waldheim, 1817",
+          "formattedName": "<i>Felidae</i> Fischer de Waldheim, 1817"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CH2",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "8V4V3",
+            "name": "Vertebrata",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "8V4V5",
+            "name": "Gnathostomata",
+            "rank": "INFRAPHYLUM"
+          },
+          {
+            "key": "8VVWB",
+            "name": "Osteichthyes",
+            "rank": "PARVPHYLUM"
+          },
+          {
+            "key": "9CK8W",
+            "name": "Tetrapoda",
+            "rank": "MEGACLASS"
+          },
+          {
+            "key": "6224G",
+            "name": "Mammalia",
+            "rank": "CLASS"
+          },
+          {
+            "key": "6226C",
+            "name": "Theria",
+            "rank": "SUBCLASS"
+          },
+          {
+            "key": "LG",
+            "name": "Eutheria",
+            "rank": "INFRACLASS"
+          },
+          {
+            "key": "VS",
+            "name": "Carnivora",
+            "rank": "ORDER"
+          },
+          {
+            "key": "4DL",
+            "name": "Feliformia",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "623RM",
+            "name": "Felidae",
+            "rank": "FAMILY"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "9703",
+          "name": "Felidae",
+          "rank": "FAMILY",
+          "code": "ZOOLOGICAL",
+          "formattedName": "<i>Felidae</i>"
+        },
+        "acceptedUsage": {
+          "key": "9703",
+          "name": "Felidae",
+          "rank": "FAMILY",
+          "code": "ZOOLOGICAL",
+          "formattedName": "<i>Felidae</i>"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "44",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "359",
+            "name": "Mammalia",
+            "rank": "CLASS"
+          },
+          {
+            "key": "732",
+            "name": "Carnivora",
+            "rank": "ORDER"
+          },
+          {
+            "key": "9703",
+            "name": "Felidae",
+            "rank": "FAMILY"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 9703,
+    "kingdomKey": 1,
+    "phylumKey": 44,
+    "classKey": 359,
+    "orderKey": 732,
+    "familyKey": 9703,
+    "acceptedTaxonKey": 9703,
+    "scientificName": "Felidae",
+    "acceptedScientificName": "Felidae",
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "order": "Carnivora",
+    "family": "Felidae",
+    "taxonRank": "FAMILY",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "1999-01-27T00:00:00",
+    "decimalLatitude": 33.5,
+    "decimalLongitude": 36.3,
+    "coordinateUncertaintyInMeters": 15412.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "higherGeography": "Syria",
+    "georeferencedBy": "Andrea Caiozzi-Cofre",
+    "eventDate": "1818-06-20/1999-02-04",
+    "startDayOfYear": 171,
+    "endDayOfYear": 35,
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "INSTITUTION_MATCH_FUZZY",
+      "INSTITUTION_COLLECTION_MISMATCH"
+    ],
+    "modified": "2025-10-08T21:18:00.014+00:00",
+    "lastInterpreted": "2026-11-06T02:04:15.798+00:00",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "https://arctos.database.museum/guid/MVZ:Mamm:100026"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "59175240-4500-42b9-9e98-42ae299a5e9b",
+    "isInCluster": false,
+    "otherCatalogNumbers": "Thane A. Riney collector number 135",
+    "recordedBy": "Collector(s): Thane A. Riney",
+    "identifiedBy": "Museum of Vertebrate Zoology",
+    "preparations": "skin",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Mammalia",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "institutionID": "MVZ",
+    "dynamicProperties": "[{\"attribute_date\": null, \"attribute_type\": \"sex\", \"attribute_units\": null, \"attribute_value\": \"unknown\", \"attribute_method\": null, \"attribute_remark\": null, \"attribute_determiner\": {\"agentID\": \"https://arctos.database.museum/agent/10014238\", \"agent_name\": \"Museum of Vertebrate Zoology\"}}]",
+    "gbifID": "5147169464",
+    "language": "en",
+    "type": "PhysicalObject",
+    "locationAccordingTo": "Andrea Caiozzi-Cofre",
+    "catalogNumber": "MVZ:Mamm:100026",
+    "institutionCode": "MVZ",
+    "eventTime": "1818-06-20/1999-02-04",
+    "identificationRemarks": "Cat; Former nature_of_id: legacy.",
+    "identifier": "https://arctos.database.museum/guid/MVZ:Mamm:100026",
+    "georeferencedDate": "2003-08-01 00:00:00",
+    "recordNumber": "Thane A. Riney 135",
+    "verbatimEventDate": "not recorded",
+    "http://unknown.org/crawl_attempt": "544",
+    "georeferenceProtocol": "MaNIS georeferencing guidelines",
+    "locality": "within City of Dimashq",
+    "verbatimCoordinateSystem": "decimal degrees",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "verbatimLocality": "Within City of Damascus",
+    "collectionCode": "Mammalogy",
+    "occurrenceID": "https://arctos.database.museum/guid/MVZ:Mamm:100026",
+    "previousIdentifications": "[{\"made_date\": \"1999-01-27\", \"taxa_formula\": \"A\", \"taxon_concept\": null, \"scientific_name\": \"Felidae\", \"identificationID\": \"https://arctos.database.museum/guid/MVZ:Mamm:100026/IID10338226\", \"sensu_publication\": null, \"identification_taxa\": [{\"taxon\": {\"ftn\": \"Animalia, Chordata, Mammalia, Carnivora, Felidae\", \"name\": \"Felidae\", \"ctrms\": [{\"psn\": 1, \"typ\": \"kingdom\", \"term\": \"Animalia\"}, {\"psn\": 2, \"typ\": \"phylum\", \"term\": \"Chordata\"}, {\"psn\": 3, \"typ\": \"class\", \"term\": \"Mammalia\"}, {\"psn\": 4, \"typ\": \"order\", \"term\": \"Carnivora\"}, {\"psn\": 5, \"typ\": \"family\", \"term\": \"Felidae\"}], \"nctrms\": [{\"typ\": \"display_name\", \"term\": \"Felidae\"}, {\"typ\": \"nomenclatural_code\", \"term\": \"ICZN\"}, {\"typ\": \"scientific_name\", \"term\": \"Felidae\"}, {\"typ\": \"source_authority\", \"term\": \"UCMP\"}, {\"typ\": \"taxon_status\", \"term\": \"valid\"}], \"source\": \"Arctos\", \"classification_id\": \"https://arctos.database.museum/name/Felidae#Arctos\"}, \"taxon_id\": \"https://arctos.database.museum/name/Felidae\", \"variable\": \"A\"}], \"identification_order\": 1, \"identification_agents\": [{\"agentID\": \"https://arctos.database.museum/agent/10014238\", \"agent_name\": \"Museum of Vertebrate Zoology\"}], \"identification_remarks\": \"Cat; Former nature_of_id: legacy.\", \"identification_attributes\": null}]",
+    "occurrenceRemarks": "PURCHASED 11 AUG 1942",
+    "accessRights": "http://mvz.berkeley.edu/mvzdata_terms",
+    "higherClassification": "Animalia, Chordata, Mammalia, Carnivora, Felidae",
+    "collectionID": "https://arctos.database.museum/collection/MVZ:Mamm",
+    "georeferenceSources": "gazetteer"
+  }
+}

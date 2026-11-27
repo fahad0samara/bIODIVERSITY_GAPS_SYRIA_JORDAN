@@ -1,0 +1,363 @@
+{
+  "phase": 30,
+  "algorithm": "SHA-256",
+  "manifest_self_excluded": true,
+  "file_count": 71,
+  "files": [
+    {
+      "path": "00_CONTROL/finalize_phase30.py",
+      "bytes": 11592,
+      "sha256": "3c4e36926f56c37b4f49393d8ae2251f82f6930901b9f570a564799cebc9c7b6"
+    },
+    {
+      "path": "00_CONTROL/patch_finalize_phase30.py",
+      "bytes": 423,
+      "sha256": "10e00213359bed0f72b0f9920a138e1ea7ceb6d3cdc2c516c96c1fd583ea83fb"
+    },
+    {
+      "path": "00_CONTROL/patch_phase30.py",
+      "bytes": 351,
+      "sha256": "37a397fffb700edb379d889059e7c5113bd9fe71d35b44b7efd4f52b5e3ef9ac"
+    },
+    {
+      "path": "00_CONTROL/run_phase30.py",
+      "bytes": 10290,
+      "sha256": "efe750271071f7ac58941e06fc13cae53d11657e733bd81d31931721762807de"
+    },
+    {
+      "path": "00_CONTROL/verify_phase30.py",
+      "bytes": 3501,
+      "sha256": "923c09313a3e788095d95e78ee5e482235bc54922f04279392f68562d80b7cc1"
+    },
+    {
+      "path": "01_LIVE_MATCHES/PHASE30_ALL_API_MATCH_RESULTS.csv",
+      "bytes": 14752,
+      "sha256": "041e7696a22c8cfa92a29029a1c8924f9cee9b2815dcc7fe2686d6909658dd86"
+    },
+    {
+      "path": "01_LIVE_MATCHES/PHASE30_COLXR_VS_BACKBONE_REGISTER.csv",
+      "bytes": 13684,
+      "sha256": "9e69c51108e77f8298061120b2f256a97f06cfc01c2d1dc0d18a2feda1b0e491"
+    },
+    {
+      "path": "01_LIVE_MATCHES/PHASE30_SOURCE_SCOPE_CROSSWALK.csv",
+      "bytes": 10435,
+      "sha256": "8784508a536b10232c97f966c880dda2a4aa62e5c94ec5892a7ba52bf8535311"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Asaccus_elisae__COL_XR.json",
+      "bytes": 2780,
+      "sha256": "1c5a557841a99f37c619ab690e68476f2138b38dc172bc57d0244b70125c6092"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Asaccus_elisae__GBIF_BACKBONE.json",
+      "bytes": 2039,
+      "sha256": "2567b6acd9a78b6e8a0e37aa56d93452ccd961093df43d56043fc98203b12af9"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Blanus_strauchi__COL_XR.json",
+      "bytes": 6008,
+      "sha256": "c2465edf2867fc94807a3979c72346b482ef74c24291d8c554e208b9beb81150"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Blanus_strauchi__GBIF_BACKBONE.json",
+      "bytes": 2046,
+      "sha256": "b8978c11849d1cfb4617e6d082e08eefd8868df26d4c848f20bdf75ee626fbe6"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Chelonia_mydas__COL_XR.json",
+      "bytes": 10160,
+      "sha256": "dea8c7ff6a3ee58ab7c77c5d17eaa290333f7ad97bdc5066aa06bbe5826010a1"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Chelonia_mydas__GBIF_BACKBONE.json",
+      "bytes": 6891,
+      "sha256": "fb203fde06fd55b78a1aa3013e4ec3a4fda9afb70423ccdde391a167eda34775"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Coluber_nummifer__COL_XR.json",
+      "bytes": 3393,
+      "sha256": "b8a467a01c3e5cae9db7b9ac8d61e971916e84e8b88e6eb349f113bbdc7dfecb"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Coluber_nummifer__GBIF_BACKBONE.json",
+      "bytes": 2434,
+      "sha256": "68d9caa153d83c24fa570e45bf2b199cc6c2805aa8409510310e80da7e0c2759"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Cyrtopodion_scaber__COL_XR.json",
+      "bytes": 2818,
+      "sha256": "42e116545c0a78f6dd8cf3bf00d9a75bc30188177121a8c19dc43344c7b0059b"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Cyrtopodion_scaber__GBIF_BACKBONE.json",
+      "bytes": 2069,
+      "sha256": "ef60707d2e832e9afb77d6ad044c8657cf5fa38a57b3c7fef4e78436cc20375f"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Eumeces_schneideri__COL_XR.json",
+      "bytes": 10222,
+      "sha256": "45612e571e583b006fc5f9235b3853806821021fc046abbd7d3e512541857ec3"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Eumeces_schneideri__GBIF_BACKBONE.json",
+      "bytes": 7055,
+      "sha256": "6d43ac0cd584ffd28c04d4241b07b7a13daf056236dc18f66f26f8a52c9f3257"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Hyla_savignyi__COL_XR.json",
+      "bytes": 5932,
+      "sha256": "b14e5c95f1dd3c3f16dbc1ddaff3a60c792708f94ee0fd36968a64e4564df574"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Hyla_savignyi__GBIF_BACKBONE.json",
+      "bytes": 4662,
+      "sha256": "f4ea7beac0e960d7db774b3aa38f6fac0f50313bdc26683917a6bdda314caf32"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Lacon_graecus__COL_XR.json",
+      "bytes": 2843,
+      "sha256": "e0f3b174d88da2c3b9f3341eacdd7b6d0e2bc8a5dce75793618ad071f06d05b5"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Lacon_graecus__GBIF_BACKBONE.json",
+      "bytes": 2091,
+      "sha256": "607a424f9c27f2993b13c9b0820fafbcdc6f837c24250390be771df51215e843"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Lacon_lithophilus__COL_XR.json",
+      "bytes": 2908,
+      "sha256": "fb11793c3b49c144ac342f65cda8e0c9f3fb4b91cd27679ebf88f83c6fe859f9"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Lacon_lithophilus__GBIF_BACKBONE.json",
+      "bytes": 2153,
+      "sha256": "f6b36af148bda03af3bfa6be0bca92088ca1bebcffad643fc691cfd3f60a1621"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Lacon_platiai__COL_XR.json",
+      "bytes": 2900,
+      "sha256": "e177b4897c77c72a6fc6a1d2bedb1e98e2be7702b45c5f1b0da810a341d5d571"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Lacon_platiai__GBIF_BACKBONE.json",
+      "bytes": 2144,
+      "sha256": "533030eefeb0265b79becc6b3669acf534c57503404814181411e0880c0c4183"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Lacon_qatanensis__COL_XR.json",
+      "bytes": 9587,
+      "sha256": "0f80ded2c2e2cb46fd13322806024fc1a12038c10aca3ba00fa49b365df0bdfc"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Lacon_qatanensis__GBIF_BACKBONE.json",
+      "bytes": 4293,
+      "sha256": "cd913b1fc418102fb0e44c79f2a90437aa9e84b88b438ffc9d5910a77d1c7011"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Lacon_safitensis__COL_XR.json",
+      "bytes": 6057,
+      "sha256": "a1491991cd2c70c1929e96ef662840998e6a0e665bfc43615657f39aac77e084"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Lacon_safitensis__GBIF_BACKBONE.json",
+      "bytes": 4316,
+      "sha256": "851654c85d8074d0a32703701863e5fa6041ce97c46dd5b85a4b6edc9acf5a85"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Lacon_tafilensis__COL_XR.json",
+      "bytes": 6058,
+      "sha256": "7a21ed6884dfa6e097e5856ecaa76f67e1d9a1fe7b1434a6c0a2d0f17035040d"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Lacon_tafilensis__GBIF_BACKBONE.json",
+      "bytes": 4316,
+      "sha256": "c2c254bb31ae205b25e84479392cd5044d2b6b0f9302e9c8f7d47d16545cba2c"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Lacon_zenobiae__COL_XR.json",
+      "bytes": 2904,
+      "sha256": "08c167dead53e87c60b78060603da51d81ded6d6576bf6483c6d6d0888d550cd"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Lacon_zenobiae__GBIF_BACKBONE.json",
+      "bytes": 2151,
+      "sha256": "b522546f3650999539d42a971b8b1fc817353bc60f70d56556a051b61c991d1f"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Laudakia_stellio__COL_XR.json",
+      "bytes": 2898,
+      "sha256": "6e9ff1323c31e83290f2a4b7961909ab68150b60fd5cc44cc04916277a3aa04e"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Laudakia_stellio__GBIF_BACKBONE.json",
+      "bytes": 2451,
+      "sha256": "59cb7d64681bb71940d9a4a359b73048b63dd57e36380e3e623c36a2b2eeb79d"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Mauremys_caspica__COL_XR.json",
+      "bytes": 2926,
+      "sha256": "7b71b5b074f439e55b8f9d8efee1ffbcfc90d24b29b428f90463cb28d0304852"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Mauremys_caspica__GBIF_BACKBONE.json",
+      "bytes": 4480,
+      "sha256": "c38548b6304f03c58fc1a06f7399217435b4a5e599cd32e407a0cbfc35eef37a"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Ommatotriton_vittatus__COL_XR.json",
+      "bytes": 2860,
+      "sha256": "7684f63523a6a1d94491e5d50981c98a67b44786300711e627bcbd60ba759720"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Ommatotriton_vittatus__GBIF_BACKBONE.json",
+      "bytes": 2170,
+      "sha256": "fa3dc33482eabc2b455748a24a2c80ed6ab05782dc61ceaa372100e6d0096663"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Ophisops_elegans__COL_XR.json",
+      "bytes": 6244,
+      "sha256": "36f64fa33a71fa01087e53c0def764ca4766361ead30337cda6d8edfbadca0d9"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Ophisops_elegans__GBIF_BACKBONE.json",
+      "bytes": 2054,
+      "sha256": "34a77d4bd4badc79107621c856e33b98f84597a6ac4e19d920ba14e0f33f6eb8"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Pelobates_syriacus__COL_XR.json",
+      "bytes": 2783,
+      "sha256": "c4a63903032571c02ffa2c5d591869f863d0eeba1cfb34761759d11251d5f5fd"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Pelobates_syriacus__GBIF_BACKBONE.json",
+      "bytes": 2152,
+      "sha256": "899b349ea1cfe030783b937814801800b2cc006011c9fbdbb54355b8f7b47372"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Pelophylax_bedriagae__COL_XR.json",
+      "bytes": 3194,
+      "sha256": "b4526118bc2071ea38507ec40a205a4277d092e56d21563c95337c95119696f1"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Pelophylax_bedriagae__GBIF_BACKBONE.json",
+      "bytes": 2171,
+      "sha256": "3dae80700229b14284d1fecb61d4a5def3bee6b34c34c9d27a1f138ff46e8710"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Pogonocherus_barbarae__COL_XR.json",
+      "bytes": 6675,
+      "sha256": "da670c731d7431f094fbbc0f4d74776f1175145ebe91a21bd0046b8d0476bbbb"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Pogonocherus_barbarae__GBIF_BACKBONE.json",
+      "bytes": 2169,
+      "sha256": "a25a79b6b7c2ee2e30cd81e060af2434bf7291f6a612a8a1889fb20937241a4f"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Pseudepidalea_viridis__COL_XR.json",
+      "bytes": 3173,
+      "sha256": "55bb62cf803a063cfd69ff47f8d768aafbd787f4eafc60ce6f56502ea2c39020"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Pseudepidalea_viridis__GBIF_BACKBONE.json",
+      "bytes": 2555,
+      "sha256": "a2d26936da60c4c968346c0829042e322eb7a75ec7516b9785eece0ee89d9445"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Stenopterus_atricornis__COL_XR.json",
+      "bytes": 10197,
+      "sha256": "314e3b5feb88cfddb722f6e7edbf1ae956bcc6ba2d6a2cb94222d57de5b77451"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Stenopterus_atricornis__GBIF_BACKBONE.json",
+      "bytes": 2177,
+      "sha256": "7a93ab3ffeff8d6af1319f9dbe022f23e5231bec9ea83726def3199c9fc35415"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Testudo_graeca__COL_XR.json",
+      "bytes": 13035,
+      "sha256": "30673c961d5001ed784ad29c8b94d1989ad7ce3e03f0d31b2aec3f96a981be0c"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Testudo_graeca__GBIF_BACKBONE.json",
+      "bytes": 10834,
+      "sha256": "89a980bfe75935b83051107c9b3bad6300d141d129a8307551985998efb2f7b5"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Trapelus_pallidus__COL_XR.json",
+      "bytes": 138967,
+      "sha256": "71643c5934b4c114f5c041feeb04c58520b65a9bf6a0818e93edd2bece10a593"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Trapelus_pallidus__GBIF_BACKBONE.json",
+      "bytes": 88542,
+      "sha256": "7fd22cb46b587fabb6510e00ba19343d992f5e2bd81964cde96e8991532578af"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Trapelus_persicus__COL_XR.json",
+      "bytes": 2874,
+      "sha256": "456c23ea5da1fa1f83f8d152e89645a3ec2b694600a8a0a719904817aee88a79"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Trapelus_persicus__GBIF_BACKBONE.json",
+      "bytes": 2025,
+      "sha256": "2c2d84a517ee6cdd6554966cf2a0cd81d3df0d0019e0240bf2c42f8688b1bf32"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Trapelus_ruderatus__COL_XR.json",
+      "bytes": 2907,
+      "sha256": "5caee70e664c7a9c7d5bbbaa5887dc94a906a28718fdae6213af26609b2c12e1"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Trapelus_ruderatus__GBIF_BACKBONE.json",
+      "bytes": 2060,
+      "sha256": "9fefbca1b05a47896938162a6bb792fe78b70d1e4fe6b1816d746c0c2ee31033"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Triturus_vittatus__COL_XR.json",
+      "bytes": 3262,
+      "sha256": "bb582b0f202c46a5593d4ff55743e4ccd3dea33ba85499ce36db771cf1a6366d"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Triturus_vittatus__GBIF_BACKBONE.json",
+      "bytes": 2545,
+      "sha256": "1665cb973e06351904de17001db954f735d21fdf20fc5cfc7c7dcb6b59f302a3"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Varanus_griseus__COL_XR.json",
+      "bytes": 5824,
+      "sha256": "4c84661136c9d4b48b7432317ad02e873e1c589ed6bea0717c254e1838c3cd83"
+    },
+    {
+      "path": "02_RAW_API_RESPONSES/Varanus_griseus__GBIF_BACKBONE.json",
+      "bytes": 6442,
+      "sha256": "e48bc443cc7f0196f08c23ee075e22f6f8222af0cf6c0efa7775f23579fa85c5"
+    },
+    {
+      "path": "03_REVIEW_QUEUE/PHASE30_MANUAL_REVIEW_QUEUE.csv",
+      "bytes": 4434,
+      "sha256": "a55c97009a68b1cb78223dc26619151ca609c7aca5a7e4b1c55d4c3c5fd33f5a"
+    },
+    {
+      "path": "04_REPORTS/PHASE30_FINAL_QA.json",
+      "bytes": 1360,
+      "sha256": "72114bbcec35e76a11909ab5203a68f29f123586e86a15d42b15b65d7cae0922"
+    },
+    {
+      "path": "04_REPORTS/PHASE30_SUMMARY.json",
+      "bytes": 1371,
+      "sha256": "3b10d4306cbc891ea389b2f170f59964781e52011b2a7336d1b5d3b10c45b7e4"
+    },
+    {
+      "path": "04_REPORTS/PHASE30_UPSTREAM_MANIFEST_AUDIT.json",
+      "bytes": 1064,
+      "sha256": "3dcbeb96319fd6d059b2ed2f478a9d563ab2af6ce7357df7d98cd3fa113e0e20"
+    },
+    {
+      "path": "04_REPORTS/PHASE_30_REPORT.md",
+      "bytes": 2164,
+      "sha256": "bcfa5d44a0f43f98e04a3ae3462c2f7b83a643ed91c6e5c6f65c89c6c5e98ae2"
+    }
+  ]
+}

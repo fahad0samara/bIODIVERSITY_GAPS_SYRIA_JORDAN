@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="4ff066c7-8444-476a-92b6-ab545a1c6489"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.11646/zootaxa.4282.2.2</alternateIdentifier>
+        <alternateIdentifier>28743</alternateIdentifier>
+        <alternateIdentifier>http://dx.doi.org/https://doi.org/10.11646/zootaxa.4282.2.2</alternateIdentifier>
+        <alternateIdentifier>10.15468/y6gjnl</alternateIdentifier>
+        <alternateIdentifier>05A38997-8B82-4089-95FB-797D081D751B</alternateIdentifier>
+        <alternateIdentifier>60710A516D76FFDAFFFAFFE70226FFA4</alternateIdentifier>
+        <title>Taxonomic review of the genus Dascillus Latreille, 1797 in the Western Palaearctic (Coleoptera: Dascillidae)</title>
+        <creator>
+            <individualName>
+                <givenName>Fabio</givenName>
+                <surName>Terzani</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Filippo</givenName>
+                <surName>Ceccolini</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jiří</givenName>
+                <surName>Hájek</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Fabio</givenName>
+                <surName>Cianferoni</surName>
+            </individualName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>plazi</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Magnolia Press</organizationName>
+            <address>
+                <deliveryPoint>St. Lukes 1346</deliveryPoint>
+                <city>Auckland</city>
+                <country>NEW_ZEALAND</country>
+            </address>
+            <electronicMailAddress>magnolia@mapress.com</electronicMailAddress>
+            <onlineUrl>https://www.mapress.com/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2017-12-31
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Terzani, Fabio, Ceccolini, Filippo, Hájek, Jiří, Cianferoni, Fabio (2017): Taxonomic review of the genus Dascillus Latreille, 1797 in the Western Palaearctic (Coleoptera: Dascillidae). Zootaxa 4282 (2): 255-268, DOI: 10.11646/zootaxa.4282.2.2</para><para>Abstract</para><para>The genus Dascillus Latreille, 1797 in the Western Palaearctic is reviewed by examination of nearly 1,000 specimens, predominantly from Italy, but also other European and Western Asian countries. The study of external morphology and male genitalia shows high variability in all previously used diagnostic characters, which does not enable unambiguous characterisation of currently recognised species. Therefore, we retain a single valid species in the Western Palaearctic— Dascillus cervinus (Linnaeus, 1758) of which we designate the lectorype, and establish its following new synonymies: Dascillus sicanus Fairmaire, 1861 syn. nov., Atopa elongata Faldermann, 1835 syn. nov. Consequently, the following taxa previously synonymised with Dascillus elongatus (D. elongatus var. obscuricollis Pic, 1908 and D. elongatus var. ruficollis Pic, 1908) and D. sicanus (D. parallelus Dohrn, 1872 and D. aprutianus Depoli, 1936) are now considered as synonyms of D. cervinus as well. First records of D. cervinus for Albania, Bosnia and Herzegovina, Macedonia, Montenegro, and some Italian regions are given.</para><para>Key words: Dascilloidea, Dascillinae, intraspecific variation</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Dascillinae</keyword>
+            <keyword>intraspecific variation</keyword>
+            <keyword>Dascilloidea</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/60710A516D76FFDAFFFAFFE70226FFA4</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/60710A516D76FFDAFFFAFFE70226FFA4.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:21Z</dateStamp>
+                <citation>Terzani F, Ceccolini F, Hájek J, Cianferoni F, plazi (2017). Taxonomic review of the genus Dascillus Latreille, 1797 in the Western Palaearctic (Coleoptera: Dascillidae). Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.11646/zootaxa.4282.2.2 accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

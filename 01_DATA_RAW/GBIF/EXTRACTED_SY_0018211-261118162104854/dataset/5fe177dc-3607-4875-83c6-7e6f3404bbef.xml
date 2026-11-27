@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="5fe177dc-3607-4875-83c6-7e6f3404bbef"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15470/lpai7b</alternateIdentifier>
+        <alternateIdentifier>5fe177dc-3607-4875-83c6-7e6f3404bbef</alternateIdentifier>
+        <alternateIdentifier>https://ipt.gbif.es/resource?r=inia-crf-base</alternateIdentifier>
+        <title>INIA-CRF (CSIC) Plant genetic resources for agriculture and food base- collection</title>
+        <creator>
+            <individualName>
+                <givenName>Lucía</givenName>
+                <surName>De la Rosa</surName>
+            </individualName>
+            <organizationName>INIA. Centro Nacional de Recurso Fitogenéticos (CSIC)</organizationName>
+            <positionName>Staff Researcher</positionName>
+            <address>
+                <deliveryPoint>Finca La Canaleja, Autovia A-2 km 36</deliveryPoint>
+                <city>Alcalá de Henares</city>
+                <administrativeArea>Madrid</administrativeArea>
+                <postalCode>28805</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <phone>+34 915026670</phone>
+            <electronicMailAddress>lucia.delarosa@inia.csic.es</electronicMailAddress>
+            <onlineUrl>https://portalwebpro.inia.es/investigacion/vegetal/Recursos%20fitogen%C3%A9ticos/Pages/Home.aspx</onlineUrl>
+            <userId directory="https://orcid.org/">0000 0002 6787 0866</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Lucía</givenName>
+                <surName>De la Rosa</surName>
+            </individualName>
+            <organizationName>INIA. Centro Nacional de Recurso Fitogenéticos (CSIC)</organizationName>
+            <positionName>Staff Researcher</positionName>
+            <address>
+                <deliveryPoint>Finca La Canaleja, Autovia A-2 km 36</deliveryPoint>
+                <city>Alcalá de Henares</city>
+                <administrativeArea>Madrid</administrativeArea>
+                <postalCode>28805</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <phone>+34 915026670</phone>
+            <electronicMailAddress>lucia.delarosa@inia.csic.es</electronicMailAddress>
+            <onlineUrl>https://portalwebpro.inia.es/investigacion/vegetal/Recursos%20fitogen%C3%A9ticos/Pages/Home.aspx</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-6787-0866</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Lucía</givenName>
+                <surName>De la Rosa</surName>
+            </individualName>
+            <organizationName>INIA. Centro Nacional de Recurso Fitogenéticos (CSIC)</organizationName>
+            <positionName>Staff Researcher</positionName>
+            <address>
+                <deliveryPoint>Finca La Canaleja, Autovia A-2 km 36</deliveryPoint>
+                <city>Alcalá de Henares</city>
+                <administrativeArea>Madrid</administrativeArea>
+                <postalCode>28805</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <phone>+34 915026670</phone>
+            <electronicMailAddress>lucia.delarosa@inia.csic.es</electronicMailAddress>
+            <onlineUrl>https://portalwebpro.inia.es/investigacion/vegetal/Recursos%20fitogen%C3%A9ticos/Pages/Home.aspx</onlineUrl>
+            <userId directory="https://orcid.org/">0000 0002 6787 0866</userId>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <pubDate>
+                2023-04-13
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            The mission of the CRF is to contribute to preserve and sustainably use of genetic diversity of native plant varieties and neglected old varieties to be used in research, breeding and capability, named in general Plant Genetic Resources for Food and Agriculture (PGRFA). One of the CRF’s activities to achieve this objective is the conservation of the base collections, as a security duplicate, of all the seed collections, maintained by the Spanish Genebanks Network. At July 2022 that collection was composed by 45000 accessions mainly vegetables, identified by passport data established following the FAO/Biodiversity Multicrop Passport Descriptors including: identification code in holding institution, taxonomic information and common and local name, data of the collection site, biological status, acquisition sources and storage condition. Following a general classification of the PGFAA, quantitatively, the most important group are those of vegetables, grain legumes, winter cereals, spring cereal and forages; regarding the biological status are, mainly, landraces, wild species and commercial varieties. More information about this collection and a template to request this material are available at www.bancocrf.inia.es.
+        </abstract>
+        <keywordSet>
+            <keyword>occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>food and agriculture</keyword>
+            <keyword>conservation</keyword>
+            <keyword>cereal</keyword>
+            <keyword>plants</keyword>
+            <keyword>agrobiodiversity</keyword>
+            <keyword>industrial crops</keyword>
+            <keyword>grain legumes</keyword>
+            <keyword>security collection</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <additionalInfo>
+            <para>The request for these materials, to be used in the above mentioned activities, can be made using the form included in the  National Inventory of Plant Genetic Resources web site (https://bancocrf.inia.es/es/). The shipment will be made after signing the corresponding material transfer agreement (FAO Standard Material Transfer Agreement or other MTA).</para>
+        </additionalInfo>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://bancocrf.inia.es/en/</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.gbif.es/archive.do?r=inia-crf-base</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>CRF&apos;s active collection included accessions collected in 118 different countries</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1977
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2022
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para>The aim of this active seed collection is it use in research, breeding and training or direct use. The collection includes mainly local varieties or landraces of crops to be used on food and agriculture, wild relatives, mainly crop wild relatives and breeding material and obsolete commercial varieties. The most important group, with 71% of the total of more than 22,600 accessions includes local varieties collected in Spain. All this material is of current and potential interest as a source of genes that allow the design of new varieties to give response the needs of the new agricultural systems, both in the search for responses to climate change and to the new demands of users. The recovery of local varieties of interest is another of the uses of these materials.</para></purpose>
+        <maintenance>
+            <description>
+                <para>The seeds of the CRF&apos;s active collection are stored at low temperature and  maintained with a low moisture content (&lt;7%). This collection is stored at temperatures of -4ºC in airtight resealable glass containers with humidity indicator as a control- measure.</para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Lucía</givenName>
+                <surName>De la Rosa</surName>
+            </individualName>
+            <organizationName>INIA. Centro Nacional de Recurso Fitogenéticos (CSIC)</organizationName>
+            <positionName>Staff Researcher</positionName>
+            <address>
+                <deliveryPoint>Finca La Canaleja, Autovia A-2 km 36</deliveryPoint>
+                <city>Alcalá de Henares</city>
+                <administrativeArea>Madrid</administrativeArea>
+                <postalCode>28805</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <phone>+34 915026670</phone>
+            <electronicMailAddress>lucia.delarosa@inia.csic.es</electronicMailAddress>
+            <onlineUrl>https://portalwebpro.inia.es/investigacion/vegetal/Recursos%20fitogen%C3%A9ticos/Pages/Home.aspx</onlineUrl>
+            <userId directory="https://orcid.org/">0000 0002 6787 0866</userId>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Luis M.</givenName>
+                <surName>Guasch</surName>
+            </individualName>
+            <organizationName>INIA. Centro Nacional de Recurso Fitogenéticos (CSIC)</organizationName>
+            <positionName>CRF Director</positionName>
+            <address>
+                <deliveryPoint>Finca La Canaleja, Autovia A-2 km 36</deliveryPoint>
+                <city>Alcalá de Henares</city>
+                <administrativeArea>Madrid</administrativeArea>
+                <postalCode>28805</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <phone>+34 915026688</phone>
+            <electronicMailAddress>luis.guasch@inia.csic.es</electronicMailAddress>
+            <onlineUrl>https://portalwebpro.inia.es/investigacion/vegetal/Recursos%20fitogen%C3%A9ticos/Pages/Home.aspx</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-7117-767X</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>The methodology to obntais different depending on the type of material to be collected. 
+•	Collecting cultivated varieties: 
+-  Prospecting to determine the collection area
+ - Contact with local agriculture staff and potential donors of local varieties
+ - Schedule germplasm collecting mission to make collection at harvest time of after farmers harvest
+- Collect seed of crop species from farmer&apos;s fields, stores or local market
+-  On-site collection of passport data, uses, agricultural cycles and other interesting information
+- Uniquely identify each sample.
+- Package the materials in optimal conditions until delivery to the genebank facilities.
+•	Collection of wild species
+- List the species of interest
+- Apply, for each species and location, for the requested collection permits
+- Locate the distribution of these species on the basis of bibliographic information. 
+- Establish a work schedule according to the phenological cycles of the target species in order to identify the species and to collect at the optimum stage of seed maturation. To optimise this information, it is interesting to contact local botanists.
+-  Field seed collection of the species of interest at the optimum stage of maturity, avoiding elements in poor condition 
+
+and contaminating seeds.
+- Collect information of passport data, including, if possible, nearby plant communities.
+- Uniquely identify each sample.
+- Package the materials in optimal conditions until delivery to the genebank facilities.
+ A part of the seeds conserved coming from regeneration/multiplication essays carried out at CRF facilities of other colaborating&apos;s institution. In these cases, seed are obtained after the field growing cycles most accurate for each species.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>CRF&apos;s active base included accessions collected in 118 different countries</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Plant genetics resources acquisition procedure used at the CRF follow the international standards available at: https://www.fao.org/3/i3704e/i3704e.pdf</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>Seed status regarding germination and viability is checking every ten year for most of the conserved species. Germination tests are performed according to international standards for germplasm banks.</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:40Z</dateStamp>
+                <citation identifier="https://doi.org/10.15470/lpai7b">De la Rosa L (2023). INIA-CRF (CSIC) Plant genetic resources for agriculture and food base- collection. Version 1.3. INIA. Centro Nacional de Recursos Fitogenéticos (CSIC). Occurrence dataset https://doi.org/10.15470/lpai7b accessed via GBIF.org on 2026-11-26.</citation>
+                <physical>
+                    <objectName>Spanish National Inventory of Plant Genetic Resources (former version)</objectName>
+                    <characterEncoding>ASCII</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>Online search engine</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://webx.inia.es//web_inventario_nacional/Introduccioneng.asp</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <physical>
+                    <objectName>CRF characterization data</objectName>
+                    <characterEncoding>ASCII</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>Online search engine</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://webx.inia.es//web_inventario_nacional/Caracterizacioneng.asp</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <physical>
+                    <objectName>EURISCO</objectName>
+                    <characterEncoding>ASCII</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>Online search engine</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://eurisco.ipk-gatersleben.de/apex/eurisco_ws/r/eurisco/home</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <physical>
+                    <objectName>GENESYS</objectName>
+                    <characterEncoding>ASCII</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>Online search engine</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://www.genesys-pgr.org/</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <resourceLogoUrl>https://ipt.gbif.es/logo.do?r=inia-crf-base</resourceLogoUrl>
+                <collection>
+                    <parentCollectionIdentifier>No aplica</parentCollectionIdentifier>
+                    <collectionIdentifier>URL</collectionIdentifier>
+                    <collectionName>INIA-CRF (CSIC) Plant genetic resources for agriculture and food basecollection</collectionName>
+                </collection>
+                <specimenPreservationMethod>OTHER</specimenPreservationMethod>
+                <jgtiCuratorialUnit>
+                    <jgtiUnitType>Semillas</jgtiUnitType>
+                    <jgtiUnitRange>
+                        <beginRange>100</beginRange>
+                        <endRange>20,000</endRange>
+                    </jgtiUnitRange>
+                </jgtiCuratorialUnit>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

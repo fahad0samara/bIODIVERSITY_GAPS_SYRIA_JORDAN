@@ -1,0 +1,27 @@
+Continent:
+Asia
+Country:
+Syria
+State/Province:
+Rif Dimashq Governorate
+Sovereign Nation:
+[unknown]
+Specimens with same Higher Geography
+Specimens from the same Locality
+Specimens from the same Collecting Event
+Specific Locality:
+Behr Ataibe [Bahr al-Ataybah]
+Verbatim Locality:
+Vic. Behr Ataibe IV.(7-10)53 DESERT #235-f ;Syria --- K. Christiansen leg. 1953
+Habitat Description:
+desert
+Collecting Source:
+wild caught
+Began Date / Ended Date:
+1953-04-07 / 1953-04-10
+Verbatim Date:
+IV.(7-10)53
+Verbatim Collectors:
+K. Christiansen
+Collector:
+Keith Christianson

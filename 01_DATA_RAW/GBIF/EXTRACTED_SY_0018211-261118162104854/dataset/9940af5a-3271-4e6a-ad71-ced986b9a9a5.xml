@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="9940af5a-3271-4e6a-ad71-ced986b9a9a5"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/fpzyjx</alternateIdentifier>
+        <alternateIdentifier>https://www.gbif.se/ipt/resource?r=nhrs-nrm</alternateIdentifier>
+        <alternateIdentifier>http://www.gbif.se/ipt/resource?r=nhrs-nrm</alternateIdentifier>
+        <alternateIdentifier>http://www.gbif.se/ipt/resource.do?r=nhrs-nrm</alternateIdentifier>
+        <alternateIdentifier>9940af5a-3271-4e6a-ad71-ced986b9a9a5</alternateIdentifier>
+        <title>Entomological Collections (NHRS), Swedish Museum of Natural History (NRM)</title>
+        <creator>
+            <individualName>
+                <givenName>Kevin</givenName>
+                <surName>Holston</surName>
+            </individualName>
+            <organizationName>Swedish Museum of Natural History</organizationName>
+            <positionName>Curator</positionName>
+            <address>
+                <city>Stockholm</city>
+                <country>SWEDEN</country>
+            </address>
+            <electronicMailAddress>kevin.holston@nrm.se</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Kevin</givenName>
+                <surName>Holston</surName>
+            </individualName>
+            <organizationName>Swedish Museum of Natural History</organizationName>
+            <positionName>Curator</positionName>
+            <address>
+                <city>Stockholm</city>
+                <country>SWEDEN</country>
+            </address>
+            <electronicMailAddress>kevin.holston@nrm.se</electronicMailAddress>
+        </metadataProvider>
+        <pubDate>
+                2026-11-22
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>The dataset represents the digital holdings of insects, arachnids (mites and spiders) and myriapods (millipedes and centipedes) at the Swedish Museum of Natural History. These collections include over three million specimens, are international in scope, and have broad systematic and geographic coverage.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Types</keyword>
+            <keyword>Sweden</keyword>
+            <keyword>Insects</keyword>
+            <keyword>Spiders</keyword>
+            <keyword>Mites</keyword>
+            <keyword>Terrestrial Arthropods</keyword>
+            <keyword>Worldwide</keyword>
+            <keyword>Myriapods</keyword>
+            <keyword>NHRS</keyword>
+            <keywordThesaurus>Not Applicable</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://www.gbif.se/ipt/archive.do?r=nhrs-nrm</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Specimens from all continents, with significant digitized holdings representing the entomological fauna of Sweden and recent collecting in New Caledonia, Tasmania, and Madagascar.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Arthropoda: Insecta, Myrapoda, Arachnida. This dataset represents the digitized holdings of insect, arachnid (mites and spiders) and myriapod (millipedes and centipedes) specimens at the Swedish Museum of Natural History.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Arthropoda</taxonRankValue>
+                    <commonName>Arthropods</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Insecta</taxonRankValue>
+                    <commonName>Insects</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Subphylum</taxonRankName>
+                    <taxonRankValue>Myriapoda</taxonRankValue>
+                    <commonName>Myriapods</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Arachnida</taxonRankValue>
+                    <commonName>Arachnids</commonName>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>irregular</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Niklas</givenName>
+                <surName>Apelquist</surName>
+            </individualName>
+            <organizationName>Swedish Museum of Natural History</organizationName>
+            <positionName>Curator</positionName>
+            <address>
+                <city>Stockholm</city>
+                <country>SWEDEN</country>
+            </address>
+            <electronicMailAddress>niklas.apelqvist@nrm.se</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:04Z</dateStamp>
+                <citation>Holston K (2026). Entomological Collections (NHRS), Swedish Museum of Natural History (NRM). Version 26.914. Swedish Museum of Natural History. Occurrence dataset https://doi.org/10.15468/fpzyjx accessed via GBIF.org on 2026-11-26.</citation>
+                <collection>
+                    <parentCollectionIdentifier>Not Applicable</parentCollectionIdentifier>
+                    <collectionIdentifier>http://grbio.org/cool/jd65-7xyf</collectionIdentifier>
+                    <collectionName>Entomological Collections (NHRS)</collectionName>
+                </collection>
+                <specimenPreservationMethod>PINNED</specimenPreservationMethod>
+                <livingTimePeriod>1800s to current</livingTimePeriod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

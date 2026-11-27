@@ -1,0 +1,22 @@
+{
+  "phase": 35,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "checks": {
+    "five_upstream_manifests_clean": true,
+    "all_8491_phase34_records_reviewed": true,
+    "all_57_sites_retained": true,
+    "four_unreturned_ids_preserved": true,
+    "special_spatial_records_exported": true,
+    "no_composite_score_created": true,
+    "no_priority_recalculation": true,
+    "no_upstream_files_modified": true,
+    "no_field_authorisation_inferred": true
+  },
+  "counts": {
+    "records": 8491,
+    "sites": 57,
+    "special_spatial_records": 396,
+    "unreturned_ids": 4,
+    "upstream_files_verified": 143
+  }
+}

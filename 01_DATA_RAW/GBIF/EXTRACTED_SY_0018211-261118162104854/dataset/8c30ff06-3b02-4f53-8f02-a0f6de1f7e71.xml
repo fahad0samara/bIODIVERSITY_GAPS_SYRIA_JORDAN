@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="8c30ff06-3b02-4f53-8f02-a0f6de1f7e71"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/kvr5bz</alternateIdentifier>
+        <alternateIdentifier>8c30ff06-3b02-4f53-8f02-a0f6de1f7e71</alternateIdentifier>
+        <alternateIdentifier>https://ipt.gbif.no/resource?r=fish_collection_uib</alternateIdentifier>
+        <title>Ichthyology Collection, University Museum Bergen, University of Bergen</title>
+        <creator>
+            <organizationName>University Museum Bergen, Dep. of Natural History</organizationName>
+            <address>
+                <deliveryPoint>Allégaten 41</deliveryPoint>
+                <city>Bergen</city>
+                <administrativeArea>Vestland</administrativeArea>
+                <postalCode>5007</postalCode>
+                <country>NORWAY</country>
+            </address>
+            <onlineUrl>http://www.uib.no</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Nicolas</givenName>
+                <surName>Straube</surName>
+            </individualName>
+            <organizationName>University Museum Bergen</organizationName>
+            <positionName>Curator</positionName>
+            <address>
+                <deliveryPoint>Allégaten 41</deliveryPoint>
+                <city>Bergen</city>
+                <administrativeArea>Vestland</administrativeArea>
+                <postalCode>5007</postalCode>
+                <country>NORWAY</country>
+            </address>
+            <phone>+47 55 58 29 64</phone>
+            <electronicMailAddress>nicolas.straube@uib.no</electronicMailAddress>
+            <onlineUrl>https://www.uib.no/en/persons/Nicolas.Straube</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-7047-1084</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Nicolas</givenName>
+                <surName>Straube</surName>
+            </individualName>
+            <organizationName>University Museum Bergen</organizationName>
+            <positionName>Curator</positionName>
+            <address>
+                <deliveryPoint>Allégaten 41</deliveryPoint>
+                <city>Bergen</city>
+                <administrativeArea>Vestland</administrativeArea>
+                <postalCode>5007</postalCode>
+                <country>NORWAY</country>
+            </address>
+            <phone>+47 55 58 29 64</phone>
+            <electronicMailAddress>nicolas.straube@uib.no</electronicMailAddress>
+            <onlineUrl>https://www.uib.no/en/persons/Nicolas.Straube</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-7047-1084</userId>
+            <role>CURATOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Bjørn</givenName>
+                <surName>Olsson</surName>
+            </individualName>
+            <organizationName>University Museum Bergen</organizationName>
+            <positionName>Collection manager</positionName>
+            <address>
+                <deliveryPoint>Allégaten 41</deliveryPoint>
+                <city>Bergen</city>
+                <administrativeArea>Vestland</administrativeArea>
+                <postalCode>5007</postalCode>
+                <country>NORWAY</country>
+            </address>
+            <phone>+47 920 94 650</phone>
+            <electronicMailAddress>nicolas.straube@uib.no</electronicMailAddress>
+            <onlineUrl>https://www.uib.no/personer/Bj%C3%B8rn.Reidar.Olsson</onlineUrl>
+            <role>USER</role>
+        </associatedParty>
+        <pubDate>
+                2024-02-20
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            The Ichthyological Collection of the University Museum Bergen houses more than 24000 lots. The vast majority of samples is stored in ethanol. The collection has a focus on samples from the Northeast Atlantic, however, it holds specimens of localities from all around the world including fishes from Antarctica and the Mid-Atlantic ridge (Mar-Eco project 2004) being a valuable reference collection for deep-sea species. The collection is still growing taking in new samples mainly in cooperation with the University’s faculty of Biology, the Institute of Marine Research (Norway), and the University of Tromsø for documenting diversity, changes in diversity, first records from hitherto un-sampled regions and re-collection of species represented by aged specimens lacking a tissue sample. 
+DISCLAIMER: The dataset is curated and will receive updates, please always make sure to download the latest version. The provided data is likely not entirely free of errors. If using (parts of) the data, please carefully check datapoints. In doubt, please contact the responsible for further improvement.
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence; Ichthyology; fish collection; wet-collection; fish diversity</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen; Ichthyology; fish collection; wet-collection; fish diversity</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://www.uib.no/en/naturalhistory/150359/fish-ichthyology</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.gbif.no/archive.do?r=fish_collection_uib</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>The majority of the material was collected from the Northeast Atlantic, however, specimens from all other Oceans are also included.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-160</westBoundingCoordinate>
+                    <eastBoundingCoordinate>176.2</eastBoundingCoordinate>
+                    <northBoundingCoordinate>82</northBoundingCoordinate>
+                    <southBoundingCoordinate>-60</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1839-03-08
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2023-02-06
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>N/A</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Lampridae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Liparidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Molidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Zeidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Mugilidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Argentinidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Agonidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Rajidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Gobiesocidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Callionymidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Myctophidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Berycidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Ogcocephalidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Xiphiidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Ammodytidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Scyliorhinidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Trachipteridae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Anguillidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Sternoptychidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cyclopteridae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Acipenseridae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Branchiostomidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Muraenidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Petromyzontidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Scorpaenidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Gobiidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Triglidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Stichaeidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Pholidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Clupeidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Squalidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cottidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Umbridae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Lophiidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Sparidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Scombridae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Scophthalmidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Labridae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Chaetodontidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Etmopteridae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Gasterosteidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Esocidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Diodontidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Syngnathidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Anarhichadidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Gadidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Belonidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Osmeridae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Salmonidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Merlucciidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Pleuronectidae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Nicolas</givenName>
+                <surName>Straube</surName>
+            </individualName>
+            <organizationName>University Museum Bergen</organizationName>
+            <positionName>Curator</positionName>
+            <address>
+                <deliveryPoint>Allégaten 41</deliveryPoint>
+                <city>Bergen</city>
+                <administrativeArea>Vestland</administrativeArea>
+                <postalCode>5007</postalCode>
+                <country>NORWAY</country>
+            </address>
+            <phone>+47 55 58 29 64</phone>
+            <electronicMailAddress>nicolas.straube@uib.no</electronicMailAddress>
+            <onlineUrl>https://www.uib.no/en/persons/Nicolas.Straube</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-7047-1084</userId>
+        </contact>
+
+            <project >
+                <title>Ichthyology Collection, University Museum Bergen</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Nicolas</givenName>
+                    <surName>Straube</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0001-7047-1084</userId>
+                    <role>CURATOR</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para></para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:39Z</dateStamp>
+                <citation>University of Bergen (2024). Ichthyology Collection, University Museum Bergen, University of Bergen. Version 1.4. Occurrence dataset https://doi.org/10.15468/kvr5bz accessed via GBIF.org on 2026-11-26.</citation>
+                <collection>
+                    
+                    
+                    <collectionName>Ichthyology Collection, University Museum Bergen</collectionName>
+                </collection>
+                <specimenPreservationMethod>ALCOHOL</specimenPreservationMethod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

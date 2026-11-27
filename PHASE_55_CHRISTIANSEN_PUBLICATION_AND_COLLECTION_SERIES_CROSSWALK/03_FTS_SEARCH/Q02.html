@@ -1,0 +1,511 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Bahrat-el-Atebe' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 1 - 10 of 774075</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=77408'>77408</a></li>
+      <li class='next'><a href='/fts/search?query=Bahrat-el-Atebe&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 1 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:RAD.SCHL:103494015?n=30' target='_blank'>Papers of Mary E. (Mary Elisabeth) Dreier, 1797-1968. Dreier Family Papers, 1813-1963. Henry Edward Dreier family, 1908-1963. Letters from Henry Edward and Ethel Valentine Dreier to Mary Elisabeth Dreier, 1949-1952. MC 309, folder 224, Schlesinger Library, Radcliffe Institute, Harvard University, Cambridge, Mass.  30</a></h3>
+        <!-- Score 9.906478881835938 -->
+        <div class='result_context' style='clear:both'>Li <b>atebe</b> Fee
+
+4 Sa loblba— bo »” ,
+
+oo ag ee iM man A
+hz 4. betiee
+
+ 
+ </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 2 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:HUL.ARCH:102527328?n=12' target='_blank'>Hart, Albert Bushnell, 1854-1943. Papers of Albert Bushnell Hart, 1841-1943. Correspondence, subject files, alphabetical. History 20, [1902-1915]. HUG 4448.6 Box 10, Folder 14, Harvard University Archives.  12</a></h3>
+        <!-- Score 9.40660285949707 -->
+        <div class='result_context' style='clear:both'>PRESIDENTAND MANAGING DIRECTOR
+
+Se AVEC E METS 7
+
+Worcester, Mass.
+
+O-<b>ATebe</b>, 261915
+
+ 
+ </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 3 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:11989107?n=746' target='_blank'>Étude sur la théorie du droit musulman / par Savvas Pacha. v.2. v.1. CHAPITRE I NOTIONS HISTORIQUES. TROISIÈME PÉRIODE DE LA LÉGISLATION ISLIAMIQUE. page 60. 746</a></h3>
+        <!-- Score 9.370345115661621 -->
+        <div class='result_context' style='clear:both'>pei 
+ssf 
+im] 
+sfei 
+lipl 
+am 
+plèl 
+tioi 
+dée 
+Im'i 
+la 
+<b>el</b> 
+su 
+Les Abbassides sont venus en Syrie des confins de la 
+Perse ; mais le pays que nous appelons ainsi n'est autre 
+que l'lraq, la Chaldée. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 4 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:18194413?n=190' target='_blank'>Verhandelingen van het Bataviaasch Genootschap der Kunsten en Wetenschappen. v.60 (1913).  190</a></h3>
+        <!-- Score 9.021949768066406 -->
+        <div class='result_context' style='clear:both'>(ba) rikang iki 
+
+7. wwang mangkana kramanya 
+
+8. astu bhasniïblmtatma 
+
+9. han bawu <b>atëbë</b> 
+
+10. r crahakna bnripnya ring 
+
+11. yama dewata || 
+
+12. astu I o || 
+
+13. ka 
+
+
+
+Als maat van de strofe in den aanvang wordt nog opgegeven: 
+
+
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 5 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:HLS.LIBR:105808442?n=701' target='_blank'>Assorted legal documents related to personal materials. 701</a></h3>
+        <!-- Score 8.954750061035156 -->
+        <div class='result_context' style='clear:both'>kebf the t Limanmy will relate sol % the mature and value of
+rence
+Dom
+
+bLhe
+
+woeitle work a sub amtial hardship on the
+
+Cade af Frafe@sgional Responsibility, DR S-ioOi¢h),
+nfleahoald that Colamboa’s th Amendment rights will mot violated by enfarc
+
+SPY GA a
+
+fram the absence of any ¢
+atutary ce camman law priviledge c infarm
+<b>atebe</b> toa have disclosed. The aver rim ; phat Ey
+maqgascding fe amd client identity ag ¢ c ofa (Ora ME Mat
+pobkahioan ag ad of that enterpri Th aiack art
+Hoakomboa, as "“benefactoar"’, paid far
+
+ 
+ </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 6 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:33139927?n=228' target='_blank'>INDEX TO PLACE-NAMES ON ARCHAEOLOGICAL MAP. page 206. 228</a></h3>
+        <!-- Score 8.866949081420898 -->
+        <div class='result_context' style='clear:both'>
+Map , -f - „ Correction perhaps be Tell Butm and commented that 
+Quveirat <b>el</b>-Ezn Quwaim al-Inuz Jebel Thlathakhwat is given by Miss Ger- 
+Wadi <b>el</b>-Avali WadT d-Awali trude Bell as Thulaithuwat. In the Glossary on 
+Wadi <b>el</b>-Butin Wadi <b>el</b>-Butm the Archaeological Map, Rujum should precede 
+Wadi <b>el</b>-Jeib Wadi Araba Rumum in the line below. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 7 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:RAD.SCHL:101616744?n=67' target='_blank'>Records of the National Organization for Women, 1959-2002. ERA: Molly Yard Files. ERA. Molly Yard. States. Oklahoma [notes by Yard, memos by Dan Sheehan, clippings, etc.], 1980-1981. MC 496, folder 166.21-166.22. Schlesinger Library, Radcliffe Institute, Harvard University, Cambridge, Mass.  67</a></h3>
+        <!-- Score 8.47253704071045 -->
+        <div class='result_context' style='clear:both'>enol Le <M Pen ial are Ni
+
+ 
+
+Chay ee fal oe, aad Tansys Ae
+e wre. fanceh Fak q Afi 6 OO ee
+
+ 
+
+ai apicaa, : arn fA fA =A. Gea ES
+ochle, dS) eA. S. Wase sh 7 wetted <b>atebe</b>
+Se ea : Pe oe. wE aaa Sins Si oe eg eg A
+ee ge ), ee 1 ¥hoxe ai od oe es! aay: a
+NO oye tie aa Mave f: ey ig ste ehe Pe at
+ee rs te Lhe CUTe ca
+ee ne Nghe ee
+ed Cecids on cnt ep enicee a ee re
+: Deana l} ya ss en hel: det pro pose ce Bige
+ieee Sy Oe ip biel pas She Seas:
+: Ly, Tins 2 re ee
+a | Pa Me Toko dues Fes Por er ba
+Picea t,9fler a Ge pave
+dene Alyveinm- cbf ZL an I, - Dettn |
+Tee ee bi ce by pb f ee Of 2a a
+| Fibrang, VAP? </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 8 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HLS.LIBR:40560051?n=266' target='_blank'>Charlie&#039;s First Journal. 266</a></h3>
+        <!-- Score 8.242103576660156 -->
+        <div class='result_context' style='clear:both'>Aer vot qt OUEL COANE, ih, actite
+andl tLe force J iy ee | Wei i t let
+wy thafp Oey 2 Ans ove Le
+
+tls Se i ffeevicce,
+ae LE ia df ant
+
+tals « foe vw peed IO AN Lat ce Ge.
+
+bit “i Ant <b>atebe</b> Llyn cee, Morre Tans
+
+apece fo Mn . A wots coe 4 “ Le
+| ce Ate ated
+), ast yest meek HOY.
+
+FIs lot! Lec? a4 ree
+
+/
+
+w JK Jam Julies
+
+ge vendbur gferd cots Ks pecan ge? </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 9 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:13391265?n=372' target='_blank'>Alphabetisches Namenverzeichnis . page 60. 372</a></h3>
+        <!-- Score 8.032875061035156 -->
+        <div class='result_context' style='clear:both'>(b/Kreta). 54, L7
+Elaplionisi, I. (Peloponnes).
+50, E 6
+<b>El</b> Arab, Schatt -, Fl. 59, 0.
+c 3/4
+<b>El</b> Araba, Wadi -. 60, C/D 4
+<b>El</b> Arahal. 34, G 5
+<b>El</b> Ara'isch, O. 31, F 2
+<b>El</b> Arama. 60, E 11
+<b>El</b> Aramo, Geb. 32, A5
+<b>El</b> Arba. 35, H 14
+<b>El</b> Arenal, O. 32, D 5
+<b>El</b> Arf. 60, G 7
+<b>El</b> Arib, Bou-, Ft. 35, H 14
+<b>El</b> Arisch, Ft. 60, C 3
+<b>El</b> Arisch, Wadi. 60, C3/4
+<b>El</b> Arkub, Wadi. 60, E 7
+<b>El</b> Ars, Ras -, C. 59, 0, d 4
+<b>El</b> Aruak. 60, E 9
+Elasa, I. 54, L 10
+<b>El</b> Asabeli. 60,18
+<b>El</b> Asaja, See. 59, 0, b 1
+<b>El</b> Asak, Br. 60, D 8
+<b>El</b> Aschkara, Ldsch. 60,G/H16
+<b>El</b> Aschkara, O. 60, H 16
+<b>El</b> Aschr, Wadi -. 60,17/8
+<b>El</b> Asem, Chor-, Sumpf. 59,
+0, c 3
+<b>El</b>-Asfer, Kef-, C. 35, H 11
+<b>El</b> Asida, Ras -, C. 60, M11
+Elassön. 53, G 6
+<b>El</b>-Aswad, Ras -, C. 60, H 6
+Elat. 66, H 9
+<b>El</b> Atajo, Bg. 97, U 10
+<b>El</b> <b>Atebe</b>, <b>Bahrat</b> Sumpf.
+59, E7
+Eläteia. 53, H 6
+Elato, I. 76, D 4
+<b>El</b> Audja,Nahr-,Fl. 60,0 <b>el</b>
+<b>El</b> Audje, O. 60, C4
+Elauen, Br. 70, G17
+<b>El</b>’ Auga. 59, 0, a 1
+<b>El</b> Auwali, Nähr -, Fl. 60,
+0,52
+<b>El</b> Awadj, Fl. 59, E 7
+<b>El</b>-Awani, Ras-, C. 60,115
+Elba, Dj. 70, H29
+Elba, I. 22, E 5
+Elba, 0. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 10 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:2766296?n=581' target='_blank'>1. Bd. BIBLIOGRAPHIE. page 487. 581</a></h3>
+        <!-- Score 7.968105792999268 -->
+        <div class='result_context' style='clear:both'>Oktober 1852): Damascus — Saidnäya — Ma'lülä — Sabrüd — Dumer — 'Adrä 
+— Damascus. —S. 374— 395 (17.— 18. November 1852): Damascus — Harrän <b>el</b>-'Awämid — '<b>Atebe</b> — Harrän 
+<b>el</b>-'Awämid — Higäne — Damascus. 
+Bd. IL S. 1—249 (31. Januar — 11. Februar 1853): Damascus — Neghä — Buräk — Suwäret <b>el</b>-Kebire — 
+Heyät — Hit — Butene — Sakkä — Suhba — SulStn — Kanawät — Suwedä — 'Ire — Mugemir Der ez- 
+Zuber — Gemarrin — Bosrä — Salhad — Kureye — Hebrän — Suwedä — Negrän — Kiräte — Busr <b>el</b>-Hariri 
+— Ezra' — Habeb - - Der 'Ali — Kiswe — Damascus. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=77408'>77408</a></li>
+      <li class='next'><a href='/fts/search?query=Bahrat-el-Atebe&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

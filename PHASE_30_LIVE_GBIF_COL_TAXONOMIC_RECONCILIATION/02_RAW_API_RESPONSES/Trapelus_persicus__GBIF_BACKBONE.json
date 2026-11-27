@@ -1,0 +1,76 @@
+{
+  "name": "Trapelus persicus",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Trapelus+persicus&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:38:00.599239+00:00",
+  "response": {
+    "usage": {
+      "key": "5225921",
+      "name": "Trapelus persicus (Blanford, 1881)",
+      "canonicalName": "Trapelus persicus",
+      "authorship": "(Blanford, 1881)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Trapelus",
+      "specificEpithet": "persicus",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Trapelus</i> <i>persicus</i> (Blanford, 1881)"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "44",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "11592253",
+        "name": "Squamata",
+        "rank": "CLASS"
+      },
+      {
+        "key": "9199",
+        "name": "Agamidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "7236949",
+        "name": "Trapelus",
+        "rank": "GENUS"
+      },
+      {
+        "key": "5225921",
+        "name": "Trapelus persicus",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; singleMatch=5",
+      "timeTaken": 8,
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 8,
+        "nameParse": 0,
+        "luceneMatch": 8
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "NOT_EVALUATED",
+        "statusCode": "NE"
+      }
+    ],
+    "synonym": false
+  }
+}

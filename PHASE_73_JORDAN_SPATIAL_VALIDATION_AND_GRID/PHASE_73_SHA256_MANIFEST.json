@@ -1,0 +1,79 @@
+{
+  "phase": "73",
+  "created_utc": "2026-11-26T18:24:07.934730+00:00",
+  "files_count": 14,
+  "total_bytes": 8716636,
+  "files": [
+    {
+      "path": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\00_CONTROL\\patch_phase73_final_input.py",
+      "bytes": 406,
+      "sha256": "6c726eedc91b2e21a60aca49663761c0026cf361d043e2ec17e623a31dc8f8cc"
+    },
+    {
+      "path": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\00_CONTROL\\patch_phase73_input.py",
+      "bytes": 396,
+      "sha256": "967d4e85a9828f1867e4b404d0a329ac4c69537c42027a12d19bae4b0afc8737"
+    },
+    {
+      "path": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\00_CONTROL\\patch_phase73_shared_lattice.py",
+      "bytes": 2935,
+      "sha256": "ba664b1c5a8f06eda42f2696c6a5f151f8dece7ab29139ef80dc92b3a0bd558e"
+    },
+    {
+      "path": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\00_CONTROL\\PHASE_73_76_PIPELINE_EXECUTION_LOG.txt",
+      "bytes": 6199,
+      "sha256": "80771eddc673918ceafbecd9231be66560f6e691bc241fc8c4c196fcd825a3ba"
+    },
+    {
+      "path": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\00_CONTROL\\run_phase73.py",
+      "bytes": 10247,
+      "sha256": "ccbdd38310da32d5dc87fe18a5278f6e30c6eb21a158522a047d1d0a279e9ff8"
+    },
+    {
+      "path": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\00_CONTROL\\run_phase73_final.py",
+      "bytes": 10259,
+      "sha256": "db9c9d92ac0179eed7a05b3dda008a75d430b40a88ce126cac99830c9bcaa2f5"
+    },
+    {
+      "path": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\01_COUNTRY_VALIDATION\\GBIF_JORDAN_COORDINATES_OUTSIDE_COUNTRY_REVIEW.csv.gz",
+      "bytes": 193076,
+      "sha256": "75d92df5cb831a2b5bb58d5138e02c143217791db8bd699cb16ddd43a2cde27d"
+    },
+    {
+      "path": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\01_COUNTRY_VALIDATION\\GBIF_JORDAN_OCCURRENCES_POINT_IN_POLYGON.csv.gz",
+      "bytes": 7154716,
+      "sha256": "0044c2570c6c6e97d80f9b96744a4c7d1543e1ae2efbbe564c0ab03f50f7834d"
+    },
+    {
+      "path": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\02_HEX_COVERAGE\\JORDAN_GBIF_10KM_HEX_COVERAGE.csv",
+      "bytes": 96020,
+      "sha256": "1daf5de768c38c10b53df7204fd2bc2d08525d5ed766258c348bd7fb0b274606"
+    },
+    {
+      "path": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\02_HEX_COVERAGE\\JORDAN_GBIF_10KM_HEX_COVERAGE.gpkg",
+      "bytes": 462848,
+      "sha256": "28c8fce297e0ce686e23c4fb6a174644f792852aef08ad4b71f7f0e6e7c8ab87"
+    },
+    {
+      "path": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\03_MAPS\\JORDAN_GBIF_10KM_HEX_RECORD_COVERAGE.png",
+      "bytes": 773896,
+      "sha256": "2f64cffc0000742e6ceba7d6d9dad92bf8663ce3bea88654ae4f3929c538d6a3"
+    },
+    {
+      "path": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\04_REPORTS\\PHASE_73_QA.json",
+      "bytes": 2441,
+      "sha256": "439eb8452c608a2353acba4cf97f734f09a9eb1d68abdd08ecf3ef675bf4a433"
+    },
+    {
+      "path": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\04_REPORTS\\PHASE_73_REPORT.md",
+      "bytes": 1112,
+      "sha256": "47067f68851b6a6858729e8cbf02cef7fbf549a3305440f3bebeda7b7fb568be"
+    },
+    {
+      "path": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\04_REPORTS\\PHASE_73_SUMMARY.json",
+      "bytes": 2085,
+      "sha256": "84fa39864ca02f6e5f4e28e7ccf24bc46cc2cc72111dee1ee6b4109ea83935af"
+    }
+  ],
+  "manifest_note": "Refreshed at final project closure to include the final immutable execution-log state; source data and analytical outputs were not altered."
+}

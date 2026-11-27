@@ -1,0 +1,17 @@
+﻿country,kingdom_key,kingdom_name,coordinate_records,share_of_coordinate_records_pct
+SY,6,Plantae,57913,58.621
+SY,1,Animalia,34550,34.972
+SY,5,Fungi,4652,4.709
+SY,4,Chromista,906,0.917
+SY,7,Protozoa,18,0.018
+SY,3,Bacteria,14,0.014
+SY,0,incertae sedis,3,0.003
+SY,8,Viruses,2,0.002
+JO,1,Animalia,159983,82.704
+JO,6,Plantae,32423,16.761
+JO,3,Bacteria,492,0.254
+JO,4,Chromista,91,0.047
+JO,2,Archaea,83,0.043
+JO,5,Fungi,79,0.041
+JO,8,Viruses,28,0.014
+JO,7,Protozoa,2,0.001

@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-11-26T06:05:49.945658+00:00",
+  "input_records": 78047,
+  "basisOfRecord_counts": {
+    "HUMAN_OBSERVATION": 29033,
+    "OCCURRENCE": 27609,
+    "PRESERVED_SPECIMEN": 12373,
+    "LIVING_SPECIMEN": 4584,
+    "MACHINE_OBSERVATION": 3483,
+    "MATERIAL_SAMPLE": 516,
+    "MATERIAL_CITATION": 409,
+    "FOSSIL_SPECIMEN": 40
+  },
+  "observation_records": 32516,
+  "observation_share_pct": 41.662,
+  "specimen_material_records": 17513,
+  "specimen_material_share_pct": 22.439,
+  "generic_occurrence_records": 27609,
+  "generic_occurrence_share_pct": 35.375,
+  "other_basis_records": 409,
+  "hex_cells": 2289,
+  "cells_with_records": 1237,
+  "cells_without_records": 1052,
+  "median_dominant_dataset_share_nonempty_pct": 57.142857142857146,
+  "cells_dominant_source_share_ge80": 460,
+  "cells_dominant_source_share_ge95": 401,
+  "maps": [
+    "04_MAPS\\SYRIA_GBIF_10KM_HEX_OBSERVATION_COVERAGE.png",
+    "04_MAPS\\SYRIA_GBIF_10KM_HEX_SPECIMEN_COVERAGE.png",
+    "04_MAPS\\SYRIA_GBIF_10KM_HEX_SOURCE_DOMINANCE.png"
+  ],
+  "caveat": "Dataset concentration and record type are sampling-process descriptors. They do not measure species abundance or richness. 'OCCURRENCE' and other basis values are kept separate rather than assumed to be direct observations."
+}

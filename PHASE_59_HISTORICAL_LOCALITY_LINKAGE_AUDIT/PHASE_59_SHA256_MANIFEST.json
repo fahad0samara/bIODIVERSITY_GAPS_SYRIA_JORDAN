@@ -1,0 +1,27 @@
+[
+  {
+    "relative_path": "00_CONTROL\\run_phase59.py",
+    "bytes": 5769,
+    "sha256": "d3a39a7b463d609158d97f6b73c1fc35147deb76d6f0379e3cf8b402c9cbf3be"
+  },
+  {
+    "relative_path": "01_ANALYSIS\\contextual_catalogue_records.json",
+    "bytes": 21313,
+    "sha256": "41762bf5b86c014c2d8a1ce54495889c9d05c5ffd58c7075fe62bcb325b9ab19"
+  },
+  {
+    "relative_path": "01_ANALYSIS\\target_and_context_entities.json",
+    "bytes": 4021,
+    "sha256": "32164cf9acb61e99260480daaa86f3e6fb1ef6b219605c5e4042be54046a7764"
+  },
+  {
+    "relative_path": "02_REPORTS\\PHASE_59_REPORT.md",
+    "bytes": 1714,
+    "sha256": "8d356f847d0829393fad3870b06a939bfd22872b15fad1ece5ed09f1e6463e30"
+  },
+  {
+    "relative_path": "02_REPORTS\\PHASE_59_SUMMARY.json",
+    "bytes": 207,
+    "sha256": "ebe96414253580ecec23dfe76ed7487c30907df76cc3a1e81380d78c7d12ec19"
+  }
+]

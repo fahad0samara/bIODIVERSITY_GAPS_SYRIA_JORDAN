@@ -1,0 +1,1604 @@
+Dataset: Seed Collection of Vegetable and Industrial crops of Armenia 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: UniLodz NHM Entomological Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Yeast ITS & LSU DNA sequences 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The Vascular Plant Collection at the Botanische Staatssammlung München 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: United States National Plant Germplasm System Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: UJ Nature Education Centre - the Lepidoptera Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Taxonomic, distributional and biological study of the genus Agrilus (Coleoptera: Buprestidae). Part II 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: ISEA PAS Lepidoptera Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: ZFMK Ichthyology collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Ohio State University Tetrapod Division - Mammal Collection (OSUM) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Griffon Vulture movement on the Balkans 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Mystus misrai Anuradha, 1986, a valid species from the Orontes drainage (Teleostei: Bagridae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Insect Collection in Shiojiri City Museum of Natural History 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Birda - Global Observation Dataset 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Global soil organisms 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Naturalis Biodiversity Center (NL) - Botany 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: WFVZ Bird Collections 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: University of Tartu Natural History Museum and Botanical Garden Zooloogical Collections 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Northern Cyprus 2009 (aggregated per 1-degree cell) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Wisconsin State Herbarium, Vascular Plants 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Colección Oológica Cornelis Johannes Marinkelle CJM del Instituto de Investigación de Recursos Biológicos Alexander von Humboldt 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: A global database for the distributions of crop wild relatives 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: published Chenopodium vulvaria observations 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: UAZ Mammals 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Invertebrate Paleontology Division, Yale Peabody Museum 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: The New York Botanical Garden Herbarium (NY) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Odonata collection of National Museum of Nature and Science 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Observation.org, Nature data from around the World 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Zakynthos Nesting Turtles (aggregated per 1-degree cell) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: University of Minnesota Insect Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Bird ringing and recovery database (TIPU) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Cleveland Museum of Natural History Invertebrate Paleontology Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: FishBase Database 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Nezahat Gökyiğit Botanic Garden (NGBB) Herbarium Specimens 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Hymenoptera (NATUREUM:DZ-HYMENO) of Naturéum — Muséum cantonal des sciences naturelles, Lausanne, Département Zoologie 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: ENBI-Dataset of GART-GloBIS 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Mandralisca malacological collection (Museo Mandralisca, Cefalù, Palermo, Italy) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: International Barcode of Life project (iBOL) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Entomology, Oslo (O) UiO 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: University of Florida Herpetology 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: University of Florida Herbarium (FLAS) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Harvard University Herbaria: All Records 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: NRM-Mammals 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herpetology Collection NRM 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Invertebrates Collection of the Swedish Museum of Natural History 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Ornithology Collection NRM 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Field Museum of Natural History (Zoology) Bird Egg Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Field Museum of Natural History (Zoology) Insect, Arachnid and Myriapod Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: AMNH Bird Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: INSDC Sequences 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Brigham Young University Arthropod Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: hymenoptera 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: iNaturalist Research-grade Observations 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Aves Collection of Institute of Systematics and Evolution of Animals 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Type Specimen Database of Museum and Institute of Zoology PAS 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Collection Soil Aninmals 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: NABU|naturgucker 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Naturalis Biodiversity Center (NL) - Lepidoptera 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Naturalis Biodiversity Center (NL) - Mollusca 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Naturalis Biodiversity Center (NL) - Hymenoptera 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: INPA - Observations 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Royal Botanic Gardens, Kew - Herbarium Specimens 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Aix-Marseille Université - MARS herbarium – Cytogenetic data-base 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: ZOBODAT (Zoological Botanical Database) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Collection Mammalogie - ZSRO 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbarium GZU 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Biodiversitätsdatenbank Salzburg 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Tropicos MO Specimen Data 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Naturalis Biodiversity Center (NL) - Hemiptera 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Naturalis Biodiversity Center (NL) - Pisces 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Fish Collection (MHNG-ICHT) of Muséum d'histoire naturelle de Genève 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: MPM Milwaukee Public Museum Invertebrate Zoology Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: UWBM Malacology Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Natural History Museum (London) Collection Specimens 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Grethe Hasle Diatom Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Tetranychus urticae literature occurrences in a predator-prey system: Phytoseiulus persimilis (Acari: Phytoseiidae) and Tetranychus urticae (Acari: Tetranychidae) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: ALA species sightings and OzAtlas 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Canadian Museum of Nature Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Systematics of the weevil genus <i> Mecinus </ i> Germar, 1821 (Coleoptera: Curculionidae). I. Taxonomic treatment of the species 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: RBINS Reptile collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: EOD – eBird Observation Dataset 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: ZFMK Scorpiones collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Freshwater fishes of Iraq: a revised and updated annotated checklist- 2023 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: A checklist of Leiodidae (Coleoptera: Staphylinoidea) of Iran 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Taxonomic revision of the genus Asellia (Chiroptera: Hipposideridae) with a description of a new species from southern Arabia 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Royal Ontario Museum - Invertebrate Zoology 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Meise Botanic Garden Herbarium (BR) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Natural History Collections of the Faculty of Biology AMU 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Ohio Wesleyan University Paleontology Specimens (Arctos) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: NMNH Extant Specimen Records (USNM, US) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Tropicos Specimens Non-MO 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Australian Museum provider for OZCAM 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Natural History Museum Maastricht (NL) - Entomological Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: MEXU/Tipos de plantas vasculares 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Texas A&M University Insect Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Museum of Comparative Zoology, Harvard University 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Fish - The National Natural History Collections 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herpetology Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: ZFMK Mantodea collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Zoologische Staatssammlung Muenchen - International Barcode of Life (iBOL) - Barcode of Life Project Specimen Data 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The Keiichi Omoto Butterfly Collection(Papilionidae), The University Museum, The University of Tokyo 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: CSIC-Real Jardín Botánico-Colección de Plantas Vasculares (MA) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: GYPSUM LICHENS: a global data set of lichen species from gypsum ecosystems 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Botany (UPS) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: NSW AVH feed 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbarium of Umeå University (UME) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: The Palaearctic types of Chrysididae (Insecta, Hymenoptera) deposited in the Linsenmaier collection. Part 6. Parnopini: genus Parnopes Latreille; Chrysidini: genus Euchroeus Latreille and Stilbum Spinola 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Pl@ntNet automatically identified occurrences 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Flora Iberica / Vol. IX: Rhamnaceae - Polygalaceae 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: INIA-CRF (CSIC) Plant genetic resources for agriculture and food base- collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The vascular plants collection (P) at the Herbarium of the Muséum national d'Histoire Naturelle (MNHN - Paris) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Reptiles & Amphibians - The National Natural History Collections 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Santa Barbara Museum of Natural History - Invertebrate Zoology 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Calomyscidae 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: RBINS Cnidaria collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: AMNH Herpetology Collections 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Botanical Research Institute of Texas, Philecology Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: The cryptogamy collection (PC) at the Herbarium of the Muséum national d'Histoire Naturelle (MNHN - Paris) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Coleção Entomológica Padre Jesus Santiago Moure (DZUP) - Coleoptera 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: The Myriapoda & Onychophora collection (MY) of the Muséum national d'Histoire naturelle (MNHN - Paris) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Middle East Caridina (Decapoda: Atyidae): Redescription of C. fossarum Heller, 1862, description of three new species, and remarks on the status of C. syriaca Bouvier, 1904 and C. babaulti basrensis Al-Adhub & Hamzah, 1987 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Planetary Biodiversity Inventory Eumycetozoan Databank 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Identity of species-group taxa of the Western Palaearctic Clytrini (Coleoptera: Chrysomelidae) described by Maurice Pic and Louis Kocher 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Turtles and tortoises of Syria: Diversity, distribution, and conservation 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: The Albert J. Cook Arthropod Research Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: EURISCO, The European Genetic Resources Search Catalogue 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: New and little-known bees of the genus Colletes Latreille, 1802 (Hymenoptera, Colletidae) from the Nakhchivan Autonomous Republic of Azerbaijan, with descriptions of two new species 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Martin Luther Universität Halle Wittenberg 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Avena wild species collection. (N.I.Vavilov Institute of Plant Genetic Resources (VIR)) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Taxonomic assessment of Leptodoras (Siluriformes: Doradidae) with descriptions of three new species 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: BioGIS - Land snails - HUJ collections 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Paleobiology Database 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: UCM Entomology Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Institut Botanic de Barcelona (IBB), CSIC-CMCNB – BC-Plantae 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbarium Horti Botanici Pisani (PI), Sistema Museale di Ateneo, Università di Pisa 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: MIZ PAS Zoological Collections 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Royal Ontario Museum - Mammalogy 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Entomology and other arthropods (MHNN-ARTHRO) of Muséum d'histoire naturelle de Neuchâtel 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: ORMEF_v1.1: Occurrence Records of Mediterranean Exotic Fishes (updated to 01/01/2026) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: University of Michigan Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Type locality distributions from the World Register of Marine Species 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Canadian National Mycological Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Entomological Collection (GNM) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: The new annotated checklist of the wild bees of Europe (Hymenoptera: Anthophila) - version 2025 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: The echinoderm collection (IE) of the Muséum national d'Histoire naturelle (MNHN - Paris) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Empis s. str. (Diptera: Empididae) from Egypt, Israel and Syria: notes on some species described by J. E. Collin and a key to species 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Vascular Plant Herbarium (H): Herbarium Generale 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Delaware Museum of Nature and Science – Mollusks 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: AMNH Mammal Collections 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Vertebrate Zoology Division - Mammalogy, Yale Peabody Museum 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Malacology Collection at the Academy of Natural Sciences of Philadelphia 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: USMB Insecta 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Academy of Natural Sciences of Philadelphia Vertebrate Paleontology Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Academy of Natural Sciences of Philadelphia Ornithology Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Academy of Natural Sciences of Philadelphia Herpetology Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Academy of Natural Sciences Ichthyology Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Review of the Palaearctic genera of Saprininae (Coleoptera: Histeridae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: DORSA - German Orthoptera Collections 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbier Louis-Marie (QFA) - Collection de plantes vasculaires 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Oxynoemacheilus shehabi, a new nemacheilid loach from the upper Orontes in southern Syria (Teleostei: Nemacheilidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Revisión taxonómica del género Bombycilaena (DC.) Smoljan. (Asteraceae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: University of Colorado, Museum of Natural History Herbarium Lichen Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: INSDC Host Organism Sequences 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: KUBI Mammalogy Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The University and Jepson Herbaria -- Bryophytes 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Atlas of the dragonflies and damselflies of West and Central Asia 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Vascular Plant Herbarium (H): Type collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: USDA United States National Fungus Collections 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Universidad Politécnica de Madrid, Dpto. Biología Vegetal, Banco de Germoplasma 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: The nematodes collection (IN) of the Muséum national d'Histoire naturelle (MNHN - Paris) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Pl@ntNet observations 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Laboratory of Tree-Ring Research Natural History Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Estonian University of Life Sciences Institute of Agricultural and Environmental Sciences Entomological Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: General Herbarium – Cryptogamy & Phanerogamy (CJBG-G) of Jardin botanique de Genève 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Collezioni aracnologiche di ordini minori del Museo di Storia naturale di Firenze | Minor Arachnida orders collections of the Natural History Museum of Florence 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: RBINS Bird collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Entomological collections (MHNF-ENTOMO) of Musée d'histoire naturelle Fribourg 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: ZFMK Hymenoptera collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Israel&#039;s sea turtle monitoring program (aggregated per 1-degree cell) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Genetic and multivariate morphometric analyses unveil cryptic diversity in sympatric populations of the Mediterranean wool carder bee, identified as Anthidium undulatum Dours, 1873 (Hymenoptera: Megachilidae: Anthidiini) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: University of Vienna, Institute for Botany - Herbarium WU 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The fossil collection (F) of the Muséum national d'Histoire naturelle (MNHN - Paris) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: KwaZulu-Natal Museum Mollusca Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: NMNH Paleobiology Specimen Records (USNM) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: The Vascular Plant Collection at the Staatliches Museum für Naturkunde Karlsruhe 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The Coleoptera collection (EC) of the Muséum national d'Histoire naturelle (MNHN - Paris) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: UConn Mammals 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Freshwater lamprey and fishes of Iran: Reappraisal and updated checklist with a note on Eagderi et al. (2022) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: ZFMK Ornithology collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Review of the Oxynoemacheilus tigris group with the description of two new species from the Euphrates drainage (Teleostei: Nemacheilidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Catalogue of the type specimens of Polycestinae (Coleoptera: Buprestidae) from research collections of the Zoological Institute, Russian Academy of Sciences 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Bourguignat's land and freshwater molluscs 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbarium specimens of Société des Sciences Naturelles et Mathématiques de Cherbourg (CHE) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: VectorDistributionStatus_2026 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: SDNHM Herpetology Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Zur Kenntnis der paläarktischen Meringopus-Arten (Hymenoptera, Ichneumonidae, Cryptinae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Resolving issues in the genus Dioxys (Hymenoptera, Megachilidae, Dioxyini) in the West Palaearctic with a new identification key 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Bernice P. Bishop Museum 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Siewierz Forest District Lepidoptera Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Fish Occurrence Database of the Family Aphaniidae 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: BirdMap Data - GPS tracking of Storks, Cranes and birds of prey, breeding in Northern and Eastern Europe 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: The mammals collection (ZM) of the Muséum national d'Histoire naturelle (MNHN - Paris) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: SMNS Herpetologie 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Revisions to the Andrena fauna of north-western Africa with a focus on Morocco (Hymenoptera: Andrenidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Osteology - The National Natural History Collections 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Fungal Biodiversity Centre (CBS) - Fungi strains 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: African fish collection of the Africamuseum 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbarium specimens, Harmas J.H. Fabre (FABR - Sérignan-du-Comtat) of the Muséum national d'Histoire naturelle (MNHN - Paris) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Catalogue of species of the subgenus Afromorgus Scholtz, 1986 (Coleoptera: Trogidae: Omorginae) known from the Oriental and Palaearctic Regions, including a description of one new species from the Deccan Plateau in India 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Review of the genus Defilippia Lioy (Bombyliidae, Diptera) from Egypt, with description of a new species, new combinations, and a neotype designation for D. pharaonis (Paramonov, 1928) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: NMNH Material Samples (USNM) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Green Turtles in Syria (aggregated per 1-degree cell) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Redescription of Tachyura (s. str.) ferrugata (Reitter, 1895) (Coleoptera, Carabidae), with the comments on the availability of varieties described by Johan Reinhold Sahlberg in Tachyina 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Twenty-five new species of mining bees (Hymenoptera: Andrenidae: Andrena) from Israel and the Levant 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: KUBI Herpetology Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: ZFMK Homoptera collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Field Museum of Natural History (Botany) Fungi Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Herbarium Hamburgense 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbarium – Boissier's Flora Orientalis (CJBG-G-BOIS) of Conservatoire et Jardin botaniques de Genève 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbarium specimens of Université de Montpellier 2, Institut de Botanique (MPU)) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: A first revision of the Andrena of Iraq (Hymenoptera, Andrenidae), with the description of two new species from Iraqi Kurdistan and additional records from surrounding countries 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Field Museum of Natural History (Zoology) Amphibian and Reptile Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: The Dragon-flies (Odonata) of Palestine, based primarily on collection made by Dr. P. A. Buxton, with Notes on the Species of the Adjacent Regions. 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Review of the Poecilimon (Poecilimon) zonatus species group and description of new species from Turkey with data on bioacoustics and morphology (Orthoptera: Phaneropterinae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: NCSM Mammalogy Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Revision of the genus Luridiblatta (Blaberoidea, Ectobiidae, Ectobiinae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Museu de Ciències Naturals de Barcelona: MCNB-Art 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Colección de Microorganismos con Interés Biofertilizante (CMIB) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Two new freshwater blennies from the Eastern Mediterranean basin (Teleostei: Blenniidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: KRA Vascular Plant Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Illinois Natural History Survey Insect Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Amphibian and reptile specimens at the Bombay Natural History Society museum 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: SBBG - Clifton Smith Herbarium, Santa Barbara Botanic Garden 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Fiocruz/CEIOC - Coleção Entomológica do Instituto Oswaldo Cruz 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Fish collection of National Museum of Nature and Science 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: University of Colorado, Museum of Natural History Herbarium Bryophyte Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: ZMH Ichthyology collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The Herpetology Collection at the Staatliches Museum für Naturkunde Stuttgart 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Bell Museum plants 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: The molluscs collection (IM) of the Muséum national d'Histoire naturelle (MNHN - Paris) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Tall Timbers Research Station and Land Conservancy Ornithology Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: The Scorpiones collection (RS) of the Muséum national d'Histoire naturelle (MNHN - Paris) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Field Museum of Natural History (Zoology) Bird Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Aves MZS 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: MfN - Fossil vertebrates IV 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: A revision of the Andrena (Hymenoptera: Andrenidae) fauna of Iran, with the description of 16 new species 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: ZFMK Mammalia collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Taxonomic revision of the huntsman spider genus Eusparassus Simon, 1903 (Araneae: Sparassidae) in Eurasia 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Museo Nacional de Ciencias Naturales, Colección de Malacología: MNCN-Malac 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: A review of the genus Leiurus Ehrenberg, 1828 (Scorpiones: Buthidae) with description of four new species from the Arabian Peninsula 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Northern Cyprus 2006-08: Loggerhead Turtles (aggregated per 1-degree cell) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Centre for Genetic Resources, the Netherlands, PGR passport data 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: University of British Columbia Herbarium (UBC) - Vascular Plant Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: SPNI - Mammals 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Palaearctic Osmia bees of the subgenera Allosmia and Neosmia (Megachilidae Osmiini): biology, taxonomy and key to species 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Zoological Museum Amsterdam, University of Amsterdam (NL) - Diptera_Types 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: A new Pseudophoxinus species (Teleostei, Cypriniformes, Leuciscidae) from the upper Jordan River basin (Israel) with comments on the status of a few other congeneric species 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Integrative revision of the Palaearctic owlfly genus Deleproctophylla Lefèbvre (Neuroptera, Myrmeleontidae, Ascalaphinae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Herbarium of Taiwan Forestry Research Institute 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: New records of the genusBryobia (Acari: Tetranychidae) from Syria with description of a new species 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Telemetry of loggeread turtles in Amvrakikos Bay (aggregated per 1-degree cell) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: A new species of Dropephylla Mulsant & Rey, 1880 from northeastern Türkiye, and faunistic records of some species of Omaliini from Western Palaearctic Region (Coleoptera: Staphylinidae: Omaliinae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Collection entomologique Pierre Lachiver 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: MSB Bird Collection (Arctos) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: ZMH Ornithology collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: National Academy of Sciences of Republic of Armenia - Institute of Botany - Herbarium ERE 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: World distribution of the aquatic Oligochaeta 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Global occurrence database of Leveillula taurica (Lév.) Arnaud 1921 (synonym: Erysiphe taurica Léveillé 1851, Phyllactinia taurica Bradshaw 2025) - Phylum Ascomycota, Order Helotiales, Family Erysiphaceae - between 1851 and 2023 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Hesselbarth, Oorschot and Wagener Butterfly data of Turkey 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Botany Division, Yale Peabody Museum 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Squalius namak, a new chub from Lake Namak basin in Iran (Teleostei: Cyprinidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: North Cyprus 2017 (aggregated per 1-degree cell) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Zoology (Museum of Evolution - Uppsala) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: University of Tartu Natural History Museum and Botanical Garden Botanical Collections 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbario HSS Finca La Orden-Valdesequera (CICYTEX). Junta de Extremadura 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: On some western Palaearctic species of the genus Omalium Gravenhorst, 1802 (Coleoptera: Omaliinae: Omaliini) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Distribution of invertebrate cryptogenic and non-native species in the Mediterranean Sea 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: William F. Barr Entomological Museum 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Herbarium Pacificum (Bishop Museum) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: RBINS Fish collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: E. C. Smith Herbarium (ACAD) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Herbarium of the University of Coimbra (COI) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Michigan State University Herbarium Lichens 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Western Palaearctic Chelostoma bees of the subgenus Chelostoma (Megachilidae, Osmiini): biology, taxonomy and key to species 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Catalogue of the type specimens of Issidae (Hemiptera: Fulgoroidea) from research collections of the Zoological Institute, Russian Academy of Sciences 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Global caridean shrimp fauna 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: The fishes collection (IC) of the Muséum national d'Histoire naturelle (MNHN - Paris) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Snow Entomological Museum Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: ZFMK Blattodea collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Marine Invertebrata specimens deposited in the Fukui City Museum of Natural History, Japan 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Eine neue Art der Gattung Quedius STEPHENS aus Syrien (Coleoptera, Staphylinidae, Staphylininae, Staphylinini, Quediina 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: University of Florida Lepidoptery 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Triplehorn Insect Collection, The Ohio State University 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Svalbard Global Seed Vault Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Field Museum of Natural History (Zoology) Fish Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Brachiopoda collection of the Shirshov Institute of Oceanology, Laboratory of Ocean Benthic Fauna 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Presence-absence records of the Diadematidae species through the Mediterranean Sea 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Bird Specimens in the Museum of Nature and Human Activities, Hyogo 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: SPNI - Bats 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Contribution to the knowledge of the Clytrini of the Eastern Mediterranean, the Near East and the Arabian Peninsula, with descriptions of four new species (Coleoptera: Chrysomelidae: Cryptocephalinae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: University of Idaho, Stillinger Herbarium Vascular Plants 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: RBINS Amphibian collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Taxonomic revision of the Western Palaearctic bees of the subgenus Pseudomegachile (Hymenoptera, Apiformes, Megachilidae, Megachile) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: VectorDistributionStatus_2025 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Genera of the Asian Catfish Families Sisoridae and Erethistidae (Teleostei: Siluriformes). 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Species of the subgenus Psacasta s. str. (Heteroptera: Scutelleridae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: PRA herbarium dataset 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: KTU Herbarium - General collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Updated catalogue of Pompilidae (Hymenoptera) in Iran 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: NHMD Quaternary Zoology Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Estonian University of Life Sciences Institute of Agricultural and Environmental Sciences Vascular Plant Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Revision of the genus Pachytomella (Heteroptera: Miridae: Orthotylinae: Halticini) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: CAS Invertebrate Zoology (IZ) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: CAS Ornithology (ORN) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: CAS Botany (BOT) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Historical Ringing Data of Birds with Polish Rings 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Coleoptera of G. Polentz Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Rye, Barley, Oats Genetic Resources. N.I.Vavilov Research Institute of Plant Industry, St. Petersburg 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: CSIC-Real Jardín Botánico-Anthos. Sistema de Información de las Plantas de España 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: CMC Cincinnati Museum Center Invertebrate Paleontology 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Revision of the Palaearctic Trachusa interrupta species complex (Apoidea: Anthidiini) with description of four new species 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Exochomus cedri SAHLBERG, 1913 (Coleoptera: Coccinellidae: Chilocorini) – eine von E. quadripustulatus LINNAEUS, 1758 verschiedene Art? 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: The AAU Herbarium Database 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Flora Iberica / Vol. XVI (III): Compositae (partim) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: AntWeb 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Vascular Plant Herbarium, Oslo (O) UiO 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Vascular Plant Herbarium, UiB 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Vascular plant herbarium TRH, NTNU University Museum 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: University of South Florida Herbarium (USF) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: UF Florida Museum of Natural History Ornithology 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Lund University Biological Museum - Botanical collection (LD) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: CAS Herpetology (HERP) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: CAS Entomology (ENT) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Collection Mammalia SMF 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: ZMUT Type specimen collections of Turku University 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Vertebrates of the Gothenburg Natural History Museum (GNM) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Lund University Biological Museum - Insect collections Specimens 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Phanerogamic Botanical Collections (S) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Palaeozoological Collections (PZ), Swedish Museum of Natural History (NRM) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Fungi (S) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Mosses (S) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Algae (S) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Palaeobotanical Collections (PB), Swedish Museum of Natural History (NRM) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Entomological Collections (NHRS), Swedish Museum of Natural History (NRM) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Fish Collection NRM 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: RBINS Mammal collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Botanical Database of Southern Africa (BODATSA): Botanical Collections 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Macaulay Library Audio and Video Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Vascular plants - Herbarium of The National Natural History Collections 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Moscow University Herbarium (MW) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Centre for Australian National Biodiversity Research (CANB) AVH data 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Arachnida and Myriapoda (Luomus) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: National Herbarium of Victoria (MEL) AVH data 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Entomological Specimens of Museum of Nature and Human Activities, Hyogo Pref., Japan 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Royal Ontario Museum - Ornithology 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The crustaceans collection (IU) of the Muséum national d'Histoire naturelle (MNHN - Paris) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Insect collection of Itami City Museum of Insects 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Coleção de Herpetologia (Lizards) do MZUSP) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Revision of the huntsman spider genus Micrommata Latreille, 1804 (Sparassidae Sparassinae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Estonian Museum of Natural History Department of Botany 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: IZIKO South Africa Museum Collection (1800-2013) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: PACA-Fungi - Herbarium Anchieta - Fungi Rickiani 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: ZFMK Herpetology collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: UMCS Mycological collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: University of Michigan Museum of Zoology, Division of Mollusks 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: University of Wisconsin Zoological Museum Bird Specimens (Arctos) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Typification of Edmond Boissier’s Cruciferae (Brassicaceae) names enumerated in Flora Orientalis 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Lycosa Latreille, 1804 (Araneae, Lycosidae) of Israel, with a note on Geolycosa Montgomery, 1904 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: WRSL Mycological Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: The System-wide Information Network for Genetic Resources (SINGER) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The Suguru Igarashi Insect Collection (Lepidoptera: Papilionidae) of The University Museum, The University of Tokyo 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbarium Dresdense 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: CABI Bioscience Genetic Resource Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The spine armament of the legs as an important means for the characterisation of the genera of Corydiinae and their relationships (Blattodea, Corydiidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: MVZ Mammal Collection (Arctos) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: C. A. Westerlund's Mollusca (Luomus) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Queensland Museum provider for OZCAM 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Review of the genus Anthobium Leach, 1819 (Coleoptera: Staphylinidae: Omaliinae) of Western Palaearctic region 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Platyhelminthes Collection (MHNG-PLAT) of Muséum d'histoire naturelle de Genève 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Coleoptera of R. Scholz Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Marie-Victorin Herbarium (MT) - Plantes vasculaires 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: DSMZ Prokarya Collection Catalogue 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: World Plant Specimen from the Herbaria in China 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: The University and Jepson Herbaria -- Vascular Plants 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: SP - Herbário do Estado "Maria Eneyda P. Kaufmann Fidalgo" - Coleção de Fanerógamas 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: University of California Museum of Paleontology 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Naturalis Biodiversity Center (NL) - Coleoptera 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: ARMENIAN_GULL - Armenian gulls (Larus armenicus, Laridae) breeding in Sevan National Park and Lake Arpi National Park (Armenia) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: LACM Malacology 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Freshwater fishes of Syria: a revised and updated annotated checklist- 2023 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Lepidoptera specimen database of Japan 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: University of Louisiana at Monroe Herbarium, R. Dale Thomas Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: A new species of Syrioiulus Verhoeff, 1914 from Iran, with remarks on the taxonomy of the genus (Diplopoda: Julida: Julidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: RSA - California Botanic Garden Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: An annotated catalogue of type and non-type material of praying mantises (Insecta: Mantodea) housed in the Zoological Museum of the University of Greifswald (ZIMG), Germany 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: DAO Herbarium Type Specimens 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Entomology (NMBE-ENT) of Naturhistorisches Museum der Burgergemeinde Bern 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Bryophyte herbarium TRH, NTNU University Museum 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: UF Invertebrate Zoology 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Integrating museum collections and molecules reveals genus-level synonymy and new species in red devil spiders (Araneae, Dysderidae) from the Middle East and Central Asia 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: An annotated checklist of Malachiidae (Coleoptera: Cleroidea) from Iran 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Auburn University Museum of Natural History Mollusks 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Academy of Natural Sciences of Philadelphia Mammalogy Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Dorcadionini of Turkey (Coleoptera: Cerambycidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Coleoptera Palaearctic (Luomus) (PC) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Arachnida MZS 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Coleoptera, Lepidoptera, Hymenoptera, Diptera Collection (MHNG-ENTO) of Muséum d'histoire naturelle de Genève 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Mammals (MHNN-MAMMALIA) of Muséum d'histoire naturelle de Neuchâtel 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Coleção Entomológica do MNRJ - Diptera 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Entomology Division, Yale Peabody Museum 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: UMZC Zoological Specimens 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: NHMD Biocultural Botany Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The French Collection of Medicago truncatula 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: UMCS Entomological Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: NHMD Herpetology Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Reptilia Collection of Museum and Institute of Zoology PAS 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: The University and Jepson Herbaria -- Lichen 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Edinburgh (E) Herbarium Specimens 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Collections and observation data National Museum of Natural History Luxembourg 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: San Diego Natural History Museum Marine Invertebrate Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Coleção Entomológica do Museu Nacional / UFRJ 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Recent Invertebrates Specimens 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Fungarium, Oslo (O) UiO 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Lund University Biological Museum - Insect collections Inventory 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: A review of Smicronyx Schoenherr (Coleoptera, Curculionidae) of Israel, with description of two new species 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Taxonomic revision of the aequata - group of the subgenus Eucera s. str. (Hymenoptera, Apidae, Eucerini) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: NHMD Entomology Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: CMC Cincinnati Museum Center Vertebrate Paleontology 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: The Lepidoptera collection (EL) of the Muséum national d'Histoire naturelle (MNHN - Paris) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Mammalia Collection of Institute of Systematics and Evolution of Animals 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: DSMZ Collection of Filamentous Fungi and Yeasts 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Mammal Collection (MHNG-MAMO) of Muséum d'histoire naturelle de Genève 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: MfN - Fossil invertebrates Ia 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Collection Malakologie - SNSD 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Collection Herpetologie - SNSD 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Royal Botanic Gardens, Kew - Fungarium Specimens 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Mollusca (NATUREUM:DZ-MOLLU) of Naturéum — Muséum cantonal des sciences naturelles, Lausanne, Département Zoologie 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Trinity College Dublin Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: The bees of the genus Colletes Latreille (Hymenoptera: Colletidae) of the Caucasus region 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Arachnomorpha collection of the Royal Museum for Central Africa 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Palaearctic Osmia bees of the subgenus Hoplosmia (Megachilidae, Osmiini): biology, taxonomy and key to species 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: GalliForm: Galliformes occurrence records from the Indo-Malay and Palaearctic, 1800-2008 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: NHMD Vascular Plants Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: UCR - University of California, Riverside Herbarium - Vascular Plants 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Terrestrial and limnic invertebrates systematic collection, NTNU University Museum 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Survey of cuckoo wasps of Lebanon (Hymenoptera: Chrysididae) with description of four new species 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: ZFMK Heteroptera collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Estonian Museum of Natural History Department of Zoology 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Taxonomic revision of genus Verbascum (Scrophulariaceae) in the Arabian Peninsula 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Academy of Natural Sciences of Drexel University 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Carnegie Museum of Natural History Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: North Dakota State University Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Alabama Museum of Natural History Invertebrate Zoology (Arctos) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Naturalis Biodiversity Center (NL) - Amphibia and Reptilia 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Mollusca (Luomus) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Cleveland Museum of Natural History 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Naturalis Biodiversity Center (NL) - Crustacea 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: World Auchenorrhyncha Database 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Mollusks (MHNN-MOLLUSCA) of Muséum d'histoire naturelle de Neuchâtel 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Birds (MHNN-AVES) of Muséum d'histoire naturelle de Neuchâtel 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Xeno-canto - Bird sounds from around the world 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Entomologische Sammlung (ETHZ-ENT) of Eidgenössische Technische Hochschule Zürich 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Collection Thysanoptera SMF 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Lichens at Herbarium Berolinense, Berlin (B) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Myriapoda - SMF 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Phytopathogenic Fungi Observed by Hans and Hanna Doppelbaur 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Naturalis Biodiversity Center (NL) - Paleontology 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: NHMO Amphibian and Reptile collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Bird study skins held by Leeds Museums and Galleries (non-UK records) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Bryophyte Herbarium (H): V. F. Brotherus Herbarium (H-BR) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Dermaptera 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Collection Aves (bird skeletons) SMF 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Collection Coleoptera SMF 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Collection Pisces SMF 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Collections paléontologiques de l'Université Rennes 1 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: RBINS DaRWIN 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herpetile collection NTNU University Museum 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Collection paléontologique du Museum d'histoire naturelle de la ville de Bourges (BOUM) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Arachnologie - SMNG 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Two species of Cleonini new for Pakistan and new synonymies (Coleoptera: Curculionidae: Lixinae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Collection ornithologique A. Maës 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Bioversity Collecting Mission Database 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Malacological Collection of the Kaunas Tadas Ivanauskas Museum of Zoology 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The genus Haplidia Hope in Lebanon (Coleoptera: Scarabaeidae: Melolonthinae: Rhizotrogini) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Ornithologie Federsammlung - SNSD 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: AD AVH Data 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Bird collection NTNU University Museum 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Naturalis Biodiversity Center (NL) - Vermes 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Mammal skeletons in the modern Osteological Collections at the University Museum of Bergen 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbarium specimens of the Muséum d'Histoire Naturelle of Aix-en-Provence (AIX) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Resolving a 182 - year-old taxonomic puzzle: Luciobarbus in the Persian Gulf basin (Teleostei: Cyprinidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Charles University Prague - Herbarium PRC 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Amphibia and Reptilia (Luomus) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Minor insect orders (Luomus) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Review of the genus Cobitis in the Middle East, with the description of eight new species (Teleostei: Cobitidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Natural History Museum, Vienna - Herbarium W 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: NHMD Invertebrate Zoology Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Taxonomic revision of the genus Rhopalapion Schilsky, 1906 (Coleoptera Apionidae) with description of Rhopalapion celatum n. sp. from the Turanian Region 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: srli_global_araneae 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: On the Palaearctic and Oriental species of Scymbalium and Micrillus (Coleoptera: Staphylinidae: Paederinae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Foreign Asia herbarium collection in CSBG (NS) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Birds (coll. Bonnetain) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: NHMD Ornithology Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Aves - The National Natural History Collections 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: HSU Vertebrate Museum Mammals Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Mandibulata - The National Natural History Collections 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Denver Museum of Nature & Science - Entomology 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: University of Warsaw Herbarium (WA): Flora Polonica 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: LACM Entomology Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Afromoths, online database of Afrotropical moth species (Lepidoptera) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Michigan State University bryophytes 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Further revisions to the Palaearctic Andrena fauna (Hymenoptera: Andrenidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: TLM Tiroler Landesmuseen Botanik 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbarium GAT 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Museo Argentino de Ciencias Naturales "Bernardino Rivadavia" (MACN). Mammalogy National Collection (MACNMa) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Masaryk University - Herbarium BRNU 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: CM Birds Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Chelicerata - The National Natural History Collections 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: INSDC Environment Sample Sequences 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Bell Museum fungi 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: ChromoDB: chromosome counts database for vascular plants 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Tasmanian Herbarium (HO) AVH data 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Taxonomic review of the genus Dascillus Latreille, 1797 in the Western Palaearctic (Coleoptera: Dascillidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Natural History Museum Aarhus Malacology Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Jurica-Suchy Nature Museum at Benedictine University Fossil Specimens (Arctos) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: URM - Herbário Pe. Camille Torrand 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: From just a few to the most type-rich herbarium for Veronica L. (Plantaginaceae) - The effect of digitization of the Muséum national d’Histoire naturelle herbarium in Paris 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Natural History Museum Rotterdam - Specimens 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Fiocruz/CMN - Coleção de Mosquitos Neotropicais 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: The Araneae collection (AR) of the Muséum national d'Histoire naturelle (MNHN - Paris) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The reptiles and amphibians collection (RA) of the Muséum national d'Histoire Naturelle (MNHN - Paris) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Zoological Museum Amsterdam, University of Amsterdam (NL) - Lepidoptera_Nymphalidae_Palearctic 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Personal library collection of Martin Angel of published and unpublished Halocyprid (Ostracoda) occurrences 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: A revision of the genus Malus Mill. (Rosaceae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Oskarshamn herbarium (OHN) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Coleoptera collection of National Museum of Nature and Science 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Bird specimens of the Yamashina Institute for Ornithology 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Invertebrate Zoology Division, Yale Peabody Museum 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Canadian Museum of Nature Fish Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Global Butterfly Information System (GloBIS) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: KwaZulu-Natal Museum-Arachnida-Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: FBIP:IZIKO-UCT:Historical Survey (1930-1980) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Coleção Entomológica do MNRJ - Coleoptera 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Oxynoemacheilus karunensis, a new species from the Persian Gulf basin (Teleostei: Nemacheilidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: CHAS Malacology Collection (Arctos) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: New data on zodariid spiders (Arachnida, Araneae) in the Middle East and Eastern Mediterranean 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: WELT Herbarium at Museum of New Zealand Te Papa Tongarewa 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Museo Argentino de Ciencias Naturales "Bernardino Rivadavia" (MACN). Invertebrates National Collection (MACNIn) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Western Palearctic migratory birds in continental Africa 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: BRI AVH Data and Images 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: University of Jena, Herbarium Haussknecht - Herbarium JE 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: University of Vermont, Pringle Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Old Dominion University Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Mediterranean Germplasm Genebank - Hordeum dataset (ITA436-MGG-Hordeum) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Mediterranean Germplasm Genebank - Miscellaneous species (ITA436-MGG-Miscellaneous) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: MGC Herbarium of University of Malaga (Spain): MGC-Cormof dataset 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: The Israeli Oak Association 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: MVZ Herp Collection (Arctos) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Museums Victoria provider for OZCAM 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Zoological Museum Amsterdam, University of Amsterdam (NL) - Diptera_Tipulidae_Palearctic 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: NCSM Mollusk Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: The Ichthyology Collection at the Naturkundemuseum Stuttgart 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The Hymenoptera collection (EY) of the Muséum national d'Histoire naturelle (MNHN - Paris) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Field Museum of Natural History (Zoology) Invertebrate Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Polish gene bank – passport data of plants accessions which are important in human life 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Carnegie Museum of Natural History - Mollusks 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Collection Crustacea ZMG 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: ECatSym: Electronic World Catalog of Symphyta 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: SysTax -  Zoological Collections 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbarium specimens of Jardins botaniques and Conservatoire Botanique of Nancy (NCY) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Collection Arachnida - ZSRO 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: BioGIS - Israeli Lepidopterists Society 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: To the knowledge of the Near East species of the genus Odocnemis Allard, 1876 (Coleoptera: Tenebrionidae: Helopini) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: New data on the European species of three genera Scelionidae (Hymenoptera). 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: MVZ Bird Collection (Arctos) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: ZFMK Orthoptera collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Tipi di Nymphalidae nella Collezione entomologica di lepidotteri di Roger Verity | Nymphalidae types in the Roger Verity's entomological collection of lepidopterans 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Academy of Natural Sciences of Drexel University 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Geologisch-Paläontologische Sammlung Universität Leipzig 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Colaphellus palaestinus Achard, a new leaf-beetle for Europe (Coleoptera, Chrysomelidae, Chrysomelinae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: GSPB Prokarya Catalogue 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Pamphagidae (Orthoptera: Acridoidea) from the Palaearctic Region: taxonomy, classification, keys to genera and a review of the tribe Nocarodeini I. Bolívar 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: The Vascular Plants Collection of the Regensburgische Botanische Gesellschaft 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Revisions of Holocnemus and Crossopriza: the spotted-leg clade of Smeringopinae (Araneae, Pholcidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Contribution to Pentatomoidea (Hemiptera: Heteroptera: Pentatomomorpha) fauna of Tartous with a new record for Syria 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Herps Specimens 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Miami University Turrell Herbarium - Vascular Plants 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Field Museum of Natural History (Botany) Seed Plant Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Col·lecció de plantes de l'herbari de la Universitat de Barcelona 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbarium specimens of Herbiers Universitaires de Clermont-Ferrand (CLF) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Fungi - Herbarium of The National Natural History Collections 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Virtual Herbarium ALTB (South-Siberian Botanical Garden) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: University of Tennessee Bryophyte Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: MIL: Milwaukee Public Museum (MPM) Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The ground beetle genus Zuphium and subgenus Chlaenius (Trichochlaenius) (Coleoptera: Carabidae) from Iran, with the description of two new species 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Butterflies of Guinea-Bissau: VIII. New data, new reports, corrections and biodiversity (Lepidoptera: Papilionoidea) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: University of Nebraska State Museum, C.E. Bessey Herbarium - Fungi 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Museu de Ciències Naturals de Barcelona: MCNB-Malac 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: On the taxonomy and zoogeography of some West Palaearctic Quedius species, with a focus on the East Mediterranean and the species allied to Quedius umbrinus and Q. nivicola (Coleoptera: Staphylinidae: Staphylininae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Herbarium Berolinense, Berlin (B) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Stenomesius japonicus (Ashmead) (Hymenoptera: Eulophidae): a new parasitoid of Tuta absoluta (Meyrick) (Lepidoptera: Gelechiidae) in Syria 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Nordic Genetic Resources 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: The genus Haplodrassus Chamberlin, 1922 in the Mediterranean and the Maghreb in particular (Araneae: Gnaphosidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: CM Vertebrate Paleontology Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Bryotropha (Lepidoptera: Gelechiidae) in Western Palaearctic 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Phylogeny and taxonomy of European funnel-web spiders of the Tegenaria-Malthonica complex (Araneae: Agelenidae) based upon morphological and molecular data 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: KUBI Vertebrate Paleontology Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Dataflos 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: A redescription of Acanthinozodium odem (Levy, 2007) comb. nov. (Araneae, Zodariidae), with first description of the male 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Non-vertebrate Paleontology, Jackson School Museum of Earth History, University of Texas at Austin 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: The early-diverging subgenera of the bee genus Andrena (Hymenoptera: Andrenidae) in the Old World 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: VectorNet observations 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: International Collection of Microorganisms from Plants (ICMP) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: ZMH Crustacea collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbarium GB, University of Gothenburg 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: KwaZulu-Natal Museum-Entomology-collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Sizing Ocean Giants 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Dekamer- Pamukkale Universitesi, Deniz Kaplumbagalarý Arastýrma Merkezi (Pamukkale UniversitySea Turtle Research Center- Dekamer) (aggregated per 1-degree cell) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Collezione malacologica Fantini | Fantini malacological collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: TLM Tiroler Landesmuseen Entomologie 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: New national and regional plant records: Contribution to the flora of the Old World countries, 2 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Invasive Species Monitoring Program 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: SMNK Mantid Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Bell Museum lichens 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: University of Pretoria: Dung Beetles (Coleoptera: Scarabaeidae: Scarabaeinae) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Delaware State University, Claude E. Phillips Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Microbiology Lab IBBA Pisa Collection of Fungi (IBBA-MLIP-FUNGI) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Louisiana State University, Shirley C. Tucker Herbarium - Vascular Plants 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Mediterranean Germplasm Genebank - Triticum collection (ITA436-MGG-Triticum) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Order Rodentia - Family Cricetidae 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: UPOS Herbarium – Vascular Plant Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Carnegie Museum of Natural History - Mammals 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Royal Botanic Garden Edinburgh Living Plant Collections (E) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Northern Cyprus 2012 (aggregated per 1-degree cell) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Collection Strepsiptera SMF 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Asaf Tsoar bats database 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: ZFMK Lepidoptera collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: A new species of the genus Anthaxia (Anthaxia) (Coleoptera: Buprestidae) from The Islamic Republic of Iran 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Palynological Reference Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: RBINS Mollusc collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Two new species of Jungiella (Diptera: Psychodidae: Psychodinae) from the Palaearctic Region 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Charles Gardner Shaw Mycological Herbarium, Washington State University 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: The Pisces Collection at the Zoologische Staatssammlung München 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: 5062 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: INIA-CRF (CSIC) Plant genetic resources for agriculture and food active collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Vertebrate Paleontology Division, Yale Peabody Museum 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: The Mammalia Collection at the Staatssammlung für Anthropologie und Paläoanatomie München 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: CABI Bioscience Fungus Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Hymenoptera of J. Noskiewicz Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Formicidae Collection Univesity of Granada 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: ISEA PAS Coleoptera: Curculionidae and Chrysomelidae Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Revision der westpaläarktischen Arten der Gattungen Oligota MANNERHEƗM, 1830 und Holobus SOLƗER, 1849 (Coleoptera, Staphylinidae, Aleocharinae, Hypocyphtini) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: WRSL Main Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: The Arthropoda Varia Collection at the Zoologische Staatssammlung München 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The birds collection (ZO) of the Muséum national d'Histoire Naturelle (MNHN - Paris) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: ZFMK Odonata collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: DSMZ Collection of Plant Viruses 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: A revision of the spider genus Zaitunia (Araneae, Filistatidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Cornell University Insect Collection (CUIC) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Israel Sea Turtle Tracking Project 2008: Loggerhead & Green Turtles (aggregated per 1-degree cell) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Acer L. specimens held in the KOR Herbarium of the Institute of Dendrology, Polish Academy of Sciences 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: LACM Vertebrate Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Field Museum of Natural History (Geology) Fossil Invertebrates Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Paleobotany Division, Yale Peabody Museum 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Ghent university - Zoology Museum - Nematod Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Illinois Natural History Survey - Mollusk Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Wisconsin State Herbarium, Fungi 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Bird Collection (MHNG-AVES) of Muséum d'histoire naturelle de Genève 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbarium of the Basel Botanical Society (UNIBAS:HERBARIA-BASBG) of Universität Basel, Herbaria Basel 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: CAS Mammalogy (MAM) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: University of Michigan Museum of Zoology, Division of Reptiles & Amphibians 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: CZE National PGR Inventory 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Hemiptera World (Luomus) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Diptera Collection of Richard Frey (MZH/Luomus, Helsinki, Finland) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Oology (Luomus) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Naturkundemuseum im Ottoneum Kassel, Entomological Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: NYSM Birds 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Coleoptera Mannerheim (Luomus) (CM) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Field Museum of Natural History (Botany) Pteridophyte Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Distribution of Oxybasis section Oxybasis in Asia 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Polish seed gene bank – historical passport data of accessions 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Amphibian, Reptile Collection (MHNG-HERP) of Muséum d'histoire naturelle de Genève 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Bolbelasmus (Bolbelasmus) zagrosensis (Coleoptera: Scarabaeoidea: Bolboceratidae), a new species from Iran, along with an updated key to the western Palaearctic species of the subgenus 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: The Keiichi Omoto Butterffly Collection, The University Museum, The University of Tokyo (Nymphalidae: Satyrinae) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: A taxonomic revision of the species of Licea subg. Licea (Myxomycetes) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: SINGER Coordinator 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Zakynthos 2007: Loggerhead Turtles (aggregated per 1-degree cell) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: The Orthoptera collection (EO) of the Muséum national d'Histoire naturelle (MNHN - Paris) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The Vascular Plant Collection at the Herbarium MSB, Universität München 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Crustacea collection (Cru)  at UiO NHM, Oslo 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbarium – De Candolle's Prodromus (CJBG-G-DC) of Conservatoire et Jardin botaniques de Genève 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Vertebrate Zoology Division - Ornithology, Yale Peabody Museum 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Estonian University of Life Sciences Institute of Agricultural and Environmental Sciences Department of Plant Protection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Mammals MZS 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The bee genus Borgatomelissa Patiny, 2000 (Anthophila: Andrenidae: Panurginae) with the description of a new species from northern Oman, and a key to species 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: A taxonomic revision of the Formica rufibarbis Fabricius, 1793 group (Hymenoptera: Formicidae). 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: A proposal for a new generic structure of the killifish family Aphaniidae, with the description of Aphaniops teimorii (Teleostei: Cyprinodontiformes) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Avinoam Danin vascular plants database 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Phylogenomics and the rise of the angiosperms 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: New species, new synonyms, and resurrected taxa: A review of West and Central Palaearctic members of the genus Pseudoanthidium (Apoidea: Megachilidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Herbario ABH (Universidad de Alicante) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Ichthyology Collection, University Museum Bergen, University of Bergen 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Field Museum of Natural History (Zoology) Mammal Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: CSIC-Real Jardín Botánico-Colección de Musgos (MA-Musci) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: DNA barcoding reveals a taxonomic fraud: Note on validity of Propomacrus muramotoae (Coleoptera, Scarabaeidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Oxynoemacheilus chaboras, a new loach species from the Euphrates drainage in Türkiye (Teleostei, Nemacheilidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: The genus Andrena Fabricius, 1775 in the southern Balkans (Hymenoptera, Andrenidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Iowa State University, Ada Hayden Herbarium - Bryophytes 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: North Cyprus 2015 - Green Turtles (aggregated per 1-degree cell) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: The Hemiptera collection (EH) of the Muséum national d'Histoire naturelle (MNHN - Paris) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Hymenoptera World (Luomus) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: A contribution to the knowledge of the genus Thyreus Panzer in the West and Central Palaearctic (Hymenoptera, Apidae), with two new species, taxonomic updates, host relationships, and a key to European species 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Revision of the subgenus Stigmatophorella of Chalcophorella (Coleoptera: Buprestidae: Chrysochroinae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: BCCM/LMG Bacteria collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: CAS Ichthyology (ICH) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Aves (Luomus) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Invertebrate Zoology Collections at the Museum of Biological Diversity (OSUM) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Mollusca Collection (MHNG-MOLL) of Muséum d'histoire naturelle de Genève 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Royal Botanic Gardens, Kew - Economic Botany Collection Specimens 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: A review of Solierella Spinola, 1851 (Hymenoptera, Crabronidae) from Iran with description of four new species 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Museo Nacional de Ciencias Naturales, Madrid: MNCN_Herpeto 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Collection Aves (spirit preserved) SMF 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Order Artiodactyla 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Laboratorio de Entomología y Control de Plagas del Instituto Cavanilles de Biodiversidad y Biología Evolutiva de la Universidad de Valencia: ENV 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Invertebrate Collection (MHNG-INVE) of Muséum d'histoire naturelle de Genève 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Mammalia (Luomus) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Coleoptera Eastern Fennoscandia (Luomus) (FC) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Bryophyte Herbarium (H): Herbarium Generale 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Lepidoptera World (Luomus) (LEPW) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Wet collection (BERN-Wet) of Herbarium of the Botanical Garden of the University of Bern 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Naturalis Biodiversity Center (NL) - Mammalia 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Insectarium de Montréal (IMQC) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Collection Aves (bird skins) SMF 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Collection Mollusca SMF 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Collection Crustacea - ZMB 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Collection Vermes - ZMB 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Manchester Museum, University of Manchester, Botany Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: CorMedNet.Distribution and demographic data of habitat-forming invertebrate species from Mediterranean coralligenous assemblages between 1882 and 2019. 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Morphology of male and female terminalia and taxonomic revision of the burrower bugs genus Canthophorus (Heteroptera: Cydnidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Lund University Biological Museum - Zoological collections (MZLU) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: OUPR - Herbário "Professor José Badini" 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: The Pisces Collection at the Staatssammlung für Anthropologie und Paläoanatomie München 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Cornell University Plant Pathology Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Odonata Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Aphidoidea Collection 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbario de Plantas Vasculares de la Universidad de Salamanca: SALA 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Museo Nacional de Ciencias Naturales, Entomología 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Collection Hymenoptera SMF 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The Vascular Plants Collection of the University of Goettingen 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: A taxonomic revision of the members of the Camponotus lateralis species group (Hymenoptera: Formicidae) from Europe, Asia Minor and Caucasia 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Clitellata - SMF 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Mammalia fossil Kleinsäuger - SMF 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Rutgers University, Chrysler Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Herbarium SUNY Oswego 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: United Herbaria of the University and ETH Zurich 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Mycological collection of the United Herbaria of the University and ETH Zurich (Z+ZT) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: IPSP Cypress Multipurpose Clonal Dataset (IPSP-CYPRESS) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: University of Michigan Museum of Zoology, Division of Birds 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Vicia ervilia, Lathyrus cicera, and Panicum virgatum from the Mediterranean basin (ITA463-Vicia) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: The Vascular Plant Collection at the Herbarium Tubingense 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Invertebrata Collection of Institute of Systematics and Evolution of Animals 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Institut Botanic de Barcelona (IBB, CSIC-Ajuntament de Barcelona), BC-Lichen-Werner 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Intermountain Herbarium (fungi, not lichens), Utah State University 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Mushroom Observer 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Garra orontesi, a new species from the Orontes River drainage (Teleostei: Cyprinidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Academy of Natural Sciences of Drexel University - Lichens 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Naturalis Biodiversity Center (NL) - Aves 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: AMNH Invertebrate Paleontology Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Naturalis Biodiversity Center (NL) - Chelicerata and Myriapoda 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Senckenberg's collection management system 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Type herbarium, Göttingen (GOET) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Collection Arachnology SMF 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Collection Crustacea SMF 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Collection Herpetology SMF 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Staatliches Museum für Naturkunde Stuttgart, Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Algaterra Types 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Phytoseiulus persimilis literature occurrences in a predator-prey system: Phytoseiulus persimilis (Acari: Phytoseiidae) and Tetranychus urticae (Acari: Tetranychidae) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Order Rodentia - Family Calomyscidae 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Bird Collection of Museum and Institute of Zoology PAS 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Coleccion Micologica 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Reptiles MZS 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Palaeobiology - Vertebrate Fossils Collection - Non Mammalia - Royal Ontario Museum 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Australian National Insect Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Raccolta Ornitologica Ercole Turati - Picidae di Alfred Malherbe | Ercole Turati's Ornithological Collection - Alfred Malherbe's Picidae 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Living Collection of the Gothenburg Botanical Garden 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: DNA barcoding confirms the validity of Anthidium melanopygum Friese, 1917 stat. nov. (Hymenoptera: Megachilidae) as a distinct species of Western Asia 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: BCCM/MUCL - Agro-food & Environmental Fungal Collection 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: HZI (GBF) Reichenbach Collection of Myxobacteria 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Buffalo Society of Natural Sciences Clinton Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Coleção de Herpetologia (Serpentes) do MZUSP 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Asia-Pacific Dataset 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Palaearctic Osmia bees of the subgenera Hemiosmia, Tergosmia and Erythrosmia (Megachilidae, Osmiini): biology, taxonomy and key to species 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: William & Mary Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Vanderbilt University Herbarium 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: North Carolina State University Vascular Plant Herbarium 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Two hundred years of wild bee research in Egypt: review of the resin and wool-carder bees of the tribe Anthidiini in Egypt (Apoidea: Megachilidae) 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Michigan State University 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Fondazione Cetacea (aggregated per 1-degree cell) 
+Rights as supplied: http://creativecommons.org/licenses/by-nc/4.0/legalcode
+Dataset: Satellite-tracking of loggerhead sea turtles tracked from western Mediterranean 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: CUMV Mammal Collection 
+Rights as supplied: http://creativecommons.org/publicdomain/zero/1.0/legalcode
+Dataset: Biological Resource Center, Department of Biotechnology, National Institute of Technology and Evaluation 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode
+Dataset: Herbarium Senckenbergianum (FR) 
+Rights as supplied: http://creativecommons.org/licenses/by/4.0/legalcode

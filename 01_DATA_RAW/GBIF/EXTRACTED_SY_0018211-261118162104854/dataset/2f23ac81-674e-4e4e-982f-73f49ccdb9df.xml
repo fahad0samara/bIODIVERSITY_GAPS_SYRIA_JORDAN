@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="2f23ac81-674e-4e4e-982f-73f49ccdb9df"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/podyc0</alternateIdentifier>
+        <alternateIdentifier>http://collections.mnhn.fr/ipt/resource?r=mnhn-rs</alternateIdentifier>
+        <alternateIdentifier>http://collections.mnhn.fr/ipt/resource.do?r=mnhn-rs</alternateIdentifier>
+        <alternateIdentifier>2f23ac81-674e-4e4e-982f-73f49ccdb9df</alternateIdentifier>
+        <title>The Scorpiones collection (RS) of the Muséum national d&apos;Histoire naturelle (MNHN - Paris)</title>
+        <creator>
+            <individualName>
+                <surName>MNHN</surName>
+            </individualName>
+            <organizationName>MNHN</organizationName>
+            <positionName>Provider</positionName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Simon</givenName>
+                <surName>Chagnoux</surName>
+            </individualName>
+            <electronicMailAddress>gbifprovider@mnhn.fr</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Mark</givenName>
+                <surName>Judson</surName>
+            </individualName>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Élise-Anne</givenName>
+                <surName>Leguin</surName>
+            </individualName>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <pubDate>
+                2025-07-23
+        </pubDate>
+        <language>FRENCH</language>
+        <abstract>
+            <para>This dataset is the databased part of the Scorpiones from the terrestrial arthropods collections of the Muséum National d&amp;#39;Histoire Naturelle (Paris).
+ 
+				The MNHN scorpion collection is one of the most important in the world, due to a long tradition of work on this group at the museum. The collection began to be formed towards the middle of the 19th century and still contains types of some species described from this period by authors like Audouin, Savigny, Gervais and Guérin-Ménéville. The collection was considerably augmented during the period 1880‒1910 by E. Simon, who described numerous species either collected by himself or received through his extensive network of correspondents. During the 20th century scorpions were studied at the museum by Fage and by his successor, M. Vachon. Since the 1970s, systematic activity on the collection has continued intensively through the work of W. Lourenço, who was a student of Vachon. As a result, the collection is both large and rich, containing an unusually high proportion of type material. In addition to material studied by authors working at the museum, a significant part has come from outside sources, either through gift or exchange. Thus it also contains material studied by authorities such as R.I. Pocock, T. Thorell, K. Kraepelin, W.D. Sissom and V. Fet. The scorpion collection is worldwide in scope, but the best represented regions are tropical South America, North Africa, the Middle East, Western Africa, Madagascar and Southeast Asia. It contains over 9000 lots, including about 700 types, preserved in 80 % alcohol and stored in the museum’s Zoothèque. The collections are made available to external researchers, either through loans or visits, at the discretion of the curator. In cases where neither is feasible, photographic documentation of specimens may be provided on request.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Scorpiones</keyword>
+            <keyword>Types</keyword>
+            <keyword>Arachnida</keyword>
+            <keyword>Scorpion</keyword>
+            <keyword>Taxonomy</keyword>
+            <keyword>Zoology</keyword>
+            <keyword>Arthropods</keyword>
+            <keyword>Specimens</keyword>
+            <keyword>Collections</keyword>
+            <keyword>Arachnology</keyword>
+            <keywordThesaurus>No keyword thesaurus designated</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">http://collections.mnhn.fr/ipt/archive.do?r=mnhn-rs</url>
+            </online>
+        </distribution>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Laurent</givenName>
+                <surName>Albenga</surName>
+            </individualName>
+            <organizationName>MNHN</organizationName>
+            <positionName>Correspondant</positionName>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:53Z</dateStamp>
+                <citation>MNHN, Chagnoux S (2025). The Scorpiones collection (RS) of the Muséum national d&apos;Histoire naturelle (MNHN - Paris). Version 75.422. MNHN - Museum national d&apos;Histoire naturelle. Occurrence dataset https://doi.org/10.15468/podyc0 accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

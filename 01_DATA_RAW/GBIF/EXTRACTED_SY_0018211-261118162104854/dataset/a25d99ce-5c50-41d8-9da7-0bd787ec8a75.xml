@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="a25d99ce-5c50-41d8-9da7-0bd787ec8a75"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/ujwjq3</alternateIdentifier>
+        <alternateIdentifier>52652</alternateIdentifier>
+        <alternateIdentifier>25EFA792-7DA4-4E0D-A69A-12591B8422DE</alternateIdentifier>
+        <alternateIdentifier>B9C560F494E5BA8F4131C5F7853E35BA</alternateIdentifier>
+        <title>Genera of the Asian Catfish Families Sisoridae and Erethistidae (Teleostei: Siluriformes).</title>
+        <creator>
+            <individualName>
+                <surName>Alfred W. Thomson</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <surName>Lawrence M. Page</surName>
+            </individualName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Thomas</givenName>
+                <surName>Stierhof</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Magnolia Press</organizationName>
+            <address>
+                <deliveryPoint>St. Lukes 1346</deliveryPoint>
+                <city>Auckland</city>
+                <country>NEW_ZEALAND</country>
+            </address>
+            <electronicMailAddress>magnolia@mapress.com</electronicMailAddress>
+            <onlineUrl>https://www.mapress.com/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2006-12-31
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Alfred W. Thomson, Lawrence M. Page (2006): Genera of the Asian Catfish Families Sisoridae and Erethistidae (Teleostei: Siluriformes). Zootaxa 1345: 1-96, URL: http://www.zoobank.org/urn:lsid:zoobank.org:pub:25EFA792-7DA4-4E0D-A69A-12591B8422DE</para><para>Abstract</para><para>External morphological traits diagnostic for valid genera in the Asian catfish families Sisoridae and Erethistidae were identified from publications and the examination of specimens. Diagnoses based on external morphological traits are predicted to significantly facilitate taxonomic revisions in these families. Erethistidae contains six valid genera (Ayarnangra, Caelatoglanis, Conta, Erethistes, Erethistoides, Pseudolaguvia) and about 25 species. Sisoridae contains 16 valid genera (Bagarius, Euchiloglanis, Exostoma, Gagata, Glaridoglanis, Glyptosternon, Glyptothorax, Gogangra, Myersglanis, Nangra, Oreoglanis, Parachiloglanis, Pareuchiloglanis, Pseudecheneis, Pseudexostoma, Sisor) and about 144 species. Lists of valid species and their distributions are given for each genus.</para><para>Key words: Ayarnangra, Bagarius, Caelatoglanis, Conta, Erethistes, Erethistoides, Euchiloglanis, Exostoma, Gagata, Glaridoglanis, Glyptosternon, Glyptothorax, Gogangra, Myserglanis, Nangra, Oreoglanis, Parachiloglanis, Pareuchiloglanis, Pseudecheneis, Pseudexostoma, Pseudolaguvia, Sisor</para>
+        </abstract>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/B9C560F494E5BA8F4131C5F7853E35BA</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/B9C560F494E5BA8F4131C5F7853E35BA.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:00Z</dateStamp>
+                <citation>Alfred W. Thomson, Lawrence M. Page, Stierhof T (2006). Genera of the Asian Catfish Families Sisoridae and Erethistidae (Teleostei: Siluriformes).. Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.15468/ujwjq3 accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

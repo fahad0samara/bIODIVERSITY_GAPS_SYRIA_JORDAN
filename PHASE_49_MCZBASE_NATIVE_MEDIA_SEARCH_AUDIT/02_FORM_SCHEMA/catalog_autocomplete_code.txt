@@ -1,0 +1,31 @@
+1415:  *
+1416:  *  @param valueControl the id for a text input that is to be the autocomplete field (without a leading # selector).
+1417:  *  @param idControl the id for a hidden input that is to hold the selected collection_object_id (without a leading # selector).
+1418:  */
+1419: function makeCatalogedItemAutocompleteMeta(valueControl, idControl) { 
+1420: 	$('#'+valueControl).autocomplete({
+1421: 		source: function (request, response) { 
+1422: 			$.ajax({
+1423: 				url: "/specimens/component/search.cfc",
+1424: 				data: { term: request.term, method: 'getCatalogedItemAutocompleteMeta' },
+1425: 				dataType: 'json',
+1426: 				success : function (data) { response(data); },
+1427: 				error : function (jqXHR, textStatus, error) {
+1428: 					handleFail(jqXHR,textStatus,error,"looking up cataloged items");
+1429: 				}
+1430: 			})
+1431: 		},
+1432: 		select: function (event, result) {
+1433: 			$('#'+idControl).val(result.item.id);
+1434: 		},
+1435: 		minLength: 3
+1436: 	}).autocomplete("instance")._renderItem = function(ul,item) { 
+1437: 		// override to display meta with additional information instead of minimal value in picklist.
+1438: 		return $("<li>").append("<span>" + item.meta + "</span>").appendTo(ul);
+1439: 	};
+1440: };
+1441: 
+1442: /** Make a paired hidden id and text name control into an autocomplete locality picker.
+1443:  *
+1444:  *  @param valueControl the id for a text input that is to be the autocomplete field (without a leading # selector).
+1445:  *  @param idControl the id for a hidden input that is to hold the selected collection_object_id (without a leading # selector).

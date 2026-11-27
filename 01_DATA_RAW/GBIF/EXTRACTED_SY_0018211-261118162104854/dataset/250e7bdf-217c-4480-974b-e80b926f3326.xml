@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="250e7bdf-217c-4480-974b-e80b926f3326"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/guphfg</alternateIdentifier>
+        <alternateIdentifier>308381</alternateIdentifier>
+        <alternateIdentifier>FFFE6151D353FFDA972715715227E15A</alternateIdentifier>
+        <title>Freshwater lamprey and fishes of Iran: Reappraisal and updated checklist with a note on Eagderi et al. (2022)</title>
+        <creator>
+            <individualName>
+                <givenName>Golnaz</givenName>
+                <surName>Sayyadzadeh</surName>
+            </individualName>
+            <electronicMailAddress>g.sayyadzadeh92@gmail.com</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-0758-6502</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Hamid Reza</givenName>
+                <surName>Esmaeili</surName>
+            </individualName>
+            <electronicMailAddress>hresmaeili@shirazu.ac.ir</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-9736-397X</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>plazi</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Magnolia Press</organizationName>
+            <address>
+                <deliveryPoint>St. Lukes 1346</deliveryPoint>
+                <city>Auckland</city>
+                <country>NEW_ZEALAND</country>
+            </address>
+            <electronicMailAddress>magnolia@mapress.com</electronicMailAddress>
+            <onlineUrl>https://www.mapress.com/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2024-01-17
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Sayyadzadeh, Golnaz, Esmaeili, Hamid Reza (2024): Freshwater lamprey and fishes of Iran: Reappraisal and updated checklist with a note on Eagderi et al. (2022). Zootaxa 5402 (1): 1-99, DOI: 10.11646/zootaxa.5402.1.1, URL: http://dx.doi.org/10.11646/zootaxa.5402.1.1</para><para>Abstract</para><para>This checklist aims to update the list of the inland fish fauna of Iran including newly described species and also clarify the status of some taxa including some gobies and catfishes which were ignored in the checklist provided by Eagderi et al. (2022). The checklist is arranged by classes, orders, families, and species. In total, 300 species, belonging to 110 genera, 38 families, 23 orders, and three classes were recognized from Iranian basins, with the presence of 11 reported species that need confirmation by specimens. Additional notes about the taxonomy of several taxa are provided in the discussion section.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>gobies</keyword>
+            <keyword>cichlids</keyword>
+            <keyword>taxonomy</keyword>
+            <keyword>catfishes</keyword>
+            <keyword>Freshwater fishes</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/FFFE6151D353FFDA972715715227E15A</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/FFFE6151D353FFDA972715715227E15A.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:48Z</dateStamp>
+                <citation>Sayyadzadeh G, Esmaeili H R, plazi (2024). Freshwater lamprey and fishes of Iran: Reappraisal and updated checklist with a note on Eagderi et al. (2022). Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.15468/guphfg accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

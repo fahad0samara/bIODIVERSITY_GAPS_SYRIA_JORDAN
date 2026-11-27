@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="e3cf293e-ebda-4903-aa6a-680425eb6fed"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.11646/zootaxa.4201.1.1</alternateIdentifier>
+        <alternateIdentifier>37701</alternateIdentifier>
+        <alternateIdentifier>e3cf293e-ebda-4903-aa6a-680425eb6fed</alternateIdentifier>
+        <alternateIdentifier>10.15468/ll5vdl</alternateIdentifier>
+        <alternateIdentifier>3EB08193-954B-49BF-A989-1E73AC070E6B</alternateIdentifier>
+        <alternateIdentifier>593BFF8BFFEDFFE3FF99FF86FFE5FFA6</alternateIdentifier>
+        <title>Butterflies of Guinea-Bissau: VIII. New data, new reports, corrections and biodiversity (Lepidoptera: Papilionoidea)</title>
+        <creator>
+            <individualName>
+                <givenName>António</givenName>
+                <surName>Bivar-De-Sousa</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sasha</givenName>
+                <surName>Vasconcelos</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Luís F.</givenName>
+                <surName>Mendes</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Torben B.</givenName>
+                <surName>Larsen</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jon</givenName>
+                <surName>Baker</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>João L.</givenName>
+                <surName>Guilherme</surName>
+            </individualName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>plazi</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Magnolia Press</organizationName>
+            <address>
+                <deliveryPoint>St. Lukes 1346</deliveryPoint>
+                <city>Auckland</city>
+                <country>NEW_ZEALAND</country>
+            </address>
+            <electronicMailAddress>magnolia@mapress.com</electronicMailAddress>
+            <onlineUrl>https://www.mapress.com/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2016-12-31
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Bivar-De-Sousa, António, Vasconcelos, Sasha, Mendes, Luís F., Larsen, Torben B., Baker, Jon, Guilherme, João L. (2016): Butterflies of Guinea-Bissau: VIII. New data, new reports, corrections and biodiversity (Lepidoptera: Papilionoidea). Zootaxa 4201 (1): 1-77, DOI: 10.11646/zootaxa.4201.1.1</para><para>Abstract</para><para>New records are added to the Papilionoidea of Guinea-Bissau, many of which were obtained within the country’s Protect- ed Areas. Examination of the collected material yielded 9 new genera and 47 new species for the country, significantly increasing the knowledge of local butterfly diversity. 99 genera and 244 species are now known to occur in Guinea-Bissau, representing an increase of almost 20 % in the number of species and 7 % in the genera in relation to previous data. For each species, the studied material, probable abundance and proposed conservation status in the country are reported; some corrections relative to a few previous misidentifications are added. A gazetteer of the prospected localities is included, as well as species’ occurrences within the Protected Areas and previous bibliographic references in Guinea-Bissau. The known geographical range, primary habitat and host-plants of each species/subspecies are also provided.</para><para>Key words: Lepidoptera, new records, faunistics, conservation, West Africa</para>
+        </abstract>
+        <keywordSet>
+            <keyword>conservation</keyword>
+            <keyword>West Africa</keyword>
+            <keyword>Lepidoptera</keyword>
+            <keyword>new records</keyword>
+            <keyword>faunistics</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/593BFF8BFFEDFFE3FF99FF86FFE5FFA6</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/593BFF8BFFEDFFE3FF99FF86FFE5FFA6.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:28Z</dateStamp>
+                <citation>Bivar-De-Sousa A, Vasconcelos S, Mendes L F, Larsen T B, Baker J, Guilherme J L, plazi (2016). Butterflies of Guinea-Bissau: VIII. New data, new reports, corrections and biodiversity (Lepidoptera: Papilionoidea). Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.11646/zootaxa.4201.1.1 accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

@@ -1,0 +1,812 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Christiansen Bahrat' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 21 - 30 of 2457</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Christiansen%20Bahrat&page=1'>1</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Bahrat&page=2'>2</a></li>
+      <li class='active'><a href='#'>3</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Bahrat&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Bahrat&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Bahrat&page=246'>246</a></li>
+      <li class='next'><a href='/fts/search?query=Christiansen%20Bahrat&page=4'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 21 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HLS.LIBR:37919700?n=60' target='_blank'>Index to the NATO Letter, Volume 3 - Part II (August 1st-December 1st). p. 12. 60</a></h3>
+        <!-- Score 6.896303176879883 -->
+        <div class='result_context' style='clear:both'>
+
+CONTENTS
+
+
+- See:
+  FAR EAST
+  UNITED NATIONS
+
+
+<b>CHRISTIANSEN</b>,  Nov.55
+Mr. Christian
+
+<b>CHRISTIANSEN</b>,  Sept.55
+Mr. Ernst
+
+
+CHURCHILL,
+Sir Winston
+
+
+COAL,  IRON
+& STEEL
+
+
+COAL,  IRON
+& STEEL
+
+
+COLLINS,
+General J.L.
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 22 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41467598?n=1171' target='_blank'>Polk&#039;s dental register and directory of the United States and Canada. 1917.  1171</a></h3>
+        <!-- Score 6.856776237487793 -->
+        <div class='result_context' style='clear:both'>
+
+CRESCENT 
+
+ALLOY 
+
+
+
+
+
+, l;gister and directory 
+
+
+
+(1917) 
+
+
+
+1173 
+
+
+
+Cheney Joseph E 437 
+
+Cheney J O 347 
+
+Cheney Roy E 345 
+
+Cheney Wm G 351 
+
+Chenoweth Alfred W 218 
+
+Chenoweth Joseph D 279 
+
+Chenoweth Leslie S 929 
+Chenoweth Worthington 
+
+997 
+
+Cherault Leonard D 379 
+
+Cherkoss Edward 155 
+Chernovsky Andrew B 435 
+
+Chernovsky Nathan 435 
+
+Cherrington Emerson E 
+
+228 
+
+Cherry Charles E 709 
+
+Cherry Henry A 399 
+
+Cherry Joseph B 171 
+
+Cherry J Roy 880 
+
+Cherry Louis A 667 
+
+Cherry Wm W 543 
+Cherryholmes Charles C 
+
+763 
+
+Chertok Moses A 418 
+
+Chesbro Ellis J 754 
+
+Chapman Leroy M 490 
+
+Chesebro Miles B 334 
+
+Chess Neuman 631 
+
+Chesser Page P A 167 
+
+Chessrown James H 785 
+
+Chester Cary R 418 
+
+Chester H Coryell 418 
+
+Chester Hubert M 644 
+
+Chester John 649 
+
+Chester Wm E 776 
+
+Chesterfield Alban P 466 
+
+Chesterfield Arthur 660 
+
+Chestman Israel 667 
+
+Chestnut Earl E 827 
+
+Chestnut James A 736 
+
+Chestnut Philip S 770 
+
+Chestnut O Lee 199 
+
+Chestnutt Edwin J 228 
+
+Chetlain Maurice L 228 
+
+Chevalier F Albert 1107 
+
+Chevigny Gilbert A 559 
+
+Chevigny Henry H 433 
+
+Chevremont Emilio S 1042 
+
+Chew Wm E 306 
+
+Chew W Ernest 562 
+
+Chewning George H 963 
+
+Chicherio Francis A 667 
+
+Chichester Arthur S 561 
+
+Chichester Harvey N 631 
+
+Chickering Joseph C 366 
+
+Chidester Francis H 774 
+
+Chilcott Arthur J 395 
+
+Chilcott Langdon S 389 
+
+
+
+Child Charles C 602 
+
+Child Harry B 496 
+
+Childerhose Arthur D 1092 
+
+Childers John C 513 
+
+Childers LeRoy 302 
+
+Childs Audley E 521 
+
+Childs Frank A 349 
+
+Childs George 1118 
+
+Childs Henry M 631 
+
+Childs Lowell 709 
+
+Childs Ralph S 280 
+
+Childs Theron B 228 
+
+Childs Wm A 442 
+
+Childs W Bentley 195 
+
+Childs W J 204 
+
+Chiles C Dwight 70 
+
+Chiles John G 372 
+
+Chiles J W 538 
+
+Chilson Henry L 180 
+
+Chilton Jesse 111 
+
+Chilton W W 617 
+
+Chinberg Harry S 228 
+
+Chinn Howard T 145 
+
+Chinn Wm C 780 
+
+Chinneck Wm H 1050 
+
+Chipman Frank M 393 
+
+Chipman Fred J 393 
+
+Chipp Elvin D 657 
+
+Chipps Henry D 511 
+
+Chisholm Allison 478 
+
+Chisholm A Arthur 121 
+
+Chisholm Frank R 114 
+
+Chisholm James C 80 
+
+Chisholm John G 73 
+
+Chisholm Lester D 436 
+
+Chisholm Patrick D 70 
+
+Chisholm Samuel S 69 
+
+Chisholm Wm R 74 
+
+Chisholm Wm W 890 
+
+Chism Matt H 932 
+
+Chismore Harry J 131 
+
+Chitterling Nelson M 599 
+
+Chitty Clyde E 320 
+
+Chivers Roland M 436 
+
+Chivers Thomas H 445 
+
+Choate Wm M 330 
+
+Chodos Maxwell P 667 
+
+Chollette Frank J 570 
+
+Christ Chalmers L 611 
+
+Chriselius John T 466 
+
+Christensen C H 191 
+
+Christensen Atlantic 947 
+
+Christensen Edgar 737 
+Christensen Francis W 
+
+805 
+
+Christensen Gustavus A 
+
+106 
+Christensen Harold D 948 
+
+
+
+Christensen Karl M 
+Christensen Martin L 
+Christensen Nels C 
+Christensen Paul C 
+Christensen Thomas 
+
+Christenson J C 
+Christenson John C 
+Christian George R 
+Christian Herbert F 
+Christian John J 
+Christian John J 
+Christian Wilson Y 
+<b>Christiansen</b> Edward 
+
+<b>Christiansen</b> Gust D 
+<b>Christiansen</b> Herbert 
+
+<b>Christiansen</b> John F 
+<b>Christiansen</b> Walter 
+
+Christianson Oliver J 
+Christie Arthur H 
+Christie Bert L 
+Christie David R 
+Christie George E 
+Christie Herbert F 
+Christie John E 
+Christie Joseph 
+Christie Leslie M 
+Christie Reginald P 
+Christie R P' 
+Christin Charles A 
+Christman George 
+Christman Tyrus 
+Christmann George A 
+Christofferson Karl 
+Christopher Carl J 
+Christopher Claude R 
+Christopher Frederick 
+
+
+
+950 
+
+1020 
+
+574 
+
+947 
+
+S 
+
+228 
+
+654 
+
+699 
+
+613 
+
+754 
+
+631 
+
+631 
+
+609 
+
+W 
+
+734 
+
+504 
+
+F 
+
+948 
+950 
+P 
+
+228 
+106 
+481 
+337 
+602 
+610 
+1064 
+950 
+433 
+829 
+808 
+1056 
+228 
+434 
+171 
+228 
+484 
+228 
+632 
+W 
+418 
+Christopher Joseph L 453 
+Christopher Joseph L 418 
+Christopher L Urban 418 
+Christy Ralph L 527 
+
+Christy Robert R 877 
+
+Chromaster Edward J 
+
+1014 
+Chubbuck Charles W 1025 
+Chulock Aaron W 228 
+
+Chulock Joseph W 228 
+Chun Karn Tu 1033 
+
+Chunn Thomas M 171 
+
+Church Alan 1063 
+
+Church Arthur R 310 
+
+Church Charles A 167 
+
+Church Charles A 709 
+
+Church Clyde P 993 
+
+
+
+CHESTER T. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 23 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:899975?n=346' target='_blank'>NAVNEREGISTER. page 340. 346</a></h3>
+        <!-- Score 6.853646278381348 -->
+        <div class='result_context' style='clear:both'>Christensen, R. V., 181. 
+Borehsenius, H., 26, 28, 34, 36, 70, 181. <b>Christiansen</b>, F. Melius, 280. 
+Borchsenius, J. W., 82, 181. <b>Christiansen</b>, 11. J., 154. 
+Borgersen, Axel, 165. <b>Christiansen</b>, Lars, 280. 
+Borrevik, B. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 24 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:30457468?n=37' target='_blank'>35te Aargang. Nr. 2. Den 15de Oktober 1885. page 30. 37</a></h3>
+        <!-- Score 6.839027404785156 -->
+        <div class='result_context' style='clear:both'>F. Hintze, C. Andersen og 
+Pr-es. <b>Christiansen</b>. En god Aand var 
+tilstede, og kraftige Vidnesbyld bleue aflagte 
+om Sandheden. 
+Mandag Formiddag Kl. 10. Pres. 
+<b>Christiansen</b> aabnede Forsamlingen med 
+nogle faa Bemerkninger, hvorpå« han 
+overlod Tiden til de andre BrUdre. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 25 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:795363?n=426' target='_blank'>1913. DECISIONS OF COURTS AFFECTING LABOR. DECISIONS UNDER STATUTE LAW. page 235. 426</a></h3>
+        <!-- Score 6.839027404785156 -->
+        <div class='result_context' style='clear:both'>The team and wagor 
+belonged to one Rennie, who hired <b>Christiansen</b> to drive the same 
+and then let the services of man and team to McLellan. While employed 
+in hauling under the direct supervision of McLellan, injuries 
+were received by <b>Christiansen</b> for which damages w r ere claimed 
+Judgment was rendered against McLellan in the superior court oi 
+King County, whereupon he appealed, the appeal resulting in the 
+judgment of the lower court being affirmed. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 26 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:15790240?n=306' target='_blank'>Hamburg (Germany). Oberschulbehorde. Sektion fur die Wissenschaftlichen Anstalten. Jahrbuch der Hamburgischen Wissenschaftlichen Anstalten. 9. (1891).  306</a></h3>
+        <!-- Score 6.823250770568848 -->
+        <div class='result_context' style='clear:both'>Ob bei der Mischung oder Verbindung jener TcilchcMi eine 
+
+
+
+M <b>Christiansen</b>, Wied. Ann. 23. 305. 1884. 
+-; Zehnder, Wied. Ann. 34. 117. 1888. 
+
+6 
+
+
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 27 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:RAD.SCHL:105160471?n=50' target='_blank'>Anna Chennault Papers. Writings and Speeches. Speaking engagements: correspondence, 1964-1965. MC 552, folder 30.9. Schlesinger Library, Radcliffe Institute, Harvard University, Cambridge, Mass.  50</a></h3>
+        <!-- Score 6.823250770568848 -->
+        <div class='result_context' style='clear:both'>Mr. <b>Christiansen</b>, who
+spoke to use several years ago, will give us the latest
+information on decorating trends and ideas. His talk
+will cover these points:
+
+1. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 28 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:27832288?n=7' target='_blank'>[Front Matter]. 7</a></h3>
+        <!-- Score 6.7432861328125 -->
+        <div class='result_context' style='clear:both'>
+PHILOSOPHIE 
+DER KUNST 
+BRODER <b>CHRISTIANSEN</b> 
+♦ 
+s </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 29 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:20052884?n=78' target='_blank'>The Canadian field-naturalist. v.85 (1971).  78</a></h3>
+        <!-- Score 6.741879940032959 -->
+        <div class='result_context' style='clear:both'>66 
+
+
+
+The Canadian Field-Naturalist 
+
+
+
+Vol. 85 
+
+
+
+the east side of the bog. They were identified by 
+Dr. Kenneth <b>Christiansen</b>, Grinnell College, Grin- 
+nell, Iowa, as Hypogastnira harveyi Folsom. Some 
+specimens were kept by Dr. <b>Christiansen</b> and 
+others have been deposited in the collections of 
+the Department of Zoology, University of Western 
+Ontario. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 30 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:4907378?n=144' target='_blank'>34te Aargang. Nr. 9. Den 1ste Februar 1885. page 144. 144</a></h3>
+        <!-- Score 6.729060173034668 -->
+        <div class='result_context' style='clear:both'>O, Hansens SM, var han det forste Drengebarn fM i Skandinavien nf 
+Forceld« i Menigheden. Hans Fader, Mldste C, <b>Christiansen</b>, arbejder for Tiden 
+i Aarhus Konference. Den 2den December 1876 ankom John E, <b>Christiansen</b> hertil 
+Skandinavien paa Mission, og i omtrent to Aar arbejdede han i Aalborg Konference 
+med stor Nidkjcerhed for Evongeliets Udbredelse, Han forstod at vinde de 
+Helliges Kjcerlighed og Agtelse, og vor Midlet i Herrens Hnnnd til nt bringe Mange 
+til Sundheds Erljendelse. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Christiansen%20Bahrat&page=1'>1</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Bahrat&page=2'>2</a></li>
+      <li class='active'><a href='#'>3</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Bahrat&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Bahrat&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Bahrat&page=246'>246</a></li>
+      <li class='next'><a href='/fts/search?query=Christiansen%20Bahrat&page=4'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

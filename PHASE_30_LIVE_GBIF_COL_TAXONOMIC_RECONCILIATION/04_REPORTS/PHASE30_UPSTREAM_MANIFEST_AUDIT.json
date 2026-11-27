@@ -1,0 +1,65 @@
+[
+  {
+    "phase": 20,
+    "manifest_exists": true,
+    "listed": 11,
+    "verified": 11,
+    "failures": []
+  },
+  {
+    "phase": 21,
+    "manifest_exists": true,
+    "listed": 12,
+    "verified": 12,
+    "failures": []
+  },
+  {
+    "phase": 22,
+    "manifest_exists": true,
+    "listed": 21,
+    "verified": 21,
+    "failures": []
+  },
+  {
+    "phase": 24,
+    "manifest_exists": true,
+    "listed": 23,
+    "verified": 23,
+    "failures": []
+  },
+  {
+    "phase": 25,
+    "manifest_exists": true,
+    "listed": 4,
+    "verified": 4,
+    "failures": []
+  },
+  {
+    "phase": 26,
+    "manifest_exists": true,
+    "listed": 5,
+    "verified": 5,
+    "failures": []
+  },
+  {
+    "phase": 27,
+    "manifest_exists": true,
+    "listed": 4,
+    "verified": 4,
+    "failures": []
+  },
+  {
+    "phase": 28,
+    "manifest_exists": true,
+    "listed": 5,
+    "verified": 5,
+    "failures": []
+  },
+  {
+    "phase": 29,
+    "manifest_exists": true,
+    "listed": 7,
+    "verified": 7,
+    "failures": []
+  }
+]

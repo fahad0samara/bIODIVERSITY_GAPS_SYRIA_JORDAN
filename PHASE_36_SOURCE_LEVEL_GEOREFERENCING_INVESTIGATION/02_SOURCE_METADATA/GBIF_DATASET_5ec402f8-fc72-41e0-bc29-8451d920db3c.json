@@ -1,0 +1,520 @@
+{
+  "url": "https://api.gbif.org/v1/dataset/5ec402f8-fc72-41e0-bc29-8451d920db3c",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:39.725362+00:00",
+  "data": {
+    "key": "5ec402f8-fc72-41e0-bc29-8451d920db3c",
+    "installationKey": "17a83780-3060-4851-9d6f-029d5fcb81c9",
+    "publishingOrganizationKey": "be281c7f-7c79-4152-886d-306804ad4d8c",
+    "doi": "10.15468/tbwj99",
+    "version": "1.113",
+    "external": false,
+    "numConstituents": 0,
+    "type": "OCCURRENCE",
+    "subtype": "SPECIMEN",
+    "title": "Trinity College Dublin Herbarium",
+    "description": "\n            Herbarium specimen data from the herbarium of Trinity College Dublin.\n        ",
+    "language": "eng",
+    "homepage": "https://www.tcd.ie/botany/facilities/herbarium/",
+    "citation": {
+      "text": "Moonlight P (2026). Trinity College Dublin Herbarium. Version 1.113. Trinity College Dublin herbarium. Occurrence dataset https://doi.org/10.15468/tbwj99 accessed via GBIF.org on 2026-11-26.",
+      "citationProvidedBySource": false
+    },
+    "contactsCitation": [
+      {
+        "key": 7693116,
+        "abbreviatedName": "Moonlight P",
+        "firstName": "Peter",
+        "lastName": "Moonlight",
+        "roles": [
+          "ORIGINATOR"
+        ],
+        "userId": [
+          "https://orcid.org/0000-0003-4342-2089"
+        ]
+      }
+    ],
+    "lockedForAutoUpdate": false,
+    "createdBy": "be281c7f-7c79-4152-886d-306804ad4d8c",
+    "modifiedBy": "crawler.gbif.org",
+    "created": "2025-09-05T10:33:03.811+00:00",
+    "modified": "2026-11-25T20:44:40.947+00:00",
+    "contacts": [
+      {
+        "key": 7693116,
+        "type": "ORIGINATOR",
+        "primary": true,
+        "userId": [
+          "https://orcid.org/0000-0003-4342-2089"
+        ],
+        "firstName": "Peter",
+        "lastName": "Moonlight",
+        "position": [
+          "Herbarium Curator"
+        ],
+        "email": [
+          "moonligp@tcd.ie"
+        ],
+        "phone": [],
+        "homepage": [
+          "https://www.tcd.ie/botany/people/academic/moonligp/"
+        ],
+        "organization": "Trinity College Dublin Herbarium",
+        "address": [
+          "Trinity College Dublin Herbarium, Botany, School of Natural Sciences, Trinity College Dublin"
+        ],
+        "city": "Dublin",
+        "province": "Dublin",
+        "country": "IE",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-25T20:44:40.923+00:00",
+        "modified": "2026-11-25T20:44:40.923+00:00"
+      },
+      {
+        "key": 7693117,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": true,
+        "userId": [
+          "https://orcid.org/0000-0003-4342-2089"
+        ],
+        "firstName": "Peter",
+        "lastName": "Moonlight",
+        "position": [
+          "Herbarium Curator"
+        ],
+        "email": [
+          "moonligp@tcd.ie"
+        ],
+        "phone": [],
+        "homepage": [
+          "https://www.tcd.ie/botany/people/academic/moonligp/"
+        ],
+        "organization": "Trinity College Dublin Herbarium",
+        "address": [
+          "Trinity College Dublin Herbarium, Botany, School of Natural Sciences, Trinity College Dublin"
+        ],
+        "city": "Dublin",
+        "province": "Dublin",
+        "country": "IE",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-25T20:44:40.925+00:00",
+        "modified": "2026-11-25T20:44:40.925+00:00"
+      },
+      {
+        "key": 7693118,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": false,
+        "userId": [],
+        "firstName": "Madison",
+        "lastName": "Windsor",
+        "position": [
+          "Digitisation Manager"
+        ],
+        "email": [
+          "madison.widsor@tcd.ie"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "Trinity College Dublin Herbarium",
+        "address": [
+          "Trinity College Dublin Herbarium, Botany, School of Natural Sciences, Trinity College Dublin"
+        ],
+        "city": "Dublin",
+        "province": "Dublin",
+        "country": "IE",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-25T20:44:40.927+00:00",
+        "modified": "2026-11-25T20:44:40.927+00:00"
+      }
+    ],
+    "endpoints": [
+      {
+        "key": 1343798,
+        "type": "DWC_ARCHIVE",
+        "url": "https://cloud.gbif.org/eca/archive.do?r=tcd_herbarium",
+        "createdBy": "be281c7f-7c79-4152-886d-306804ad4d8c",
+        "modifiedBy": "be281c7f-7c79-4152-886d-306804ad4d8c",
+        "created": "2026-11-25T20:43:38.307+00:00",
+        "modified": "2026-11-25T20:43:38.307+00:00",
+        "machineTags": []
+      },
+      {
+        "key": 1343797,
+        "type": "EML",
+        "url": "https://cloud.gbif.org/eca/eml.do?r=tcd_herbarium",
+        "createdBy": "be281c7f-7c79-4152-886d-306804ad4d8c",
+        "modifiedBy": "be281c7f-7c79-4152-886d-306804ad4d8c",
+        "created": "2026-11-25T20:43:38.254+00:00",
+        "modified": "2026-11-25T20:43:38.254+00:00",
+        "machineTags": []
+      }
+    ],
+    "machineTags": [
+      {
+        "key": 33705588,
+        "namespace": "crawler.gbif.org",
+        "name": "crawl_attempt",
+        "value": "120",
+        "createdBy": "crawler.gbif.org",
+        "created": "2026-11-25T20:44:38.411+00:00"
+      },
+      {
+        "key": 33129766,
+        "namespace": "pipelines.gbif.org",
+        "name": "allowCoordinatesFlipping",
+        "value": "true",
+        "createdBy": "MattBlissett",
+        "created": "2026-10-08T14:15:55.022+00:00"
+      }
+    ],
+    "tags": [],
+    "identifiers": [
+      {
+        "key": 447699,
+        "type": "UUID",
+        "identifier": "5ec402f8-fc72-41e0-bc29-8451d920db3c",
+        "createdBy": "crawler.gbif.org",
+        "created": "2025-09-08T12:01:16.290+00:00",
+        "primary": false
+      },
+      {
+        "key": 447652,
+        "type": "URL",
+        "identifier": "https://cloud.gbif.org/eca/resource?r=tcd_herbarium",
+        "createdBy": "crawler.gbif.org",
+        "created": "2025-09-05T18:50:25.708+00:00",
+        "primary": false
+      }
+    ],
+    "comments": [],
+    "bibliographicCitations": [],
+    "curatorialUnits": [],
+    "taxonomicCoverages": [
+      {
+        "coverages": [
+          {
+            "scientificName": "Bryophyta",
+            "rank": {
+              "verbatim": "phylum",
+              "interpreted": "PHYLUM"
+            }
+          },
+          {
+            "scientificName": "Marchantiophyta",
+            "rank": {
+              "verbatim": "phylum",
+              "interpreted": "PHYLUM"
+            }
+          },
+          {
+            "scientificName": "Anthocerotophyta",
+            "rank": {
+              "verbatim": "phylum",
+              "interpreted": "PHYLUM"
+            }
+          },
+          {
+            "scientificName": "Anthocerotopsida",
+            "rank": {
+              "verbatim": "class",
+              "interpreted": "CLASS"
+            }
+          },
+          {
+            "scientificName": "Angiosperms",
+            "rank": {
+              "verbatim": "phylum",
+              "interpreted": "PHYLUM"
+            }
+          },
+          {
+            "scientificName": "Bryopsida",
+            "rank": {
+              "verbatim": "class",
+              "interpreted": "CLASS"
+            }
+          },
+          {
+            "scientificName": "Ginkgoopsida",
+            "rank": {
+              "verbatim": "class",
+              "interpreted": "CLASS"
+            }
+          },
+          {
+            "scientificName": "Chromista",
+            "rank": {
+              "verbatim": "kingdom",
+              "interpreted": "KINGDOM"
+            }
+          },
+          {
+            "scientificName": "Lycopodiophyta",
+            "rank": {
+              "verbatim": "phylum",
+              "interpreted": "PHYLUM"
+            }
+          },
+          {
+            "scientificName": "Cyanobacteria",
+            "rank": {
+              "verbatim": "phylum",
+              "interpreted": "PHYLUM"
+            }
+          },
+          {
+            "scientificName": "Cycadophyta",
+            "rank": {
+              "verbatim": "phylum",
+              "interpreted": "PHYLUM"
+            }
+          },
+          {
+            "scientificName": "Polypodiopsida",
+            "rank": {
+              "verbatim": "class",
+              "interpreted": "CLASS"
+            }
+          },
+          {
+            "scientificName": "Florideophyceae",
+            "rank": {
+              "verbatim": "class",
+              "interpreted": "CLASS"
+            }
+          },
+          {
+            "scientificName": "Jungermanniopsida",
+            "rank": {
+              "verbatim": "class",
+              "interpreted": "CLASS"
+            }
+          },
+          {
+            "scientificName": "Phaeophyceae",
+            "rank": {
+              "verbatim": "class",
+              "interpreted": "CLASS"
+            }
+          },
+          {
+            "scientificName": "Rhodophyta",
+            "rank": {
+              "verbatim": "phylum",
+              "interpreted": "PHYLUM"
+            }
+          },
+          {
+            "scientificName": "Charophyta",
+            "rank": {
+              "verbatim": "phylum",
+              "interpreted": "PHYLUM"
+            }
+          },
+          {
+            "scientificName": "Trebouxiophyceae",
+            "rank": {
+              "verbatim": "class",
+              "interpreted": "CLASS"
+            }
+          },
+          {
+            "scientificName": "Chlorophyta",
+            "rank": {
+              "verbatim": "phylum",
+              "interpreted": "PHYLUM"
+            }
+          },
+          {
+            "scientificName": "Lycopodiopsida",
+            "rank": {
+              "verbatim": "class",
+              "interpreted": "CLASS"
+            }
+          },
+          {
+            "scientificName": "Heterokontophyta",
+            "rank": {
+              "verbatim": "phylum",
+              "interpreted": "PHYLUM"
+            }
+          },
+          {
+            "scientificName": "Cyanophyceae",
+            "rank": {
+              "verbatim": "class",
+              "interpreted": "CLASS"
+            }
+          },
+          {
+            "scientificName": "Pinopsida",
+            "rank": {
+              "verbatim": "class",
+              "interpreted": "CLASS"
+            }
+          },
+          {
+            "scientificName": "Bangiophyceae",
+            "rank": {
+              "verbatim": "class",
+              "interpreted": "CLASS"
+            }
+          },
+          {
+            "scientificName": "Sphagnopsida",
+            "rank": {
+              "verbatim": "class",
+              "interpreted": "CLASS"
+            }
+          },
+          {
+            "scientificName": "Plantae",
+            "rank": {
+              "verbatim": "kingdom",
+              "interpreted": "KINGDOM"
+            }
+          },
+          {
+            "scientificName": "Chlorophyceae",
+            "rank": {
+              "verbatim": "class",
+              "interpreted": "CLASS"
+            }
+          },
+          {
+            "scientificName": "Ginkgophyta",
+            "rank": {
+              "verbatim": "phylum",
+              "interpreted": "PHYLUM"
+            }
+          },
+          {
+            "scientificName": "Ulvophyceae",
+            "rank": {
+              "verbatim": "class",
+              "interpreted": "CLASS"
+            }
+          },
+          {
+            "scientificName": "Bacillariophyceae",
+            "rank": {
+              "verbatim": "class",
+              "interpreted": "CLASS"
+            }
+          },
+          {
+            "scientificName": "Cycadopsida",
+            "rank": {
+              "verbatim": "class",
+              "interpreted": "CLASS"
+            }
+          },
+          {
+            "scientificName": "Pinophyta",
+            "rank": {
+              "verbatim": "phylum",
+              "interpreted": "PHYLUM"
+            }
+          },
+          {
+            "scientificName": "Polypodiophyta",
+            "rank": {
+              "verbatim": "phylum",
+              "interpreted": "PHYLUM"
+            }
+          },
+          {
+            "scientificName": "Bacteria",
+            "rank": {
+              "verbatim": "kingdom",
+              "interpreted": "KINGDOM"
+            }
+          }
+        ]
+      }
+    ],
+    "geographicCoverages": [
+      {
+        "description": "Global Coverage",
+        "boundingBox": {
+          "minLatitude": -90.0,
+          "maxLatitude": 90.0,
+          "minLongitude": -180.0,
+          "maxLongitude": 180.0,
+          "globalCoverage": true
+        }
+      }
+    ],
+    "temporalCoverages": [],
+    "keywordCollections": [
+      {
+        "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml",
+        "keywords": [
+          "Occurrence"
+        ]
+      },
+      {
+        "thesaurus": "GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml",
+        "keywords": [
+          "Specimen"
+        ]
+      }
+    ],
+    "project": {
+      "title": "Transforming Trinity's Herbarium",
+      "contacts": [
+        {
+          "type": "CURATOR",
+          "primary": false,
+          "userId": [
+            "https://orcid.org/0000-0003-4342-2089"
+          ],
+          "firstName": "Peter",
+          "lastName": "Moonlight",
+          "position": [],
+          "email": [],
+          "phone": [],
+          "homepage": [],
+          "address": []
+        }
+      ],
+      "funding": "National Parks and Wildlife Service",
+      "awards": [],
+      "relatedProjects": []
+    },
+    "samplingDescription": {
+      "studyExtent": "This resource will cover the full extent of the specimens in Trinity College Dublin herbarium, a global herbarium with specimens dating back to the 18th century.",
+      "sampling": "Our digitistion has begun with the vascular plants of Britain and Ireland, followed by the world vascular plant collection.",
+      "methodSteps": [
+        "Our herbarium digitistaion is a three step process; (1) specimens are barcoded and databased to MIDS level 1; (2) specimens are imaged; and (3) specimens are databased to MIDS level 2."
+      ]
+    },
+    "countryCoverage": [],
+    "collections": [
+      {
+        "name": "Trinity College Dublin Herbarium",
+        "curatorialUnits": []
+      }
+    ],
+    "dataDescriptions": [],
+    "dataLanguage": "eng",
+    "acknowledgements": "The ongoing digitisation of Trinity College Dublin herbarium is funded by the National Parks and Wildlife Service under the project Transforming Trinity's Herbarium.",
+    "pubDate": "2026-11-25T00:00:00.000+00:00",
+    "maintenanceUpdateFrequency": "MONTHLY",
+    "maintenanceDescription": "",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "dwca": {
+      "coreType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+      "extensions": [
+        "http://rs.tdwg.org/dwc/terms/Identification"
+      ],
+      "modified": "2026-11-25T20:44:40.855+00:00"
+    },
+    "approximateCounts": {
+      "occurrenceCount": 96553
+    }
+  }
+}

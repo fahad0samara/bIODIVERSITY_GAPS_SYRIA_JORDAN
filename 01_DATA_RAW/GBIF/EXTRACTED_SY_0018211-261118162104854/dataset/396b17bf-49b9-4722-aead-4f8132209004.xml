@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="396b17bf-49b9-4722-aead-4f8132209004"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/5g949j</alternateIdentifier>
+        <alternateIdentifier>308798</alternateIdentifier>
+        <alternateIdentifier>FFC0FFE8FFA44462FFB85F5F9B22FFE7</alternateIdentifier>
+        <title>Middle East Caridina (Decapoda: Atyidae): Redescription of C. fossarum Heller, 1862, description of three new species, and remarks on the status of C. syriaca Bouvier, 1904 and C. babaulti basrensis Al-Adhub &amp; Hamzah, 1987</title>
+        <creator>
+            <individualName>
+                <givenName>Werner</givenName>
+                <surName>Klotz</surName>
+            </individualName>
+            <electronicMailAddress>wklotz@aon.at</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Thomas</givenName>
+                <surName>von Rintelen</surName>
+            </individualName>
+            <electronicMailAddress>thomas.vonrintelen@mfn.berlin</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Magdalini</givenName>
+                <surName>Christodoulou</surName>
+            </individualName>
+            <electronicMailAddress>magchris@gmail.com</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>guilherme</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <pubDate>
+                2019-11-30
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Klotz, Werner, von Rintelen, Thomas, Christodoulou, Magdalini (2019): Middle East Caridina (Decapoda: Atyidae): Redescription of C. fossarum Heller, 1862, description of three new species, and remarks on the status of C. syriaca Bouvier, 1904 and C. babaulti basrensis Al-Adhub &amp; Hamzah, 1987. Zoologischer Anzeiger 283: 161-185, DOI: 10.1016/j.jcz.2019.08.008, URL: https://doi.org/10.1016/j.jcz.2019.08.008</para><para>A B S T R A C T</para><para>The most species-rich genus, Caridina, of the shrimp family Atyidae is broadly distributed throughout five biogeographic realms, with the Indo-Malayan realm being the centre of its distributional range. Due to the scarcity of studies, very little is known regarding the Middle East species, which are placed on the north-western edge of the genus’ distribution. Numerous museum specimens from across the entire range of Caridina in the Middle East were thus analysed using morphological characters and mitochondrial sequences (16S) in order to gain insight into the biodiversity of the genus in the region. Consequently, the present study describes three new atyid species of the genus Caridina H. Milne Edwards, 1837, Caridina enbilului sp. nov., Caridina enkii sp. nov. and Caridina shahrazadae sp. nov. from freshwater habitats of Syria, Iraq and Iran respectively. Furthermore, Caridina fossarum Heller, 1862 is redescribed, while the taxonomic status of Caridina syriaca Bouvier, 1904 and Caridina babaulti basrensis Al-Adhub &amp; Hamzah, 1987 is discussed and the latter synonymized with Caridina fernandoi Arudpragasam &amp; Costa, 1962. C. shahrazadae sp. nov. differs from its congener C. fossarum by the reduced branchial formula of the latter species, the absence of an appendix interna at the endopod of the male&amp;#39;s first pleopod, and the lack of a prominent sexual dimorphism on the propodus of the third and fourth pereiopods. C. enbilului sp. nov. differs from C. fossarum in the same characters as C. shahrazadae sp. nov., while from the latter species C. enbilului sp. nov. is different in showing a distinct tooth on the pterygostomial margin of the carapace, by a well-developed arthrobranch on the first pereiopod, a welldeveloped podobranch on the second maxilliped and a more slender endopod of the male&amp;#39;s first pleopod. C. enkii sp. nov. can be distinguished from C. fossarum by the more developed sexual appendages of male specimens as well as more slender pereiopods. In addition, the genetic analysis supports the existence of multiple species in the Middle East, while their phylogenetic relationships and their geographic distribution are described.</para><para>© 2019 Elsevier GmbH. All rights reserved.</para>
+        </abstract>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/FFC0FFE8FFA44462FFB85F5F9B22FFE7</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/FFC0FFE8FFA44462FFB85F5F9B22FFE7.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:41Z</dateStamp>
+                <citation>Klotz W, von Rintelen T, Christodoulou M, guilherme (2019). Middle East Caridina (Decapoda: Atyidae): Redescription of C. fossarum Heller, 1862, description of three new species, and remarks on the status of C. syriaca Bouvier, 1904 and C. babaulti basrensis Al-Adhub &amp; Hamzah, 1987. Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.15468/5g949j accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

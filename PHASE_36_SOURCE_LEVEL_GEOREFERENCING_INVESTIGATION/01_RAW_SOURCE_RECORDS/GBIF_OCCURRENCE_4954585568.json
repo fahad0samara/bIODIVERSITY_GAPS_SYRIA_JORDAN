@@ -1,0 +1,365 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/4954585568",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:41.689214+00:00",
+  "data": {
+    "key": 4954585568,
+    "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+    "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "datasetCategory": [
+      "CitizenScience"
+    ],
+    "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+    "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "publishingCountry": "GB",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-19T00:42:59.795+00:00",
+    "lastParsed": "2026-11-19T21:14:19.826+00:00",
+    "crawlId": 615,
+    "projectId": "https://www.inaturalist.org/projects/io-database",
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/440901514/original.jpeg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/440901514",
+          "http://purl.org/dc/terms/rightsHolder": "Ziad Aleissa",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "440901514",
+          "http://purl.org/dc/terms/creator": "Ziad Aleissa",
+          "http://purl.org/dc/terms/created": "2024-10-11T11:45:30Z",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/440901625/original.jpeg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/440901625",
+          "http://purl.org/dc/terms/rightsHolder": "Ziad Aleissa",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "440901625",
+          "http://purl.org/dc/terms/creator": "Ziad Aleissa",
+          "http://purl.org/dc/terms/created": "2024-10-11T11:45:30Z",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/440901652/original.jpeg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/440901652",
+          "http://purl.org/dc/terms/rightsHolder": "Ziad Aleissa",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "440901652",
+          "http://purl.org/dc/terms/creator": "Ziad Aleissa",
+          "http://purl.org/dc/terms/created": "2024-10-11T11:45:30Z",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/440901687/original.jpeg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/440901687",
+          "http://purl.org/dc/terms/rightsHolder": "Ziad Aleissa",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "440901687",
+          "http://purl.org/dc/terms/creator": "Ziad Aleissa",
+          "http://purl.org/dc/terms/created": "2024-10-11T11:45:30Z",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "5ZLQ4",
+          "name": "Colias croceus (Geoffroy, 1785)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Geoffroy, 1785)",
+          "genericName": "Colias",
+          "specificEpithet": "croceus",
+          "formattedName": "<i>Colias</i> <i>croceus</i> (Geoffroy, 1785)"
+        },
+        "acceptedUsage": {
+          "key": "5ZLQ4",
+          "name": "Colias croceus (Geoffroy, 1785)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Geoffroy, 1785)",
+          "genericName": "Colias",
+          "specificEpithet": "croceus",
+          "formattedName": "<i>Colias</i> <i>croceus</i> (Geoffroy, 1785)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "B6L67",
+            "name": "Lepidoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "5G9",
+            "name": "Papilionoidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "625MK",
+            "name": "Pieridae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3S9M",
+            "name": "Colias",
+            "rank": "GENUS"
+          },
+          {
+            "key": "5ZLQ4",
+            "name": "Colias croceus",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND",
+          "TAXON_MATCH_FUZZY"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "5137612",
+          "name": "Colias croceus (Geoffroy, 1785)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Geoffroy, 1785)",
+          "genericName": "Colias",
+          "specificEpithet": "croceus",
+          "formattedName": "<i>Colias</i> <i>croceus</i> (Geoffroy, 1785)"
+        },
+        "acceptedUsage": {
+          "key": "5137612",
+          "name": "Colias croceus (Geoffroy, 1785)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Geoffroy, 1785)",
+          "genericName": "Colias",
+          "specificEpithet": "croceus",
+          "formattedName": "<i>Colias</i> <i>croceus</i> (Geoffroy, 1785)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "797",
+            "name": "Lepidoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "5481",
+            "name": "Pieridae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "7786896",
+            "name": "Colias",
+            "rank": "GENUS"
+          },
+          {
+            "key": "5137612",
+            "name": "Colias croceus",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND",
+          "TAXON_MATCH_FUZZY"
+        ]
+      }
+    },
+    "taxonKey": 5137612,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 797,
+    "familyKey": 5481,
+    "genusKey": 7786896,
+    "speciesKey": 5137612,
+    "acceptedTaxonKey": 5137612,
+    "scientificName": "Colias croceus (Geoffroy, 1785)",
+    "scientificNameAuthorship": "(Geoffroy, 1785)",
+    "acceptedScientificName": "Colias croceus (Geoffroy, 1785)",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Lepidoptera",
+    "family": "Pieridae",
+    "genus": "Colias",
+    "species": "Colias croceus",
+    "genericName": "Colias",
+    "specificEpithet": "croceus",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "2024-10-12T13:06:18",
+    "decimalLatitude": 33.517423,
+    "decimalLongitude": 36.287395,
+    "coordinateUncertaintyInMeters": 111959.0,
+    "continent": "ASIA",
+    "stateProvince": "Rif Dimashq",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "year": 2024,
+    "month": 10,
+    "day": 11,
+    "eventDate": "2024-10-11T14:45:30",
+    "startDayOfYear": 285,
+    "endDayOfYear": 285,
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_MATCH_FUZZY",
+      "TAXON_ID_NOT_FOUND"
+    ],
+    "modified": "2025-02-22T05:53:09.000+00:00",
+    "lastInterpreted": "2026-11-19T21:14:19.826+00:00",
+    "references": "https://www.inaturalist.org/observations/246919499",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "246919499"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/440901514",
+        "created": "2024-10-11T11:45:30.000+00:00",
+        "creator": "Ziad Aleissa",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ziad Aleissa",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/440901514/original.jpeg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/440901625",
+        "created": "2024-10-11T11:45:30.000+00:00",
+        "creator": "Ziad Aleissa",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ziad Aleissa",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/440901625/original.jpeg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/440901652",
+        "created": "2024-10-11T11:45:30.000+00:00",
+        "creator": "Ziad Aleissa",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ziad Aleissa",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/440901652/original.jpeg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/440901687",
+        "created": "2024-10-11T11:45:30.000+00:00",
+        "creator": "Ziad Aleissa",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ziad Aleissa",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/440901687/original.jpeg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetName": "iNaturalist research-grade observations",
+    "recordedBy": "Ziad Aleissa",
+    "identifiedBy": "Ziad Aleissa",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "rightsHolder": "Ziad Aleissa",
+    "identifier": "246919499",
+    "http://unknown.org/nick": "ziad89issa",
+    "verbatimEventDate": "2024-10-11 14:45:30",
+    "http://unknown.org/crawl_attempt": "616",
+    "http://unknown.org/status": "not_reviewed",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Observations",
+    "gbifID": "4954585568",
+    "occurrenceID": "https://www.inaturalist.org/observations/246919499",
+    "taxonID": "143294",
+    "http://unknown.org/captive_cultivated": "wild",
+    "catalogNumber": "246919499",
+    "institutionCode": "iNaturalist",
+    "eventTime": "14:45:30+03:00",
+    "identificationID": "551593054"
+  }
+}

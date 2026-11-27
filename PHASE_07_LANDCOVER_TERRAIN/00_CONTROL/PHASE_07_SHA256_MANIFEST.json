@@ -1,0 +1,153 @@
+{
+  "created_utc": "2026-11-26T06:31:35.183360+00:00",
+  "scope": "Phase 07 full-country WorldCover/DEM source register, derived rasters, hex covariates, QA, report and maps. Partial trial files are retained and included but explicitly superseded.",
+  "files_count": 29,
+  "total_bytes": 86725520,
+  "files": [
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\00_CONTROL\\build_phase07_manifest.py",
+      "bytes": 1277,
+      "sha256": "e246579125d370447515d14cf65863311d675d04f3ce1ce81ba92447781bc8a7"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\00_CONTROL\\PHASE_07_QA_VERIFICATION.json",
+      "bytes": 784,
+      "sha256": "232827cc2baa016fc2d91aab1dfb61c375eb98bf5f24aa65b6846c64a26a7068"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\00_CONTROL\\verify_phase07.py",
+      "bytes": 2582,
+      "sha256": "3256f4c2dd321faa3afe05b347d88045a16d39ae4f60e00b40d1f07ba0ebf8b2"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\01_ACQUISITION\\PHASE07_FULL_SYRIA_REMOTE_COG_SOURCE_REGISTER.json",
+      "bytes": 18710,
+      "sha256": "ceb796d7c244ac81d1b29702a405a90a8d01f19653c5f4616ab47e2fe43117d4"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\01_ACQUISITION\\PHASE07_REMOTE_COG_SOURCE_REGISTER.json",
+      "bytes": 1704,
+      "sha256": "4071e776c579191cb72bf7443e54269770906fc23ae36b7bfdb597efb81682ca"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\01_ACQUISITION\\probe_worldcover_dem_sources.py",
+      "bytes": 1030,
+      "sha256": "80d6a1da9bdd2b3fabf978ca07f0d5031f9de671aa8f1817bb981ed80f74cafd"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\01_ACQUISITION\\test_cog_range_access.py",
+      "bytes": 687,
+      "sha256": "44c25b45a0bec0390a59436ede2f0752a92d3186365ef620c47931599cf0d0b6"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\02_PROCESSING\\aggregate_full_syria_hex_covariates.py",
+      "bytes": 5050,
+      "sha256": "f377deb36241afb741522c61c7a485c9d2ee8fea83fe51115f8aee74fd854785"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\02_PROCESSING\\aggregate_saved_landcover_dem.py",
+      "bytes": 6183,
+      "sha256": "2f018e43009a4ce84d1c47eb1c7c084ae1e4296a222a30ae4c6e2f2afdc15fbc"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\02_PROCESSING\\build_full_syria_environment_rasters.py",
+      "bytes": 5391,
+      "sha256": "6be84d65a59509a25ecc9b3512790f0a234abb9620bb6dffdf61ab33a5c8e8c3"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\02_PROCESSING\\build_worldcover_dem_hex_covariates.py",
+      "bytes": 8680,
+      "sha256": "d27d4852b08480bc4e7165bd444d6da7d00b4352b28806d227525bc9e30064a9"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\02_PROCESSING\\evaluate_landcover_terrain_associations.py",
+      "bytes": 1411,
+      "sha256": "40f689679e30acaf3a2c6ed55086eee51daea549846782d91562ce14cf94c25e"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\02_PROCESSING\\map_full_syria_landcover_terrain.py",
+      "bytes": 1451,
+      "sha256": "44d9415a3e6798c0cf3aaa37ff15cbccb431a37855fa07ba14ba7d030f2b8f8f"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\03_HEX_ENVIRONMENT\\FULL_SYRIA_LANDCOVER_TERRAIN_SUMMARY.json",
+      "bytes": 1203,
+      "sha256": "f0cf89a9c53ec20920921a22c892e97935c7e675a3558ee2744f5af211a2637c"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\03_HEX_ENVIRONMENT\\LANDCOVER_TERRAIN_ASSOCIATIONS.csv",
+      "bytes": 2432,
+      "sha256": "541e7e5d2e35520e1568e4cd9f659563a8dd738f9305b3dfe096ae00ee9c2600"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\03_HEX_ENVIRONMENT\\LANDCOVER_TERRAIN_ASSOCIATIONS.json",
+      "bytes": 6319,
+      "sha256": "26aec3aab67bdad2b7828ecd4338bdb685920d70314d232a2bb0c59bcd9960a2"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\03_HEX_ENVIRONMENT\\LANDCOVER_TERRAIN_SUMMARY.json",
+      "bytes": 1935,
+      "sha256": "7c61001a54c6e25ee01f5db58e73eca7256eba8c873e759f26f45372009ae087"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\03_HEX_ENVIRONMENT\\SYRIA_COPERNICUS_DEM_GLO30_RESAMPLED_100M_EQUALAREA.tif",
+      "bytes": 9984854,
+      "sha256": "7b0437b8c7344bc2ef779d11503bdba5137806f67102cc3c4242bb3eaf036658"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\03_HEX_ENVIRONMENT\\SYRIA_FULL_COPERNICUS_DEM_GLO30_100M_EQUALAREA.tif",
+      "bytes": 65481835,
+      "sha256": "f8737fcc9dc423e88bd3699dccbc0326b5bcc5aa151cac3ee7a15df6c9c3b042"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\03_HEX_ENVIRONMENT\\SYRIA_FULL_GBIF_HEX_LANDCOVER_TERRAIN_COVARIATES.csv",
+      "bytes": 873292,
+      "sha256": "97d22dff9639eba3604a9f06b9eca92d8f4ffd0a8975353cb0d6519e2a40464c"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\03_HEX_ENVIRONMENT\\SYRIA_FULL_GBIF_HEX_LANDCOVER_TERRAIN_COVARIATES.gpkg",
+      "bytes": 1183744,
+      "sha256": "88dbdc4f0b92f1b2770ff0a8f1ba15d38507cf405443b90770dc5ac6a57f0b3f"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\03_HEX_ENVIRONMENT\\SYRIA_FULL_WORLDCOVER_2021_100M_EQUALAREA.tif",
+      "bytes": 3160567,
+      "sha256": "eafd2320bc98cfc67d4da23d6c7cde4026cb0258a75f2cb72d2d3930a3b6bac7"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\03_HEX_ENVIRONMENT\\SYRIA_GBIF_HEX_LANDCOVER_TERRAIN_COVARIATES.csv",
+      "bytes": 423505,
+      "sha256": "71232d964d0a2315bbacbe30224f8a3c8caccac83ad0889978f0480cb2364278"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\03_HEX_ENVIRONMENT\\SYRIA_GBIF_HEX_LANDCOVER_TERRAIN_COVARIATES.gpkg",
+      "bytes": 958464,
+      "sha256": "3684ba24b003976c0c7f739461e53305e0f830324f2c55ef784b3d70e23b9736"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\03_HEX_ENVIRONMENT\\SYRIA_WORLDCOVER_2021_100M_EQUALAREA.tif",
+      "bytes": 1608170,
+      "sha256": "9de39efc3e4c4f1a0f7d4b10a1cee00e646b75bbb4b0e3a6931c8595a4ce8f2d"
+    },
+    {
+      "path": "PHASE_07_LANDCOVER_TERRAIN\\PHASE_07_REPORT.md",
+      "bytes": 5118,
+      "sha256": "54fa8b8d29370ab6ef9d9608f396a7637c915aaf4486331679cea18cdbecbbd1"
+    },
+    {
+      "path": "04_MAPS\\SYRIA_FULL_WORLDCOVER_DOMINANT_CLASS.png",
+      "bytes": 1165776,
+      "sha256": "6e42dc8e04f53b3a3d52e6a48d7e037ef0cef83feb9c42128485c95a309e0f79"
+    },
+    {
+      "path": "04_MAPS\\SYRIA_FULL_DEM_MEAN_ELEVATION.png",
+      "bytes": 915539,
+      "sha256": "b4fbab053457d94d5cabab17da2c2c6cb6eba3879be81581e7423ece5eed9fa3"
+    },
+    {
+      "path": "04_MAPS\\SYRIA_FULL_DEM_MEAN_SLOPE.png",
+      "bytes": 897827,
+      "sha256": "4dd8de8cf8a79209c91316225ecfbad8118237f716463b84b1006c9e46f971e7"
+    }
+  ]
+}

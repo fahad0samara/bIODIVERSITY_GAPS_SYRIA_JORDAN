@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="9c9571c7-60b7-403b-b5b9-d10530b90820"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.11646/zootaxa.4524.3.1</alternateIdentifier>
+        <alternateIdentifier>27924</alternateIdentifier>
+        <alternateIdentifier>9c9571c7-60b7-403b-b5b9-d10530b90820</alternateIdentifier>
+        <alternateIdentifier>10.15468/ehzthc</alternateIdentifier>
+        <alternateIdentifier>6E27E496-B896-49E0-8EF2-4BAA57F6B91D</alternateIdentifier>
+        <alternateIdentifier>B4270F7FFFD24E1AFFCDFFB7FFD9FFB8</alternateIdentifier>
+        <title>Taxonomic revision of the Western Palaearctic bees of the subgenus Pseudomegachile (Hymenoptera, Apiformes, Megachilidae, Megachile)</title>
+        <creator>
+            <individualName>
+                <givenName>Achik</givenName>
+                <surName>Dorchin</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Christophe J.</givenName>
+                <surName>Praz</surName>
+            </individualName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>plazi</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Magnolia Press</organizationName>
+            <address>
+                <deliveryPoint>St. Lukes 1346</deliveryPoint>
+                <city>Auckland</city>
+                <country>NEW_ZEALAND</country>
+            </address>
+            <electronicMailAddress>magnolia@mapress.com</electronicMailAddress>
+            <onlineUrl>https://www.mapress.com/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2018-11-22
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Dorchin, Achik, Praz, Christophe J. (2018): Taxonomic revision of the Western Palaearctic bees of the subgenus Pseudomegachile (Hymenoptera, Apiformes, Megachilidae, Megachile). Zootaxa 4524 (3): 251-307, DOI: 10.11646/zootaxa.4524.3.1</para><para>Abstract</para><para>The subgenus Pseudomegachile Friese of the large genus Megachile Latreille is revised for the Western Palaearctic region, Iran, and the Arabian Peninsula. Twenty species are recognized, of which five are new: Megachile blepharis Dorchin &amp; Praz from Israel, M. plumigera Dorchin &amp; Praz from Oman and the United Arab Emirates, M. syriaca Dorchin &amp; Praz from Syria and Turkey, M. yezidica Dorchin &amp; Praz from Turkey and Iran, and M. maxschwarzi Dorchin &amp; Praz from Iran and Central Asia. The following new synonymies are proposed: M. inermis Radoszkowski 1893 (as well as the replacement name M. mitis Cockerell 1899), M. albifasciata Rebmann 1970 and M. transgrediens Rebmann 1970 are placed in synonymy with M. saussurei Radoszkowski 1874; M. tuberculata Radoszkowski 1893 (as well as the replacement name M. tuberculosa Dalla Torre 1896) is placed in synonymy with M. seraxensis Radoszkowski 1893; M. rubripes Morawitz 1875 and M. persica Rebmann 1972 are placed in synonymy with M. flavipes Spinola 1838; M. stolzmanni Radoszkowski 1893 and M. flavidula Rebmann 1970 are placed in synonymy with M. tecta Radoszkowski 1888. Lectotypes are designated for M. cinnamomea Alfken 1926, M. nilotica Pérez 1897, M. inermis, M. seraxensis, M. tuberculata, M. farinosa Smith 1853, M. derasa Gerstäcker 1869, M. erythrocnemis Alfken 1930 and M. xanthocnemis Alfken 1938. An identification key is provided, a phylogenetic hypothesis including most species in the subgenus is presented, and the biology of the species is briefly summarized.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Mediterranean</keyword>
+            <keyword>pollen host</keyword>
+            <keyword>trap nest</keyword>
+            <keyword>Chalicodoma</keyword>
+            <keyword>Arabian</keyword>
+            <keyword>mason bees</keyword>
+            <keyword>dauber bees</keyword>
+            <keyword>phylogeny</keyword>
+            <keyword>nesting biology</keyword>
+            <keyword>Apiformes</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/B4270F7FFFD24E1AFFCDFFB7FFD9FFB8</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/B4270F7FFFD24E1AFFCDFFB7FFD9FFB8.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:00Z</dateStamp>
+                <citation>Dorchin A, Praz C J, plazi (2018). Taxonomic revision of the Western Palaearctic bees of the subgenus Pseudomegachile (Hymenoptera, Apiformes, Megachilidae, Megachile). Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.11646/zootaxa.4524.3.1 accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

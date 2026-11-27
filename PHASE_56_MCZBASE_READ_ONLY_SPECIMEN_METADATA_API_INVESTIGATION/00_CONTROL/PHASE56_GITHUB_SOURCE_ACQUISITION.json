@@ -1,0 +1,418 @@
+{
+  "repo_status": 200,
+  "repo_metadata": {
+    "full_name": "MCZbase/MCZbase",
+    "default_branch": "master",
+    "html_url": "https://github.com/MCZbase/MCZbase",
+    "updated_at": "2026-11-10T21:39:37Z",
+    "pushed_at": "2026-11-25T18:16:40Z",
+    "description": "Arctos branch in use by the Museum of Comparative Zoology, Harvard University  https://doi.org/10.5281/zenodo.891420"
+  },
+  "tree_status": 200,
+  "tree_truncated": false,
+  "tree_file_count": 3070,
+  "selected_paths": [
+    "Application.cfc",
+    "ScheduledTasks/update_guid_metadata.cfm",
+    "agents/component/search.cfc",
+    "annotations/component/search.cfc",
+    "collections/component/search.cfc",
+    "containers/component/search.cfc",
+    "encumbrances/component/search.cfc",
+    "grouping/component/search.cfc",
+    "guid/handler.cfm",
+    "localities/component/search.cfc",
+    "media/component/search.cfc",
+    "projects/component/search.cfc",
+    "publications/component/search.cfc",
+    "specimens/PrimaryTypes.cfm",
+    "specimens/Specimen.cfm",
+    "specimens/SpecimenResultsHTML.cfm",
+    "specimens/adminSpecimenSearch.cfm",
+    "specimens/browseSpecimens.cfm",
+    "specimens/changeQueryAccession.cfm",
+    "specimens/changeQueryAddPartsLoan.cfm",
+    "specimens/changeQueryCollEvent.cfm",
+    "specimens/changeQueryCollectors.cfm",
+    "specimens/changeQueryDeaccession.cfm",
+    "specimens/changeQueryEncumbrance.cfm",
+    "specimens/changeQueryIdentification.cfm",
+    "specimens/changeQueryLocality.cfm",
+    "specimens/changeQueryNamedCollection.cfm",
+    "specimens/changeQueryPartContainers.cfm",
+    "specimens/changeQueryParts.cfm",
+    "specimens/changeQuerySpecimenRemark.cfm",
+    "specimens/component/admin.cfc",
+    "specimens/component/functions.cfc",
+    "specimens/component/manage.cfc",
+    "specimens/component/metadata.cfc",
+    "specimens/component/public.cfc",
+    "specimens/component/search.cfc",
+    "specimens/downloadGeospatialData.cfm",
+    "specimens/identificationDialog.cfm",
+    "specimens/index.cfm",
+    "specimens/js/edit.js",
+    "specimens/js/identification.js",
+    "specimens/js/metadata.js",
+    "specimens/js/public.js",
+    "specimens/js/search.js",
+    "specimens/js/specimens.js",
+    "specimens/manageSpecimens.cfm",
+    "specimens/viewSpecimenSearchMetadata.cfm",
+    "taxonomy/component/search.cfc",
+    "transactions/component/search.cfc",
+    "vocabularies/component/search.cfc"
+  ],
+  "fetched_files": [
+    {
+      "path": "Application.cfc",
+      "status": 200,
+      "bytes": 34731,
+      "sha256": "43f8c08371232f2d209d8afa46a21c5e3cbb61b78c1cf929675b5a2f63403190",
+      "saved_file": "Application.cfc"
+    },
+    {
+      "path": "ScheduledTasks/update_guid_metadata.cfm",
+      "status": 200,
+      "bytes": 2370,
+      "sha256": "a5ae59070126dc4dff1e13bb72066d3469a53f833e29fa6f709ab517b515fe81",
+      "saved_file": "ScheduledTasks__update_guid_metadata.cfm"
+    },
+    {
+      "path": "agents/component/search.cfc",
+      "status": 200,
+      "bytes": 52979,
+      "sha256": "7f2835758743232764e9be510c5ff5d2d1496a2fb4787e617fdda264e577d0c7",
+      "saved_file": "agents__component__search.cfc"
+    },
+    {
+      "path": "annotations/component/search.cfc",
+      "status": 200,
+      "bytes": 50778,
+      "sha256": "0cb76c15480de446f02abceb595285cc5c28eeaba7c89d5171a806a7cc4b00ec",
+      "saved_file": "annotations__component__search.cfc"
+    },
+    {
+      "path": "collections/component/search.cfc",
+      "status": 200,
+      "bytes": 4753,
+      "sha256": "a8dd471708c74ae93031ca4a380c26fedf5cf5920b4e479f234be0bdcc64be55",
+      "saved_file": "collections__component__search.cfc"
+    },
+    {
+      "path": "containers/component/search.cfc",
+      "status": 200,
+      "bytes": 79808,
+      "sha256": "60d401ded82b277e2718d1444097976ce021d6595588f686ac008c071dc99bb0",
+      "saved_file": "containers__component__search.cfc"
+    },
+    {
+      "path": "encumbrances/component/search.cfc",
+      "status": 200,
+      "bytes": 15907,
+      "sha256": "3a9e377d1a94aff38c756ca5c2ba3ab1b47a797cec304ff6af220bf720baebd3",
+      "saved_file": "encumbrances__component__search.cfc"
+    },
+    {
+      "path": "grouping/component/search.cfc",
+      "status": 200,
+      "bytes": 46049,
+      "sha256": "0a3982985171ffc36500c38502e47e6cd9372adb312ead4703416498d1a98530",
+      "saved_file": "grouping__component__search.cfc"
+    },
+    {
+      "path": "guid/handler.cfm",
+      "status": 200,
+      "bytes": 4810,
+      "sha256": "c7719dac4b258430ddbcb4de3d73f8b6e5b02c8039edf96ac959e36546545843",
+      "saved_file": "guid__handler.cfm"
+    },
+    {
+      "path": "localities/component/search.cfc",
+      "status": 200,
+      "bytes": 236834,
+      "sha256": "d9de7faa5673de702475a90f7874ea39c31c1b60fa58622f497d614f4cb324f0",
+      "saved_file": "localities__component__search.cfc"
+    },
+    {
+      "path": "media/component/search.cfc",
+      "status": 200,
+      "bytes": 85683,
+      "sha256": "3b41d507af07d1190e651145c4ac53dcae8b8b689cccaf250ca9398cf6e79a87",
+      "saved_file": "media__component__search.cfc"
+    },
+    {
+      "path": "projects/component/search.cfc",
+      "status": 200,
+      "bytes": 32525,
+      "sha256": "c3f02ad23058994c9cddeb53eb3c8e6535c1f0780d091d2584179cbc3bfeafae",
+      "saved_file": "projects__component__search.cfc"
+    },
+    {
+      "path": "publications/component/search.cfc",
+      "status": 200,
+      "bytes": 45863,
+      "sha256": "3d940725344958000035a3e6fb2c1ea9a570b03550fd6ae3baa4d1b5dcd20ab7",
+      "saved_file": "publications__component__search.cfc"
+    },
+    {
+      "path": "specimens/PrimaryTypes.cfm",
+      "status": 200,
+      "bytes": 26228,
+      "sha256": "8118e649b5084af2c04415242e1e0bce8b9b1900026a8b13629642fa778eb116",
+      "saved_file": "specimens__PrimaryTypes.cfm"
+    },
+    {
+      "path": "specimens/Specimen.cfm",
+      "status": 200,
+      "bytes": 65371,
+      "sha256": "52c7646bc5f85abd7162f6837a87289dae7ab9f76884ec5ccef291a1fbfec8f1",
+      "saved_file": "specimens__Specimen.cfm"
+    },
+    {
+      "path": "specimens/SpecimenResultsHTML.cfm",
+      "status": 200,
+      "bytes": 14352,
+      "sha256": "e0fb525dd3497910aebd2b134ada02ce4bf3c59eb3adb27bdf931dbf4c795915",
+      "saved_file": "specimens__SpecimenResultsHTML.cfm"
+    },
+    {
+      "path": "specimens/adminSpecimenSearch.cfm",
+      "status": 200,
+      "bytes": 61019,
+      "sha256": "21f7338e716e8e4a898bd737c944cbfe71b39bc14cfb847e17c507659adecaf9",
+      "saved_file": "specimens__adminSpecimenSearch.cfm"
+    },
+    {
+      "path": "specimens/browseSpecimens.cfm",
+      "status": 200,
+      "bytes": 45299,
+      "sha256": "02d39d00f503e9d9bc239f8eb00c847afd3d2bdc802c48e11b0984e53213afa5",
+      "saved_file": "specimens__browseSpecimens.cfm"
+    },
+    {
+      "path": "specimens/changeQueryAccession.cfm",
+      "status": 200,
+      "bytes": 10836,
+      "sha256": "646e112f9606882484839523404fd08bfd1b127ebf7d2da5fa04f080e870b61a",
+      "saved_file": "specimens__changeQueryAccession.cfm"
+    },
+    {
+      "path": "specimens/changeQueryAddPartsLoan.cfm",
+      "status": 200,
+      "bytes": 26299,
+      "sha256": "067d7b54760a2236017f689d540cfea580fd56d79f7ec42fb4180bf34657a97e",
+      "saved_file": "specimens__changeQueryAddPartsLoan.cfm"
+    },
+    {
+      "path": "specimens/changeQueryCollEvent.cfm",
+      "status": 200,
+      "bytes": 28657,
+      "sha256": "158ed8d298d3134619f25b8495085914230484eac6ee670f3f9032df8fd3169a",
+      "saved_file": "specimens__changeQueryCollEvent.cfm"
+    },
+    {
+      "path": "specimens/changeQueryCollectors.cfm",
+      "status": 200,
+      "bytes": 19039,
+      "sha256": "da52c4ac50f6ed1f3093a2700c30ef9e80acb79a7f864fb6086a7cf9cc64c559",
+      "saved_file": "specimens__changeQueryCollectors.cfm"
+    },
+    {
+      "path": "specimens/changeQueryDeaccession.cfm",
+      "status": 200,
+      "bytes": 29603,
+      "sha256": "d9caca54c50e12e0be65c40ef5db2a64070c6ae64c9c6f3da5fe632041903935",
+      "saved_file": "specimens__changeQueryDeaccession.cfm"
+    },
+    {
+      "path": "specimens/changeQueryEncumbrance.cfm",
+      "status": 200,
+      "bytes": 14903,
+      "sha256": "432e6939c4fa583909dd05da1051765f31fdb5c51a0a21ba8b14e807ea19ffd4",
+      "saved_file": "specimens__changeQueryEncumbrance.cfm"
+    },
+    {
+      "path": "specimens/changeQueryIdentification.cfm",
+      "status": 200,
+      "bytes": 20547,
+      "sha256": "cc454b1e67b6ad04b94fc8585922cfc4373b01b67a9f2bbc9cf4ab87977fc22c",
+      "saved_file": "specimens__changeQueryIdentification.cfm"
+    },
+    {
+      "path": "specimens/changeQueryLocality.cfm",
+      "status": 200,
+      "bytes": 25515,
+      "sha256": "3942236c445c83495fa0b9437b0d57ed2b3b7fe348b781fa190b301679f9f8a5",
+      "saved_file": "specimens__changeQueryLocality.cfm"
+    },
+    {
+      "path": "specimens/changeQueryNamedCollection.cfm",
+      "status": 200,
+      "bytes": 20180,
+      "sha256": "ec7f8b33d14328790c382d0160f82abb6a2902489d1ff49b132cad8f62f80b2e",
+      "saved_file": "specimens__changeQueryNamedCollection.cfm"
+    },
+    {
+      "path": "specimens/changeQueryPartContainers.cfm",
+      "status": 200,
+      "bytes": 60059,
+      "sha256": "832ae7b5f93d267befb2b58a2783fc6e160c42f15831962bc6b61d5d4f5c93d3",
+      "saved_file": "specimens__changeQueryPartContainers.cfm"
+    },
+    {
+      "path": "specimens/changeQueryParts.cfm",
+      "status": 200,
+      "bytes": 52500,
+      "sha256": "0b95743792974819f619ecee0086ae373831a2a315b57377af82a38836c48d26",
+      "saved_file": "specimens__changeQueryParts.cfm"
+    },
+    {
+      "path": "specimens/changeQuerySpecimenRemark.cfm",
+      "status": 200,
+      "bytes": 12135,
+      "sha256": "436cee530ca6dde8dcdf9f81a87e563f7d8b8f3916aaccbd7b51fcc0fc58c8c3",
+      "saved_file": "specimens__changeQuerySpecimenRemark.cfm"
+    },
+    {
+      "path": "specimens/component/admin.cfc",
+      "status": 200,
+      "bytes": 16821,
+      "sha256": "effadb053fcd4889e33d919f120e7e749da4e561caa06247634f8233c17cdf37",
+      "saved_file": "specimens__component__admin.cfc"
+    },
+    {
+      "path": "specimens/component/functions.cfc",
+      "status": 200,
+      "bytes": 621403,
+      "sha256": "3c8572a1178068bf6095ba18108657a540a374a736fb18d550c01bc1a33eb150",
+      "saved_file": "specimens__component__functions.cfc"
+    },
+    {
+      "path": "specimens/component/manage.cfc",
+      "status": 200,
+      "bytes": 67388,
+      "sha256": "842e04a65ef44d39b74e5ce3869b91222b57f2254509715f50ee2503472e5321",
+      "saved_file": "specimens__component__manage.cfc"
+    },
+    {
+      "path": "specimens/component/metadata.cfc",
+      "status": 200,
+      "bytes": 19659,
+      "sha256": "e78a3947e4a9c0f90fb9f20522562f862bda41eaed6730bc95fca9d4a3fec4f7",
+      "saved_file": "specimens__component__metadata.cfc"
+    },
+    {
+      "path": "specimens/component/public.cfc",
+      "status": 200,
+      "bytes": 234696,
+      "sha256": "479caf51c909be729f4081cad5523af8d547cb050d55e12ba90b2e79c010c588",
+      "saved_file": "specimens__component__public.cfc"
+    },
+    {
+      "path": "specimens/component/search.cfc",
+      "status": 200,
+      "bytes": 222167,
+      "sha256": "d5f2d3746ca5890883b8c7e495efc1bb7c27ccdb406fd9476675481a2a8dcc92",
+      "saved_file": "specimens__component__search.cfc"
+    },
+    {
+      "path": "specimens/downloadGeospatialData.cfm",
+      "status": 200,
+      "bytes": 14681,
+      "sha256": "a57de4d4d7bf926c318c16a01c5f09bc2948a1b7fa270ed784d561a0490902d2",
+      "saved_file": "specimens__downloadGeospatialData.cfm"
+    },
+    {
+      "path": "specimens/identificationDialog.cfm",
+      "status": 200,
+      "bytes": 6579,
+      "sha256": "9b7740b7f9b9612fe27613355251cf576bba497b300f84ac9b2d57fa875d8d92",
+      "saved_file": "specimens__identificationDialog.cfm"
+    },
+    {
+      "path": "specimens/index.cfm",
+      "status": 200,
+      "bytes": 197,
+      "sha256": "54b64bb3c339189ef6ebf52ffed7831104eab7c45558b57903b5ec3941457303",
+      "saved_file": "specimens__index.cfm"
+    },
+    {
+      "path": "specimens/js/edit.js",
+      "status": 200,
+      "bytes": 63703,
+      "sha256": "9fa51e1c3e5f80e4579d1e02272a9214d550ae561b777a2acd99c72bdaab0112",
+      "saved_file": "specimens__js__edit.js"
+    },
+    {
+      "path": "specimens/js/identification.js",
+      "status": 200,
+      "bytes": 3289,
+      "sha256": "8ed60cabf40cc3332a2985a0e79c83c6a3a5d8c43d83901e0480fe58e0a52725",
+      "saved_file": "specimens__js__identification.js"
+    },
+    {
+      "path": "specimens/js/metadata.js",
+      "status": 200,
+      "bytes": 2424,
+      "sha256": "54943ff77fee44f1b2cf32e60c4346339ae4e1b1df9f5a8c0a4c47ff84e2e9ff",
+      "saved_file": "specimens__js__metadata.js"
+    },
+    {
+      "path": "specimens/js/public.js",
+      "status": 200,
+      "bytes": 21930,
+      "sha256": "eac6d09e6cdfbf9c59cb6dda0d91f47365290b4b7c91e1aea5396aba86cc053e",
+      "saved_file": "specimens__js__public.js"
+    },
+    {
+      "path": "specimens/js/search.js",
+      "status": 200,
+      "bytes": 3878,
+      "sha256": "e3af46d7de499e3a38ae09e5326714da235b9bc0754534bc21019ba54b97c942",
+      "saved_file": "specimens__js__search.js"
+    },
+    {
+      "path": "specimens/js/specimens.js",
+      "status": 200,
+      "bytes": 10913,
+      "sha256": "d7269ed934e4cc60b2dccefd7e803c2c46135f4688ae59bce735bd2dbfb533cc",
+      "saved_file": "specimens__js__specimens.js"
+    },
+    {
+      "path": "specimens/manageSpecimens.cfm",
+      "status": 200,
+      "bytes": 20313,
+      "sha256": "e2139de262ff4bc985e418d0926a4158acb0c6d40a0b05de83d644995847c63b",
+      "saved_file": "specimens__manageSpecimens.cfm"
+    },
+    {
+      "path": "specimens/viewSpecimenSearchMetadata.cfm",
+      "status": 200,
+      "bytes": 54908,
+      "sha256": "7ef0ee67639f577355b8a13f90ad6c921cc8767b3ddf30526c6971041ec55085",
+      "saved_file": "specimens__viewSpecimenSearchMetadata.cfm"
+    },
+    {
+      "path": "taxonomy/component/search.cfc",
+      "status": 200,
+      "bytes": 58588,
+      "sha256": "59f33c7172b2330ec29d06e8ef82e33b76f8a169cb00e59e5cf41f6eeee7883e",
+      "saved_file": "taxonomy__component__search.cfc"
+    },
+    {
+      "path": "transactions/component/search.cfc",
+      "status": 200,
+      "bytes": 143181,
+      "sha256": "dd99b82436ed753c34ed754e899c33f9af88ff3625c5215b9a4421dcb6f3a10c",
+      "saved_file": "transactions__component__search.cfc"
+    },
+    {
+      "path": "vocabularies/component/search.cfc",
+      "status": 200,
+      "bytes": 16810,
+      "sha256": "40fafc67dbebf1bc13a1c591b1a56d7014aa84f9b1411ce50e24a91c250c9fe1",
+      "saved_file": "vocabularies__component__search.cfc"
+    }
+  ]
+}

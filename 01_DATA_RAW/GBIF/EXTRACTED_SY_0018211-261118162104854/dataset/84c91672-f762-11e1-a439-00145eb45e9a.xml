@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="84c91672-f762-11e1-a439-00145eb45e9a"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/a3lljm</alternateIdentifier>
+        <alternateIdentifier>http://danbif.au.dk/ipt/resource.do?r=ds20</alternateIdentifier>
+        <alternateIdentifier>http://data.gbif.org/datasets/resource/705</alternateIdentifier>
+        <alternateIdentifier>84c91672-f762-11e1-a439-00145eb45e9a</alternateIdentifier>
+        <alternateIdentifier>705</alternateIdentifier>
+        <title>Bryotropha (Lepidoptera: Gelechiidae) in Western Palaearctic</title>
+        <creator>
+            <individualName>
+                <givenName>Ole</givenName>
+                <surName>Karsholt</surName>
+            </individualName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Ole</givenName>
+                <surName>Karsholt</surName>
+            </individualName>
+        </metadataProvider>
+        <pubDate>
+                2014-04-28
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            List of studied material for the publication: Karsholt, O. &amp; T. Rutten, 2005. The genus Bryotropha Heinemann in the western Palaearctic  (Lepidoptera: Gelechiidae). Tijdschrift voor Entomologie 148: 77-207, figs. 1-422.  [ISSN 0040-7496]. Published 1 June 2005. Note that this is a list of Bryotropha speciemens from many different collections worldwide. The collection code of each record states where the specimen is kept. 9899 records.
+        </abstract>
+        <keywordSet>
+            <keyword>Animalia</keyword>
+            <keyword>Twan Rutten</keyword>
+            <keyword>figs. 1-422.  [ISSN 0040-7496]. Published 1 June 2005. Note that this is a list of Bryotropha speciemens from many different collections worldwide. The collection code of each record states where the specimen is kept. 9899 records.</keyword>
+            <keyword>Insecta</keyword>
+            <keyword>Ole Karsholt</keyword>
+            <keyword>Bryotropha</keyword>
+            <keyword>List of studied material for the publication: Karsholt</keyword>
+            <keyword>O. &amp; T. Rutten</keyword>
+            <keyword>Bryotropha (Lepidoptera: Gelechiidae) in Western Palaearctic</keyword>
+            <keyword>SNM</keyword>
+            <keyword>Arthropoda</keyword>
+            <keyword>Lepidoptera</keyword>
+            <keyword>Gelechiidae</keyword>
+            <keyword>2005. The genus Bryotropha Heinemann in the western Palaearctic  (Lepidoptera: Gelechiidae). Tijdschrift voor Entomologie 148: 77-207</keyword>
+            <keywordThesaurus>N/A</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://danbif.au.dk/ipt/archive.do?r=ds20</url>
+            </online>
+        </distribution>
+        <coverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1855-07-20
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2003-08-28
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Animalia Arthropoda Insecta Lepidoptera Gelechiidae Bryotropha</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankValue>Animalia Arthropoda Insecta Lepidoptera Gelechiidae Bryotropha</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:29Z</dateStamp>
+                <citation>Karsholt O (2014). Bryotropha (Lepidoptera: Gelechiidae) in Western Palaearctic. Natural History Museum of Denmark. Occurrence dataset https://doi.org/10.15468/a3lljm accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

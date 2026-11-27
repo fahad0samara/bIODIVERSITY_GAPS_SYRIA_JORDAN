@@ -1,0 +1,44 @@
+{
+  "phase": 19,
+  "source_rows_raw": 78047,
+  "unique_occurrence_records_by_gbifID": 78047,
+  "duplicate_gbifID_rows_removed": 0,
+  "unique_species_level_taxon_keys": 5796,
+  "records_missing_scientificName_pct": 0.0,
+  "records_missing_speciesKey_pct": 6.0476,
+  "records_missing_acceptedTaxonKey_pct": 0.0,
+  "records_missing_family_pct": 0.8674,
+  "records_with_taxonomicIssue_pct": 38.8971,
+  "records_with_iucn_category_pct": 99.3709,
+  "records_with_basisOfRecord_pct": 100.0,
+  "records_with_year_pct": 71.6735,
+  "candidate_rows": 57,
+  "candidate_unique_ids": 57,
+  "candidate_taxonomic_species_count_median": 3.0,
+  "candidate_taxon_key_missing_pct_median": 2.47779,
+  "ecological_evidence_scope": "taxonomic metadata audit only; no external species ecology, threat status, habitat preference, or range validation performed",
+  "upstream_integrity": {
+    "phase13": {
+      "present": true,
+      "entries": 11,
+      "failures": 0
+    },
+    "phase18": {
+      "present": true,
+      "entries": 10,
+      "failures": 0
+    }
+  },
+  "iucn_field_category_record_counts": {
+    "NE": 49502,
+    "LC": 25107,
+    "DD": 941,
+    "NT": 796,
+    "EN": 608,
+    "NOT_RECORDED": 491,
+    "VU": 464,
+    "CR": 138
+  },
+  "records_with_category_other_than_NE_pct": 35.945,
+  "iucn_field_caveat": "NE means Not Evaluated; category values are GBIF occurrence-level metadata, may repeat across records, and have not been independently validated against the current IUCN Red List."
+}

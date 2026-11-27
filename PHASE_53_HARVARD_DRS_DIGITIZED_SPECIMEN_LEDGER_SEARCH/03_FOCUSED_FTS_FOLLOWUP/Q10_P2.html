@@ -1,0 +1,443 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Bahr Ataibe 135 c' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 11 - 20 of 4875808</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=1'>1</a></li>
+      <li class='active'><a href='#'>2</a></li>
+      <li><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=487581'>487581</a></li>
+      <li class='next'><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=3'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 11 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:15433942?n=238' target='_blank'>Kaiserl. Akademie der Wissenschaften in Wien. Mathematisch-Naturwissenschaftliche Klasse. Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften. Mathematisch-Naturwissenschaftliche Classe. Abt. 1  Mineralogie  Botanik  Zoologie  Geologie und Paläontologie. 83. (1881).  238</a></h3>
+        <!-- Score 9.017990112304688 -->
+        <div class='result_context' style='clear:both'> 
+
+„ Tacxanowskn n. sp, — Japanisclies Meer. 
+
+Gobtus zebriis Bisso, <b>C</b> an est. — Adriati.selies Meer bei Zaule. 
+Notopterus Nlli n. sj). — <b>Bahr</b> el Seraf, <b>Bahr</b> el Gebel. 
+Ophioc('ph(i/iis obsrunis Gthr. — <b>Bahr</b> el Seraf, <b>Bahr</b> el Gebel. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 12 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:2798538?n=13' target='_blank'>INHALT. page XI. 13</a></h3>
+        <!-- Score 8.971466064453125 -->
+        <div class='result_context' style='clear:both'>Reise -Route von Darfur über Höferat el Nsihas nach dem 
+ltinerar vom Weissen Fluss nach dem Sobat . . . (104) 
+Itinerare vom Djebel Qul zum Sobat und nach Fazogl . (104) 
+7. Erkundigungen über den oberen Weissen Nil. 
+Zusammenhang des <b>Bahr</b> Djur und des Seraf mit dem <b>Bahr</b> 
+el Abiad (104) 
+De Bono's Broschüre (104) 
+Eröffnung eines direkten Verkehrs mit den Njamjam westlich 
+von der ersten Katarakte (104) 
+Lande der Njamjam, von Nur Woad el Habir . . . (107) 
+10. ltinerar des Syriers Ibrahim Bas vom <b>Bahr</b> el Abiad zum 
+Djur (108) 
+11. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 13 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41381500?n=179' target='_blank'>Parchappe  Max. (Maximien)  1800-1866. Traité théorique et pratique de la folie : observations particulières et documens nécroscopiques. (1841).  179</a></h3>
+        <!-- Score 8.937602043151855 -->
+        <div class='result_context' style='clear:both'>Injection générale du cerveau, 
+
+1. 8. IX. X. XIV. 
+
+Homme. 4S. €élît><b>ataiB</b>*e. Officier retraité. 
+
+— 92 J. Pneumonie. 
+
+Exagération dans les idées; joie, contentement de soi. 
+Agitation excessive. Loquacité. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 14 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34693211?n=41' target='_blank'>AUTHOR AND TITLE LISTING. page 29. 41</a></h3>
+        <!-- Score 8.845280647277832 -->
+        <div class='result_context' style='clear:both'><b>Bahr</b>, Hermann. Dialog vom Tragischen. Berlin, 1904. 51537.48.1100 
+<b>Bahr</b>, Hermann. Dora. Berlin, 1893. 
+<b>Bahr</b>, Hermann. Drut. 3. Aufl. Berlin, 1910. 50556.11.24 
+<b>Bahr</b>, Hermann. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 15 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34692519?n=213' target='_blank'>CLASSIFIED LISTING BY CALL NUMBER. page 199. 213</a></h3>
+        <!-- Score 8.834976196289062 -->
+        <div class='result_context' style='clear:both'>
+49564.4 - .5 Individual authors, etc. - 1830-1900 - Prose 
+miscellany - <b>Bahr</b>, Hermann - cont. 
+49564.5.88 <b>Bahr</b>, Hermann. Der muntere Seifensieder. Berlin, 1915. 
+49564.5.90 <b>Bahr</b>, Hermann. Dora. Berlin, 1893. 
+49564.5.92 <b>Bahr</b>, Hermann. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 16 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:16411977?n=118' target='_blank'>Malacologia. v.24 (1983).  118</a></h3>
+        <!-- Score 8.683721542358398 -->
+        <div class='result_context' style='clear:both'>Stocker 
+1-1966 
+
+Baalbeck Lebanon (collector and date not in- 
+
+dicated) 
+
+Bad Villach see Villach 
+
+<b>Bahr</b>-el-Houlé Syha: running and standing waters 
+near <b>Bahr</b>-el-Houlé (Lake Sama- 
+chonitides); Bourguignat (no date) 
+
+Bangalore India: Bangalore; Muraleedharan, 
+
+XII-1973 Mandahl-Barth dedit 
+
+Barracuta (L.) </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 17 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:36178970?n=139' target='_blank'>Arnswalde im 16. Jahrhundert. page 135. 139</a></h3>
+        <!-- Score 8.619046211242676 -->
+        <div class='result_context' style='clear:both'>Paul - 
+Gürgen PegelOW 
+Peter Perleberg 
+Philipp Passir 
+Johann Pellio 
+Peter Perlebergk 
+Michel 
+Peter ; Pertrams 
+Gim » 
+Jürgen 
+Mewes 
+Peter 
+« n. 
+Bahre 
+S. 
+plc) 
+<b>135</b> 
+K. Berg. Arnswalde im 16. Jahrhundert </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 18 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41381500?n=135' target='_blank'>Parchappe  Max. (Maximien)  1800-1866. Traité théorique et pratique de la folie : observations particulières et documens nécroscopiques. (1841).  135</a></h3>
+        <!-- Score 8.518213272094727 -->
+        <div class='result_context' style='clear:both'>FOLIE CHRONIQUE. 117 
+
+Honiuie. 40. CéltS)<b>ataîB</b>>e. OEiiYB*ier. 
+
+— 3100 J. Péritonite clironique. 
+
+Ce malade ne parle pas ; son gardien ne lui a jamais 
+entendu proférer une parole. 11 marche bien , est solide 
+sur ses jambes. 11 crie souvent , il est méchant , il frappe 
+les malades ; une fois il a mordu son gardien ; il gâte. 
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 19 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41413776?n=688' target='_blank'>Eulenburg  Albert  1840-1917  ed. Real-Encyclopädie der gesammten Heilkunde : Medicinisch-chirurgisches Handwörterbuch für praktische Ärzte. 11. (1882).  688</a></h3>
+        <!-- Score 8.453766822814941 -->
+        <div class='result_context' style='clear:both'>Fig. <b>135</b>. 
+
+
+
+Sprügel gelegt und mit denselben verbunden. Die Verbindung geschieht durch eine 
+eiserne Schraube, welche unten in einen Haken ausläuft. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 20 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:17920164?n=326' target='_blank'>Journal of the North-China Branch of the Royal Asiatic Society for the year. v.53 (1922).  326</a></h3>
+        <!-- Score 8.386184692382812 -->
+        <div class='result_context' style='clear:both'>II.. ph.d 
+
+Albertsen, K 
+
+Allen, E. I 
+
+Allen. K. E 
+
+Alway, Mrs. <b>C</b> 
+
+American Women's Club, 
+
+Literary 
+Ancell, Rev. B. L. ... 
+Andersson, Dr. J. G. ... 
+
+Archer. Allan 
+
+Arlington, L. <b>C</b> 
+
+Arnold, -lulean H 
+
+
+
+Bahnson, •). •) 
+
+<b>Bahr</b>, P. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=1'>1</a></li>
+      <li class='active'><a href='#'>2</a></li>
+      <li><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=487581'>487581</a></li>
+      <li class='next'><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=3'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

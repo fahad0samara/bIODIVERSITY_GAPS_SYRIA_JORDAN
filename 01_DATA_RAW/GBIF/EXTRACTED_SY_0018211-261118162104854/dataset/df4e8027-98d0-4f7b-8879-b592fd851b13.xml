@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="df4e8027-98d0-4f7b-8879-b592fd851b13"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.71819/r4lwn8</alternateIdentifier>
+        <alternateIdentifier>https://ipt.sibbr.gov.br/colecoes-cientificas/resource?r=mzusp_herpetologia_lizards_01</alternateIdentifier>
+        <alternateIdentifier>df4e8027-98d0-4f7b-8879-b592fd851b13</alternateIdentifier>
+        <title>Coleção de Herpetologia (Lizards) do MZUSP)</title>
+        <creator>
+            <individualName>
+                <givenName>Alex</givenName>
+                <surName>Maia Sanchez</surName>
+            </individualName>
+            <organizationName>CNPq</organizationName>
+            <positionName>Bolsita DTI-A CNPq</positionName>
+            <electronicMailAddress>alexmaiasanchez@gmail.com</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Marcelo</givenName>
+                <surName>Duarte</surName>
+            </individualName>
+            <organizationName>Museu de Zoologia da Universidade de São Paulo</organizationName>
+            <address>
+                <deliveryPoint>Avenida Nazaré, 481 - Ipiranga</deliveryPoint>
+                <city>São Paulo/São Paulo</city>
+                <administrativeArea>SP</administrativeArea>
+                <postalCode>04263-000</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <phone>+551120658123</phone>
+            <electronicMailAddress>mduartes@usp.br</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Alex</givenName>
+                <surName>Maia Sanchez</surName>
+            </individualName>
+            <electronicMailAddress>alexmaiasanchez@gmail.com</electronicMailAddress>
+            <role>USER</role>
+        </associatedParty>
+        <pubDate>
+                2026-02-04
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>A coleção herpetológica do Museu de Zoologia reúne o maior acervo de répteis e anfíbios sul-americanos do mundo, figurando entre as seis maiores coleções herpetológicas existentes. Conta atualmente com cerca de 260.000 exemplares (120.000 répteis e 140.000 anfíbios) sendo que 468 deles são espécies-tipo, uma coleção de tecidos com aproximadamente 6.850 amostras e uma coleção de esqueletos com mais de 1.000 exemplares preparados a seco ou diafanizados. Suas coleções vêm sendo digitalizadas para permitir seu melhor gerenciamento. Tem sido continuamente usada por especialistas do Brasil e do exterior como base indispensável para pesquisas e na formação de recursos humanos na pós-graduação. Recebe, anualmente, mais de 30 visitantes do Brasil e do exterior. Incontáveis alunos de iniciação, aperfeiçoamento, mestrado e doutorado, hoje trabalhando nas mais diversas instituições brasileiras, também visitam a coleção de Herpetologia para ali complementarem suas pesquisas. Atualmente, a coleção de Herpetologia do MZUSP representa referência incontornável para qualquer pesquisador que realize trabalho revisionário sobre a herpetofauna Neotropical. O papel de destaque da coleção contribui também para que esta seja escolhida preferencialmente pelos pesquisadores que queiram depositar grandes coleções e material-tipo oriundo de suas pesquisas.
+
+Seu início deu-se a partir de coletas esporádicas de E. Garbe, ainda no Museu Paulista. Em 1918, José Florêncio Gomes, do Instituto Butantan, identificou as serpentes. No começo da década de 20, Alípio de Miranda Ribeiro, do Museu Nacional do Rio de Janeiro, identificou os anfíbios e publicou os resultados das suas pesquisas na Revista do Museu Paulista. Já na década de 30, Afrânio do Amaral, também do Instituto Butantan, identificou parte dos lagartos, publicando também os seus resultados.
+Em 1940, na passagem das coleções para o prédio atual, o Padre D. José Kretz, contratado pelo Museu para cuidar das coleções, resolveu tirar os rótulos dos vidros e colá-los num caderno, o que causou grande confusão.
+
+Em 1946, Paulo Emílio Vanzolini assumiu a curadoria da coleção com aproximadamente 1.200 números, correspondentes a exemplares ou lotes. P.E. Vanzolini ampliou as coleções de Herpetologia para as suas dimensões de hoje. Miguel T. U. Rodrigues, pesquisador do Instituto de Biociências da USP e diretor do MZUSP entre 2000 e 2004, teve também um papel fundamental nesta expansão, com contribuição proveniente de coletas por todo o Brasil. Recentemente, enormes séries oriundas de resgates de fauna realizados em empreendimentos hidrelétricos vêm sendo incorporadas ao acervo, tendo como destaques, importantes séries de anfíbios e répteis do Brasil central e do sul da Amazônia. P.E. Vanzolini foi responsável pelas coleções de Herpetologia do MZUSP até Marco de 2002, quando foi substituído por Hussam El Dine Zaher.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.sibbr.gov.br/colecoes-cientificas/archive.do?r=mzusp_herpetologia_lizards_01</url>
+            </online>
+        </distribution>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Hussam</givenName>
+                <surName>El Dine Zaher</surName>
+            </individualName>
+            <organizationName>Museu de Zoologia da Universidade de São Paulo</organizationName>
+            <address>
+                <deliveryPoint>Avenida Nazaré, 481 - Ipiranga</deliveryPoint>
+                <city>São Paulo/São Paulo</city>
+                <administrativeArea>SP</administrativeArea>
+                <postalCode>04263-000</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <phone>+551120658123</phone>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:05Z</dateStamp>
+                <citation identifier="https://doi.org/10.71819/r4lwn8">Maia Sanchez A, Duarte M (2026). Coleção de Herpetologia (Lizards) do MZUSP). Version 2.1. Museu de Zoologia da Universidade de São Paulo. Occurrence dataset https://doi.org/10.71819/r4lwn8 accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

@@ -1,0 +1,1423 @@
+[
+  {
+    "phase": 1,
+    "folder": "PHASE_01_ACQUISITION",
+    "report_count": 2,
+    "manifest_count": 1,
+    "qa_count": 0,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_01_ACQUISITION\\PHASE_01_REPORT.md",
+      "PHASE_01_ACQUISITION\\01_DISCOVERY\\PHASE_01_DISCOVERY_REPORT.md"
+    ],
+    "qa": [],
+    "manifest": [
+      "PHASE_01_ACQUISITION\\00_CONTROL\\PHASE_01_SHA256_MANIFEST.txt"
+    ],
+    "digest": [
+      "# Phase 01 Report — GBIF Discovery and Acquisition Readiness | **Generated UTC:** 2026-11-26T05:05:27.037902+00:00 | ## Status | **DISCOVERY_COMPLETE — BULK_ACQUISITION_PENDING_GBIF_AUTHENTICATION** | ## Live coverage summary | | Country | All GBIF records | With coordinates | Coordinates without GBIF geospatial issue flag | Coordinate share | | |---|---:|---:|---:|---:| ... END ... - GBIF occurrence records are not abundance, population size, or unbiased species richness. | - Missing records do not establish species absence. | - Sensitive species locations require review and possible spatial generalisation before public mapping. | - Spatial sampling bias and platform concentration must be modelled or explicitly described before ecological interpretation. | ## Phase decision | **Phase 01 discovery and acquisition preparation are complete. Full acquisition is pending the user's authenticated GBIF download submission.**",
+      "# Phase 01 — GBIF Discovery and Acquisition Readiness | Retrieved UTC: 2026-11-26T05:03:29.441875+00:00 | ## Count summary | | Country | All records | With coordinates | Coordinates, GBIF geospatial issue=false | | |---|---:|---:|---:| | | Syria (SY) | 171706 | 98792 | 97655 | | | Jordan (JO) | 226610 | 193440 | 192180 | ... END ... - GBIF country filters are discovery filters only; coordinates must later be checked against authoritative country polygons. | - hasCoordinate=true does not establish coordinate precision, correctness, or ecological validity. | - hasGeospatialIssue=false is only GBIF's interpreted flag and does not replace independent QA. | - Facet counts can overlap only according to the queried facet and should not be summed across categories. | - Live counts may change; this discovery output is timestamped and is not a citable occurrence download. | - No taxon absence, abundance, population size, or biodiversity richness inference is supported by record counts."
+    ]
+  },
+  {
+    "phase": 2,
+    "folder": "PHASE_02_GBIF_SYRIA_VALIDATION",
+    "report_count": 2,
+    "manifest_count": 3,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_02_GBIF_SYRIA_VALIDATION\\PHASE_02_REPORT.md",
+      "PHASE_02_GBIF_SYRIA_VALIDATION\\01_QA\\GBIF_SYRIA_DWCA_QA_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_02_GBIF_SYRIA_VALIDATION\\01_QA\\GBIF_SYRIA_DWCA_QA_SUMMARY.json"
+    ],
+    "manifest": [
+      "PHASE_02_GBIF_SYRIA_VALIDATION\\00_CONTROL\\build_phase02_manifest.py",
+      "PHASE_02_GBIF_SYRIA_VALIDATION\\00_CONTROL\\PHASE_02_SHA256_MANIFEST.json",
+      "PHASE_02_GBIF_SYRIA_VALIDATION\\02_COUNTRY_FILTERED\\COUNTRY_FILTER_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 02 — Syria GBIF Archive Validation and Country-Scope Filtering | **Status:** COMPLETE_WITH_QUALIFICATIONS | **Audit date:** 2026-11-26 | **Source download:** GBIF key `0018211-261118162104854` | **Download DOI:** https://doi.org/10.15468/dl.db66ec | ## 1. Raw acquisition | - GBIF download status: `SUCCEEDED`. ... END ... 5. GBIF occurrence counts measure documented records, not organism abundance, population size, or true biodiversity richness. Missing records do not establish species absence. | 6. The filtered CSV is a geographic screening subset, not a final cleaned or deduplicated occurrence dataset. | ## 6. Next phase gate | Proceed to a separate taxonomic, temporal, coordinate-uncertainty, duplicate and dataset/source-bias audit of the 78,047 in-country records. Do not create abundance or richness claims from raw occurrence counts. Jordan remains a separate pending acquisition; do not submit duplicate Syria requests. | ## 7. Key file integrity | See `00_CONTROL/PHASE_02_SHA256_MANIFEST.json` for SHA-256 values of Phase 02 scripts, reports, summaries and processed outputs.",
+      "# Syria GBIF DWCA — Initial QA | - Audit UTC: 2026-11-26T05:58:22.237362+00:00 | - Occurrence rows: 171,706 | - Unique dataset keys: 802 | - hasCoordinate=true: 98,792 | - Coordinates numerically within global ranges: 98,792 | - Coordinates out of range/unparseable: 0 ... END ... - YEAR_COUNTS.csv | - COUNTRYCODE_COUNTS.csv | - TAXONRANK_COUNTS.csv | - PUBLISHINGCOUNTRY_COUNTS.csv | - IUCNREDLISTCATEGORY_COUNTS.csv | - ISSUE_FLAGS_COUNTS.csv"
+    ]
+  },
+  {
+    "phase": 3,
+    "folder": "PHASE_03_SYRIA_RECORD_PROFILE",
+    "report_count": 2,
+    "manifest_count": 2,
+    "qa_count": 0,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_03_SYRIA_RECORD_PROFILE\\PHASE_03_REPORT.md",
+      "PHASE_03_SYRIA_RECORD_PROFILE\\01_PROFILE\\SYRIA_RECORD_PROFILE_REPORT.md"
+    ],
+    "qa": [],
+    "manifest": [
+      "PHASE_03_SYRIA_RECORD_PROFILE\\00_CONTROL\\build_phase03_manifest.py",
+      "PHASE_03_SYRIA_RECORD_PROFILE\\00_CONTROL\\PHASE_03_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 03 — Syria In-Country GBIF Record Profile | **Status:** PROFILE_COMPLETE_WITH_SIGNIFICANT_METADATA_AND_SOURCE_BIAS_LIMITATIONS | **Date:** 2026-11-26 | **Input:** 78,047 coordinate-bearing GBIF records passing the Phase 02 Natural Earth Syria point-in-polygon screen. | ## 1. Record and taxonomic profile | - Records profiled: 78,047. | - Unique GBIF IDs: 78,047; duplicate GBIF ID rows: 0. ... END ... - `01_PROFILE/TOP_DATASETS_SYRIA.csv` | - Per-field taxonomy, basis-of-record, license, publishing-country and IUCN profiles. | - `01_PROFILE/ISSUE_FLAG_PROFILE.csv` | - `01_PROFILE/REPEATED_COORDINATE_PAIRS_5DP.csv` | ## 7. Next gate | Before spatial gap mapping, complete a source-stratified sampling-bias assessment and coordinate-quality review. Candidate next analyses: dataset contribution by year and spatial grid, observation-versus-specimen contrasts, uncertainty thresholds, repeated-coordinate hotspots, and taxonomic completeness. Do not produce a single unqualified biodiversity-richness surface from the pooled records.",
+      "# Syria in-country GBIF occurrence profile | - Records profiled: 78,047 | - Unique dataset keys: 274 | - Unique taxon keys represented: 7,066 | - Unique species keys represented: 5,428 | - Missing year: 22,108 | - Missing eventDate: 21,939 ... END ... ## Outputs | - SYRIA_IN_COUNTRY_RECORD_PROFILE.json | - TOP_DATASETS_SYRIA.csv | - ISSUE_FLAG_PROFILE.csv | - REPEATED_COORDINATE_PAIRS_5DP.csv | - Per-field taxonomy, basis-of-record, license, publishing-country and IUCN profiles."
+    ]
+  },
+  {
+    "phase": 4,
+    "folder": "PHASE_04_SPATIAL_COVERAGE_EXPLORATION",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 0,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_04_SPATIAL_COVERAGE_EXPLORATION\\PHASE_04_REPORT.md"
+    ],
+    "qa": [],
+    "manifest": [
+      "PHASE_04_SPATIAL_COVERAGE_EXPLORATION\\00_CONTROL\\build_phase04_manifest.py",
+      "PHASE_04_SPATIAL_COVERAGE_EXPLORATION\\00_CONTROL\\PHASE_04_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 04 — Syria GBIF Spatial Observation-Coverage Exploration | **Status:** COMPLETE_WITH_INTERPRETATION_LIMITATIONS | **Date:** 2026-11-26 | **Input records:** 78,047 in-country coordinate records from Phase 02. | ## Grid design | - Equal-area projection: EPSG:6933. | - Hexagon grid: 10 km across flats, clipped to the Natural Earth Syria Admin 0 polygon. ... END ... - `04_MAPS/SYRIA_GBIF_10KM_HEX_RECORD_COVERAGE.png` | ## Interpretation | This is a map of documented GBIF occurrence-record coverage, not a map of species abundance, population size, habitat quality, or true biodiversity richness. A zero-record hexagon is an observation-coverage gap in this dataset, not evidence that biodiversity or a species is absent. | The spatial pattern is strongly affected by source concentration (Phase 03: top 10 dataset keys contribute 81.493% of in-country records), incomplete recorder metadata, missing coordinate uncertainty for most records, uneven sampling effort, and possible source-specific georeferencing. The strong concentration toward parts of western Syria must not be interpreted as ecological richness without source-stratified and effort/accessibility analysis. | ## Next analytical gate | Before designating priority survey areas, stratify the hexagon "
+    ]
+  },
+  {
+    "phase": 5,
+    "folder": "PHASE_05_SOURCE_BIAS_STRATIFICATION",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 0,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_05_SOURCE_BIAS_STRATIFICATION\\01_SOURCE_STRATIFICATION\\SOURCE_BIAS_STRATIFICATION_REPORT.md"
+    ],
+    "qa": [],
+    "manifest": [
+      "PHASE_05_SOURCE_BIAS_STRATIFICATION\\00_CONTROL\\build_phase05_manifest.py",
+      "PHASE_05_SOURCE_BIAS_STRATIFICATION\\00_CONTROL\\PHASE_05_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Syria GBIF source-bias stratification | - Total in-country records: 78,047 | - Human/machine/other observation classes: 32,516 (41.662%) | - Specimen/material classes: 17,513 (22.439%) | - Generic OCCURRENCE class: 27,609 (35.375%) | - Cells with records: 1,237 | - Cells with zero records: 1,052 ... END ... ## Interpretation | Dataset concentration and record type are sampling-process descriptors. They do not measure species abundance or richness. 'OCCURRENCE' and other basis values are kept separate rather than assumed to be direct observations. | ## Outputs | - HEX_SOURCE_BIAS_PROFILE.csv | - SOURCE_BIAS_STRATIFICATION_SUMMARY.json | - Three source-stratified coverage maps in 04_MAPS."
+    ]
+  },
+  {
+    "phase": 6,
+    "folder": "PHASE_06_ACCESSIBILITY_ENVIRONMENT",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\PHASE_06_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\00_CONTROL\\PHASE_06_QA_VERIFICATION.json"
+    ],
+    "manifest": [
+      "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\00_CONTROL\\build_phase06_manifest.py",
+      "PHASE_06_ACCESSIBILITY_ENVIRONMENT\\00_CONTROL\\PHASE_06_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 06 — Accessibility and Environmental Context for Syria GBIF Coverage | **Status:** ACCESSIBILITY_COVARIATES_BUILT_WITH_ENVIRONMENTAL_LAYERS_PENDING | **Date:** 2026-11-26 | **Scope:** Syria only; no GBIF records or prior phase artifacts modified. | ## 1. Acquisition | ### OpenStreetMap / Geofabrik | - Product: Syria latest free GeoPackage extract. ... END ... Next steps: | 1. Acquire and process ESA WorldCover 2021 v200 for the Syria boundary; aggregate class proportions to each hexagon. | 2. Acquire and process Copernicus DEM GLO-30; aggregate elevation and terrain metrics. | 3. Revisit source-specific and taxonomic sampling patterns with spatially explicit models and appropriate spatial validation. | 4. Consider temporal alignment: the occurrence archive spans many decades, whereas WorldPop is a 2020 surface and OSM snapshot is November 2026. | 5. Only after these steps, propose transparent monitoring-priority indicators with uncertainty and clear non-absence language."
+    ]
+  },
+  {
+    "phase": 7,
+    "folder": "PHASE_07_LANDCOVER_TERRAIN",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_07_LANDCOVER_TERRAIN\\PHASE_07_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_07_LANDCOVER_TERRAIN\\00_CONTROL\\PHASE_07_QA_VERIFICATION.json"
+    ],
+    "manifest": [
+      "PHASE_07_LANDCOVER_TERRAIN\\00_CONTROL\\build_phase07_manifest.py",
+      "PHASE_07_LANDCOVER_TERRAIN\\00_CONTROL\\PHASE_07_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 07 — Full-Country Land-Cover and Terrain Context for Syria | **Status:** FULL_COUNTRY_COVARIATES_BUILT_WITH_100M_DERIVATIVE_QUALIFICATIONS | **Date:** 2026-11-26 | **Area:** Entire Syria polygon from the project's Natural Earth 10m Admin 0 boundary. | **Hex grid:** 2,289 cells; 10 km across-flats; EPSG:6933. | ## 1. Scope correction and audit trail | An initial trial used only four ESA WorldCover tiles and six Copernicus DEM tiles around the south-western study-area extent. That trial did not cover the whole country and is explicitly superseded for country-wide interpretation. Its files were retained as partial test outputs; no prior phase data were overwritten. ... END ... Next analytical phase should: | 1. combine source/dataset strata with accessibility and environmental covariates; | 2. test spatial autocorrelation and spatially blocked validation; | 3. distinguish sampling gaps from environmental representation gaps; | 4. avoid interpreting no-record cells as species absence; | 5. only then develop a transparent, uncertainty-aware field-monitoring priority index."
+    ]
+  },
+  {
+    "phase": 8,
+    "folder": "PHASE_08_SPATIAL_BIAS_MODELLING",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_08_SPATIAL_BIAS_MODELLING\\PHASE_08_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_08_SPATIAL_BIAS_MODELLING\\00_CONTROL\\PHASE_08_QA_VERIFICATION.json"
+    ],
+    "manifest": [
+      "PHASE_08_SPATIAL_BIAS_MODELLING\\00_CONTROL\\build_phase08_manifest.py",
+      "PHASE_08_SPATIAL_BIAS_MODELLING\\00_CONTROL\\PHASE_08_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 08 — Spatially Blocked Sampling-Pattern Models for Syria | **Status:** EXPLORATORY_SPATIAL_CV_COMPLETE_WITH_RESIDUAL_SPATIAL_STRUCTURE | **Date:** 2026-11-26 | **Input:** 2,289 Syria hexagons with GBIF record counts and Phase 06–07 accessibility/environment covariates. | ## 1. Purpose | Test how much of the observed spatial distribution of GBIF records is statistically predictable from mapped roads, modelled population density, land cover, elevation and slope. The response is the number of records, not species richness or abundance. | ## 2. Model design ... END ... - add a spatial random effect or another explicit spatial model, then repeat spatially blocked validation; | - test robustness to alternative hexagon sizes, road definitions and covariate resolutions; | - evaluate sensitivity to dominant datasets and remove/stratify curated distribution and germplasm records where scientifically appropriate; | - distinguish observation coverage gaps from environmental representation gaps; | - seek independent field-effort/absence data if any become available, without assuming their existence. | Until those gates are passed, results remain a documented observation-coverage and sampling-process analysis only."
+    ]
+  },
+  {
+    "phase": 9,
+    "folder": "PHASE_09_SOURCE_AND_SPATIAL_EFFECTS",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_09_SOURCE_AND_SPATIAL_EFFECTS\\PHASE_09_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_09_SOURCE_AND_SPATIAL_EFFECTS\\00_CONTROL\\PHASE_09_QA_VERIFICATION.json"
+    ],
+    "manifest": [
+      "PHASE_09_SOURCE_AND_SPATIAL_EFFECTS\\00_CONTROL\\build_phase09_manifest.py",
+      "PHASE_09_SOURCE_AND_SPATIAL_EFFECTS\\00_CONTROL\\PHASE_09_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 09 — Dataset Dominance and Spatial-Effect Sensitivity (Syria) | **Status:** SOURCE_SENSITIVITY_COMPLETE; SPATIAL_RESIDUAL_CORRECTION_REJECTED; MONITORING_PRIORITY_NOT_READY | **Date:** 2026-11-26 | **Study extent:** Syria; 2,289 hexagons; 78,047 in-country GBIF records in the analysis. | ## 1. Purpose | Phase 09 tests whether results from Phase 08 are sensitive to dominant GBIF datasets and whether an exploratory spatial residual correction improves held-out predictions. The response remains GBIF record intensity, not species richness, abundance, occupancy or biodiversity condition. | ## 2. Largest source datasets ... END ... - examine temporal consistency and positional uncertainty; | - quantify environmental representation gaps separately from record-count gaps; | - test robustness under alternate spatial block sizes and grid resolutions; | - define a transparent multi-criteria monitoring design with explicit uncertainty and data limitations; | - preserve a distinction between cells with few records and cells that are genuinely undersampled under a defensible effort model. | Phase 09 is a source-sensitivity and model-diagnostic phase only. The project is not yet ready to claim an unbiased biodiversity surface or a definitive field-priority map."
+    ]
+  },
+  {
+    "phase": 10,
+    "folder": "PHASE_10_ENVIRONMENTAL_REPRESENTATION_GAPS",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_10_ENVIRONMENTAL_REPRESENTATION_GAPS\\PHASE_10_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_10_ENVIRONMENTAL_REPRESENTATION_GAPS\\00_CONTROL\\PHASE_10_QA_VERIFICATION.json"
+    ],
+    "manifest": [
+      "PHASE_10_ENVIRONMENTAL_REPRESENTATION_GAPS\\00_CONTROL\\build_phase10_manifest.py",
+      "PHASE_10_ENVIRONMENTAL_REPRESENTATION_GAPS\\00_CONTROL\\PHASE_10_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 10 — Environmental Representation Gaps in Syria | **Status:** ENVIRONMENTAL_STRATUM_COVERAGE_COMPLETE_WITH_EFFORT_LIMITATIONS | **Date:** 2026-11-26 | **Input:** 2,289 10 km hexagons; 78,047 in-country GBIF records; ESA WorldCover 2021 dominant class; Copernicus DEM-derived mean elevation. | ## 1. Purpose | Measure how much of each environmental stratum is represented by at least one GBIF record. This separates a simple record-count map from an environmental representation assessment. It does not estimate species richness, abundance, occupancy, habitat condition, survey completeness or true absence. | ## 2. Overall record footprint ... END ... - environmental representation gaps; | - dataset/source concentration and taxonomic breadth; | - coordinate quality and temporal recency; | - accessibility and safety/feasibility constraints where appropriate; | - explicit uncertainty and sensitivity tests. | A field-monitoring design should aim to sample underrepresented environmental strata using a documented protocol. It should not equate the number of GBIF records with biodiversity value."
+    ]
+  },
+  {
+    "phase": 11,
+    "folder": "PHASE_11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE\\PHASE_11_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE\\00_CONTROL\\PHASE_11_QA_VERIFICATION.json"
+    ],
+    "manifest": [
+      "PHASE_11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE\\00_CONTROL\\build_phase11_manifest.py",
+      "PHASE_11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE\\00_CONTROL\\PHASE_11_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 11 — GBIF Record Metadata Quality and Temporal Coverage (Syria) | **Status:** RECORD_METADATA_AUDIT_COMPLETE_WITH_MAJOR_COMPLETENESS_LIMITATIONS | **Date:** 2026-11-26 | **Records:** 78,047; 2,289 10 km hexagons; 1,237 cells with records. | ## 1. Purpose | This phase audits event-date completeness, coordinate-uncertainty metadata, recorder attribution, sampling-protocol metadata, taxonomic key availability and the GBIF geospatial-issue flag. It also maps how metadata completeness varies among hexagons. | The audit distinguishes a missing metadata value from a poor value. Missing coordinate uncertainty does not mean zero uncertainty; a false GBIF geospatial-issue flag is not a guarantee of positional accuracy. ... END ... - record source concentration and dataset diversity; | - temporal recency and event-date completeness; | - coordinate uncertainty / metadata completeness; | - taxonomic coverage; | - accessibility and practical field feasibility. | The dimensions should remain separately inspectable before any composite score is considered. Any composite ranking must be sensitivity-tested against alternative weights and must be labelled a planning aid, not an estimate of biodiversity richness or absence."
+    ]
+  },
+  {
+    "phase": 12,
+    "folder": "PHASE_12_MONITORING_DESIGN_FRAMEWORK",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_12_MONITORING_DESIGN_FRAMEWORK\\PHASE_12_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_12_MONITORING_DESIGN_FRAMEWORK\\00_CONTROL\\PHASE_12_QA_VERIFICATION.json"
+    ],
+    "manifest": [
+      "PHASE_12_MONITORING_DESIGN_FRAMEWORK\\00_CONTROL\\PHASE_12_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 12 — Monitoring Design Framework | ## Purpose | A transparent framework for designing future field monitoring from completed Syria-only coverage and bias diagnostics. This phase does not issue a validated field-priority ranking. | ## Basis | 2,289 10-km hexagons and 78,047 records in the established analytical subset. Inputs: Phases 06, 07, 09, 10 and 11. | ## Separate dimensions | - Environmental representation: cells with no GBIF records and their land-cover/elevation context. No records do not prove species absence. ... END ... 02_SCENARIO_TESTS/SCENARIO_SENSITIVITY_SUMMARY.json | 02_SCENARIO_TESTS/SCENARIO_RANK_SPEARMAN_CORRELATION.csv | 03_MAPS/ six independent diagnostic maps (if geometry processing succeeds) | 04_REPORTS/PHASE12_SUMMARY.json | ## Limitations | Syria-only 78,047-record subset; Jordan bulk acquisition pending. Survey effort, detectability, seasonality, field safety, permits and expert validation are not fully represented. This is a planning framework, not a final allocation or ecological priority map."
+    ]
+  },
+  {
+    "phase": 13,
+    "folder": "PHASE_13_SYRIA_PILOT_FIELD_DESIGN",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_13_SYRIA_PILOT_FIELD_DESIGN\\PHASE_13_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_13_SYRIA_PILOT_FIELD_DESIGN\\00_CONTROL\\PHASE_13_QA_VERIFICATION.json"
+    ],
+    "manifest": [
+      "PHASE_13_SYRIA_PILOT_FIELD_DESIGN\\00_CONTROL\\PHASE_13_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 13 â€” Syria Pilot Field Sampling Design | **Status: PILOT DESIGN CANDIDATES â€” NOT FIELD APPROVED.** | ## Basis | - 2,289 analytical hexagons and 78,047 records in the established Syria subset. | - 23 observed environmental strata. | - 30 primary candidates and 27 reserve candidates. | ## Selection method ... END ... ## Mandatory pre-field review | Confirm target taxa, methods, effort, seasons and replication; verify actual habitat and exact field points; confirm safe/legal access and permissions; define non-detection and effort recording; revise sample size against budget and field-team capacity. | ## Limitations | GBIF occurrence density is not abundance or true richness. No-record cells do not prove species absence. A zero field detection is interpretable only after a defined completed protocol. This design is Syria-only; Jordan is pending harmonised acquisition and processing. No field deployment is authorised by this analytical output. | ## Integrity | Phase 09, 10 and 11 manifests were checked before and after processing. No upstream files were edited."
+    ]
+  },
+  {
+    "phase": 14,
+    "folder": "PHASE_14_STANDARDISED_FIELD_PROTOCOL",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_14_STANDARDISED_FIELD_PROTOCOL\\PHASE_14_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_14_STANDARDISED_FIELD_PROTOCOL\\00_CONTROL\\PHASE_14_QA_VERIFICATION.json"
+    ],
+    "manifest": [
+      "PHASE_14_STANDARDISED_FIELD_PROTOCOL\\00_CONTROL\\PHASE_14_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 14 — Standardised Field Protocol Framework | **Status: DRAFT FOR EXPERT REVIEW — NOT FIELD AUTHORISATION.** | Phase 14 converts the Phase 13 candidate-site frame into a modular, auditable protocol. It does not prescribe one universal method. | ## Phase 13 input | - 57 candidate records (30 primary; 27 reserve). | - 11 Phase 13 manifest entries verified before processing. | ## Outputs ... END ... ## Safeguards | A non-detection is valid only after a defined protocol is completed. GBIF no-record cells do not establish species absence. GBIF density is not abundance or unbiased richness. Methods, effort and season must be stored at visit level. | ## Decisions before deployment | Target taxa; taxon-specific SOP and effort; seasonal windows; replication; observer training; sample size and budget; permits, safety and access; data custody and sensitive-record policy. | ## Next gate | Expert review, small pilot, observer calibration, protocol revision, then explicit field-deployment approval."
+    ]
+  },
+  {
+    "phase": 15,
+    "folder": "PHASE_15_FIELD_SITE_VALIDATION_RECONNAISSANCE",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_15_FIELD_SITE_VALIDATION_RECONNAISSANCE\\06_REPORTS\\PHASE_15_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_15_FIELD_SITE_VALIDATION_RECONNAISSANCE\\00_CONTROL\\PHASE15_QA_VERIFICATION.json"
+    ],
+    "manifest": [
+      "PHASE_15_FIELD_SITE_VALIDATION_RECONNAISSANCE\\00_CONTROL\\PHASE_15_SHA256_MANIFEST.json",
+      "PHASE_15_FIELD_SITE_VALIDATION_RECONNAISSANCE\\00_CONTROL\\UPSTREAM_MANIFEST_CHECK_PRE.json"
+    ],
+    "digest": [
+      "# Phase 15 — Field Site Validation & Reconnaissance Planning | ## Status | Desktop screening completed. **No site is approved for field visits.** All 57 candidates remain NOT_APPROVED; permissions and safety are UNKNOWN. | ## Input integrity | - Phase 13 manifest: 11/11 verified. | - Phase 14 manifest: 12/12 verified. | - Candidate geometries: 57 (30 primary; 27 reserve). ... END ... 4. Complete an independent security and personnel-safety assessment. | 5. Confirm transport, route condition, seasonal access and local logistics. | 6. Have regional taxonomic specialists approve the relevant module, effort and repeat-visit design. | 7. Record written authorisation. Until then, every site remains NOT_APPROVED. | ## Limitations | GBIF observation density is not species abundance, true richness, or biodiversity condition. No-record cells are not evidence of species absence. This phase is a desk-based logistics and geometry screen, not a field reconnaissance, ecological validation, safety clearance, or permission check."
+    ]
+  },
+  {
+    "phase": 16,
+    "folder": "PHASE_16_RECENT_IMAGERY_PROTECTED_AREA_REVIEW",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_16_RECENT_IMAGERY_PROTECTED_AREA_REVIEW\\06_REPORTS\\PHASE_16_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_16_RECENT_IMAGERY_PROTECTED_AREA_REVIEW\\00_CONTROL\\PHASE16_QA_VERIFICATION.json"
+    ],
+    "manifest": [
+      "PHASE_16_RECENT_IMAGERY_PROTECTED_AREA_REVIEW\\00_CONTROL\\PHASE_16_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 16 — Recent Satellite Habitat & Protected-Area Constraints | ## Scope and status | Desktop screening of the 57 Phase 15 candidate sites. No site is authorised for fieldwork. Permission and safety remain UNKNOWN. | ## Sentinel-2 L2A catalogue | - Time window: 26 November 2025–26 November 2026 (UTC). | - Scene-level cloud filter: less than 60%; this is not local cloud at a site. | - Catalogue items returned: 100. ... END ... Point features are not protected-area polygons. Proposed designations are not equivalent to confirmed legal designation. Cross-border features are retained because the candidate context extends near national boundaries. None of these records constitutes a legal determination. | ## Sites without a matching Sentinel-2 footprint in the queried subset | SY-P13-040, SY-P13-007, SY-P13-012, SY-P13-026, SY-P13-003, SY-P13-030. | The catalogue search was limited to 100 returned items over the candidate bounding box, with a scene-wide cloud filter below 60%. Therefore, these six sites are **not proven to lack imagery**; they had no matching footprint in this bounded catalogue result. A broader or site-specific search may find additional scenes. | ## Data version and use restrictions | The UNEP-WCMC/IUCN WDPCA service metadata identifies the October 2026 release. WDPCA data are subject to UNEP-WCM"
+    ]
+  },
+  {
+    "phase": 17,
+    "folder": "PHASE_17_SITE_LEVEL_SATELLITE_HABITAT_INTERPRETATION",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_17_SITE_LEVEL_SATELLITE_HABITAT_INTERPRETATION\\06_REPORTS\\PHASE_17_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_17_SITE_LEVEL_SATELLITE_HABITAT_INTERPRETATION\\00_CONTROL\\PHASE17_QA_VERIFICATION.json"
+    ],
+    "manifest": [
+      "PHASE_17_SITE_LEVEL_SATELLITE_HABITAT_INTERPRETATION\\PHASE_17_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 17 — Site-level Sentinel-2 spectral screening | ## Scope | Independent site-level STAC searches for all 57 Phase 13 pilot candidates, using Sentinel-2 L2A scenes from 2025-11-26T00:00:00Z to 2026-11-26T23:59:59Z. Each extracted chip covers up to 4 km × 4 km around the geometry representative point and is analysed on a 20 m grid aligned to the Scene Classification Layer (SCL). | ## Results | - Candidate sites: 57 | - Extracted usable site chips: 57 | - Sites with no usable scene: 0 ... END ... 5. SCL classes 4/5/6 are the valid surface classes. Their fraction is not a complete atmospheric quality assessment; residual haze and sub-pixel cloud may remain. | 6. No scene match or failed extraction does not imply absence of satellite observations or habitat. | 7. No site is field-approved. Permissions and safety remain UNKNOWN; all sites remain NOT_APPROVED. | 8. This phase does not generate a final habitat suitability or biodiversity-priority ranking. | ## Integrity | Phase 15 and Phase 16 SHA-256 manifests were checked before and after processing. See 00_CONTROL/PHASE17_QA_VERIFICATION.json."
+    ]
+  },
+  {
+    "phase": 18,
+    "folder": "PHASE_18_INTEGRATED_MONITORING_GAP_SYNTHESIS",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_18_INTEGRATED_MONITORING_GAP_SYNTHESIS\\04_SUMMARIES\\PHASE_18_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_18_INTEGRATED_MONITORING_GAP_SYNTHESIS\\00_CONTROL\\PHASE18_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_18_INTEGRATED_MONITORING_GAP_SYNTHESIS\\PHASE_18_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 18 — Integrated monitoring-gap synthesis | **Status:** INTEGRATED_SCREENING_COMPLETE_WITH_INTERPRETATION_AND_FIELD_LIMITATIONS | ## Purpose | Integrate the established Syria pilot candidate frame (Phase 13), independent monitoring dimensions (Phase 12), and site-level Sentinel-2 spectral screening (Phase 17) into one auditable screening dataset. This phase does not create a final ecological priority ranking. | ## Results | - 57 unique candidate cells: 30 primary and 27 reserve. | - All 57 candidates matched to Phase 17 site-level spectral metrics. ... END ... 2. GBIF record presence/absence is not survey effort, species presence/absence, abundance, or richness. | 3. Phase 17 NDVI/NDWI values are site-level spectral snapshots, not field-validated habitat classifications. | 4. No composite priority score or habitat-suitability model was created. | 5. No field site is authorised. Exact field points, habitat, target taxa, protocols, permits, access, and safety require independent review. | 6. Accessibility covariates are logistical context only and do not establish safe or lawful access. | **Decision:** Phase 18 screening integration is complete. Proceeding to any field deployment or operational ranking requires a separately documented expert, legal, and safety review."
+    ]
+  },
+  {
+    "phase": 19,
+    "folder": "PHASE_19_TAXONOMIC_ECOLOGICAL_EVIDENCE_REVIEW",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_19_TAXONOMIC_ECOLOGICAL_EVIDENCE_REVIEW\\04_REPORTS\\PHASE_19_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_19_TAXONOMIC_ECOLOGICAL_EVIDENCE_REVIEW\\00_CONTROL\\PHASE19_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_19_TAXONOMIC_ECOLOGICAL_EVIDENCE_REVIEW\\PHASE_19_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 19 — Taxonomic and ecological evidence review | **Status:** TAXONOMIC_METADATA_AUDIT_COMPLETE; SPECIES ECOLOGICAL VALIDATION NOT PERFORMED | ## Scope | A reproducible review of the established Syria coordinate-filtered GBIF occurrence subset and the 57-candidate taxonomic-context fields from Phase 18. No source occurrence data or previous phase outputs were edited. | ## Core counts | - Raw input rows: 78,047 | - Unique GBIF occurrence IDs: 78,047 ... END ... 3. Taxonomic record counts are not abundance, population size, occupancy, or local biodiversity richness. | 4. Candidate-level taxonomic breadth is inherited from Phase 18 cell summaries; this phase does not claim a verified species list for each candidate. | 5. No species ecology, habitat preference, endemicity, invasiveness, conservation status, or geographic range was independently checked against authoritative sources. | 6. No ecological priority ranking or field authorisation is produced. | ## Decision | This metadata audit may guide a later evidence-validation queue. Ecological interpretation and conservation-priority assessment remain pending independent authoritative review."
+    ]
+  },
+  {
+    "phase": 20,
+    "folder": "PHASE_20_SITE_LEVEL_TAXONOMIC_LINKAGE",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 1,
+    "reports": [
+      "PHASE_20_SITE_LEVEL_TAXONOMIC_LINKAGE\\04_REPORTS\\PHASE_20_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_20_SITE_LEVEL_TAXONOMIC_LINKAGE\\00_CONTROL\\PHASE20_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_20_SITE_LEVEL_TAXONOMIC_LINKAGE\\PHASE_20_SHA256_MANIFEST.json",
+      "PHASE_20_SITE_LEVEL_TAXONOMIC_LINKAGE\\00_CONTROL\\inspect_manifests.py"
+    ],
+    "digest": [
+      "# Phase 20 — Site-level taxonomic linkage | **Status:** SPATIAL_LINKAGE_COMPLETE; ECOLOGICAL_OCCUPANCY_NOT_ESTABLISHED | ## Method | The Syria coordinate-filtered GBIF occurrence subset was deduplicated by gbifID, converted from WGS84 to the candidate polygon CRS (EPSG:6933), and spatially joined to the 57 candidate polygons using point–polygon intersects. Each candidate–taxon pair is summarized using accepted taxon key, species key, taxon key, then scientific-name fallback. This is a database-record linkage, not a field survey. | ## Results | - Input occurrence rows with valid coordinates: 78,047 | - Candidate polygons: 57 ... END ... - 01_SPATIAL_LINKAGE/GBIF_OCCURRENCES_LINKED_TO_CANDIDATE_POLYGONS.csv | - 01_SPATIAL_LINKAGE/PHASE20_CANDIDATE_LINKAGE_SUMMARY.csv | - 02_SITE_TAXA/PHASE20_SPECIES_EVIDENCE_BY_CANDIDATE.csv | - 03_QUALITY_FLAGS/PHASE20_TAXONOMIC_REVIEW_FLAGS.csv | - 04_REPORTS/PHASE20_SUMMARY.json | No ecological suitability score, conservation priority ranking, or field authorisation is produced."
+    ]
+  },
+  {
+    "phase": 21,
+    "folder": "PHASE_21_SPECIES_ECOLOGICAL_EVIDENCE",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_21_SPECIES_ECOLOGICAL_EVIDENCE\\04_REPORTS\\PHASE_21_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_21_SPECIES_ECOLOGICAL_EVIDENCE\\00_CONTROL\\PHASE21_QA.json"
+    ],
+    "manifest": [
+      "PHASE_21_SPECIES_ECOLOGICAL_EVIDENCE\\PHASE_21_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 21 â€” Species Ecological Evidence and Conservation Context | ## Status | PASS_WITH_TAXONOMIC_AND_IUCN_LIMITATIONS | ## Method | Deduplicated Phase 20 siteâ€“taxon evidence by source taxon key and reconciled each unique source name against Catalogue of Life eXtended Release through the GBIF Species API v2. COL XR checklist key: 7ddf754f-d193-4cc9-b351-99906754a03b. Match results are linked back to all siteâ€“taxon rows. | ## Results | - Source siteâ€“taxon rows: 3,396 ... END ... ## Interpretation limits | COL XR matching is nomenclatural reconciliation, not expert validation. Fuzzy, higher-rank, synonym, unmatched, and API-error results require review. Historical GBIF points intersecting candidate polygons do not establish current occupancy, abundance, habitat use, breeding, or field detection. Zero linked points do not establish absence. No site is field-approved by this phase. | ## Source register | The source register records the GBIF COL XR matching endpoint, the GBIF taxonomy interpretation documentation, and the IUCN API access limitation. | ## Integrity | Phase 20 manifest verified before and after processing: 11 entries; failures before=0, after=0. Phase 20 files remained byte-identical."
+    ]
+  },
+  {
+    "phase": 22,
+    "folder": "PHASE_22_ECOLOGICAL_EVIDENCE_DISCOVERY",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_22_ECOLOGICAL_EVIDENCE_DISCOVERY\\05_REPORTS\\PHASE_22_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_22_ECOLOGICAL_EVIDENCE_DISCOVERY\\00_CONTROL\\PHASE22_QA.json"
+    ],
+    "manifest": [
+      "PHASE_22_ECOLOGICAL_EVIDENCE_DISCOVERY\\PHASE_22_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 22 — Ecological Evidence Discovery and Regional Source Framework | ## Status | PARTIAL_EVIDENCE_DISCOVERY_ONLY | ## Purpose | Build a reproducible discovery workflow for ecological, distributional and conservation evidence without converting occurrence counts or unverified GBIF category strings into ecological conclusions. | ## Taxonomic scope | - COL XR taxa carried forward: 2,262 ... END ... A taxon-group source matrix maps plants, birds, mammals, reptiles, amphibians, fishes, aquatic invertebrates, fungi, spiders, and other arthropods to relevant specialist taxonomic or ecological resources. The matrix records limitations and directs reviewers to primary references. IUCN API and spatial data are not queried/downloaded in this phase; API access requires a token and spatial data use has specific conditions. | ## Priority-score interpretation | The literature-discovery score orders review effort only. It uses site-count and occurrence-record coverage plus GBIF conservation-category strings as unverified leads. It is not a biodiversity, rarity, extinction-risk, habitat-suitability, or field-site priority score. | ## Integrity | Phase 20 manifest: 11 entries before and after; failures 0 / 0. | Phase 21 manifest: 12 entries before and after; failures 0 / 0."
+    ]
+  },
+  {
+    "phase": 22,
+    "folder": "PHASE_22_ECOLOGICAL_TRAITS_AND_REGIONAL_EVIDENCE",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_22_ECOLOGICAL_TRAITS_AND_REGIONAL_EVIDENCE\\04_REPORTS\\PHASE_22_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_22_ECOLOGICAL_TRAITS_AND_REGIONAL_EVIDENCE\\00_CONTROL\\PHASE22_QA.json"
+    ],
+    "manifest": [
+      "PHASE_22_ECOLOGICAL_TRAITS_AND_REGIONAL_EVIDENCE\\PHASE_22_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 22 — Ecological Traits and Regional Evidence Extraction | ## Status | PASS_WITH_METADATA_COVERAGE_LIMITATIONS | ## Method | For each taxon with a COL XR usage key, queried the GBIF Species API v2 ChecklistBank taxon info endpoint. Raw JSON responses are retained. Extracted only fields supplied by the checklist: environment categories, taxonomic group, distribution records, bibliography, measurement/fact records, synonyms and vernacular names. Results are joined to Phase 21 site–taxon evidence rows. | ## Results | - Unique source taxon keys in Phase 21: 2,262 ... END ... ## Interpretation limits | Environment and taxonomic group are checklist metadata categories, not detailed habitat associations, habitat suitability, or evidence of local occupancy. Distribution data are only those explicitly returned by the COL XR checklist and are not exhaustive regional range maps. Empty distribution arrays do not imply absence. Bibliography entries are candidate references and require source-level reading before ecological claims are extracted. No diet, reproductive ecology, population trend, or field-confirmed habitat use is inferred. IUCN status remains independently unverified because the Red List API requires an API key and none was used. | ## Source governance | The source register distinguishes datasets queried in this phase from follow-up sources that were only identified. IUCN, POWO, BirdLife and IUCN spatial layers were not queried or downloaded for taxon-le"
+    ]
+  },
+  {
+    "phase": 23,
+    "folder": "PHASE_23_LITERATURE_ABSTRACT_SCREENING",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 1,
+    "reports": [
+      "PHASE_23_LITERATURE_ABSTRACT_SCREENING\\05_REPORTS\\PHASE_23_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_23_LITERATURE_ABSTRACT_SCREENING\\00_CONTROL\\PHASE23_QA.json"
+    ],
+    "manifest": [
+      "PHASE_23_LITERATURE_ABSTRACT_SCREENING\\PHASE_23_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 23 — Literature Abstract Screening and Regional Evidence Triage | ## Status | PARTIAL_AUTOMATED_ABSTRACT_SCREEN_ONLY | ## Processing | - Phase 22 title candidate rows: 156 | - Unique OpenAlex works: 156 | - Metadata fetches successful: 156; errors: 0 ... END ... ## Screening logic | Abstract text was reconstructed from OpenAlex's inverted-index metadata in memory and not stored in the output files. Candidate flags test exact canonical name strings, strong regional terms (Syria, Jordan, Levant, Palestine, Israel, Lebanon, Iraq), broader regional terms (Mediterranean, Eastern Mediterranean, Anatolia, Türkiye/Turkey), and ecological vocabulary. These are triage indicators, not validated findings. | ## Evidence restrictions | A work is not accepted as ecological evidence until a reviewer checks the full source, taxonomic identity, study locality, dates, methods and whether the statement is primary evidence. Regional context alone is not proof that the focal taxon occurs in Syria or Jordan. No PDF was downloaded. OA PDF URLs are queued for later licence and source review. No trait or IUCN status was verified. | ## Integrity | Upstream manifests verif"
+    ]
+  },
+  {
+    "phase": 23,
+    "folder": "PHASE_23_SPECIES_LITERATURE_EVIDENCE_REVIEW",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_23_SPECIES_LITERATURE_EVIDENCE_REVIEW\\05_REPORTS\\PHASE_23_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_23_SPECIES_LITERATURE_EVIDENCE_REVIEW\\00_CONTROL\\PHASE23_QA.json"
+    ],
+    "manifest": [
+      "PHASE_23_SPECIES_LITERATURE_EVIDENCE_REVIEW\\PHASE_23_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 23 — Species Literature Evidence Review | ## Status | PASS — bibliographic metadata enrichment and regional keyword screening completed. | ## Scope and inputs | - Input: Phase22 ChecklistBank/COL XR bibliography, 33,068 taxon-reference association rows. | - Phase22 manifest: 21 files verified before and after processing; no upstream files were modified. | - Deduplicated bibliographic entities: 25,981. ... END ... - 04_TAXON_EVIDENCE/PHASE23_TAXON_REFERENCE_REGIONAL_EVIDENCE.csv | - 05_REPORTS/PHASE23_SOURCE_REGISTER.csv | - 05_REPORTS/PHASE23_SUMMARY.json | - 00_CONTROL/PHASE23_QA.json | ## Reproducibility | Main pipeline: 00_CONTROL/run_phase23.py. Finalization and integrity checks: 00_CONTROL/finalize_phase23.py."
+    ]
+  },
+  {
+    "phase": 24,
+    "folder": "PHASE_24_CONSERVATION_AND_PRIMARY_SOURCE_VERIFICATION",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_24_CONSERVATION_AND_PRIMARY_SOURCE_VERIFICATION\\04_REPORTS\\PHASE_24_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_24_CONSERVATION_AND_PRIMARY_SOURCE_VERIFICATION\\00_CONTROL\\PHASE24_QA.json"
+    ],
+    "manifest": [
+      "PHASE_24_CONSERVATION_AND_PRIMARY_SOURCE_VERIFICATION\\PHASE_24_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 24 — Conservation and Primary Source Verification | ## Status | PARTIAL_IUCN_ASSESSMENT_VERIFICATION_ONLY | ## IUCN official assessment pages | - IUCN DOI references found in Phase 23 metadata: 39 | - Unique focal taxa with a DOI reference: 24 of 40 | - Public IUCN pages fetched: 24 of 24 ... END ... ## Interpretation limits | IUCN category is a global species assessment, not a site-level risk estimate. GBIF category strings remain unverified unless they happen to agree with the retrieved IUCN assessment; no automatic overwrite is made. No habitat suitability, abundance, occupancy, current range within a candidate polygon, or species absence is inferred. No ecological trait is marked verified. | ## Integrity | Phase 20–23 manifests were checked before and after; all upstream files remained unchanged. | ## Comparison with GBIF embedded IUCN fields | The official IUCN assessment category is compared with the category strings carried in GBIF. These GBIF fields remain unverified metadata; a match is not an independent GBIF assessment, and a mismatch may reflect assessment-version differences or stale source fields. Counts: {\"MATCH\": 21, \"MISMATCH_OR_DIFFERENT_ASSESSMENT_VERSION\": 3}."
+    ]
+  },
+  {
+    "phase": 24,
+    "folder": "PHASE_24_REGIONAL_LITERATURE_VERIFICATION",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_24_REGIONAL_LITERATURE_VERIFICATION\\05_REPORTS\\PHASE_24_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_24_REGIONAL_LITERATURE_VERIFICATION\\00_CONTROL\\PHASE24_QA.json"
+    ],
+    "manifest": [
+      "PHASE_24_REGIONAL_LITERATURE_VERIFICATION\\PHASE_24_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 24 — Regional Literature Verification and Evidence Assessment | ## Status | PASS_WITH_COVERAGE_LIMITATIONS. QA: PASS. | ## Scope | - Phase23 regional review queue: 285 unique reference records. | - Citation-level Crossref searches completed for 271 references without DOI. | - Conservative Crossref identity screening: {'NOT_ACCEPTED_OR_NO_MATCH': 228, 'HIGH_CANDIDATE': 51, 'REVIEW_CANDIDATE': 6}. ... END ... - 04_TAXON_LINKAGE/PHASE24_EXPLICIT_TAXON_NAME_CROSSWALK.csv | - 05_REPORTS/PHASE24_SOURCE_REGISTER.csv | - 05_REPORTS/PHASE24_SUMMARY.json | - 00_CONTROL/PHASE24_QA.json | ## Integrity | Phase23 SHA-256 manifest (14 entries) verified before and after Phase24. No Phase23 files were modified."
+    ]
+  },
+  {
+    "phase": 25,
+    "folder": "PHASE_25_HISTORICAL_EVIDENCE_RECONCILIATION",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 0,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_25_HISTORICAL_EVIDENCE_RECONCILIATION\\04_REPORTS\\PHASE_25_REPORT.md"
+    ],
+    "qa": [],
+    "manifest": [
+      "PHASE_25_HISTORICAL_EVIDENCE_RECONCILIATION\\PHASE_25_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 25 | Status: PASS_WITH_SCOPE_LIMITATIONS | Exact literal-name reconciliation only between the Phase 24 name crosswalk and Phase 20 site taxa. No fuzzy matching, site georeferencing, or current occupancy inference. Source-level claims preserved separately. Unmatched names require synonym/expert review; candidates remain unapproved. | { | \"phase\": 25, | \"name\": \"Historical Evidence Reconciliation and Candidate-Site Taxon Validation\", | \"status\": \"PASS_WITH_SCOPE_LIMITATIONS\", ... END ... \"Source-level evidence claims kept distinct from site-level evidence.\", | \"No locality georeferencing or inference of current occupancy.\", | \"Unmatched taxa may require synonym or expert review.\", | \"No field sites approved.\" | ] | }"
+    ]
+  },
+  {
+    "phase": 26,
+    "folder": "PHASE_26_TAXONOMIC_SYNONYM_RECONCILIATION",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 0,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_26_TAXONOMIC_SYNONYM_RECONCILIATION\\03_REPORTS\\PHASE_26_REPORT.md"
+    ],
+    "qa": [],
+    "manifest": [
+      "PHASE_26_TAXONOMIC_SYNONYM_RECONCILIATION\\PHASE_26_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 26 | Status: PASS_WITH_SCOPE_LIMITATIONS | { | \"phase\": 26, | \"input_crosswalk_rows\": 30, | \"synonym_records_scanned\": 35074, | \"site_taxon_rows\": 3396, ... END ... \"Normalized literal name comparisons only; no fuzzy matching.\", | \"Synonym links use Phase22 recorded synonym data.\", | \"No georeferencing or inference of current occupancy.\", | \"No field approvals or ecological ranking.\" | ] | }"
+    ]
+  },
+  {
+    "phase": 27,
+    "folder": "PHASE_27_UNRESOLVED_TAXON_EVIDENCE_INVESTIGATION",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 0,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_27_UNRESOLVED_TAXON_EVIDENCE_INVESTIGATION\\03_REPORTS\\PHASE_27_REPORT.md"
+    ],
+    "qa": [],
+    "manifest": [
+      "PHASE_27_UNRESOLVED_TAXON_EVIDENCE_INVESTIGATION\\PHASE_27_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 27 — Unresolved Taxon Evidence Investigation | Status: PASS_WITH_SCOPE_LIMITATIONS | { | \"phase\": 27, | \"unresolved_input_rows\": 18, | \"status\": \"PASS_WITH_SCOPE_LIMITATIONS\", | \"triage_counts\": { ... END ... \"Substring candidates are diagnostics only, not accepted matches.\", | \"No external expert verification or online taxonomic authority adjudication performed.\", | \"No georeferencing or current occupancy inference.\", | \"Source records remain separate from candidate site occupancy.\" | ] | }"
+    ]
+  },
+  {
+    "phase": 28,
+    "folder": "PHASE_28_EXTERNAL_TAXONOMIC_AUTHORITY_VERIFICATION",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 0,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_28_EXTERNAL_TAXONOMIC_AUTHORITY_VERIFICATION\\03_REPORTS\\PHASE_28_REPORT.md"
+    ],
+    "qa": [],
+    "manifest": [
+      "PHASE_28_EXTERNAL_TAXONOMIC_AUTHORITY_VERIFICATION\\PHASE_28_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 28 — External Taxonomic Authority Verification | Status: PASS_WITH_SCOPE_LIMITATIONS | All 18 Phase27 review/unresolved names were checked against external taxonomic authority pages and primary taxonomic revisions. Per-name URLs and decision bases are stored in PHASE28_EXTERNAL_AUTHORITY_REGISTER.csv. | Key findings: | - Species names supported externally include Laudakia stellio, Mauremys caspica, Asaccus elisae, Trapelus persicus, Varanus griseus and Pelobates syriacus. | - Coluber nummifer is documented as a synonym of Hemorrhois nummifer. | - Eumeces schneideri remains a spelling/combination review case; the authority page uses Eumeces schneiderii. ... END ... - Lacon lithophilus is supported; L. freidbergi is synonymized with it. | - Lacon graecus is removed from the Levant fauna because previous Lebanon/Syria reports were misidentifications. | - Cyrtopodion scaber and Trapelus pallidus remain unresolved. | - Stenopterus atricornis and Pogonocherus barbarae have taxonomic support. The latter's type material is from Hatay, Türkiye; this neither confirms nor disproves the separate historical Syrian report. | Seven upstream manifests (20, 21, 22, 24, 25, 26, 27) were verified before output creation. No upstream files were modified. | Taxonomic verification is not specimen re-identification, georeferencing, occupancy confirmation, or evidence of current persistence. No candidate-site linkage, field priority, or conservation status was changed."
+    ]
+  },
+  {
+    "phase": 29,
+    "folder": "PHASE_29_TAXONOMIC_DECISION_INTEGRATION",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 0,
+    "summary_count": 1,
+    "reports": [
+      "PHASE_29_TAXONOMIC_DECISION_INTEGRATION\\04_REPORTS\\PHASE_29_REPORT.md"
+    ],
+    "qa": [],
+    "manifest": [
+      "PHASE_29_TAXONOMIC_DECISION_INTEGRATION\\PHASE_29_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 29 — Taxonomic Decision Integration and Site-Linkage Reassessment | **Status: PASS_WITH_SCOPE_LIMITATIONS** | Integrated all 30 source-taxon rows from Phase26 with the 18 external authority decisions in Phase28. Reassessed links against Phase20 taxon/site evidence using literal species_name_field matches and explicit synonym relations only. | Decision counts: | - DOCUMENTED_SYNONYM_NO_PHASE20_SITE_LINK: 1 | - DOCUMENTED_SYNONYM_TO_PHASE20_ACCEPTED_NAME: 3 | - EXACT_NAME_PHASE20_SITE_LINK: 9 ... END ... - Candidate polygons summarized: 57 | ## Interpretation safeguards | A Phase20 link means GBIF taxon records occur inside a candidate polygon. It does not mean the historical source locality was georeferenced to that polygon, that the source country applies to the candidate, or that the species currently occupies the site. Country scope is retained separately. | No fuzzy, substring, or speculative synonym matching was performed. Names requiring manual taxonomic review remain flagged. The Lacon graecus Levant reports rejected by the 2019 revision are not counted as confirmed regional source evidence. | ## Integrity | Eight upstream manifests (Phases 20, 21, 22, 24, 25, 26, 27, 28) were verified before processing. No upstream files were modified."
+    ]
+  },
+  {
+    "phase": 30,
+    "folder": "PHASE_30_LIVE_GBIF_COL_TAXONOMIC_RECONCILIATION",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 3,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_30_LIVE_GBIF_COL_TAXONOMIC_RECONCILIATION\\04_REPORTS\\PHASE_30_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_30_LIVE_GBIF_COL_TAXONOMIC_RECONCILIATION\\02_RAW_API_RESPONSES\\Lacon_qatanensis__COL_XR.json",
+      "PHASE_30_LIVE_GBIF_COL_TAXONOMIC_RECONCILIATION\\02_RAW_API_RESPONSES\\Lacon_qatanensis__GBIF_BACKBONE.json",
+      "PHASE_30_LIVE_GBIF_COL_TAXONOMIC_RECONCILIATION\\04_REPORTS\\PHASE30_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_30_LIVE_GBIF_COL_TAXONOMIC_RECONCILIATION\\PHASE_30_SHA256_MANIFEST.json",
+      "PHASE_30_LIVE_GBIF_COL_TAXONOMIC_RECONCILIATION\\04_REPORTS\\PHASE30_UPSTREAM_MANIFEST_AUDIT.json"
+    ],
+    "digest": [
+      "# Phase 30 — Live GBIF and Catalogue of Life XR Reconciliation | Status: PASS_WITH_SCOPE_LIMITATIONS | Completed UTC: 2026-11-26T10:39:25.823396+00:00 | Source rows: 30; unique scientific names: 29; live API requests: 58; failures: 0. | Upstream manifests verified: 9; files checked: 92; integrity failures: 0. | ## COL XR decisions | - COL_XR_EXACT_ACCEPTED_MATCH: 22 ... END ... ## Limitations | - Different usage keys are expected across different checklist datasets and do not by themselves imply conflict. | - Taxonomic name matching is not specimen-level identification or verification of historical source localities. | - GBIF occurrence/site links do not prove present occupancy, abundance, or population status. | - No previous phase outputs, raw occurrence records, or candidate-site links were modified. | - Variant, higher-rank, synonym, or cross-taxonomy status differences remain explicit for review."
+    ]
+  },
+  {
+    "phase": 31,
+    "folder": "PHASE_31_TAXONOMIC_EVIDENCE_IMPACT_ASSESSMENT",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 1,
+    "reports": [
+      "PHASE_31_TAXONOMIC_EVIDENCE_IMPACT_ASSESSMENT\\04_REPORTS\\PHASE_31_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_31_TAXONOMIC_EVIDENCE_IMPACT_ASSESSMENT\\04_REPORTS\\PHASE31_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_31_TAXONOMIC_EVIDENCE_IMPACT_ASSESSMENT\\PHASE_31_SHA256_MANIFEST.json",
+      "PHASE_31_TAXONOMIC_EVIDENCE_IMPACT_ASSESSMENT\\04_REPORTS\\PHASE31_UPSTREAM_MANIFEST_AUDIT.json"
+    ],
+    "digest": [
+      "# Phase 31 — Taxonomic Evidence Impact Assessment | Status: PASS_WITH_SCOPE_LIMITATIONS | Completed UTC: 2026-11-26T10:47:09.153123+00:00 | Assessed 30 source rows (29 unique taxa), all 32 existing Phase29 taxon/site links and 57 candidate sites. Cross-country evidence rows: 12. Unique taxa retained for human/synonym review: 8. | ## Taxonomic impact classes | - CROSS_CHECKLIST_STATUS_CONFLICT: 2 | - NONEXACT_OR_HIGHER_RANK_MATCH_REQUIRES_MANUAL_REVIEW: 2 ... END ... - The Levant-wide Lacon revision remains distinct from country-specific records. Lacon graecus remains excluded as confirmed Levant source evidence. | - Synonym links are crosswalks between names and accepted concepts, not specimen re-identification. Variant and genus-level matches remain unresolved. | - Candidate site summaries are overlap counts only, not richness, abundance, occupancy, field priority, or permissions. | ## Files and non-mutation | - Phase31 outputs are new, isolated artifacts. Phase20–30 source files, taxonomic decisions, site IDs and priority ranks were not changed. | - See source impact register, site-link impact table, country-scope guardrail table, upstream audit and SHA-256 manifest."
+    ]
+  },
+  {
+    "phase": 32,
+    "folder": "PHASE_32_MANUAL_TAXONOMIC_REVIEW_DOSSIER",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_32_MANUAL_TAXONOMIC_REVIEW_DOSSIER\\04_REPORTS\\PHASE_32_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_32_MANUAL_TAXONOMIC_REVIEW_DOSSIER\\04_REPORTS\\PHASE32_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_32_MANUAL_TAXONOMIC_REVIEW_DOSSIER\\PHASE_32_SHA256_MANIFEST.json",
+      "PHASE_32_MANUAL_TAXONOMIC_REVIEW_DOSSIER\\04_REPORTS\\PHASE32_UPSTREAM_MANIFEST_AUDIT.json"
+    ],
+    "digest": [
+      "# Phase 32 — Manual Taxonomic Review Dossier | Status: PASS_WITH_SCOPE_LIMITATIONS | Completed UTC: 2026-11-26T10:48:55.129458+00:00 | ## Scope | Eight names flagged in Phase31 were reviewed against taxonomic authority pages and checklist evidence. Source spellings and source-country scope are retained. No upstream occurrence records, site IDs, site rankings or taxonomic decisions were changed. | ## Review outcomes | ### Triturus vittatus ... END ... All eight rows remain PENDING_AUTHOR_DECISION. The decision register provides explicit options. No site-link change is authorized by this dossier. | ## Evidence limitations | - Taxonomic databases may differ in taxon concepts, generic combinations, and update cycles. | - Name equivalence is not specimen re-identification and cannot establish a historical locality. | - GBIF occurrence points inside Syrian candidate polygons are distinct from Jordan-source literature records; do not merge their geographic meaning. | - Trapelus pallidus and Pelophylax bedriagae require specialist review of original source concepts before any accepted-name decision."
+    ]
+  },
+  {
+    "phase": 33,
+    "folder": "PHASE_33_EVIDENCE_TO_SITE_VALIDATION_AUDIT",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_33_EVIDENCE_TO_SITE_VALIDATION_AUDIT\\04_REPORTS\\PHASE_33_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_33_EVIDENCE_TO_SITE_VALIDATION_AUDIT\\04_REPORTS\\PHASE33_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_33_EVIDENCE_TO_SITE_VALIDATION_AUDIT\\PHASE_33_SHA256_MANIFEST.json",
+      "PHASE_33_EVIDENCE_TO_SITE_VALIDATION_AUDIT\\04_REPORTS\\PHASE33_UPSTREAM_MANIFEST_AUDIT.json"
+    ],
+    "digest": [
+      "# Phase 33 — Evidence-to-Site Validation Audit | Status: PASS_WITH_SCOPE_LIMITATIONS | Completed UTC: 2026-11-26T10:52:33.352340+00:00 | ## Scope | Audited all 57 candidate sites against Phase13 candidate metadata, Phase18 integrated screening, Phase20 GBIF point-in-polygon linkage and occurrence metadata, Phase24 source claims, Phase29 source-taxon/site links, Phase31 country-scope guardrails, and Phase32 pending taxonomic decisions. | ## Main counts | - Candidate sites: 57 ... END ... - GBIF records intersecting a candidate polygon are occurrence evidence in the polygon, not proof of historical source-site location or current occupancy. | - Occurrence counts are not abundance, population size, species richness, or conservation value. | - Phase20 extract does not contain decimal coordinates; spatial linkage geometry could not be independently recomputed here. | - Phase32 author decisions remain pending; this audit makes no taxonomic or site-link changes. | ## Recommended handling | Treat the 57-site ledger as an evidence traceability and metadata-quality audit. Before field selection, require separate checks of source full text, record-level coordinates and uncertainty, access permission, safety, and local expert review. No site is field-authorised by this phase."
+    ]
+  },
+  {
+    "phase": 34,
+    "folder": "PHASE_34_GBIF_RECORD_LEVEL_SPATIAL_REVALIDATION",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_34_GBIF_RECORD_LEVEL_SPATIAL_REVALIDATION\\04_REPORTS\\PHASE_34_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_34_GBIF_RECORD_LEVEL_SPATIAL_REVALIDATION\\04_REPORTS\\PHASE34_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_34_GBIF_RECORD_LEVEL_SPATIAL_REVALIDATION\\PHASE_34_SHA256_MANIFEST.json",
+      "PHASE_34_GBIF_RECORD_LEVEL_SPATIAL_REVALIDATION\\04_REPORTS\\PHASE34_UPSTREAM_MANIFEST_AUDIT.json"
+    ],
+    "digest": [
+      "# Phase 34 — GBIF record-level spatial revalidation | **Status:** PASS_WITH_SCOPE_LIMITATIONS | ## Retrieval | - Phase20 unique IDs: 8,495 | - Search API batches: 85; successful: 85; failed: 0 | - Live records returned: 8,491 | - Additional single-record API fallback recovered: 2 ... END ... - 01_RAW_GBIF_API/ — 85 batch responses plus individual fallback payloads | - 02_RECORD_LEVEL_REVALIDATION/PHASE34_GBIF_LIVE_OCCURRENCE_RECORDS.csv | - 02_RECORD_LEVEL_REVALIDATION/PHASE34_POINT_IN_POLYGON_REVALIDATION.csv | - 02_RECORD_LEVEL_REVALIDATION/PHASE34_SITE_LEVEL_RECONCILIATION.csv | - 02_RECORD_LEVEL_REVALIDATION/PHASE34_UNRETURNED_GBIF_IDS.csv | - 03_UNCERTAINTY_ANALYSIS/PHASE34_PHASE20_VS_RECOMPUTED_DIFFERENCES.csv"
+    ]
+  },
+  {
+    "phase": 35,
+    "folder": "PHASE_35_SPATIAL_UNCERTAINTY_AND_RECORD_RELIABILITY_REVIEW",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_35_SPATIAL_UNCERTAINTY_AND_RECORD_RELIABILITY_REVIEW\\04_REPORTS\\PHASE_35_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_35_SPATIAL_UNCERTAINTY_AND_RECORD_RELIABILITY_REVIEW\\04_REPORTS\\PHASE35_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_35_SPATIAL_UNCERTAINTY_AND_RECORD_RELIABILITY_REVIEW\\PHASE_35_SHA256_MANIFEST.json",
+      "PHASE_35_SPATIAL_UNCERTAINTY_AND_RECORD_RELIABILITY_REVIEW\\04_REPORTS\\PHASE35_UPSTREAM_MANIFEST_AUDIT.json"
+    ],
+    "digest": [
+      "# Phase 35 — Spatial Uncertainty and Record Reliability Review | **Status: PASS_WITH_SCOPE_LIMITATIONS** | ## Scope | Reviewed all 8,491 live GBIF records revalidated in Phase34 and reconciled their assigned candidate IDs across all 57 Phase13 candidate sites. Five upstream manifests were verified before analysis. | ## Spatial reliability classes | { | \"SPATIAL_UNCERTAINTY_NOT_REPORTED\": 7285, ... END ... - 01_RECORD_RELIABILITY/PHASE35_GBIF_ISSUE_CODE_FREQUENCY.csv | - 02_SITE_RELIABILITY/PHASE35_57_SITE_RELIABILITY_LEDGER.csv | - 03_SPATIAL_UNCERTAINTY/PHASE35_SPATIAL_REVIEW_RECORDS.csv | - 03_SPATIAL_UNCERTAINTY/PHASE35_MULTI_SITE_AND_EXTREME_UNCERTAINTY_QUEUE.csv | - 03_SPATIAL_UNCERTAINTY/PHASE35_FOUR_UNRETURNED_ID_REGISTER.csv | - 03_SPATIAL_UNCERTAINTY/PHASE35_REPEATED_COORDINATE_CLUSTERS.csv"
+    ]
+  },
+  {
+    "phase": 36,
+    "folder": "PHASE_36_SOURCE_LEVEL_GEOREFERENCING_INVESTIGATION",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 2,
+    "reports": [
+      "PHASE_36_SOURCE_LEVEL_GEOREFERENCING_INVESTIGATION\\04_REPORTS\\PHASE_36_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_36_SOURCE_LEVEL_GEOREFERENCING_INVESTIGATION\\04_REPORTS\\PHASE36_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_36_SOURCE_LEVEL_GEOREFERENCING_INVESTIGATION\\PHASE_36_SHA256_MANIFEST.json",
+      "PHASE_36_SOURCE_LEVEL_GEOREFERENCING_INVESTIGATION\\04_REPORTS\\PHASE36_UPSTREAM_MANIFEST_AUDIT.json"
+    ],
+    "digest": [
+      "# Phase 36 — Source-Level Georeferencing Investigation | **Status:** PASS_WITH_SCOPE_LIMITATIONS | ## Retrieval | - Special records requested: 396 | - Individual occurrence API HTTP 200: 396 | - Other HTTP outcomes: 0 | - Unique source datasets: 25 ... END ... | Bird collection NTNU University Museum | 1 | 1 | 0 | | This is a high-priority source investigation signal, not proof that every occurrence is incorrectly georeferenced. Records remain unchanged until verified against collection catalogues or publisher-held locality evidence. | ## Additional outputs | - 02_SOURCE_METADATA/PHASE36_DATASET_PATTERN_SUMMARY.csv | - 03_GEOREFERENCE_ASSESSMENT/PHASE36_PRIORITY_SOURCE_FOLLOWUP_QUEUE.csv | - 04_REPORTS/PHASE36_SOURCE_PATTERN_SUMMARY.json"
+    ]
+  },
+  {
+    "phase": 37,
+    "folder": "PHASE_37_HISTORICAL_LOCALITY_AND_CATALOGUE_VERIFICATION",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_37_HISTORICAL_LOCALITY_AND_CATALOGUE_VERIFICATION\\04_REPORTS\\PHASE_37_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_37_HISTORICAL_LOCALITY_AND_CATALOGUE_VERIFICATION\\04_REPORTS\\PHASE37_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_37_HISTORICAL_LOCALITY_AND_CATALOGUE_VERIFICATION\\PHASE_37_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 37 — Historical Locality and Catalogue Verification | **Status:** PASS_WITH_SCOPE_LIMITATIONS | ## Scope and methods | This phase checked source-publisher URLs linked from the Phase36 GBIF occurrence records, resolved the RBINS dynamic catalogue page to its public specimen-data endpoint, and retrieved the NTNU publisher-issued Darwin Core Archive. It did not use guessed coordinates, geocoding, or inferred locality matches. | ## NTNU University Museum — direct publisher archive | - Retrieved the IPT resource page and EML metadata (HTTP 200). | - Retrieved the Darwin Core Archive: 23,127,495 bytes; SHA-256 d89f15c2c4543d94609183062051ad6868dd35058a9b308b346737dbdaa6ac4f. ... END ... **Interpretation:** the grid reference independently confirms the coarse 35°N, 38°E coordinate. It does not justify metre-level precision or an exact site assignment because the publisher's stated uncertainty remains 100 km and the locality text is broad. | Additional output: 03_EVIDENCE_ASSESSMENT/PHASE37_NTNU_BIRD_MGRS_DECODE.json and PHASE37_NTNU_BIRD_DWC_CROSSWALK.csv. | ## Harvard MCZ — historical locality literature lead | A 2005 paper by Kment & Jindra (Acta Entomologica Musei Nationalis Pragae 45:3–16, printed p. 11) records a Syrian specimen from “Bahr Ataibe env.” and tentatively equates it with “Bahrat-el-Atēbe near Dimashk”. The paper attributes its specimen to K. Christiansen, collected 7–10 April 1952, deposited in the National Museum, Prague (NMPC). This is regional historical locality context only: it is not the Harvard MCZ specimen, does not reconcile the Harvard label s"
+    ]
+  },
+  {
+    "phase": 38,
+    "folder": "PHASE_38_HISTORICAL_COORDINATE_PROVENANCE_AND_CANDIDATE_IMPACT_REVIEW",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_38_HISTORICAL_COORDINATE_PROVENANCE_AND_CANDIDATE_IMPACT_REVIEW\\05_REPORTS\\PHASE_38_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_38_HISTORICAL_COORDINATE_PROVENANCE_AND_CANDIDATE_IMPACT_REVIEW\\05_REPORTS\\PHASE38_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_38_HISTORICAL_COORDINATE_PROVENANCE_AND_CANDIDATE_IMPACT_REVIEW\\PHASE_38_SHA256_MANIFEST.json",
+      "PHASE_38_HISTORICAL_COORDINATE_PROVENANCE_AND_CANDIDATE_IMPACT_REVIEW\\00_CONTROL\\PHASE38_UPSTREAM_MANIFEST_AUDIT.csv"
+    ],
+    "digest": [
+      "# Phase 38 — Historical Coordinate Provenance and Candidate-Site Impact Review | Status: PASS_WITH_SCOPE_LIMITATIONS | ## Main results | - NTNU invertebrate archive records: 99; all publisher-matched with 100,000m uncertainty. Candidate link distribution: {'SY-P13-013': 89, 'SY-P13-022': 10}. | - NTNU bird archive record: 1; Hamah / Salamiyah locality and MGRS text; 100,000m uncertainty retained. | - RBINS direct backend records: 17; no publisher coordinates in 17 records. | - Harvard MCZ GBIF metadata rows: 27; direct HTTP 403 checks in Phase37: 17; the remaining Phase36 metadata rows were not part of that 17-URL check. ... END ... - Bahr Ataibe literature is contextual and relates to NMPC material, not direct MCZ specimen confirmation. | - No absence inference from missing links. | ## Change control | - Upstream manifests: 9; declared files: 727; hash failures: 0. | - Coordinate corrections: 0; candidate reassignments: 0; priority changes: 0; field approvals: 0. | - Prior phases were not edited."
+    ]
+  },
+  {
+    "phase": 39,
+    "folder": "PHASE_39_MUSEUM_RECORD_AND_HISTORICAL_LOCALITY_EVIDENCE_INTEGRATION",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_39_MUSEUM_RECORD_AND_HISTORICAL_LOCALITY_EVIDENCE_INTEGRATION\\05_REPORTS\\PHASE_39_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_39_MUSEUM_RECORD_AND_HISTORICAL_LOCALITY_EVIDENCE_INTEGRATION\\05_REPORTS\\PHASE39_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_39_MUSEUM_RECORD_AND_HISTORICAL_LOCALITY_EVIDENCE_INTEGRATION\\PHASE_39_SHA256_MANIFEST.json",
+      "PHASE_39_MUSEUM_RECORD_AND_HISTORICAL_LOCALITY_EVIDENCE_INTEGRATION\\00_CONTROL\\PHASE39_UPSTREAM_MANIFEST_AUDIT.csv"
+    ],
+    "digest": [
+      "# Phase 39 — Museum Record and Historical Locality Evidence Integration | Status: PASS_WITH_SCOPE_LIMITATIONS | ## Critical correction to Phase38 | Phase37 tested 17 Harvard MCZ URLs and all 17 returned HTTP 403. Those 17 checks do not establish the direct-page status of the other 10 records among the 27 MCZ rows in Phase36. Phase39 now labels only the 17 explicitly checked catalogue numbers as 403; the remaining 10 are marked NOT_CHECKED_IN_PHASE37_17_URL_SAMPLE. GBIF source-record fields are separate from direct MCZ page verification. | ## Harvard MCZ | - 27 GBIF occurrence records include catalogue numbers, locality text, coordinates, uncertainty, and georeferencing metadata. | - 17 Bahr Ataibe records have 35N,38E and 462,859m uncertainty; these are not precise collection localities. ... END ... ## Candidate impact | - All 57 sites reviewed. Counts are unique GBIF records linked by legacy Phase20 point intersection, not distinct collecting events or occupancy evidence. | - No coordinate corrections, candidate reassignment, priority changes, or field approvals. | ## Integrity | - Upstream manifests checked: 10; files declared: 736; hash failures: 0. | - Four unreturned GBIF IDs remain unresolved."
+    ]
+  },
+  {
+    "phase": 40,
+    "folder": "PHASE_40_HISTORICAL_SPECIMEN_LOCALITY_RESOLUTION_AND_EVIDENCE_CONFIDENCE",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_40_HISTORICAL_SPECIMEN_LOCALITY_RESOLUTION_AND_EVIDENCE_CONFIDENCE\\05_REPORTS\\PHASE_40_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_40_HISTORICAL_SPECIMEN_LOCALITY_RESOLUTION_AND_EVIDENCE_CONFIDENCE\\05_REPORTS\\PHASE40_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_40_HISTORICAL_SPECIMEN_LOCALITY_RESOLUTION_AND_EVIDENCE_CONFIDENCE\\PHASE_40_SHA256_MANIFEST.json",
+      "PHASE_40_HISTORICAL_SPECIMEN_LOCALITY_RESOLUTION_AND_EVIDENCE_CONFIDENCE\\00_CONTROL\\PHASE40_UPSTREAM_MANIFEST_REAUDIT.csv"
+    ],
+    "digest": [
+      "# Phase 40 — Historical Specimen Locality Resolution and Evidence Confidence | ## Result | **PASS_WITH_SCOPE_LIMITATIONS** | ## Findings | - MCZ: 27 GBIF metadata records. Original specimen labels were not inspected. Seventeen Bahr Ataibe entries carry 462,859 m uncertainty; eight Damascus-area records and two low-score GEOLocate records need differentiated review. | - MCZ access: 17 tested catalogue URLs returned HTTP 403; the other 10 were not tested in the Phase37 sample. | - NTNU: 100 exact publisher archive catalogue matches; all retain 100,000 m uncertainty. ... END ... 1. MCZ original label images and full catalogue entries for Bahr Ataibe / 135-c records. | 2. MCZ original labels and GEOLocate alternatives for the two low-score records. | 3. MCZ label and georeference documentation for Damascus and Lac du Damas records. | 4. RBINS original labels/accession registers if finer locality is required. | 5. NTNU labels/field notes if finer than 100 km locality is required. | See PHASE40_FINAL_QA.json and PHASE40_UPSTREAM_MANIFEST_REAUDIT.csv."
+    ]
+  },
+  {
+    "phase": 41,
+    "folder": "PHASE_41_MUSEUM_LABEL_EVIDENCE_ACQUISITION_AND_HISTORICAL_LOCALITY_ADJUDICATION",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_41_MUSEUM_LABEL_EVIDENCE_ACQUISITION_AND_HISTORICAL_LOCALITY_ADJUDICATION\\05_REPORTS\\PHASE_41_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_41_MUSEUM_LABEL_EVIDENCE_ACQUISITION_AND_HISTORICAL_LOCALITY_ADJUDICATION\\05_REPORTS\\PHASE41_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_41_MUSEUM_LABEL_EVIDENCE_ACQUISITION_AND_HISTORICAL_LOCALITY_ADJUDICATION\\PHASE_41_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 41 — Museum Label Evidence Acquisition and Historical Locality Adjudication | **Execution date (UTC):** 2026-11-26T12:18:38.851590+00:00 | **Status:** PASS_WITH_SCOPE_LIMITATIONS | ## Acquisition | - MCZ records in crosswalk: 27 | - GBIF occurrence API successes: 26 | - GBIF occurrence API errors: 1 ... END ... ## QA summary | - Crosswalk rows: 27 (expected 27) | - Download summary reports: 18 successful downloads and 0 download failures. | - Adjudication rows: 27 | - Manual review queue rows: 25 | - Phase status is limited to acquisition and the two directly inspected images; not a complete historical locality resolution."
+    ]
+  },
+  {
+    "phase": 42,
+    "folder": "PHASE_42_EXHAUSTIVE_MCZ_IMAGE_REVIEW_AND_CATALOGUE_RETRY",
+    "report_count": 1,
+    "manifest_count": 3,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_42_EXHAUSTIVE_MCZ_IMAGE_REVIEW_AND_CATALOGUE_RETRY\\04_REPORTS\\PHASE_42_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_42_EXHAUSTIVE_MCZ_IMAGE_REVIEW_AND_CATALOGUE_RETRY\\04_REPORTS\\PHASE42_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_42_EXHAUSTIVE_MCZ_IMAGE_REVIEW_AND_CATALOGUE_RETRY\\PHASE_42_SHA256_MANIFEST.json",
+      "PHASE_42_EXHAUSTIVE_MCZ_IMAGE_REVIEW_AND_CATALOGUE_RETRY\\00_CONTROL\\manifest_rebuild.py",
+      "PHASE_42_EXHAUSTIVE_MCZ_IMAGE_REVIEW_AND_CATALOGUE_RETRY\\04_REPORTS\\PHASE42_UPSTREAM_PHASE41_MANIFEST_AUDIT.json"
+    ],
+    "digest": [
+      "# Phase 42 - Exhaustive MCZ Image Review and Catalogue Retry | **Status:** PASS_WITH_SCOPE_LIMITATIONS | ## Scope | - Phase 41 MCZ records: 27 | - Phase 41 downloaded images: 18 | - Contact sheets visually reviewed: 3 | - Media adjudication rows: 19 (18 original media items plus retried 543980 image) ... END ... MCZ Ent 843621-843626 still exposes no media in the GBIF occurrence API. Those six records carry \"Bahr Ataibe 135-c; Christiansen leg. Syria\". The directly inspected 543980 card says \"235-b\", not \"135-c\". These catalogue/sub-number references must remain distinct. No source-level identity bridge has been established. | ## Safeguards | - No coordinate changes, candidate-site reassignments, priority changes, or field approvals. | - No transfer of locality or specimen identity between catalogue numbers. | - No exact candidate location inferred from the broad historical toponym or high-uncertainty GBIF point. | - Remaining staging-board images were reviewed at contact-sheet scale only; full-resolution transcription was performed for 543980."
+    ]
+  },
+  {
+    "phase": 43,
+    "folder": "PHASE_43_HISTORICAL_CATALOGUE_NUMBER_CROSSWALK_AND_135C_IDENTITY_INVESTIGATION",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_43_HISTORICAL_CATALOGUE_NUMBER_CROSSWALK_AND_135C_IDENTITY_INVESTIGATION\\04_REPORTS\\PHASE_43_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_43_HISTORICAL_CATALOGUE_NUMBER_CROSSWALK_AND_135C_IDENTITY_INVESTIGATION\\04_REPORTS\\PHASE43_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_43_HISTORICAL_CATALOGUE_NUMBER_CROSSWALK_AND_135C_IDENTITY_INVESTIGATION\\PHASE_43_SHA256_MANIFEST.json",
+      "PHASE_43_HISTORICAL_CATALOGUE_NUMBER_CROSSWALK_AND_135C_IDENTITY_INVESTIGATION\\04_REPORTS\\PHASE43_UPSTREAM_PHASE42_MANIFEST_AUDIT.json"
+    ],
+    "digest": [
+      "# Phase 43 - Historical Catalogue Number Crosswalk and 135-c Identity Investigation | **Execution date UTC:** 2026-11-26T12:26:44.692918+00:00 | **Status:** PASS_WITH_SCOPE_LIMITATIONS | ## Question | Can the MCZ 135-c records be identified or linked to the directly imaged 235-b record or the published 235-c series? | ## Record-level comparison | - Six MCZ Ent records (843621, 843622, 843623, 843624, 843625, 843626) retain verbatim locality “Bahr Ataibe 135-c; Christiansen leg. Syria”. GBIF presents their taxon only at genus level: *Monomorium*. ... END ... ## Safeguards and QA | - Phase42 manifest: 28 entries; verified 28; failures 0. | - Phase43 raw record crosswalk contains 7 records (six 135-c records plus 543980 comparator). | - No coordinate edits, candidate reassignment, priority change, or field authorization. | - No Phase01-42 files were modified. | - Remaining limitation: no original MCZ label image for the six 135-c records; GBIF genus-level identification is not a specimen-level redetermination."
+    ]
+  },
+  {
+    "phase": 44,
+    "folder": "PHASE_44_MCZ_135C_ORIGINAL_CATALOGUE_AND_LABEL_INVESTIGATION",
+    "report_count": 1,
+    "manifest_count": 3,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_44_MCZ_135C_ORIGINAL_CATALOGUE_AND_LABEL_INVESTIGATION\\05_REPORTS\\PHASE_44_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_44_MCZ_135C_ORIGINAL_CATALOGUE_AND_LABEL_INVESTIGATION\\05_REPORTS\\PHASE44_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_44_MCZ_135C_ORIGINAL_CATALOGUE_AND_LABEL_INVESTIGATION\\PHASE_44_SHA256_MANIFEST.json",
+      "PHASE_44_MCZ_135C_ORIGINAL_CATALOGUE_AND_LABEL_INVESTIGATION\\00_CONTROL\\PHASE44_UPSTREAM_PHASE43_MANIFEST_AUDIT.csv",
+      "PHASE_44_MCZ_135C_ORIGINAL_CATALOGUE_AND_LABEL_INVESTIGATION\\00_CONTROL\\PHASE44_UPSTREAM_PHASE43_MANIFEST_BASELINE.json"
+    ],
+    "digest": [
+      "# Phase 44 — MCZ 135-c Original Catalogue and Label Investigation | **Execution (UTC):** 2026-11-26T12:31:10.762385+00:00 | **Status:** PASS_WITH_SCOPE_LIMITATIONS | ## Objective | Investigate the six MCZ Entomology catalogue records carrying the verbatim locality \"Bahr Ataibe 135-c; Christiansen leg. Syria\", seeking original MCZbase catalogue detail and specimen/label imagery. Do not merge them with the separately documented 235-b or 235-c evidence entities. | ## Records examined | Six records were retained individually: MCZ Ent 843621, 843622, 843623, 843624, 843625 and 843626 (GBIF IDs 6181874806, 6181874865, 6181874871, 6181874812, 6181874828 and 6181874823 respectively). Phase43 source crosswalk reports genus-level Monomorium, no collection date, the same verbatim locality string and georeferenced point 35°N, 38°E with 462,859 m uncertainty. Phase43 reports zero GBIF media items for each. ... END ... - Phase43 manifest entries audited: 8; verified: 8; failures: 0. | - No Phase43 files were modified. | - No coordinates, candidate-site links, site priorities or field-authorization states were changed. | - Limitations: direct MCZbase pages blocked by HTTP 403; full MCZ IPT archive not acquired; original specimen labels not inspected. | ## Recommended next investigation | Use targeted retrieval of the MCZ IPT Darwin Core Archive (occurrence, identification and multimedia extensions), or request catalogue/media access through MCZ Collections Operations if the archive does not expose the needed label images. Do not treat lack of GBIF media as proof of lack of MCZbase media."
+    ]
+  },
+  {
+    "phase": 45,
+    "folder": "PHASE_45_TARGETED_MCZ_DWCA_ARCHIVE_EXTRACTION",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_45_TARGETED_MCZ_DWCA_ARCHIVE_EXTRACTION\\07_REPORTS\\PHASE_45_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_45_TARGETED_MCZ_DWCA_ARCHIVE_EXTRACTION\\07_REPORTS\\PHASE45_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_45_TARGETED_MCZ_DWCA_ARCHIVE_EXTRACTION\\PHASE_45_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 45 — Targeted MCZ Darwin Core Archive Extraction | **Execution (UTC):** 2026-11-26T12:37:39.154610+00:00 | **Status:** BLOCKED_EXTERNAL_SOURCE_ACCESS | ## Objective | Acquire the current official MCZbase Darwin Core Archive (DwC-A), extract only six MCZ Entomology records (843621–843626), inspect occurrence and identification data, and link any multimedia extension rows to the target specimens. | ## Source metadata | The official MCZ IPT resource page currently advertises a DwC-A published 1 September 2026, containing 2,335,737 occurrence core records, 3,080,453 identification extension rows and 566,865 multimedia extension rows. The resource is CC-BY-NC 4.0 and its dataset DOI is 10.15468/p5rupv. Official archive endpoint: https://digir.mcz.harvard.edu/ipt/archive.do?r=mczbase . EML endpoint: https://digir.mcz.harvard.edu/ipt/eml.do?r=mczbase . ... END ... - Phase44 manifest entries audited: 11; verified: 11; failures: 0. | - No Phase44 or earlier phase files were modified. | - No coordinates, candidate-site links, priorities or field authorizations changed. | - Phase45 did not complete its core archive-extraction objective because the official IPT host was unreachable from the device. | ## Next practical route | Retry the official archive from a network path that can reach digir.mcz.harvard.edu, or use the MCZbase/Harvard public web interface through an interactive browser session. If access remains blocked, request a targeted export for MCZ:Ent:843621–843626 from the MCZ Collections Operations / database team. Keep the unresolved classification until original catalogue or specimen-label evidence is obtained."
+    ]
+  },
+  {
+    "phase": 46,
+    "folder": "PHASE_46_MCZ_ALTERNATIVE_ACCESS_AND_SPECIMEN_LEVEL_DATA_RECOVERY",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_46_MCZ_ALTERNATIVE_ACCESS_AND_SPECIMEN_LEVEL_DATA_RECOVERY\\04_REPORTS\\PHASE_46_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_46_MCZ_ALTERNATIVE_ACCESS_AND_SPECIMEN_LEVEL_DATA_RECOVERY\\04_REPORTS\\PHASE46_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_46_MCZ_ALTERNATIVE_ACCESS_AND_SPECIMEN_LEVEL_DATA_RECOVERY\\PHASE_46_SHA256_MANIFEST.json",
+      "PHASE_46_MCZ_ALTERNATIVE_ACCESS_AND_SPECIMEN_LEVEL_DATA_RECOVERY\\00_CONTROL\\refresh_phase46_manifest.py"
+    ],
+    "digest": [
+      "# Phase 46 — MCZ Alternative Access and Specimen-Level Data Recovery | **Status: PASS_WITH_SCOPE_LIMITATIONS** | ## Objective | Recover catalogue-level data for MCZ Ent 843621–843626 after direct specimen pages and the 2026 MCZ IPT archive were inaccessible through the previous route. | ## Result | The official MCZbase Specimen Search API was identified from the museum API documentation and queried from the user's workstation. The successful fixed-search query used cat_num alone. Adding collection=MCZ:Ent returned an empty array for the tested record; omitting that filter returned one matching record. | All six target catalog numbers returned exactly one MCZbase row and the exact GUID MCZ:Ent:<catalog_number>. The six rows retain: ... END ... ## Interpretation safeguards | This is direct catalogue-record evidence, not physical label inspection. The museum's locality equivalence is a tentative catalogue remark, not an accepted georeference. The 462,859 m uncertainty is retained; 35N,38E must not be treated as a precise Bahr Ataibe coordinate or a reliable candidate-site location. The six records remain genus-level Monomorium. They are not linked to MCZ Ent 543980 (235-b) or Hoberlandt's published 235-c Patapius spinosus series. | ## No downstream changes | No coordinates were corrected, no GBIF occurrence point was moved, no candidate site was reassigned, no site priority was changed, and no field authorization was granted. All previous phase directories remain untouched. | ## QA | See PHASE46_FINAL_QA.json and PHASE_46_SHA256_MANIFEST.json. Phase45's 23-file manifest was re-audited before finalization."
+    ]
+  },
+  {
+    "phase": 47,
+    "folder": "PHASE_47_IDIGBIO_MEDIA_SEARCH_AND_MCZ_LABEL_RECOVERY",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_47_IDIGBIO_MEDIA_SEARCH_AND_MCZ_LABEL_RECOVERY\\05_REPORTS\\PHASE_47_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_47_IDIGBIO_MEDIA_SEARCH_AND_MCZ_LABEL_RECOVERY\\05_REPORTS\\PHASE47_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_47_IDIGBIO_MEDIA_SEARCH_AND_MCZ_LABEL_RECOVERY\\PHASE_47_SHA256_MANIFEST.json",
+      "PHASE_47_IDIGBIO_MEDIA_SEARCH_AND_MCZ_LABEL_RECOVERY\\00_CONTROL\\final_qa_manifest_sync.py"
+    ],
+    "digest": [
+      "# Phase 47 — iDigBio Media Search and MCZ Label Recovery | **Status: BLOCKED_EXTERNAL_SOURCE_RETIREMENT** | ## Objective | Independently test whether the retired iDigBio search and media services could provide an alternative path to original images for MCZ Ent 843621–843626. | ## Execution | Executed on the user's workstation. Queried the documented iDigBio v2 metadata, specimen-search and media-search endpoints. For each of the six target catalogue numbers, three specimen search variants and four linked-media query variants were attempted. | ## Results ... END ... - Coordinates 35°N, 38°E retain 462,859 m uncertainty and must not be used as precise locality evidence. | - No connection to the distinct 235-b MCZ specimen or 235-c published *Patapius spinosus* material is inferred. | ## No downstream changes | No coordinates, GBIF point locations, candidate-site assignments, site priorities or field authorisations were changed. No previous phase files were modified. | ## Next evidence route | The next technically defensible route is to query the current GBIF-hosted iDigBio portal and GBIF dataset/occurrence endpoints for media-linked references, then use MCZ's own media/search interface or a targeted museum-provided export if no label image is exposed. The official MCZ database information indicates that specimen records may link to digital media through its search protocols; direct museum confirmation is required if the public data routes do not exp"
+    ]
+  },
+  {
+    "phase": 48,
+    "folder": "PHASE_48_GBIF_HOSTED_PORTAL_AND_MEDIA_CROSSCHECK",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_48_GBIF_HOSTED_PORTAL_AND_MEDIA_CROSSCHECK\\04_REPORTS\\PHASE_48_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_48_GBIF_HOSTED_PORTAL_AND_MEDIA_CROSSCHECK\\04_REPORTS\\PHASE48_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_48_GBIF_HOSTED_PORTAL_AND_MEDIA_CROSSCHECK\\PHASE_48_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 48 — GBIF-Hosted Portal and Media Crosscheck | **Status: PASS_WITH_SCOPE_LIMITATIONS** | ## Objective | Test the replacement iDigBio GBIF-hosted portal and official GBIF occurrence API as an alternative to the retired iDigBio v2 search/media endpoints for MCZ Ent 843621–843626. | ## Execution | Executed on the user's workstation. The current GBIF-hosted iDigBio portal search URL returned HTTP 200 (HTML page reachability check). The official GBIF occurrence API was queried for each of the six exact catalogue numbers in MCZ dataset 4bfac3ea-8763-4f4b-a71a-76a6f5f243d3: | - one unrestricted media-type occurrence search per catalogue number; ... END ... - Coordinates 35°N, 38°E retain 462,859 m uncertainty and are not precise locality coordinates. | - The 135-c records remain separate from MCZ 235-b and the published 235-c *Patapius spinosus* series. | ## No downstream changes | No coordinate corrections, point relocations, candidate-site reassignments, priority changes, or field authorisations were made. Previous phases were not modified. | ## Next evidence route | The remaining high-value route is the MCZbase native Media search interface and/or a targeted MCZ Collections Operations export containing media-extension rows and original label images for MCZ Ent 843621–843626. Public GBIF routes have now been checked; repeating the retired iDigBio v2 requests is not useful."
+    ]
+  },
+  {
+    "phase": 49,
+    "folder": "PHASE_49_MCZBASE_NATIVE_MEDIA_SEARCH_AUDIT",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_49_MCZBASE_NATIVE_MEDIA_SEARCH_AUDIT\\04_REPORTS\\PHASE_49_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_49_MCZBASE_NATIVE_MEDIA_SEARCH_AUDIT\\04_REPORTS\\PHASE49_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_49_MCZBASE_NATIVE_MEDIA_SEARCH_AUDIT\\PHASE_49_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 49 — MCZbase Native Media Search Audit | **Status: PASS_WITH_SCOPE_LIMITATIONS** | ## Objective | Search the native MCZbase media service for the six exact MCZ Ent catalogue records carrying the historical locality string Bahr Ataibe 135-c. | ## Method | The public MCZbase autocomplete endpoint was queried using each exact catalogue number. The returned canonical GUID and internal collection_object_id were then passed to the native media component endpoint (method=getMedia). Two searches were made per specimen: unrestricted media and image-only media. Raw JSON responses were preserved individually. | ## Results ... END ... - Bahr Ataibe 135-c remains un-georeferenced. | - 135-c remains separate from MCZ Ent 543980 (235-b) and Hoberlandt's 1983 235-c Patapius spinosus series. | - No coordinate corrections, candidate-site reassignments, site priorities, or field authorisations were made. | - No previous phase files were modified. | ## Upstream integrity | Phase47 manifest verification: 52/52 verified; 0 failures."
+    ]
+  },
+  {
+    "phase": 50,
+    "folder": "PHASE_50_MCZ_ARCHIVAL_RECORDS_AND_DIGITIZATION_PATHWAY",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_50_MCZ_ARCHIVAL_RECORDS_AND_DIGITIZATION_PATHWAY\\04_REPORTS\\PHASE_50_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_50_MCZ_ARCHIVAL_RECORDS_AND_DIGITIZATION_PATHWAY\\04_REPORTS\\PHASE50_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_50_MCZ_ARCHIVAL_RECORDS_AND_DIGITIZATION_PATHWAY\\PHASE_50_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 50 — MCZ Archival Records and Digitization Pathway | **Status: PASS_WITH_SCOPE_LIMITATIONS** | ## Objective | Identify the authoritative institutional route for original label, ledger and collection-event evidence for MCZ Ent 843621–843626 after the native MCZbase media service returned no linked media for all six specimens. | ## Official institutional evidence | The MCZ Collection Management Policy, revised 23 February 2026, identifies specimen-related photographs, field notes, correspondence and archival records as part of the collections. It states that the Ernst Mayr Library holds MCZ archives including departmental records, curatorial correspondence, field notes, journals, photographs, slides and drawings. Departmental transaction records are generally held by the relevant collection. It also states that analog records such as ledger books, print photographs and labels are retained while pertinent to the collection. | The policy assigns day-to-day specimen records to the r ... END ... - No previous phase files modified. | ## Public references | - MCZ Collection Management Policy: https://www.mcz.harvard.edu/collection-management-policy | - MCZ Database: https://www.mcz.harvard.edu/database | - MCZ Entomology Research Collection: https://www.mcz.harvard.edu/entomology-research-collection | - MCZ Contact: https://www.mcz.harvard.edu/contact"
+    ]
+  },
+  {
+    "phase": 51,
+    "folder": "PHASE_51_HARVARD_ARCHIVAL_CATALOGUE_SEARCH",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_51_HARVARD_ARCHIVAL_CATALOGUE_SEARCH\\03_REPORTS\\PHASE_51_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_51_HARVARD_ARCHIVAL_CATALOGUE_SEARCH\\03_REPORTS\\PHASE51_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_51_HARVARD_ARCHIVAL_CATALOGUE_SEARCH\\PHASE_51_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 51 — Harvard Archival Catalogue Search | **Status: PARTIAL_EXTERNAL_CATALOGUE_ACCESS** | ## Objective | Search the Ernst Mayr Library / MCZ Archives catalogue for records potentially associated with K. Christiansen, Entomology, field notes and specimen ledgers that could clarify the six MCZ Ent 135-c specimens. | ## Repository identification | The authoritative repository is the Ernst Mayr Library of the Museum of Comparative Zoology, listed in HOLLIS for Archival Discovery. Its public repository description states that holdings include MCZ departmental archives, curatorial correspondence, manuscripts, field notes, journals, diaries, specimen ledgers, photographs, slides, drawings and related material. This makes it a relevant archive for a targeted historical search, but it does not establish that any record concerning Bahr Ataibe or K. Christiansen is held there. | Repository contact: mayrlib@oeb.harvard.edu; +1 617-495-2475. ... END ... ## Safeguards | No external contact was sent. No specimen identity, taxonomic rank, coordinates, candidate-site links, priorities or field authorisations were changed. No previous phase files were modified. | ## Public references | - HOLLIS MCZ Archives repository: https://hollisarchives.lib.harvard.edu/repositories/mcz | - Ernst Mayr Library Special Collections: https://library.mcz.harvard.edu/specialcoll | - MCZ Collection Management Policy: https://www.mcz.harvard.edu/collection-management-policy"
+    ]
+  },
+  {
+    "phase": 52,
+    "folder": "PHASE_52_MCZ_EVIDENCE_REQUEST_PACKAGE",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_52_MCZ_EVIDENCE_REQUEST_PACKAGE\\04_REPORTS\\PHASE_52_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_52_MCZ_EVIDENCE_REQUEST_PACKAGE\\04_REPORTS\\PHASE52_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_52_MCZ_EVIDENCE_REQUEST_PACKAGE\\PHASE_52_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 52 — MCZ Evidence Request Package | **Status: READY_FOR_AUTHOR_REVIEW** | A draft-only request package was prepared for six MCZ Entomology specimens carrying the historical locality notation Bahr Ataibe 135-c. | ## Package contents | - Target specimen register with MCZbase internal IDs and GBIF occurrence IDs. | - Draft enquiry to MCZ Entomology and Collections Operations. | - Separate request scope identifying desired primary evidence and explicit exclusions. ... END ... ## Request scope | The request seeks original label images, collection ledgers/registers, accession or transaction records, field notes, collecting lists, correspondence, and any already documented locality/georeferencing provenance. It asks the museum to clarify whether the six specimens form a series and whether there is any documented relation to 235-b or 235-c, without assuming such a relation. | ## Authorization | No email or other external message has been sent. The package is prepared for review only. Explicit user authorization is required before any external contact. | ## Safeguards | No taxonomic rank, specimen identity, coordinates, candidate-site assignment, site priority or field authorisation has changed. Previous phases were not modified."
+    ]
+  },
+  {
+    "phase": 53,
+    "folder": "PHASE_53_HARVARD_DRS_DIGITIZED_SPECIMEN_LEDGER_SEARCH",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_53_HARVARD_DRS_DIGITIZED_SPECIMEN_LEDGER_SEARCH\\07_REPORTS\\PHASE_53_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_53_HARVARD_DRS_DIGITIZED_SPECIMEN_LEDGER_SEARCH\\07_REPORTS\\PHASE53_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_53_HARVARD_DRS_DIGITIZED_SPECIMEN_LEDGER_SEARCH\\PHASE_53_SHA256_MANIFEST.json",
+      "PHASE_53_HARVARD_DRS_DIGITIZED_SPECIMEN_LEDGER_SEARCH\\00_CONTROL\\PHASE53_UPSTREAM_MANIFEST_AUDIT.csv"
+    ],
+    "digest": [
+      "# Phase 53 — Harvard DRS Digitized Specimen Ledger Search | **Status: PASS_WITH_SCOPE_LIMITATIONS** | **Execution date:** 2026-11-26 | ## Objective | Test Harvard's public Digital Repository Service (DRS) and Full Text Search (FTS) as an alternative route to original MCZ catalogue, ledger and specimen-label evidence for six unresolved MCZ Entomology records: 843621–843626 (GBIF records previously classified as genus-level *Monomorium*, locality text 'Bahr Ataibe 135-c; Christiansen leg. Syria'). | ## Work completed | 1. Tested 11 public endpoints across Harvard DRS, FTS, HOLLIS Archives and BHL. ... END ... ## Source URLs | - MCZ/Ernst Mayr Library digitized ledger project: https://www.biodiversitylibrary.org/part/426594 | - Kumerloeve 1975 PDF: https://www.zobodat.at/pdf/VeroeffZSM_018_0069-0225.pdf | - Brown 1960 MCZ Bulletin volume 122: https://www.biodiversitylibrary.org/item/25084 | - Christiansen 1956 BHL article: https://field.biodiversitylibrary.org/part/181876 | - Harvard FTS: https://fts.lib.harvard.edu/fts/search"
+    ]
+  },
+  {
+    "phase": 54,
+    "folder": "PHASE_54_BAHR_ATAIBE_HISTORICAL_TOPONYM_AND_LOCALITY_RESOLUTION",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_54_BAHR_ATAIBE_HISTORICAL_TOPONYM_AND_LOCALITY_RESOLUTION\\06_REPORTS\\PHASE_54_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_54_BAHR_ATAIBE_HISTORICAL_TOPONYM_AND_LOCALITY_RESOLUTION\\06_REPORTS\\PHASE54_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_54_BAHR_ATAIBE_HISTORICAL_TOPONYM_AND_LOCALITY_RESOLUTION\\PHASE_54_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 54 — Bahr Ataibe Historical Toponym and Locality Resolution | **Status: PASS_WITH_SCOPE_LIMITATIONS** | **Execution date:** 2026-11-26 | ## Objective | Resolve the historical geographic meaning of the MCZ locality string 'Bahr Ataibe 135-c' using primary literature, historical geographical descriptions, modern gazetteer features and independent collecting records, without changing the six target specimen records. | ## Primary evidence recovered | ### 1. Separate 1952 true-bug specimen ... END ... - Burton & Drake 1872: https://tile.loc.gov/storage-services/service/gdc/gdclccn/05/00/35/18/v1/05003518v1/05003518v1.pdf | - Guthe/Fischer 1889: https://www.e-rara.ch/download/pdf/30847328.pdf | - Christiansen 1958: https://upload.wikimedia.org/wikipedia/commons/2/24/Psyche_%28IA_psyche656719581960camb%29.pdf | - GeoNames lake: https://www.geonames.org/162763/buhayrat-al-utaybah.html | - GeoNames village: https://www.geonames.org/162764/-utaybah.html | - Kumerloeve 1975: https://www.zobodat.at/pdf/VeroeffZSM_018_0069-0225.pdf"
+    ]
+  },
+  {
+    "phase": 55,
+    "folder": "PHASE_55_CHRISTIANSEN_PUBLICATION_AND_COLLECTION_SERIES_CROSSWALK",
+    "report_count": 1,
+    "manifest_count": 3,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_55_CHRISTIANSEN_PUBLICATION_AND_COLLECTION_SERIES_CROSSWALK\\05_REPORTS\\PHASE_55_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_55_CHRISTIANSEN_PUBLICATION_AND_COLLECTION_SERIES_CROSSWALK\\05_REPORTS\\PHASE55_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_55_CHRISTIANSEN_PUBLICATION_AND_COLLECTION_SERIES_CROSSWALK\\PHASE_55_SHA256_MANIFEST.json",
+      "PHASE_55_CHRISTIANSEN_PUBLICATION_AND_COLLECTION_SERIES_CROSSWALK\\00_CONTROL\\correct_phase55_qa_and_manifest.py",
+      "PHASE_55_CHRISTIANSEN_PUBLICATION_AND_COLLECTION_SERIES_CROSSWALK\\00_CONTROL\\PHASE55_UPSTREAM_MANIFEST_AUDIT.csv"
+    ],
+    "digest": [
+      "# Phase 55 — Christiansen Publication and Collection-Series Crosswalk | **Status: PASS_WITH_SCOPE_LIMITATIONS** | **Execution date:** 2026-11-26 | ## Objective | Search the primary published work of K. Christiansen and MCZ ant literature for direct evidence of collection activity at Bahr Atibe, MCZ deposition history, and any documentary bridge to the unresolved MCZ Ent series 135-c. | ## Sources acquired and searched | - *Psyche* volumes 63–64 (1956–1957), full 350-page combined volume, downloaded from Internet Archive and text-extracted. ... END ... - Christiansen Part II bibliographic record: https://www.biodiversitylibrary.org/part/181876 | - MCZ Bulletin 113 (1955): https://archive.org/download/bulletinofmuseum113harv/bulletinofmuseum113harv.pdf | - Wilson 1955 BHL record: https://www.biodiversitylibrary.org/item/21068 | - Christiansen Part III (1958): https://upload.wikimedia.org/wikipedia/commons/2/24/Psyche_%28IA_psyche656719581960camb%29.pdf | - Kment & Jindra 2005: https://www.aemnp.eu/data/article-1101/1082-45_0_3.pdf | - Hoberlandt 1983: https://www.aemnp.eu/data/article-1036/1017-41_0_99.pdf"
+    ]
+  },
+  {
+    "phase": 56,
+    "folder": "PHASE_56_MCZBASE_READ_ONLY_SPECIMEN_METADATA_API_INVESTIGATION",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_56_MCZBASE_READ_ONLY_SPECIMEN_METADATA_API_INVESTIGATION\\04_REPORTS\\PHASE_56_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_56_MCZBASE_READ_ONLY_SPECIMEN_METADATA_API_INVESTIGATION\\04_REPORTS\\PHASE56_FINAL_QA.json"
+    ],
+    "manifest": [
+      "PHASE_56_MCZBASE_READ_ONLY_SPECIMEN_METADATA_API_INVESTIGATION\\PHASE_56_SHA256_MANIFEST.json",
+      "PHASE_56_MCZBASE_READ_ONLY_SPECIMEN_METADATA_API_INVESTIGATION\\04_CROSSWALKS\\PHASE56_UPSTREAM_MANIFEST_AUDIT.csv"
+    ],
+    "digest": [
+      "# Phase 56 — MCZbase Read-Only Specimen Metadata, Collecting-Event and Collector-Identity Investigation | **Status: PASS_WITH_SCOPE_LIMITATIONS** | **Execution date:** 2026-11-26 | ## Objective | Use MCZbase public read-only interfaces to retrieve original specimen/locality fields, collecting-event records, linked-media counts, and structured collector-agent assignments for the six unresolved MCZ Ent 135-c records. Expand only where this reveals a direct relationship to the 235-b and 235-f comparison material. | ## 1. Direct MCZbase access | The public source repository was inspected to identify the CFC endpoint contracts. Public read-only methods used included: ... END ... - MCZ Ent 843626: https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843626 | - MCZ agent 24172: https://mczbase.mcz.harvard.edu/agents/Agent.cfm?agent_id=24172 | - MCZ agent 53750: https://mczbase.mcz.harvard.edu/agents/Agent.cfm?agent_id=53750 | - Hoberlandt (1983): https://www.aemnp.eu/data/article-1036/1017-41_0_99.pdf | - Wilson (1955): https://www.biodiversitylibrary.org/item/21068 | - Christiansen (1957): https://www.biodiversitylibrary.org/part/181876"
+    ]
+  },
+  {
+    "phase": 57,
+    "folder": "PHASE_57_COLLECTOR_IDENTITY_AND_HISTORICAL_FIELD_SERIES_RECONCILIATION",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 0,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_57_COLLECTOR_IDENTITY_AND_HISTORICAL_FIELD_SERIES_RECONCILIATION\\04_REPORTS\\PHASE_57_REPORT.md"
+    ],
+    "qa": [],
+    "manifest": [
+      "PHASE_57_COLLECTOR_IDENTITY_AND_HISTORICAL_FIELD_SERIES_RECONCILIATION\\PHASE_57_SHA256_MANIFEST.json",
+      "PHASE_57_COLLECTOR_IDENTITY_AND_HISTORICAL_FIELD_SERIES_RECONCILIATION\\03_EVIDENCE_REGISTER\\PHASE57_UPSTREAM_MANIFEST_AUDIT.json"
+    ],
+    "digest": [
+      "# Phase 57 — Collector Identity and Historical Field-Series Reconciliation | **Status: PARTIAL_EXTERNAL_CATALOGUE_ACCESS_WITH_SCOPE_LIMITATIONS** | **Date:** 2026-11-26 | ## Objective | Non-contact, read-only investigation of the two MCZbase collector authority records and archival/search endpoints for a documentary identity bridge or digitized field-series record linking the six 135-c specimens. | ## Identity evidence | MCZbase maintains two separate authority records: 24172 (Keith Christianson), the structured collector for the target 135-c specimens whose verbatim collector text is Christiansen; and 53750 (Kenneth A. Christiansen, with alias Dr Kenneth Christiansen). No explicit alias, merge, authority crosswalk, or shared identifier between them was established. Similar spelling is insufficient to merge records. ... END ... - No crosswalk to Kenneth A. Christiansen. | - Keep 235-b, 235-c, 235-f separate. | - No coordinate, locality interpretation, taxonomy, candidate linkage, priority or field-authorisation change. | - No contact or external message sent. | ## QA | Probe results, attempted queries and evidence register saved. Upstream audit results saved. SHA-256 manifest generated and checked."
+    ]
+  },
+  {
+    "phase": 58,
+    "folder": "PHASE_58_MCZ_COLLECTION_EVENT_EXPANSION",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 0,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_58_MCZ_COLLECTION_EVENT_EXPANSION\\02_REPORTS\\PHASE_58_REPORT.md"
+    ],
+    "qa": [],
+    "manifest": [
+      "PHASE_58_MCZ_COLLECTION_EVENT_EXPANSION\\PHASE_58_SHA256_MANIFEST.json",
+      "PHASE_58_MCZ_COLLECTION_EVENT_EXPANSION\\00_CONTROL\\finalize_manifest.py"
+    ],
+    "digest": [
+      "# Phase 58 — MCZ Collection Event Expansion | ## Scope and method | Read-only review of previously downloaded MCZbase native collector searches and collecting-event API responses (no new external queries in this phase). Source JSON is indexed and filtered for locality/collector/context terms. | ## Results | - Agent-search records extracted: 100 | - Context candidate rows (term filter; not identity or event crosswalk): 100 | - Collecting-event response objects indexed: 7 ... END ... - Source files audited: 3 | ## Interpretation | This is a local expansion/reconciliation of available MCZbase outputs, not evidence that candidate records belong to the six 135-c specimens. Candidate records remain separate unless explicit shared event identifiers or specimen-level documentation establishes a linkage. Dates and locality text must not be transferred to the 135-c series. Historical contextual matches and spelling variants are exploratory only. No coordinates, taxonomy, site linkage, priority, or field authorisation changed. No contact was sent. | ## Scope limitations | This phase reuses Phase56 captured results rather than conducting a fresh search on MCZbase. The collector search datasets are limited to their returned record counts; the filtering terms are intentionally broad and produce contextual candidates. | QA: analysis output files generated; source hashes recorded "
+    ]
+  },
+  {
+    "phase": 59,
+    "folder": "PHASE_59_HISTORICAL_LOCALITY_LINKAGE_AUDIT",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 0,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_59_HISTORICAL_LOCALITY_LINKAGE_AUDIT\\02_REPORTS\\PHASE_59_REPORT.md"
+    ],
+    "qa": [],
+    "manifest": [
+      "PHASE_59_HISTORICAL_LOCALITY_LINKAGE_AUDIT\\PHASE_59_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 59 — Historical Locality Evidence and Specimen-Level Linkage Audit | ## Status | PASS_WITH_SCOPE_LIMITATIONS | ## Focus | Audit whether independent historical publications and MCZbase record context support a specimen-level linkage for the six target MCZ Ent 843621–843626 (series 135-c), without transferring dates, coordinates or event identity. | ## Findings | - The six target records retain locality text 'Bahr Ataibe 135-c; Christiansen leg. Syria'; date is not established. ... END ... - Phase58 contextual records (including Litani, Antelias and Beirut) are included as regional collection context only. They do not link the target 135-c specimens. | ## Decision | No specimen-level linkage is established. No date, exact locality point, taxonomy, candidate-site link, priority or field authorization changes. No external contact or new source access was performed in this phase; this phase re-audits previously acquired local records and published registers. | ## Limitations | This is a local audit of Phase54/55/57/58 evidence. It is not a fresh archival search, and the evidence register is constrained by unavailable original label/ledger evidence. | QA: input SHA256 hashes recorded; phase output manifest generated and verified."
+    ]
+  },
+  {
+    "phase": 60,
+    "folder": "PHASE_60_TARGETED_HISTORICAL_RECORD_DEEP_SEARCH",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 0,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_60_TARGETED_HISTORICAL_RECORD_DEEP_SEARCH\\02_REPORTS\\PHASE_60_REPORT.md"
+    ],
+    "qa": [],
+    "manifest": [
+      "PHASE_60_TARGETED_HISTORICAL_RECORD_DEEP_SEARCH\\PHASE_60_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 60 — Targeted Historical Record Deep Search | ## Status | PASS_WITH_SCOPE_LIMITATIONS | ## Search scope | Read-only text search of local source files and registers across Phases 54, 55, 57, 58 and 59. Terms included 135-c variants and locality spellings (Bahr Ataibe, Bahr Atibe, Bahr Attaibe, Bahrat, Ataibe) and collector surname. | ## Results | - Text-bearing files hashed/audited: 87 ... END ... ## Interpretation | This is an expanded local text-search audit, not a fresh archival or external search. Exact 135-c mentions are assessed separately from broad locality mentions. Repeated locality references in historical literature do not establish specimen identity or transfer collection date, collector identity, or coordinates to the six MCZ target records. | ## Decision | The six target MCZ Ent 843621–843626 remain unresolved at specimen-level linkage. No date, precise locality, coordinates, taxonomy, candidate site, priority or authorization was changed. No external contact was sent. | ## QA | Audited file hashes and match snippets are preserved. Phase output manifest generated."
+    ]
+  },
+  {
+    "phase": 61,
+    "folder": "PHASE_61_MCZ_SPECIMEN_RECORD_INTEGRITY_AND_CROSS_RECORD_CONSISTENCY_AUDIT",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 0,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_61_MCZ_SPECIMEN_RECORD_INTEGRITY_AND_CROSS_RECORD_CONSISTENCY_AUDIT\\02_REPORTS\\PHASE_61_REPORT.md"
+    ],
+    "qa": [],
+    "manifest": [
+      "PHASE_61_MCZ_SPECIMEN_RECORD_INTEGRITY_AND_CROSS_RECORD_CONSISTENCY_AUDIT\\PHASE_61_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 61 — MCZ Specimen Record Integrity & Cross-Record Consistency Audit | ## Status | PASS_WITH_SCOPE_LIMITATIONS | ## Scope | Read-only consistency audit of six target MCZ records (843621–843626) using Phase56 record register, event crosswalk and stored summary/media endpoint responses. No live API requests made. | ## Findings | - All six target records are mapped to the same collection event 1590239, locality 1193178 and collector agent 24172 in the existing register. ... END ... - Catalog numbers and occurrence IDs remain separate record identifiers. | ## Conclusion | The six rows are consistent as a grouped event-level dataset in the available database fields. Consistency does not constitute original label evidence, independent corroboration, specimen-level locality validation or accurate date. The 135-c series remains unresolved. | No taxonomy, coordinates, dates, linkage, priorities, field permissions or other decisions changed. No contact was sent. | ## QA | Input files hashed; derived analysis and report preserved with SHA-256 manifest."
+    ]
+  },
+  {
+    "phase": 62,
+    "folder": "PHASE_62_MCZ_NUMBERED_SERIES_NEIGHBORHOOD_AUDIT",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 0,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_62_MCZ_NUMBERED_SERIES_NEIGHBORHOOD_AUDIT\\02_REPORTS\\PHASE_62_REPORT.md"
+    ],
+    "qa": [],
+    "manifest": [
+      "PHASE_62_MCZ_NUMBERED_SERIES_NEIGHBORHOOD_AUDIT\\PHASE_62_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 62 — MCZ Numbered-Series Neighbourhood Audit | **Status: PASS_WITH_SCOPE_LIMITATIONS** | ## Scope and method | Read-only audit of four local inputs: Phase 56 Keith Christianson Formicidae register, collection-series crosswalk and collecting-event register, plus Phase 58 candidate register. Input SHA-256 values are recorded in the input hash audit. Records were deduplicated by catalogue GUID, then filtered on the structured collector string Keith Christianson. Number-like tokens were extracted only from verbatim locality strings. | ## Findings | - Six target specimens MCZ Ent 843621–843626 remain the only records explicitly carrying 135-c in this audited extract; all are event 1590239. | - Other numbered labels explicitly represented in the same collector extract include 235-b, 235-f, 264-e, 223 and 229.c. These occur in separate record groups and/or events. ... END ... - 01_ANALYSIS/numbered_series_record_crosswalk.csv | - 01_ANALYSIS/input_hash_audit.json | - 02_REPORTS/PHASE_62_SUMMARY.json | - 02_REPORTS/PHASE_62_REPORT.md | - PHASE_62_SHA256_MANIFEST.json | The output manifest is generated after analysis and excludes itself from its own hash list."
+    ]
+  },
+  {
+    "phase": 63,
+    "folder": "PHASE_63_INDEPENDENT_135C_EVIDENCE_CORROBORATION_AUDIT",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 0,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_63_INDEPENDENT_135C_EVIDENCE_CORROBORATION_AUDIT\\02_REPORTS\\PHASE_63_REPORT.md"
+    ],
+    "qa": [],
+    "manifest": [
+      "PHASE_63_INDEPENDENT_135C_EVIDENCE_CORROBORATION_AUDIT\\PHASE_63_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 63 — Independent 135-c Evidence Corroboration Audit | **Status: PASS_WITH_SCOPE_LIMITATIONS** | ## Scope | Read-only full-text scan of text-like files across Phases 36–62. Search terms included 135-c variants, six MCZ catalogue numbers, six GBIF occurrence IDs, event 1590239, collector name and Bahr/Behr Ataibe locality variants. Every matched file is recorded with SHA-256. | ## Result | - Files containing at least one target/context term: 390. | - Files containing direct 135-c or target specimen/event identifiers: 307. ... END ... ## Outputs | - 01_ANALYSIS/corroboration_file_register.csv | - 01_ANALYSIS/target_evidence_context_hits.json | - 02_REPORTS/PHASE_63_SUMMARY.json | - 02_REPORTS/PHASE_63_REPORT.md | - PHASE_63_SHA256_MANIFEST.json"
+    ]
+  },
+  {
+    "phase": 64,
+    "folder": "PHASE_64_MCZ_PRIMARY_EVIDENCE_REQUEST_PACKAGE_REVIEW",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 0,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_64_MCZ_PRIMARY_EVIDENCE_REQUEST_PACKAGE_REVIEW\\02_REPORTS\\PHASE_64_REPORT.md"
+    ],
+    "qa": [],
+    "manifest": [
+      "PHASE_64_MCZ_PRIMARY_EVIDENCE_REQUEST_PACKAGE_REVIEW\\PHASE_64_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 64 — MCZ Primary Evidence Request Package Review | **Status: REVIEW_COMPLETE — AUTHOR_APPROVAL_REQUIRED_FOR_ANY_REVISION_OR_CONTACT** | ## Purpose | Read-only review of the Phase 52 draft package against the Phase 63 finding that no independent specimen-level corroboration was established in the local corpus. | ## Findings | The Phase 52 package remains fit for purpose. It identifies all six target specimens, requests original labels and archival records, asks for the source of the 135-c notation, and avoids assuming that 135-c, 235-b and 235-c are one series. Its scope file confirms sent=false and requires explicit author authorization for external contact. | ## Recommended refinements for a separately authorized revision ... END ... - No email, web form, or other external contact was sent. | - No specimen loan, handling, or new coordinate inference is requested. | - This review does not authorize revising or sending the request. Any revision and external contact remain subject to separate explicit author approval. | - No taxonomic, date, collector-identity, locality, coordinate, event, or site linkage was changed. | ## Inputs and reproducibility | See 01_ANALYSIS/input_hash_audit.json for SHA-256 hashes of the Phase 52 and Phase 63 source files. See 01_ANALYSIS/phase64_review_matrix.csv for the itemized review."
+    ]
+  },
+  {
+    "phase": 65,
+    "folder": "PHASE_65_MCZ_PRIMARY_EVIDENCE_REQUEST_DRAFT_REVISION",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 0,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_65_MCZ_PRIMARY_EVIDENCE_REQUEST_DRAFT_REVISION\\03_REPORTS\\PHASE_65_REPORT.md"
+    ],
+    "qa": [],
+    "manifest": [
+      "PHASE_65_MCZ_PRIMARY_EVIDENCE_REQUEST_DRAFT_REVISION\\PHASE_65_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 65 — Revised MCZ Primary Evidence Enquiry Draft | **Status: DRAFT_CREATED_AND_QA_PASS — NOT SENT** | ## Deliverable | A revised, separate draft has been prepared in 01_DRAFT/MCZ_ENTOMOLOGY_ARCHIVAL_ENQUIRY_REVISED_DRAFT.md. The Phase 52 original remains untouched. | ## Improvements | - Requests complete label stacks, reverse/secondary and tray/series labels, scale, image identifiers, or verbatim transcriptions. | - Requests precise archival citations: repository/collection, series, volume/notebook, page/folio, entry identifier and search scope. ... END ... - Recipient details are included for later author review only. | - No specimen loan, physical handling or new coordinate estimate is requested. | - No previous phase or source draft was modified. | - Sending remains blocked pending separate explicit user authorization. | ## QA | Required target identifiers and safeguards were checked by the phase script. Input SHA-256 hashes are in PHASE65_INPUT_HASH_AUDIT.json; output hashes are in PHASE_65_SHA256_MANIFEST.json."
+    ]
+  },
+  {
+    "phase": 66,
+    "folder": "PHASE_66_MCZ_ARCHIVAL_EVIDENCE_ACQUISITION_READINESS_AUDIT",
+    "report_count": 1,
+    "manifest_count": 1,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_66_MCZ_ARCHIVAL_EVIDENCE_ACQUISITION_READINESS_AUDIT\\02_REPORTS\\PHASE_66_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_66_MCZ_ARCHIVAL_EVIDENCE_ACQUISITION_READINESS_AUDIT\\02_REPORTS\\PHASE_66_QA.json"
+    ],
+    "manifest": [
+      "PHASE_66_MCZ_ARCHIVAL_EVIDENCE_ACQUISITION_READINESS_AUDIT\\PHASE_66_SHA256_MANIFEST.json"
+    ],
+    "digest": [
+      "# Phase 66 — MCZ Archival Evidence Acquisition Readiness Audit | **Status: PASS_READY_TO_SEND_ONCE_MAILBOX_CONNECTED** | ## Decision | The user explicitly authorized sending the revised Phase 65 enquiry. Authorization is recorded. The message has not yet been sent because no authenticated mailbox is connected. | ## Recipient plan | - To: mcz_entomology@fas.harvard.edu | - To: mcz_collections_operations@oeb.harvard.edu ... END ... ## Scope verification | Six primary catalogue and GBIF identifiers verified. MCZ:Ent:843668 (reported 235-f) and MCZ:Ent:543980 (reported 235-b) remain comparison-only. Keith Christianson (agent 24172) remains distinct from Kenneth A. Christiansen (agent 53750). No inferred linkage among 135-c, 235-b, 235-c and 235-f. No new coordinate estimate, specimen loan or physical handling requested. | ## Evidence limitation | Phase 63 found no second independent specimen-level source in the local corpus. Repeated derivative records are not independent corroboration. The request is a primary-source enquiry, not a claim that the historical interpretation has already been confirmed. | ## Integrity and external action | Phase 52 original and Phase 65 revised package manifests are verified. No source draft was modified. No email was sent: the user authorized sending, but an authenticated Gmail or Outl"
+    ]
+  },
+  {
+    "phase": 67,
+    "folder": "PHASE_67_MCZ_ARCHIVAL_ENQUIRY_EMAIL_DISPATCH_RECORD",
+    "report_count": 1,
+    "manifest_count": 2,
+    "qa_count": 1,
+    "summary_count": 0,
+    "reports": [
+      "PHASE_67_MCZ_ARCHIVAL_ENQUIRY_EMAIL_DISPATCH_RECORD\\02_REPORTS\\PHASE_67_REPORT.md"
+    ],
+    "qa": [
+      "PHASE_67_MCZ_ARCHIVAL_ENQUIRY_EMAIL_DISPATCH_RECORD\\02_REPORTS\\PHASE_67_QA.json"
+    ],
+    "manifest": [
+      "PHASE_67_MCZ_ARCHIVAL_ENQUIRY_EMAIL_DISPATCH_RECORD\\PHASE_67_SHA256_MANIFEST.json",
+      "PHASE_67_MCZ_ARCHIVAL_ENQUIRY_EMAIL_DISPATCH_RECORD\\00_CONTROL\\build_phase67_manifest.py"
+    ],
+    "digest": [
+      "# Phase 67 — MCZ Archival Enquiry Email Dispatch Record | **Status: SENT — Gmail returned a message identifier.** | ## Dispatch details | - Date: 2026-11-26 | - Gmail account: fahadsamara17@gmail.com | - To: mcz_entomology@fas.harvard.edu; mcz_collections_operations@oeb.harvard.edu | - Cc: mayrlib@oeb.harvard.edu ... END ... ## Evidence requested | Original label stacks and transcriptions; archival registers, ledgers, accession and notebook references; interpretation and provenance of “135-c”; collection date, collector and locality provenance; existing georeferencing records; and documentation of series boundaries. | ## Limitations | No attachments were sent. Gmail's successful send response confirms submission to Gmail, not guaranteed delivery into the recipients' inboxes. No reply or institutional evidence has yet been received. | ## Next operational step | Monitor the sent thread for a response. When a reply arrives, assess its primary-source provenance and preserve the original evidence separately from interpretations."
+    ]
+  },
+  {
+    "phase": 68,
+    "folder": "PHASE_68_FINAL_PROJECT_INVENTORY",
+    "report_count": 0,
+    "manifest_count": 0,
+    "qa_count": 0,
+    "summary_count": 0,
+    "reports": [],
+    "qa": [],
+    "manifest": [],
+    "digest": []
+  }
+]

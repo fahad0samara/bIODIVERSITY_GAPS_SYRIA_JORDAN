@@ -1,0 +1,290 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/912249413",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:46.132039+00:00",
+  "data": {
+    "key": 912249413,
+    "datasetKey": "cd6e21c8-9e8a-493a-8a76-fbf7862069e5",
+    "publishingOrgKey": "061b4f20-f241-11da-a328-b8a03c50a862",
+    "networkKeys": [
+      "17abcf75-2f1e-46dd-bf75-a5b21dd02655"
+    ],
+    "installationKey": "996e30f8-f762-11e1-a439-00145eb45e9a",
+    "hostingOrganizationKey": "061b4f20-f241-11da-a328-b8a03c50a862",
+    "publishingCountry": "GB",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-25T22:43:08.328+00:00",
+    "lastParsed": "2026-11-25T23:08:11.993+00:00",
+    "crawlId": 549,
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/identifier": "https://d2jcv3kl45hlgi.cloudfront.net/48191bcb0117158492dcaef3f639fb4c.jpg",
+          "http://purl.org/dc/terms/references": "http://specimens.kew.org/Herbarium/K000283411",
+          "http://purl.org/dc/terms/rightsHolder": "Royal Botanic Gardens, Kew",
+          "http://purl.org/dc/terms/license": "http://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/identifier": "https://d2jcv3kl45hlgi.cloudfront.net/7c57f8dcd47c3563901a79d2183d8f66.jpg",
+          "http://purl.org/dc/terms/references": "http://specimens.kew.org/Herbarium/K000283411",
+          "http://purl.org/dc/terms/rightsHolder": "Royal Botanic Gardens, Kew",
+          "http://purl.org/dc/terms/license": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "7FBYR",
+          "name": "Valerianella echinata (L.) DC.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) DC.",
+          "genericName": "Valerianella",
+          "specificEpithet": "echinata",
+          "formattedName": "<i>Valerianella</i> <i>echinata</i> (L.) DC."
+        },
+        "acceptedUsage": {
+          "key": "7FBYR",
+          "name": "Valerianella echinata (L.) DC.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) DC.",
+          "genericName": "Valerianella",
+          "specificEpithet": "echinata",
+          "formattedName": "<i>Valerianella</i> <i>echinata</i> (L.) DC."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "35C",
+            "name": "Dipsacales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "KV2D5",
+            "name": "Caprifoliaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "7NM4Q",
+            "name": "Valerianoideae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "85QG",
+            "name": "Valerianella",
+            "rank": "GENUS"
+          },
+          {
+            "key": "7FBYR",
+            "name": "Valerianella echinata",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "4095048",
+          "name": "Valerianella echinata (L.) DC.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) DC.",
+          "genericName": "Valerianella",
+          "specificEpithet": "echinata",
+          "formattedName": "<i>Valerianella</i> <i>echinata</i> (L.) DC."
+        },
+        "acceptedUsage": {
+          "key": "4095048",
+          "name": "Valerianella echinata (L.) DC.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) DC.",
+          "genericName": "Valerianella",
+          "specificEpithet": "echinata",
+          "formattedName": "<i>Valerianella</i> <i>echinata</i> (L.) DC."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "946",
+            "name": "Dipsacales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "6710",
+            "name": "Caprifoliaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2888767",
+            "name": "Valerianella",
+            "rank": "GENUS"
+          },
+          {
+            "key": "4095048",
+            "name": "Valerianella echinata",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 4095048,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 946,
+    "familyKey": 6710,
+    "genusKey": 2888767,
+    "speciesKey": 4095048,
+    "acceptedTaxonKey": 4095048,
+    "scientificName": "Valerianella echinata (L.) DC.",
+    "scientificNameAuthorship": "(L.) DC.",
+    "acceptedScientificName": "Valerianella echinata (L.) DC.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Dipsacales",
+    "family": "Caprifoliaceae",
+    "genus": "Valerianella",
+    "species": "Valerianella echinata",
+    "genericName": "Valerianella",
+    "specificEpithet": "echinata",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.511944,
+    "decimalLongitude": 36.276944,
+    "coordinateUncertaintyInMeters": 2000.0,
+    "elevation": 900.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "year": 1933,
+    "month": 5,
+    "day": 6,
+    "eventDate": "1933-05-06T00:00",
+    "startDayOfYear": 126,
+    "endDayOfYear": 126,
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "INSTITUTION_MATCH_FUZZY",
+      "INSTITUTION_COLLECTION_MISMATCH"
+    ],
+    "modified": "2026-03-22T11:42:06.757+00:00",
+    "lastInterpreted": "2026-11-25T23:08:11.993+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "K000283411"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "http://specimens.kew.org/Herbarium/K000283411",
+        "license": "http://creativecommons.org/licenses/by/4.0/",
+        "rightsHolder": "Royal Botanic Gardens, Kew",
+        "identifier": "https://d2jcv3kl45hlgi.cloudfront.net/48191bcb0117158492dcaef3f639fb4c.jpg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "http://specimens.kew.org/Herbarium/K000283411",
+        "license": "http://creativecommons.org/licenses/by/4.0/",
+        "rightsHolder": "Royal Botanic Gardens, Kew",
+        "identifier": "https://d2jcv3kl45hlgi.cloudfront.net/7c57f8dcd47c3563901a79d2183d8f66.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "fa252605-26f6-426c-9892-94d071c2c77f",
+    "isInCluster": false,
+    "recordedBy": "Samuelsson, G.",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "recordNumber": "4404",
+    "identifier": "K000283411",
+    "catalogNumber": "K000283411",
+    "locationRemarks": "Ouadi Barada",
+    "http://unknown.org/crawl_attempt": "549",
+    "institutionCode": "K",
+    "georeferenceProtocol": "Gazetteer",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Herbarium",
+    "gbifID": "912249413",
+    "occurrenceID": "http://specimens.kew.org/herbarium/K000283411",
+    "higherClassification": "Caprifoliaceae"
+  }
+}

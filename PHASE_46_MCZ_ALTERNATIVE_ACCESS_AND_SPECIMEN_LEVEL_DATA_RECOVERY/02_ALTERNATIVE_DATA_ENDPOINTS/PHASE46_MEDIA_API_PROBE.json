@@ -1,0 +1,25 @@
+[
+  {
+    "params": {
+      "action": "search",
+      "related_to": "MCZ Ent 843621"
+    },
+    "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='mczbase.mcz.harvard.edu', port=443): Read timed out. (read timeout=8)\"))"
+  },
+  {
+    "params": {
+      "action": "search",
+      "relationship": "shows cataloged_item",
+      "related_to": "MCZ Ent 843621"
+    },
+    "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='mczbase.mcz.harvard.edu', port=443): Read timed out. (read timeout=8)\"))"
+  },
+  {
+    "params": {
+      "action": "search",
+      "relationship": "shows cataloged_item",
+      "related_to": "MCZ:Ent:843621"
+    },
+    "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='mczbase.mcz.harvard.edu', port=443): Read timed out. (read timeout=8)\"))"
+  }
+]

@@ -1,0 +1,248 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/1809446831",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:02.136545+00:00",
+  "data": {
+    "key": 1809446831,
+    "datasetKey": "1bec5de3-758c-4ed2-ab13-1597601ad07a",
+    "publishingOrgKey": "a8144f37-5ff7-4137-9400-94b5b2ea4ec4",
+    "networkKeys": [
+      "17abcf75-2f1e-46dd-bf75-a5b21dd02655",
+      "379a0de5-f377-4661-9a30-33dd844e7b9a"
+    ],
+    "installationKey": "c4e83f8a-f24c-4573-a197-f085ca242917",
+    "hostingOrganizationKey": "64795dcb-ad74-41b3-95e5-cc52ba754776",
+    "publishingCountry": "NO",
+    "protocol": "EML",
+    "lastCrawled": "2026-11-25T12:03:20.916+00:00",
+    "lastParsed": "2026-11-25T12:08:14.121+00:00",
+    "crawlId": 2376,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "individualCount": 1,
+    "occurrenceStatus": "DETECTED",
+    "sex": "Indeterminate",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "R5BX4",
+          "name": "Oenas Latreille, 1802",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Latreille, 1802",
+          "formattedName": "<i>Oenas</i> Latreille, 1802"
+        },
+        "acceptedUsage": {
+          "key": "R5BX4",
+          "name": "Oenas Latreille, 1802",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Latreille, 1802",
+          "formattedName": "<i>Oenas</i> Latreille, 1802"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "C2L",
+            "name": "Coleoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "DDHNW",
+            "name": "Polyphaga",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "KZYT4",
+            "name": "Cucujiformia",
+            "rank": "SERIES_ZOOLOGY"
+          },
+          {
+            "key": "KVWC5",
+            "name": "Tenebrionoidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "KVJL2",
+            "name": "Meloidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "R5BX4",
+            "name": "Oenas",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "3263154",
+          "name": "Oenas Latreille, 1802",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Latreille, 1802",
+          "formattedName": "<i>Oenas</i> Latreille, 1802"
+        },
+        "acceptedUsage": {
+          "key": "3263154",
+          "name": "Oenas Latreille, 1802",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Latreille, 1802",
+          "formattedName": "<i>Oenas</i> Latreille, 1802"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1470",
+            "name": "Coleoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "4742",
+            "name": "Meloidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3263154",
+            "name": "Oenas",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      }
+    },
+    "taxonKey": 3263154,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 1470,
+    "familyKey": 4742,
+    "genusKey": 3263154,
+    "acceptedTaxonKey": 3263154,
+    "scientificName": "Oenas Latreille, 1802",
+    "scientificNameAuthorship": "Latreille, 1802",
+    "acceptedScientificName": "Oenas Latreille, 1802",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Coleoptera",
+    "family": "Meloidae",
+    "genus": "Oenas",
+    "taxonRank": "GENUS",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.0,
+    "decimalLongitude": 38.0,
+    "coordinateUncertaintyInMeters": 100000.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.8_1",
+        "name": "Hamah"
+      },
+      "level2": {
+        "gid": "SYR.8.5_1",
+        "name": "Salamiyah"
+      }
+    },
+    "distanceFromCentroidInMeters": 0.0,
+    "year": 1885,
+    "eventDate": "1885",
+    "issues": [
+      "COUNTRY_DERIVED_FROM_COORDINATES",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_MATCH_HIGHERRANK",
+      "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT",
+      "INSTITUTION_MATCH_FUZZY",
+      "INSTITUTION_COLLECTION_MISMATCH"
+    ],
+    "modified": "2012-11-07T00:00:00.000+00:00",
+    "lastInterpreted": "2026-11-25T12:08:14.121+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "urn:uuid:77A1D101-DE3B-4EC4-9A54-382FEDA542E0"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "aa1e5367-c95e-493f-88cc-a34ccfbf4b36",
+    "isInCluster": false,
+    "datasetName": "Utenlandsk samling (Coleoptera)",
+    "recordedBy": "E Leuthner",
+    "identifiedBy": "Anon",
+    "preparations": "Pinned",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "urn:uuid:77A1D101-DE3B-4EC4-9A54-382FEDA542E0",
+    "catalogNumber": "DRY-134493",
+    "http://unknown.org/crawl_attempt": "2376",
+    "institutionCode": "NTNU-VM",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "TI",
+    "materialSampleID": "77a1d101-de3b-4ec4-9a54-382feda542e0",
+    "gbifID": "1809446831",
+    "occurrenceID": "urn:uuid:77A1D101-DE3B-4EC4-9A54-382FEDA542E0"
+  }
+}

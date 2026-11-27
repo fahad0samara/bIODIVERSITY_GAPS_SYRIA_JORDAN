@@ -1,0 +1,77 @@
+{
+  "name": "Cyrtopodion scaber",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Cyrtopodion+scaber&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:37:57.975643+00:00",
+  "response": {
+    "usage": {
+      "key": "2448051",
+      "name": "Cyrtopodion scabrum (Heyden, 1827)",
+      "canonicalName": "Cyrtopodion scabrum",
+      "authorship": "(Heyden, 1827)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Cyrtopodion",
+      "specificEpithet": "scabrum",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Cyrtopodion</i> <i>scabrum</i> (Heyden, 1827)"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "44",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "11592253",
+        "name": "Squamata",
+        "rank": "CLASS"
+      },
+      {
+        "key": "5666",
+        "name": "Gekkonidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "2447747",
+        "name": "Cyrtopodion",
+        "rank": "GENUS"
+      },
+      {
+        "key": "2448051",
+        "name": "Cyrtopodion scabrum",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "VARIANT",
+      "confidence": 96,
+      "note": "Similarity: name=100; authorship=0; classification=-2; rank=6; status=1; score=105; singleMatch=5",
+      "timeTaken": 9,
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 9,
+        "nameParse": 0,
+        "luceneMatch": 9
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "LEAST_CONCERN",
+        "statusCode": "LC",
+        "sourceId": "164748"
+      }
+    ],
+    "synonym": false
+  }
+}

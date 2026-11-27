@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="ce577989-3b83-4a64-8052-310705779fe1"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/stfahn</alternateIdentifier>
+        <alternateIdentifier>309414</alternateIdentifier>
+        <alternateIdentifier>FF88FFACDF1CFF95FFD8604CFFDED911</alternateIdentifier>
+        <title>A proposal for a new generic structure of the killifish family Aphaniidae, with the description of Aphaniops teimorii (Teleostei: Cyprinodontiformes)</title>
+        <creator>
+            <individualName>
+                <givenName>Jörg</givenName>
+                <surName>Freyhof</surName>
+            </individualName>
+            <electronicMailAddress>joerg.freyhof@mfn.berlin</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-7042-3127</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Baran</givenName>
+                <surName>Yoğurtçuoğlu</surName>
+            </individualName>
+            <electronicMailAddress>yokbaran@gmail.com</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-8144-6191</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>plazi</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Magnolia Press</organizationName>
+            <address>
+                <deliveryPoint>St. Lukes 1346</deliveryPoint>
+                <city>Auckland</city>
+                <country>NEW_ZEALAND</country>
+            </address>
+            <electronicMailAddress>magnolia@mapress.com</electronicMailAddress>
+            <onlineUrl>https://www.mapress.com/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2020-07-13
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Freyhof, Jörg, Yoğurtçuoğlu, Baran (2020): A proposal for a new generic structure of the killifish family Aphaniidae, with the description of Aphaniops teimorii (Teleostei: Cyprinodontiformes). Zootaxa 4810 (3): 421-451, DOI: 10.11646/zootaxa.4810.3.2</para><para>Abstract</para><para>Following an exhaustive review of published molecular data and morphological characters, we propose a new generic classification for the Cyprinodontiform family Aphaniidae. The generic concept applied is based on monophyly, reasonable compactness, and morphological diagnoses. The proposed genera are monophyletic and compact groups that can be diagnosed by a combination of morphological characters. All species in Aphaniidae are morphologically homogeneous and have similar scale patterns, fin positions, and meristic characters. However, only a handful of morphological characters, including colour patterns, permit identification. We propose separation of Aphaniidae into eight monophyletic genera: Anatolichthys, Aphaniops, Aphanius, Kosswigichthys, Paraphanius, and Tellia, in addition to the new genera Esmaeilius and Apricaphanius, which are described for the species of the A. sophiae and A. iberus species groups, respectively. The original description of Aphanius hormuzensis does not fulfil the criteria of the International Commission on Zoological Nomenclature, therefore this taxon is re-described as A. teimorii. Esmaeilius arakensis, E. kavirensis, E. mesopotamicus, and E. pluristriatus are treated as synonyms of E. sophiae. Esmaeilius farsicus is a junior synonym of E. persicus (Jenkins, 1910). The fossil genus Brachylebias is considered as incertae sedis since it lacks diagnostic characters which would permit it to be assigned to any of the extant genera recognised in this study.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>biodiversity</keyword>
+            <keyword>generic concepts</keyword>
+            <keyword>taxonomy</keyword>
+            <keyword>freshwater fish</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/FF88FFACDF1CFF95FFD8604CFFDED911</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/FF88FFACDF1CFF95FFD8604CFFDED911.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:38Z</dateStamp>
+                <citation>Freyhof J, Yoğurtçuoğlu B, plazi (2020). A proposal for a new generic structure of the killifish family Aphaniidae, with the description of Aphaniops teimorii (Teleostei: Cyprinodontiformes). Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.15468/stfahn accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

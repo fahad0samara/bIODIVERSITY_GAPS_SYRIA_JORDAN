@@ -1,0 +1,102 @@
+[
+  {
+    "line": 234,
+    "context": "\t\t\t\t<form name=\"logIn\" method=\"post\" action=\"/login.cfm\" class=\"m-0 form-login\">\n\t\t\t\t\t<input type=\"hidden\" name=\"action\" value=\"signIn\">\n\t\t\t\t\t<input type=\"hidden\" name=\"mode\" value=\"\">\n\t\t\t\t\t<input type=\"hidden\" name=\"gotopage\" value=\"&#x2f;media&#x2f;findMedia.cfm&#x3f;execute&#x3d;true&amp;method&#x3d;getMedia&amp;related_cataloged_item&#x3d;MCZ&#x25;3AEnt&#x25;3A843621&amp;collection_object_id&#x3d;5930562&amp;media_relationship_type&#x3d;ANY&#x2b;cataloged_item&amp;media_type&#x3d;image\">\n\t\t\t\t\t<div class=\"login-form\" id=\"header_login_form_div\">\n\t\t\t\t\t\t<label for=\"username\" class=\"sr-only\"> Username:</label>\n\t\t\t\t\t\t<input type=\"text\" name=\"username\" id=\"username\" placeholder=\"username\" class=\"loginfields d-inline loginButtons loginfld1\">\n\t\t\t\t\t\t<label for=\"password\" class=\"mr-1 sr-only\"> Password:</label>"
+  },
+  {
+    "line": 311,
+    "context": "\t\t\t\t\t\t\t<div id=\"searchFormDiv\">\n\t\t\t\t\t\t\t\t<form name=\"searchForm\" id=\"searchForm\">\n\t\t\t\t\t\t\t\t<div class=\"col-12 px-2\">\n\t\t\t\t\t\t\t\t\t<input type=\"hidden\" name=\"method\" value=\"getMedia\">\n\t\t\t\t\t\t\t\t\t<fieldset class=\"bg-light border-default field-set rounded px-2 pb-2 mt-3 mx-2\">\n\t\t\t\t\t\t\t\t\t\t<legend class=\"h6 mb-0 px-3 border-default field-set-legend w-auto bg-teal\">Core Media Search Fields</legend> \n\t\t\t\t\t\t\t\t\t\t<div class=\"form-row\">\n\t\t\t\t\t\t\t\t\t\t\t"
+  },
+  {
+    "line": 997,
+    "context": "\t\t\t\t\t\t\t\t<script>\n\t\t\t\t\t\t\t\t\tfunction changeSelectMode(){\n\t\t\t\t\t\t\t\t\t\tvar selmode = $(\"#selectMode\").val();\n\t\t\t\t\t\t\t\t\t\t$(\"#searchResultsGrid\").jqxGrid({selectionmode: selmode});\n\t\t\t\t\t\t\t\t\t\tif (selmode==\"none\") { \n\t\t\t\t\t\t\t\t\t\t\t$(\"#searchResultsGrid\").jqxGrid({enableBrowserSelection: true});\n\t\t\t\t\t\t\t\t\t\t} else {\n\t\t\t\t\t\t\t\t\t\t\t$(\"#searchResultsGrid\").jqxGrid({enableBrowserSelection: false});"
+  },
+  {
+    "line": 999,
+    "context": "\t\t\t\t\t\t\t\t\t\tvar selmode = $(\"#selectMode\").val();\n\t\t\t\t\t\t\t\t\t\t$(\"#searchResultsGrid\").jqxGrid({selectionmode: selmode});\n\t\t\t\t\t\t\t\t\t\tif (selmode==\"none\") { \n\t\t\t\t\t\t\t\t\t\t\t$(\"#searchResultsGrid\").jqxGrid({enableBrowserSelection: true});\n\t\t\t\t\t\t\t\t\t\t} else {\n\t\t\t\t\t\t\t\t\t\t\t$(\"#searchResultsGrid\").jqxGrid({enableBrowserSelection: false});\n\t\t\t\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\t\t\t};"
+  },
+  {
+    "line": 1001,
+    "context": "\t\t\t\t\t\t\t\t\t\tif (selmode==\"none\") { \n\t\t\t\t\t\t\t\t\t\t\t$(\"#searchResultsGrid\").jqxGrid({enableBrowserSelection: true});\n\t\t\t\t\t\t\t\t\t\t} else {\n\t\t\t\t\t\t\t\t\t\t\t$(\"#searchResultsGrid\").jqxGrid({enableBrowserSelection: false});\n\t\t\t\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\t\t\t};\n\t\t\t\t\t\t\t\t</script>\n\t\t\t\t\t\t\t\t<label class=\"data-entry-label d-inline w-auto mt-1\" for=\"selectMode\">Grid Select:</label>"
+  },
+  {
+    "line": 1023,
+    "context": "\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"row mx-0 mt-0\"> \n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div id=\"searchResultsGrid\" class=\"jqxGrid\" role=\"table\" aria-label=\"Search Results Table\"></div>\n\t\t\t\t\t\t\t<div id=\"enableselection\"></div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>"
+  },
+  {
+    "line": 1049,
+    "context": "\t\t\t\n\n\t\t\tvar linkIdCellRenderer = function (row, columnfield, value, defaulthtml, columnproperties) {\n\t\t\t\tvar rowData = jQuery(\"#searchResultsGrid\").jqxGrid('getrowdata',row);\n\t\t\t\treturn '<span style=\"margin-top: 8px; float: ' + columnproperties.cellsalign + '; \"><a target=\"_blank\" href=\"/media/' + rowData['media_id'] + '\">'+value+'</a></span>';\n\t\t\t};\n\t\t\tvar licenceCellRenderer = function (row, columnfield, value, defaulthtml, columnproperties) {\n\t\t\t\tvar rowData = jQuery(\"#searchResultsGrid\").jqxGrid('getrowdata',row);"
+  },
+  {
+    "line": 1053,
+    "context": "\t\t\t\treturn '<span style=\"margin-top: 8px; float: ' + columnproperties.cellsalign + '; \"><a target=\"_blank\" href=\"/media/' + rowData['media_id'] + '\">'+value+'</a></span>';\n\t\t\t};\n\t\t\tvar licenceCellRenderer = function (row, columnfield, value, defaulthtml, columnproperties) {\n\t\t\t\tvar rowData = jQuery(\"#searchResultsGrid\").jqxGrid('getrowdata',row);\n\t\t\t\tvar luri = rowData['license_uri'];\n\t\t\t\tif (luri != \"\") { \n\t\t\t\t\treturn '<span style=\"margin-top: 8px; float: ' + columnproperties.cellsalign + '; \"><a target=\"_blank\" href=\"' + luri + '\">'+value+'</a></span>';\n\t\t\t\t} else { "
+  },
+  {
+    "line": 1062,
+    "context": "\t\t\t\t}\n\t\t\t};\n\t\t\tvar thumbCellRenderer = function (row, columnfield, value, defaulthtml, columnproperties) {\n\t\t\t\tvar rowData = jQuery(\"#searchResultsGrid\").jqxGrid('getrowdata',row);\n\t\t\t\tvar puri = rowData['preview_uri'];\n\t\t\t\tvar muri = rowData['media_uri'];\n\t\t\t\tvar alt = rowData['ac_description'];\n\t\t\t\tif (puri != \"\") { "
+  },
+  {
+    "line": 1120,
+    "context": "\t\t\t\n\t\t\t\t\t$(\"#overlay\").show();\n\t\t\t\n\t\t\t\t\t$(\"#searchResultsGrid\").replaceWith('<div id=\"searchResultsGrid\" class=\"jqxGrid\" style=\"z-index: 1;\"></div>');\n\t\t\t\t\t$('#resultCount').html('');\n\t\t\t\t\t$('#resultLink').html('');\n\t\t\t\t\t$('#showhide').html('');\n\t\t\t\t\t$('#saveDialogButton').html('');"
+  },
+  {
+    "line": 1171,
+    "context": "\t\t\t\t\t\t},\n\t\t\t\t\t\troot: 'mediaRecord',\n\t\t\t\t\t\tid: 'media_id',\n\t\t\t\t\t\turl: '/media/component/search.cfc?' + $('#searchForm').serialize(),\n\t\t\t\t\t\ttimeout: 60000,  // units not specified, miliseconds? \n\t\t\t\t\t\tloadError: function(jqXHR, textStatus, error) { \n\t\t\t\t\t\t\t$(\"#overlay\").hide();\n\t\t\t\t\t\t\thandleFail(jqXHR,textStatus,error,\"running media search\");"
+  },
+  {
+    "line": 1186,
+    "context": "\t\t\t\t\t\tvar details = $($(parentElement).children()[0]);\n\t\t\t\t\t\tdetails.html(\"<div id='rowDetailsTarget\" + index + \"'></div>\");\n\t\t\t\n\t\t\t\t\t\tcreateRowDetailsDialog('searchResultsGrid','rowDetailsTarget',datarecord,index);\n\t\t\t\t\t\t// Workaround, expansion sits below row in zindex.\n\t\t\t\t\t\tvar maxZIndex = getMaxZIndex();\n\t\t\t\t\t\t$(parentElement).css('z-index',maxZIndex - 1); // will sit just behind dialog\n\t\t\t\t\t}"
+  },
+  {
+    "line": 1192,
+    "context": "\t\t\t\t\t\t$(parentElement).css('z-index',maxZIndex - 1); // will sit just behind dialog\n\t\t\t\t\t}\n\t\t\t\n\t\t\t\t\t$(\"#searchResultsGrid\").jqxGrid({\n\t\t\t\t\t\twidth: '100%',\n\t\t\t\t\t\tautoheight: 'true',\n\t\t\t\t\t\tautorowheight: 'true',\n\t\t\t\t\t\trowsheight: 83,"
+  },
+  {
+    "line": 1257,
+    "context": "\t\t\t\t\t\tinitrowdetails: initRowDetails\n\t\t\t\t\t});\n\t\t\t\t\t\n\t\t\t\t\t$(\"#searchResultsGrid\").on(\"bindingcomplete\", function(event) {\n\t\t\t\t\t\t// add a link out to this search, serializing the form as http get parameters\n\t\t\t\t\t\t$('#resultLink').html('<a href=\"/media/findMedia.cfm?execute=true&' + $('#searchForm :input').filter(function(index,element){return $(element).val()!='';}).serialize() + '\">Link to this search</a>');\n\t\t\t\t\t\t$('#showhide').html('<button class=\"my-2 border rounded\" title=\"hide search form\" onclick=\" toggleAnySearchForm(\\'searchFormDiv\\',\\'searchFormToggleIcon\\'); \"><i id=\"searchFormToggleIcon\" class=\"fas fa-eye-slash\"></i></button>');\n\t\t\t\t\t\tgridLoaded('searchResultsGrid','media record');"
+  },
+  {
+    "line": 1261,
+    "context": "\t\t\t\t\t\t// add a link out to this search, serializing the form as http get parameters\n\t\t\t\t\t\t$('#resultLink').html('<a href=\"/media/findMedia.cfm?execute=true&' + $('#searchForm :input').filter(function(index,element){return $(element).val()!='';}).serialize() + '\">Link to this search</a>');\n\t\t\t\t\t\t$('#showhide').html('<button class=\"my-2 border rounded\" title=\"hide search form\" onclick=\" toggleAnySearchForm(\\'searchFormDiv\\',\\'searchFormToggleIcon\\'); \"><i id=\"searchFormToggleIcon\" class=\"fas fa-eye-slash\"></i></button>');\n\t\t\t\t\t\tgridLoaded('searchResultsGrid','media record');\n\t\t\t\t\t\tloadColumnOrder('searchResultsGrid');\n\t\t\t\t\t});\n\t\t\t\t\t$('#searchResultsGrid').on('rowexpand', function (event) {\n\t\t\t\t\t\t//  Create a content div, add it to the detail row, and make it into a dialog."
+  },
+  {
+    "line": 1262,
+    "context": "\t\t\t\t\t\t$('#resultLink').html('<a href=\"/media/findMedia.cfm?execute=true&' + $('#searchForm :input').filter(function(index,element){return $(element).val()!='';}).serialize() + '\">Link to this search</a>');\n\t\t\t\t\t\t$('#showhide').html('<button class=\"my-2 border rounded\" title=\"hide search form\" onclick=\" toggleAnySearchForm(\\'searchFormDiv\\',\\'searchFormToggleIcon\\'); \"><i id=\"searchFormToggleIcon\" class=\"fas fa-eye-slash\"></i></button>');\n\t\t\t\t\t\tgridLoaded('searchResultsGrid','media record');\n\t\t\t\t\t\tloadColumnOrder('searchResultsGrid');\n\t\t\t\t\t});\n\t\t\t\t\t$('#searchResultsGrid').on('rowexpand', function (event) {\n\t\t\t\t\t\t//  Create a content div, add it to the detail row, and make it into a dialog.\n\t\t\t\t\t\tvar args = event.args;"
+  },
+  {
+    "line": 1264,
+    "context": "\t\t\t\t\t\tgridLoaded('searchResultsGrid','media record');\n\t\t\t\t\t\tloadColumnOrder('searchResultsGrid');\n\t\t\t\t\t});\n\t\t\t\t\t$('#searchResultsGrid').on('rowexpand', function (event) {\n\t\t\t\t\t\t//  Create a content div, add it to the detail row, and make it into a dialog.\n\t\t\t\t\t\tvar args = event.args;\n\t\t\t\t\t\tvar rowIndex = args.rowindex;\n\t\t\t\t\t\tvar datarecord = args.owner.source.records[rowIndex];"
+  },
+  {
+    "line": 1269,
+    "context": "\t\t\t\t\t\tvar args = event.args;\n\t\t\t\t\t\tvar rowIndex = args.rowindex;\n\t\t\t\t\t\tvar datarecord = args.owner.source.records[rowIndex];\n\t\t\t\t\t\tcreateRowDetailsDialog('searchResultsGrid','rowDetailsTarget',datarecord,rowIndex);\n\t\t\t\t\t});\n\t\t\t\t\t$('#searchResultsGrid').on('rowcollapse', function (event) {\n\t\t\t\t\t\t// remove the dialog holding the row details\n\t\t\t\t\t\tvar args = event.args;"
+  },
+  {
+    "line": 1271,
+    "context": "\t\t\t\t\t\tvar datarecord = args.owner.source.records[rowIndex];\n\t\t\t\t\t\tcreateRowDetailsDialog('searchResultsGrid','rowDetailsTarget',datarecord,rowIndex);\n\t\t\t\t\t});\n\t\t\t\t\t$('#searchResultsGrid').on('rowcollapse', function (event) {\n\t\t\t\t\t\t// remove the dialog holding the row details\n\t\t\t\t\t\tvar args = event.args;\n\t\t\t\t\t\tvar rowIndex = args.rowindex;\n\t\t\t\t\t\t$(\"#searchResultsGridRowDetailsDialog\" + rowIndex ).dialog(\"destroy\");"
+  },
+  {
+    "line": 1275,
+    "context": "\t\t\t\t\t\t// remove the dialog holding the row details\n\t\t\t\t\t\tvar args = event.args;\n\t\t\t\t\t\tvar rowIndex = args.rowindex;\n\t\t\t\t\t\t$(\"#searchResultsGridRowDetailsDialog\" + rowIndex ).dialog(\"destroy\");\n\t\t\t\t\t});\n\t\t\t\t});\n\t\t\t\t/* End Setup jqxgrid for Search ******************************/\n"
+  },
+  {
+    "line": 1292,
+    "context": "\t\t\tfunction gridLoaded(gridId, searchType) { \n\t\t\t\t\n\t\t\t\t\t// race condtions between grid creation and lookup of column visibities may have caused grid to be created with default columns.\n\t\t\t\t\tsetColumnVisibilities(window.columnHiddenSettings,'searchResultsGrid');\n\t\t\t\t\n\t\t\t\tif (Object.keys(window.columnHiddenSettings).length == 0) { \n\t\t\t\t\twindow.columnHiddenSettings = getColumnVisibilities('searchResultsGrid');\t\t\n\t\t\t\t\t"
+  },
+  {
+    "line": 1295,
+    "context": "\t\t\t\t\tsetColumnVisibilities(window.columnHiddenSettings,'searchResultsGrid');\n\t\t\t\t\n\t\t\t\tif (Object.keys(window.columnHiddenSettings).length == 0) { \n\t\t\t\t\twindow.columnHiddenSettings = getColumnVisibilities('searchResultsGrid');\t\t\n\t\t\t\t\t\n\t\t\t\t}\n\t\t\t\t$(\"#overlay\").hide();\n\t\t\t\tvar now = new Date();"
+  },
+  {
+    "line": 1376,
+    "context": "\t\t\t\t\tbuttons: { \n\t\t\t\t\t\t\n\t\t\t\t\t\tOk: function(){ \n\t\t\t\t\t\t\twindow.columnHiddenSettings = getColumnVisibilities('searchResultsGrid');\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t$(this).dialog(\"close\"); \n\t\t\t\t\t\t}\n\t\t\t\t\t},"
+  },
+  {
+    "line": 1400,
+    "context": "\t\t\t\t$('.jqx-grid-cell').css({'z-index': maxZIndex + 1});\n\t\t\t\t$('.jqx-grid-group-cell').css({'z-index': maxZIndex + 1});\n\t\t\t\t$('.jqx-menu-wrapper').css({'z-index': maxZIndex + 2});\n\t\t\t\t$('#resultDownloadButtonContainer').html('<button id=\"loancsvbutton\" class=\"btn btn-xs btn-secondary px-2 mx-1 my-2\" style=\"padding-top:1px !important; padding-bottom: 1px !important;\" aria-label=\"Export results to csv\" onclick=\" exportGridToCSV(\\'searchResultsGrid\\', \\''+filename+'\\'); \" >Export to CSV</button>');\n\t\t\t\t$('#selectModeContainer').show();\n\t\t\t}\n\t\t</script> \n\t"
+  },
+  {
+    "line": 1408,
+    "context": "\t<div id=\"overlay\" style=\"position: absolute; top:0px; left:0px; width: 100%; height: 100%; background: rgba(0,0,0,0.5); opacity: 0.99; display: none; z-index: 2;\">\n\t\t<div class=\"jqx-rc-all jqx-fill-state-normal\" style=\"position: absolute; left: 50%; top: 25%; width: 10em; height: 2.4em;line-height: 2.4em; padding: 5px; color: ##333333; border-color: ##898989; border-style: solid; margin-left: -5em; opacity: 1;\">\n\t\t\t<div class=\"jqx-grid-load\" style=\"float: left; overflow: hidden; height: 32px; width: 32px;\"></div>\n\t\t\t<div style=\"float: left; display: block; margin-left: 1em;\" >Searching...</div>\n\t\t</div>\n\t</div>\n</div>\n<script src=\"/shared/js/wikiDrawer.js\"></script>"
+  }
+]

@@ -1,0 +1,77 @@
+{
+  "phase": 68,
+  "algorithm": "SHA-256",
+  "created": "2026-11-26T19:04:51.602886+02:00",
+  "entries": [
+    {
+      "path": "PHASE_68_FINAL_PROJECT_INVENTORY\\00_CONTROL\\build_phase68_inventory.py",
+      "size_bytes": 4352,
+      "sha256": "639c6731422199b0649a937ae54b491be52d11afca6c2887ec5b66784c04f4ce"
+    },
+    {
+      "path": "PHASE_68_FINAL_PROJECT_INVENTORY\\00_CONTROL\\extract_phase_evidence.py",
+      "size_bytes": 2210,
+      "sha256": "fc4b60f260541d6053eb5d17580e2ff3d7b6cbe3acb41887234f024374539c5a"
+    },
+    {
+      "path": "PHASE_68_FINAL_PROJECT_INVENTORY\\00_CONTROL\\summarize_inventory.py",
+      "size_bytes": 905,
+      "sha256": "50cfb829f7b43ecc3af6fe4ce0223bc06d1d4a3bdc6f8694424a0f99efc2aa5b"
+    },
+    {
+      "path": "PHASE_68_FINAL_PROJECT_INVENTORY\\00_CONTROL\\write_status_digest.py",
+      "size_bytes": 1092,
+      "sha256": "c40f814af6b9d688af5ec2b9073a5bbd69b55345e6732f6e4da0fa1a5d625814"
+    },
+    {
+      "path": "PHASE_68_FINAL_PROJECT_INVENTORY\\01_INVENTORY\\FILE_INVENTORY.csv",
+      "size_bytes": 442296,
+      "sha256": "9719c76d445ecfd9b59dfc56f0e223662b60a93fb5bd842e1838a77b063337f0"
+    },
+    {
+      "path": "PHASE_68_FINAL_PROJECT_INVENTORY\\01_INVENTORY\\PROJECT_INVENTORY.json",
+      "size_bytes": 268374,
+      "sha256": "928bf6b3516e5c4551f7f8d7f34c4f852a5002b3e67e08c041d526344777343d"
+    },
+    {
+      "path": "PHASE_68_FINAL_PROJECT_INVENTORY\\01_INVENTORY\\CORE_DOCUMENT_EXTRACTS.json",
+      "size_bytes": 66506,
+      "sha256": "1f28995b5a6d7897da7847d0660d7cbd8908e764587747a0b6d0bb1d88a8bb9b"
+    },
+    {
+      "path": "PHASE_68_FINAL_PROJECT_INVENTORY\\01_INVENTORY\\PHASE_REGISTER.csv",
+      "size_bytes": 1753,
+      "sha256": "f27f77ec13e51dc299aef959dbebdade800ff4f2935f2da4f6f4e80b9684a158"
+    },
+    {
+      "path": "PHASE_68_FINAL_PROJECT_INVENTORY\\01_INVENTORY\\PHASE_EVIDENCE_DIGEST.json",
+      "size_bytes": 123704,
+      "sha256": "9c10cdc519dfed1944790ed57ffbf453722b2b32e7adaf31a4ce52b2f5f76d86"
+    },
+    {
+      "path": "PHASE_68_FINAL_PROJECT_INVENTORY\\01_INVENTORY\\SPATIAL_MEDIA_ASSET_REGISTER.json",
+      "size_bytes": 102190,
+      "sha256": "4c1eabe60a93b879ca5a563d0d42e74377c20b6334305bbe95066b5d170c8d7e"
+    },
+    {
+      "path": "PHASE_68_FINAL_PROJECT_INVENTORY\\01_INVENTORY\\PHASE_STATUS_DIGEST.txt",
+      "size_bytes": 38911,
+      "sha256": "0560938a64f2c2766cebb4c7e2b33100bfee28677be5275375607f03e41676fc"
+    },
+    {
+      "path": "PHASE_68_FINAL_PROJECT_INVENTORY\\01_INVENTORY\\INVENTORY_TOPLINE.txt",
+      "size_bytes": 5620,
+      "sha256": "11ce09cd3b821ef2ecab2c6665edf0c4b5ee70875e78d472ed856305f4d1b233"
+    },
+    {
+      "path": "PHASE_68_FINAL_PROJECT_INVENTORY\\02_REPORTS\\PHASE_68_REPORT.md",
+      "size_bytes": 5138,
+      "sha256": "2ac5f5597bbe3deac870ae1db01ef3c88f51b286f2a23a6d2d12441ed7c17503"
+    },
+    {
+      "path": "PHASE_68_FINAL_PROJECT_INVENTORY\\02_REPORTS\\PHASE_68_QA.json",
+      "size_bytes": 716,
+      "sha256": "10db73a3c466ba96926f46ecd6e5e589ac479b54eafcd74b1f805011d50ae549"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+target,comparison_evidence,basis,strength,safeguard
+MCZ_135C,CHRISTIANSEN_1957_CYPHODERUS,same named locality; July 10 1953; different taxon; no lot number or collector field in the locality line,MODERATE_CONTEXT_ONLY,Do not transfer 10 July 1953 to the six ant records.
+MCZ_135C,WILSON_1955_LASIUS_MCZ,"same collector name and MCZ repository; ant specimens from Lebanon, not Bahr Ataibe",INDIRECT_COLLECTOR_PROVENANCE,"Supports K. Christiansen as an MCZ ant collector in the Levant, not a specimen-level link."
+MCZ_135C,KMENT_JINDRA_1952_CORANUS,same locality name and explicit K. Christiansen collector; different taxon and AUB/NMPC material,HISTORICAL_LOCALITY_COLLECTOR_CONTEXT,"Does not establish identity, date or repository of MCZ 135-c."
+MCZ_135C,HOBERLANDT_1983_235C,"same locality and collector; different taxon, date window and 235-c series",HISTORICAL_LOCALITY_COLLECTOR_CONTEXT,Do not merge 135-c with 235-c.
+MCZ_135C,MCZ_543980_235B,same locality phrase and MCZ repository; different taxon and directly imaged 235-b label,NO_DIRECT_LINK,Do not merge 135-c with 235-b.
+MCZ_135C,MCZ_135C,six target records; no label/date/ledger evidence,UNRESOLVED,"No coordinate, date or collection-event assignment."

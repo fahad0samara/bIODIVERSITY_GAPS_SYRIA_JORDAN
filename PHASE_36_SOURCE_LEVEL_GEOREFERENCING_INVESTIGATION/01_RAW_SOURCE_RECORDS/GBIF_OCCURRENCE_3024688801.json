@@ -1,0 +1,308 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/3024688801",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:14.541747+00:00",
+  "data": {
+    "key": 3024688801,
+    "datasetKey": "98db0c34-403c-448d-9ac7-e8546abd6e63",
+    "publishingOrgKey": "e88c96a3-5884-4e51-a580-e417ca4c9eed",
+    "networkKeys": [
+      "17abcf75-2f1e-46dd-bf75-a5b21dd02655",
+      "2b7c7b4f-4d4f-40d3-94de-c28b6fa054a6"
+    ],
+    "installationKey": "712ce2e3-1409-45c1-9bd4-904991c8aa19",
+    "hostingOrganizationKey": "e88c96a3-5884-4e51-a580-e417ca4c9eed",
+    "publishingCountry": "BE",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-30T08:41:51.305+00:00",
+    "lastParsed": "2026-11-05T13:36:49.432+00:00",
+    "crawlId": 203,
+    "extensions": {
+      "http://rs.iobis.org/obis/terms/ExtendedMeasurementOrFact": [
+        {
+          "http://rs.tdwg.org/dwc/terms/measurementUnit": "Number of individuals in container",
+          "http://rs.tdwg.org/dwc/terms/measurementType": "count",
+          "http://rs.tdwg.org/dwc/terms/occurrenceID": "https://darwin.naturalsciences.be/uri/object/83d64460-07d5-4ff1-b29a-5c971797f595",
+          "http://rs.iobis.org/obis/terms/measurementTypeID": "vocab.nerc.ac.uk/collection/P01/current/OCOUNT01",
+          "http://rs.tdwg.org/dwc/terms/measurementValue": "2"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/measurementType": "lifestage",
+          "http://rs.tdwg.org/dwc/terms/occurrenceID": "https://darwin.naturalsciences.be/uri/object/83d64460-07d5-4ff1-b29a-5c971797f595",
+          "http://rs.iobis.org/obis/terms/measurementTypeID": "vocab.nerc.ac.uk/collection/P01/current/LSTAGE01",
+          "http://rs.tdwg.org/dwc/terms/measurementValue": "undefined",
+          "http://rs.iobis.org/obis/terms/measurementValueID": "http://vocab.nerc.ac.uk/collection/S11/current/S1152"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/measurementType": "sex",
+          "http://rs.tdwg.org/dwc/terms/occurrenceID": "https://darwin.naturalsciences.be/uri/object/83d64460-07d5-4ff1-b29a-5c971797f595",
+          "http://rs.iobis.org/obis/terms/measurementTypeID": "vocab.nerc.ac.uk/collection/P01/current/ENTSEX01",
+          "http://rs.tdwg.org/dwc/terms/measurementValue": "undefined",
+          "http://rs.iobis.org/obis/terms/measurementValueID": "http://vocab.nerc.ac.uk/collection/S10/current/S105"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "sex": "Indeterminate",
+    "lifeStage": "Unknown",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "68XV6",
+          "name": "Cantareus apertus (Born, 1778)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Born, 1778)",
+          "genericName": "Cantareus",
+          "specificEpithet": "apertus",
+          "formattedName": "<i>Cantareus</i> <i>apertus</i> (Born, 1778)"
+        },
+        "acceptedUsage": {
+          "key": "68XV6",
+          "name": "Cantareus apertus (Born, 1778)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Born, 1778)",
+          "genericName": "Cantareus",
+          "specificEpithet": "apertus",
+          "formattedName": "<i>Cantareus</i> <i>apertus</i> (Born, 1778)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "M2L",
+            "name": "Mollusca",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "7NF3Y",
+            "name": "Gastropoda",
+            "rank": "CLASS"
+          },
+          {
+            "key": "7NVXJ",
+            "name": "Heterobranchia",
+            "rank": "SUBCLASS"
+          },
+          {
+            "key": "CFV7Q",
+            "name": "Euthyneura",
+            "rank": "INFRACLASS"
+          },
+          {
+            "key": "7VBDS",
+            "name": "Tectipleura",
+            "rank": "SUBTERCLASS"
+          },
+          {
+            "key": "7NVXY",
+            "name": "Eupulmonata",
+            "rank": "SUPERORDER"
+          },
+          {
+            "key": "7NW29",
+            "name": "Helicoidei",
+            "rank": "INFRAORDER"
+          },
+          {
+            "key": "7NHSG",
+            "name": "Helicidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "7NXPL",
+            "name": "Helicinae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "7NYLL",
+            "name": "Thebini",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "7NVWL",
+            "name": "Cantareus",
+            "rank": "GENUS"
+          },
+          {
+            "key": "68XV6",
+            "name": "Cantareus apertus",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "LC",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "4564228",
+          "name": "Cantareus apertus (Born, 1778)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Born, 1778)",
+          "genericName": "Cantareus",
+          "specificEpithet": "apertus",
+          "formattedName": "<i>Cantareus</i> <i>apertus</i> (Born, 1778)"
+        },
+        "acceptedUsage": {
+          "key": "4564228",
+          "name": "Cantareus apertus (Born, 1778)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Born, 1778)",
+          "genericName": "Cantareus",
+          "specificEpithet": "apertus",
+          "formattedName": "<i>Cantareus</i> <i>apertus</i> (Born, 1778)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "52",
+            "name": "Mollusca",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "225",
+            "name": "Gastropoda",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1456",
+            "name": "Stylommatophora",
+            "rank": "ORDER"
+          },
+          {
+            "key": "6540",
+            "name": "Helicidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2294281",
+            "name": "Cantareus",
+            "rank": "GENUS"
+          },
+          {
+            "key": "4564228",
+            "name": "Cantareus apertus",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "LC",
+        "issues": []
+      }
+    },
+    "taxonKey": 4564228,
+    "kingdomKey": 1,
+    "phylumKey": 52,
+    "classKey": 225,
+    "orderKey": 1456,
+    "familyKey": 6540,
+    "genusKey": 2294281,
+    "speciesKey": 4564228,
+    "acceptedTaxonKey": 4564228,
+    "scientificName": "Cantareus apertus (Born, 1778)",
+    "scientificNameAuthorship": "(Born, 1778)",
+    "acceptedScientificName": "Cantareus apertus (Born, 1778)",
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "order": "Stylommatophora",
+    "family": "Helicidae",
+    "genus": "Cantareus",
+    "species": "Cantareus apertus",
+    "genericName": "Cantareus",
+    "specificEpithet": "apertus",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "LC",
+    "decimalLatitude": 35.0,
+    "decimalLongitude": 38.0,
+    "coordinateUncertaintyInMeters": 999999.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.8_1",
+        "name": "Hamah"
+      },
+      "level2": {
+        "gid": "SYR.8.5_1",
+        "name": "Salamiyah"
+      }
+    },
+    "distanceFromCentroidInMeters": 0.0,
+    "issues": [
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES"
+    ],
+    "modified": "2016-09-12T11:30:46.106+00:00",
+    "lastInterpreted": "2026-11-05T13:36:49.432+00:00",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "organismQuantity": 2.0,
+    "organismQuantityType": "SpecimensInContainer",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "https://darwin.naturalsciences.be/uri/object/83d64460-07d5-4ff1-b29a-5c971797f595"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "c2bfdeef-9c03-435e-8465-c483dadd6995",
+    "collectionKey": "8c49fd2c-4da9-4779-96bc-d363d85f67f4",
+    "isInCluster": true,
+    "datasetID": "be_rbins_invertebrates_mollusca",
+    "preparations": "container type: plateau-caisse; preservation method: dry",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Gastropoda",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "rightsHolder": "Royal Belgian Institute of Natural Sciences",
+    "identifier": "https://darwin.naturalsciences.be/uri/object/83d64460-07d5-4ff1-b29a-5c971797f595",
+    "recordNumber": "urn:catalog:RBINS:IG:7065",
+    "institutionID": "https://ror.org/02y22ws83",
+    "scientificNameID": "urn:lsid:marinespecies.org:taxname:1326866",
+    "nomenclaturalCode": "ICZN",
+    "http://unknown.org/crawl_attempt": "279",
+    "locality": "Syria",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "fieldNumber": "7065",
+    "collectionCode": "INV-MOL",
+    "verbatimLocality": "Syria, Syrie",
+    "gbifID": "3024688801",
+    "occurrenceID": "https://darwin.naturalsciences.be/uri/object/83d64460-07d5-4ff1-b29a-5c971797f595",
+    "catalogNumber": "INV.141928",
+    "disposition": "Present",
+    "institutionCode": "RBINS",
+    "locationID": "http://www.geonames.org/163843",
+    "ownerInstitutionCode": "RBINS",
+    "collectionID": "8c49fd2c-4da9-4779-96bc-d363d85f67f4",
+    "materialEntityID": "83d64460-07d5-4ff1-b29a-5c971797f595",
+    "parentNameUsage": "Helix Linnaeus, 1758"
+  }
+}

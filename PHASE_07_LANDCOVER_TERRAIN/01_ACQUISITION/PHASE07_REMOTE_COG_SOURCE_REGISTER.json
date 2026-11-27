@@ -1,0 +1,31 @@
+{
+  "created_utc": "2026-11-26T06:17:37.383483+00:00",
+  "worldcover": {
+    "product": "ESA WorldCover 10m 2021 v200",
+    "doi": "10.5281/zenodo.7254221",
+    "license": "CC BY 4.0",
+    "tiles": [
+      "N30E033",
+      "N30E036",
+      "N33E033",
+      "N33E036"
+    ],
+    "source_resolution": "10 m",
+    "processing_resolution": "100 m equal-area nearest-neighbour; hex class fractions are approximate at 100 m"
+  },
+  "copernicus_dem": {
+    "product": "Copernicus DEM GLO-30",
+    "doi": "10.5270/ESA-c5d3d65",
+    "license": "Copernicus DEM free-use attribution terms",
+    "tiles": [
+      "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N32_00_E035_00_DEM/Copernicus_DSM_COG_10_N32_00_E035_00_DEM.tif",
+      "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N32_00_E036_00_DEM/Copernicus_DSM_COG_10_N32_00_E036_00_DEM.tif",
+      "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N32_00_E037_00_DEM/Copernicus_DSM_COG_10_N32_00_E037_00_DEM.tif",
+      "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N33_00_E035_00_DEM/Copernicus_DSM_COG_10_N33_00_E035_00_DEM.tif",
+      "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N33_00_E036_00_DEM/Copernicus_DSM_COG_10_N33_00_E036_00_DEM.tif",
+      "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N33_00_E037_00_DEM/Copernicus_DSM_COG_10_N33_00_E037_00_DEM.tif"
+    ],
+    "processing_resolution": "100 m equal-area bilinear",
+    "caution": "Copernicus DEM is a digital surface model (DSM), not a bare-earth terrain model."
+  }
+}

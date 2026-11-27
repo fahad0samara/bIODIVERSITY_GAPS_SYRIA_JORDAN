@@ -1,0 +1,439 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Christiansen Syria Entomology' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 11 - 20 of 55809</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=1'>1</a></li>
+      <li class='active'><a href='#'>2</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=5581'>5581</a></li>
+      <li class='next'><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=3'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 11 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:20354798?n=273' target='_blank'>The Entomologist&#039;s record and journal of variation. v.52 (1940).  273</a></h3>
+        <!-- Score 9.08475399017334 -->
+        <div class='result_context' style='clear:both'>A New," A. Thompson, 
+M.A., 112; Thos. Greer 137 
+
+Congress for <b>Entomology</b>, "\IIth, 
+Berlin, 23; Vlth, Madrid 116 
+
+Corrections , 52, 108, 120, 140 
+
+*■ C. rharnniella in Hants and Dor- 
+set," S. C. Brown 105 
+
+'.' </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 12 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HUL.ARCH:30166024?n=477' target='_blank'>1954-1955. Museum of Comparative Zoology. page 475. 477</a></h3>
+        <!-- Score 8.988784790039062 -->
+        <div class='result_context' style='clear:both'>L. Biden, J. A. Garrick, S. Springer, B. Wallace,
+R. C. Wilson.
+<b>Entomology</b>: C. M. de Biezanko, T. Borgmeier, W. F.
+Buren, T. Cekalovic K., H. P. Chandler, K. <b>Christiansen</b>, E.
+Coher, A. C. Cole, R. E. Crabill, H. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 13 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:17658180?n=14' target='_blank'>Newman&#039;s entomologist. v.5 (1870-1871).  14</a></h3>
+        <!-- Score 8.891054153442383 -->
+        <div class='result_context' style='clear:both'>Ennomos tiliaria, larva 196 
+
+Ennychia ostrinalis 105 
+
+Entomological pins 452 
+
+Entomological Society of Belgium 
+354 
+
+Entomological Society's Proceedings 
+II, 25, 62, 85, 100,110, 173, 189, 
+234, 252, 267, 294, 322, 349, 397, 
+461 
+
+Entomologist to the Royal Agricul- 
+turist Society 379 
+
+Entomologists in France 352 
+
+<b>Entomology</b>, economic, prizes for 
+collections 290; in Ireland 360; 
+and other things at York 390; of 
+<b>Syria</b> 404 ; at Longfield Rectory 
+445 
+
+Ephemeridae, monograph of 253 
+
+Ephesiia new to Science, descrip- 
+tion 385 
+
+Ephyra strabonaria of Zeller 225 
+
+Epichnopteryx betulina 86 
+
+Epinephele Hyperanthus 201,226; 
+with ocellated spots on the upper 
+side 212 
+
+„ Tithonus in Shropshire 
+
+238 
+
+Epping Forest, enclosure 303 
+
+
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 14 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:17966444?n=27' target='_blank'>Harvard University. Museum of Comparative Zoology. Annual report of the director of the Museum of Comparative Zoology at Harvard College.. 1959/1960. (1961).  27</a></h3>
+        <!-- Score 8.784286499023438 -->
+        <div class='result_context' style='clear:both'>Car- 
+penter. Pp. 52-58. 1959. 
+
+The Collembola of Lebanon and western <b>Syria</b>. Part III : family 
+Isotomidae. By K. <b>Christiansen</b>. Pp. 59-80. 1959. 
+
+The Indo-Australian species of the ant genus Strumigenys Fr. 
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 15 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41555896?n=234' target='_blank'>Nostitz  Pauline  Gräfin Sturge  G. (George)  Mrs.  tr Hochstetter  Ferdinand von  1829-1884  ed. Travels of Doctor and Madame Helfer in Syria  Mesopotamia  Burmah and other lands. v.1. (1878).  234</a></h3>
+        <!-- Score 8.777313232421875 -->
+        <div class='result_context' style='clear:both'>2 1 8 <b>Syria</b> and British Biirmah. 
+
+four days — not a great result, but still satisfactory, 
+considering the difficulties and labour of a trial trip 
+like this. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 16 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:39561854?n=32' target='_blank'>Harvard School of Public Health. Catalog. 1925/1926.  32</a></h3>
+        <!-- Score 8.717525482177734 -->
+        <div class='result_context' style='clear:both'>28 
+
+Walter G. O. <b>Christiansen</b>, S.B., Assistant in Tropical Medicine. 
+Jack H. Sandground, S.B., S.M., S.D., Instructor in Tropical Helmm- 
+thology. 
+
+Tropical Infectious Diseases A 
+
+Three afternoons a week {Monday, Wednesday, and Friday) for three 
+months {November, December and January). 
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 17 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:17966231?n=18' target='_blank'>Harvard University. Museum of Comparative Zoology. Annual report of the director of the Museum of Comparative Zoology at Harvard College.. 1954/1955.  18</a></h3>
+        <!-- Score 8.714326858520508 -->
+        <div class='result_context' style='clear:both'>Biden, J. A. Garrick, S. Springer, B. Wallace, 
+R. C. Wilson. 
+
+<b>Entomology</b>: C. M. de Biezanko, T. Borgmeier, W. F. 
+Buren, T. Cekalovic K., H. P. Chandler, K. <b>Christiansen</b>, E. 
+Coher, A. C. Cole, R. E. Crabill, H. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 18 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:17052778?n=635' target='_blank'>Société entomologique de France. Annales de la Société entomologique de France. 5e sér.:t.2e (1872).  635</a></h3>
+        <!-- Score 8.705228805541992 -->
+        <div class='result_context' style='clear:both'>Cambridge, p. 212, General list of the Spiders of 
+Palestine and <b>Syria</b>, willi descriptions of new species and characters 
+of two new gênera (planches xiii-xvi). 
+
+* The Scottisk Naturalist, vol. I, n^ viii, 1872, 
+
+AiLEN Harker, p. 2Zi9, The Study of <b>Entomology</b>. — J. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 19 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:38063137?n=357' target='_blank'>Quaestiones entomologicae. v.6 (1970).  357</a></h3>
+        <!-- Score 8.612886428833008 -->
+        <div class='result_context' style='clear:both'>ACKNOWLEDGEMENTS 
+
+We wish to express our thanks to K. P. Butler, formerly Department of <b>Entomology</b>, 
+Macdonald Campus, McGill University and now at Kentville, Nova Scotia; K. <b>Christiansen</b>, 
+Grinnel College, Iowa; J. T. Salmon, Department of Zoology, Victoria University, Welling- 
+ton, New Zealand; H. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 20 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:18906341?n=384' target='_blank'>Entomological Society of Washington. Proceedings of the Entomological Society of Washington. v.98 (1996).  384</a></h3>
+        <!-- Score 8.473644256591797 -->
+        <div class='result_context' style='clear:both'>., Comfort, Alt- 
+gelt Ave., 10.X.1995, G. Zolnerowich" 
+'"Aleurodicus dugesii on Hibiscus <b>syria</b>- 
+cus'\ Holotype deposited in USNM. 
+Twenty-three female and 18 male para- 
+
+
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=1'>1</a></li>
+      <li class='active'><a href='#'>2</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=5581'>5581</a></li>
+      <li class='next'><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=3'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

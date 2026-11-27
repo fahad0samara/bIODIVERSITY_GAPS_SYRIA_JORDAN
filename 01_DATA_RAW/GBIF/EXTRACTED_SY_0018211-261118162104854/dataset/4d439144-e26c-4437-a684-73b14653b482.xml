@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="4d439144-e26c-4437-a684-73b14653b482"  system="http://gbif.org" scope="system"
+xml:lang="pt">
+    <dataset>
+        <alternateIdentifier>10.71819/wivhzq</alternateIdentifier>
+        <alternateIdentifier>https://ipt.sibbr.gov.br/colecoes-cientificas/resource?r=mnrj_entomo_coleoptera_01</alternateIdentifier>
+        <alternateIdentifier>4d439144-e26c-4437-a684-73b14653b482</alternateIdentifier>
+        <title>Coleção Entomológica do MNRJ - Coleoptera</title>
+        <creator>
+            <individualName>
+                <givenName>Gabriela</givenName>
+                <surName>Jardim</surName>
+            </individualName>
+            <organizationName>Museu Nacional/ UFRJ</organizationName>
+            <positionName>Gerente de Coleções</positionName>
+            <electronicMailAddress>gjardim@mn.ufrj.br</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Marcela</givenName>
+                <surName>Monné</surName>
+            </individualName>
+            <organizationName>Museu Nacional/ UFRJ</organizationName>
+            <positionName>Curadora de Coleoptera</positionName>
+            <electronicMailAddress>marcelamonne@mn.ufrj.br</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Gabriela</givenName>
+                <surName>Jardim</surName>
+            </individualName>
+            <organizationName>Museu Nacional/ UFRJ</organizationName>
+            <positionName>Gerente de Coleções</positionName>
+            <electronicMailAddress>gjardim@mn.ufrj.br</electronicMailAddress>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Marcela</givenName>
+                <surName>Monné</surName>
+            </individualName>
+            <organizationName>Museu Nacional do Rio de Janeiro</organizationName>
+            <positionName>Curadora de Coleoptera</positionName>
+            <electronicMailAddress>marcelamonne@mn.ufrj.br</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Gabriela</givenName>
+                <surName>Jardim</surName>
+            </individualName>
+            <electronicMailAddress>gjardim@mn.ufrj.br</electronicMailAddress>
+            <role>USER</role>
+        </associatedParty>
+        <pubDate>
+                2026-10-14
+        </pubDate>
+        <language>PORTUGUESE</language>
+        <abstract>
+            <para>Subcoleção de Coleoptera da Coleção Entomológica do Museu Nacional</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.sibbr.gov.br/colecoes-cientificas/archive.do?r=mnrj_entomo_coleoptera_01</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>A coleção possui registros de todas as regiões zoogeográficas, com predomínio de espécimes da Região Neotropical, em especial do bioma Mata Atlântica</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Gabriela</givenName>
+                <surName>Jardim</surName>
+            </individualName>
+            <organizationName>Museu Nacional do Rio de Janeiro</organizationName>
+            <positionName>Gerente de Coleções</positionName>
+            <electronicMailAddress>gjardim@mn.ufrj.br</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-3544-3920</userId>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Marcela</givenName>
+                <surName>Monné</surName>
+            </individualName>
+            <organizationName>Museu Nacional/ UFRJ</organizationName>
+            <positionName>Curadora de Coleoptera</positionName>
+            <electronicMailAddress>marcelamonne@mn.ufrj.br</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:23Z</dateStamp>
+                <citation identifier="https://doi.org/10.71819/wivhzq">Jardim G, Monné M (2026). Coleção Entomológica do MNRJ - Coleoptera. Version 2.1. Museu Nacional / UFRJ. Occurrence dataset https://doi.org/10.71819/wivhzq accessed via GBIF.org on 2026-11-26.</citation>
+                <resourceLogoUrl>https://collectory.sibbr.gov.br/collectory/data/institution/LogomarcaMNRJ.png</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

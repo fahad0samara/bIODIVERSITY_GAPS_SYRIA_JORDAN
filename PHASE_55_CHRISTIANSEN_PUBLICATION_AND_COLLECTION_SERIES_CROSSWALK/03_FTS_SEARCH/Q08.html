@@ -1,0 +1,969 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Wadi Jahnam Christiansen' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 1 - 10 of 7489</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Wadi%20Jahnam%20Christiansen&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Wadi%20Jahnam%20Christiansen&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Wadi%20Jahnam%20Christiansen&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Wadi%20Jahnam%20Christiansen&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Wadi%20Jahnam%20Christiansen&page=749'>749</a></li>
+      <li class='next'><a href='/fts/search?query=Wadi%20Jahnam%20Christiansen&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 1 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14272112?n=106' target='_blank'>Harvard University. Museum of Comparative Zoology. Bulletin of the Museum of Comparative Zoology at Harvard College. v.113 (1955).  106</a></h3>
+        <!-- Score 11.804022789001465 -->
+        <div class='result_context' style='clear:both'>.; MCZ). LEBANON: moun- 
+tain above Kammouha Plain, 1900 meters ; <b>Wadi</b> Jahhnam, N. W. 
+Tripoli Prov., 700-1100 meters; Berouk Cedars (all three col- 
+lections K. <b>Christiansen</b> leg.; MCZ). IRAN: northwestern Iran 
+(Buxton leg.; Oxford University Museum). </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 2 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14272112?n=104' target='_blank'>Harvard University. Museum of Comparative Zoology. Bulletin of the Museum of Comparative Zoology at Harvard College. v.113 (1955).  104</a></h3>
+        <!-- Score 8.923151016235352 -->
+        <div class='result_context' style='clear:both'>.; 
+Oxford University Museum) has a preponderance of suberect- 
+erect hairs along the plane of the seta count ; two series from 
+Lebanon (Kammouha Plain and <b>Wadi</b> Jahhnam; K. <b>Christiansen</b> 
+leg.; MCZ) lack standing hairs altogether. 
+
+Queen. Several interesting character trends have been noted 
+which are, however, of less than diagnostic value. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 3 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:33139927?n=231' target='_blank'>INDEX TO PLACE-NAMES ON ARCHAEOLOGICAL MAP. page 209. 231</a></h3>
+        <!-- Score 8.407682418823242 -->
+        <div class='result_context' style='clear:both'>
+Locality 
+Umm Kusheish 
+Umm al-Qutayn 
+<b>Wadi</b> el-Abd 
+<b>Wadi</b> Abu Hatra 
+<b>Wadi</b> el-Agharri 
+<b>Wadi</b> Aqash 
+<b>Wadi</b> Auja 
+<b>Wadi</b> el-Avali (Awali) 
+<b>Wadi</b> Bayir 
+<b>Wadi</b> el-Bisse 
+<b>Wadi</b> el-Butin (Butm) 
+<b>Wadi</b> el-Dabi 
+<b>Wadi</b> ed-Dirwa 
+<b>Wadi</b> el-Duweimi 
+<b>Wadi</b> el-Ghadaf 
+<b>Wadi</b> Hadraj 
+<b>Wadi</b> al-Hasa 
+<b>Wadi</b> al-Hasa 
+<b>Wadi</b> al-Hatira 
+<b>Wadi</b> Hauran 
+<b>Wadi</b> Hauran 
+<b>Wadi</b> Hazim 
+<b>Wadi</b> Heldan (Haidan) 
+<b>Wadi</b> Hunzaliyat 
+<b>Wadi</b> Janab 
+<b>Wadi</b> el-Jeib (<b>Wadi</b> Araba) 
+<b>Wadi</b> el-Jendali 
+<b>Wadi</b> el-Jesha 
+<b>Wadi</b> el-Jidd 
+<b>Wadi</b> Kaseim 
+<b>Wadi</b> el-Mehdet 
+<b>Wadi</b> el-Mira 
+<b>Wadi</b> Mujib 
+<b>Wadi</b> Mulussa (Molussi) 
+<b>Wadi</b> Musa 
+<b>Wadi</b> el-Naim 
+Latitude Longitude 
+31° 30' 37° 29' 
+32° 18' 36° 38' 
+32° 18' 37° 20' 
+32° 27' 38° 17' 
+33° 10' 39° 58' 
+33° SO' 40° 11' 
+33° 21' 40° 11' 
+30° 27' 36° 52' 
+30° 51' 36° 55' 
+31° 33' 36° 43' 
+31° 50' 36° 33' 
+31° 35' 36° 37' 
+31° 07' 36° 42' 
+30° 45' 36° 35' 
+31° 25' 36° 42' 
+30° 17' 37° 40' 
+30° 45' 37° 23' 
+30° 58' 35° 40' 
+31° 06' 36° 13' 
+32° 20' 39° 43' 
+32° 57' 40° 08’ 
+32° 15' 37° 00' 
+31° 28' 35° 41' 
+30° 55' 40° 16' 
+31° 42' 36° 35' 
+30° 45' 35° 18' 
+33° 10' 39° 50' 
+31° 20' 36° 45' 
+32° 52' 39° 48’ 
+32° 15' 37° 09’ 
+32° 20' 37° 52' 
+31° 35' 40° 00' 
+31° 27' 35° 40' 
+33° 13' 39° 45' 
+30° W 35° 31' 
+31° 32' 37° 32' 
+Locality 
+<b>Wadi</b> Nuhaidain 
+<b>Wadi</b> Qarada 
+<b>Wadi</b> Qataf 
+<b>Wadi</b> Qataf 
+<b>Wadi</b> Rajil 
+<b>Wadi</b> Ruquba 
+<b>Wadi</b> Rutba 
+<b>Wadi</b> er-Ruweishid 
+<b>Wadi</b> es-Saada 
+<b>Wadi</b> Saba Biyar (Sab‘ Biyar) 
+<b>Wadi</b> es-Salt (as-Satih) 
+<b>Wadi</b> as-Sawab 
+<b>Wadi</b> Sheshiba 
+<b>Wadi</b> es-Shweiwish 
+<b>Wadi</b> Sirhan 
+<b>Wadi</b> Siteihi 
+<b>Wadi</b> et-Tinf 
+<b>Wadi</b> Übaili 
+<b>Wadi</b> Ukhaydir 
+<b>Wadi</b> Umm Kharuk 
+<b>Wadi</b> Umm Muhayir 
+<b>Wadi</b> Wueila 
+<b>Wadi</b> Zain 
+<b>Wadi</b> Zarqa 
+al-Walaj 
+Waqf es-Sauwan 
+Washwash 
+Yadudeh 
+Yarmuk River 
+Zabib (Khan az-Zabib) 
+Zahle 
+Zarqa 
+Zemlet Umm el-Khazne 
+el-Ziza 
+el-Zuweyriyat 
+Latitude Longitude 
+32° 15' 39° 32' 
+31° 08' 40° 28' 
+31° 38' 37° 05' 
+31° 46' 37° 21' 
+31° 45' 37° 05' 
+32° 03' 36° 21' 
+32° 55' 40° 15' 
+32° 23' 38° 55' 
+32° 25' 37° 44' 
+33° 37' 37° 40' 
+30° 40' 36° 35' 
+33° 43' 39° 35' 
+32° 15' 37° 25' 
+33° 09" 39° 54' 
+31° 00” 37° 40" 
+31° 43' 37° 21' 
+33° 18' 38° 25' 
+33° 04' 40° 09' 
+30° 45' 36° 55' 
+31° 22' 36° 57' 
+31° 58' 38° 15' 
+31° 43' 38° 56' 
+32° 12' 36° 17' 
+32° 11' 35° 45' 
+32° 47' 39° 25' 
+31° 05' 36° 57' 
+31° 23' 37° 36' 
+31° 50' 35° 55' 
+32° 46' 35° 50' 
+31° 31' 36° 05' 
+33° 51' 35° 59' 
+32° 04' 36° 07' 
+31° 57' 36° 35' 
+31° 42' 35° 58' 
+33° 23' 38° 50' </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 4 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:3442975?n=451' target='_blank'>ANHANG. VIII. MANNSCHAFT DER MASSAI – EXPEDITION. page 373. 451</a></h3>
+        <!-- Score 8.33261775970459 -->
+        <div class='result_context' style='clear:both'>Wingu <b>wadi</b> Zoka . . 
+Mwalim <b>wadi</b> Chanzi 
+Salehe <b>wadi</b> Munyigoha 
+Madenge <b>wadi</b> Kambwa 
+Munyihamis <b>wadi</b> Fuguta 
+Abdallah <b>wadi</b> Seliman . 
+Ramazani <b>wadi</b> Munyimkuu . 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 5 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:40371392?n=484' target='_blank'>Lepsius  Richard  1810-1884 Mackenzie  Kenneth R. H. (Kenneth Robert Henderson)  1833-1886  ed. Discoveries in Egypt  Ethiopia  and the peninsula of Sinai  in the years 1842-45 : during the mission sent out by His majesty Fredrick William IV. of Prussia.  484</a></h3>
+        <!-- Score 8.321846008300781 -->
+        <div class='result_context' style='clear:both'><b>Wadi</b> Firan, 340. 
+<b>Wadi</b> Gazal, 243. 
+<b>Wadi</b> Gaqedul, 240. 
+<b>Wadi</b> Gharandel, 354. 
+<b>Wadi</b> Guah el alem, 230. 
+<b>Wadi</b> Haifa, 100, 108, 134. 
+
+
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 6 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:33139927?n=245' target='_blank'>INDEX. page 223. 245</a></h3>
+        <!-- Score 8.285444259643555 -->
+        <div class='result_context' style='clear:both'>., ix 
+Vincent (Pere), Hugo, 73 
+Vindyha Hills (India), microlithic 
+nuclei from Kish resemble those 
+from, 54 
+Vogue, Charles Jean Melchior, Marquis 
+de, 99 
+<b>Wadi</b> Abyandi, circle beside, 60 
+<b>Wadi</b> al-Batn (Kuwait), graffiti in, 
+131 
+<b>Wadi</b> al-Hallabat, water pools in, 17 
+<b>Wadi</b> al-Hammam, 42 
+<b>Wadi</b> Amij, exposure in, 23; hand-dug 
+wells in, 11; isolated hills near, 
+29 
+<b>Wadi</b> Aqaba, Nummulites in, 28 
+<b>Wadi</b> Aqash, 15, 31; traverse from Bir 
+Mulussa to, 31 
+<b>Wadi</b> as-Sawab, flints, herbarium 
+specimens and sand sample collected 
+from, 108 
+<b>Wadi</b> Auja, 31 
+<b>Wadi</b> Bayir (Bair or Abair), Acheulean 
+hand ax, chopper and 
+racloir from gravels in, 112; description 
+of, 77-78, 79, 100; 
+description (1914) by Gertrude 
+Bell of, 80; evidence of torrents 
+in, 7; flint implements in, 79; 
+hand axes from, 128; flint industry 
+of, 118, 145; Huwaitat 
+graves in, 78, 100; Lower Paleolithic 
+hand ax from gravels of, 
+43, 79, 112; massive implements 
+from, 118; Safaitic inscription 
+seen by Gertrude Bell (1914) in, 
+80; Tellul el-Basatin flint industry 
+linked to, 118; tributary 
+system of, 77; valley system 
+near, 78 
+<b>Wadi</b> Damieh, 72 
+<b>Wadi</b> Desies, 18; dense limestone with 
+flint outcrops in, 32 
+<b>Wadi</b> Dhobai, arrowheads, possibly 
+Wualian, from, 122; flint industry 
+of, 119; Jebel Umm 
+Wual flint industry compared 
+with, 119 
+<b>Wadi</b> el-Araba (Petra), hand axes 
+from, 128; copper mines in, 70 
+<b>Wadi</b> el-Ghadaf, bushes and heavy 
+undergrowth in, 87; potholes 
+in, 8; wells for Qasr Tuba in, 
+76, 86 
+<b>Wadi</b> el-Mia, flint implements and 
+sand sample from, 108 
+<b>Wadi</b> el-Mughara (Mount Carmel), 
+viii 
+<b>Wadi</b> er-Ruweishid (Ruwaishid), 
+Beduin sheep tracks near, 63; 
+herbarium specimens collected 
+in, 107; pools in, 15; sand 
+samples collected in, 107; wasms 
+(Ruwalla and Anaiza) copied 
+from cairn near, 63 
+<b>Wadi</b> es-Shweiwish, 50, 54 
+<b>Wadi</b> Feiran (Sinai), inscriptions in, 
+131 
+<b>Wadi</b> Hauran, 13; catchment area of, 
+21; circulation of underground 
+water in, 19, 21; evidence of 
+torrents in, 8; geological section 
+near Rutba in, 26-27; hand-dug 
+wells in, 11; Jebel Aneiza source 
+of, 19; waterworn flint implements 
+from Spot-level 2601 in, 
+50 
+<b>Wadi</b> Hussainiya, 13; Gaara Hussainiya 
+in, 15; Hegrat Hauran and 
+Tell Muashir sections correlated 
+with, 30; Tell Aha conglomerate 
+in, 35; yellow limestone 
+series atop escarpment in, 29 
+<b>Wadi</b> Jarash (Jerash), 72; Moslem 
+sanctuary in, 73 
+<b>Wadi</b> Khafigerri, 16 
+<b>Wadi</b> Luheiwat, Eocene beds in, 32 
+<b>Wadi</b> Muhammadi, Oligocene coral 
+in, 28 
+<b>Wadi</b> Mulussa, 50; stone circles near, 
+50 
+<b>Wadi</b> Muqattab (Sinai), inscriptions 
+in, 131 
+<b>Wadi</b> Musa, rock struck by Moses 
+believed at, 45; visit (1928) to, 
+82 
+<b>Wadi</b> Musad ar-Rutba, traverse across, 
+106 
+<b>Wadi</b> Rajil, 15, 46; stone circle near, 
+66 
+<b>Wadi</b> Riyaschi, 72 
+<b>Wadi</b> Rutba, hand axes from, 128; 
+evidence of torrents in, 8; flint 
+implements, fossils, herbarium 
+specimens and sand sample collected 
+in, 109; fossils eroded 
+from matrix in, 7 
+<b>Wadi</b> Rutga, herbarium specimens 
+from, 170, 173, 175, 176, 177 
+<b>Wadi</b> Ruwaishid, herbarium specimen 
+from, 173 
+<b>Wadi</b> Sebecha, geological section, 23- 
+24; inscriptions in deep pit in, 
+15; underground water in, 19 
+<b>Wadi</b> Seir (Petra), marks cut into 
+rock high above, 82 
+<b>Wadi</b> Shafauwi, 18 
+<b>Wadi</b> Shaib al-Walaj, 50 
+<b>Wadi</b> Shweiwish, 50, 54 
+<b>Wadi</b> Sirhan, 4, 94, 160 
+<b>Wadi</b> Turaif (Saudi Arabia), 159; 
+geological section near Qasr 
+Khubbaz in, 28 
+<b>Wadi</b> Übaili (Übail), 50, 54; catchment 
+area of, 21; evidence of </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 7 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HLS.LIBR:30224923?n=289' target='_blank'>No. 1345, November 5, 1917. p. 261. 289</a></h3>
+        <!-- Score 8.27458667755127 -->
+        <div class='result_context' style='clear:both'>SUPPLEMENT TO,THE OFFICIAL GAZETTE-
+26Ï
+	Es	Cub
+Brought forward Es., ...	47,835	98
+Earaji <b>wadi</b> Tenzi	0	25
+Eikirini <b>wadi</b> Juma	0	25
+Ismaili <b>wadi</b> Hatibu	0	25
+Gafu <b>wadi</b> Hatibu	0	25
+Marzuku <b>wadi</b> Hatenda	0	25
+Hamisi <b>wadi</b> Earhani ,	0	25
+Mutwana <b>wadi</b> Ponda	0	25
+Almasi <b>wadi</b> Ponda	0	25
+Eundi Shawri	0	25
+Sahera <b>wadi</b> Hamisi	0	25
+Hamisi	0	25
+Sulu	0	25
+Alar <b>wadi</b> Ambari	0	25
+Hamisi	0	25
+Maftaha	0	25
+Athmani	0	25
+Abdalla	0	25
+Anambru <b>wadi</b> Juma	0	25
+Malumu	0	25
+Eundi Bure	0	25
+Bokiti bin Athmani	0	25
+Shauri <b>wadi</b> Kamenha	0	25
+Nubi .	0	25
+Mutwana <b>wadi</b> Eamazan	0	25
+Earaji <b>wadi</b> Chandi	0	25
+Ali Mohamed	1	00
+Salmini <b>Wadi</b> Eereji	0	50
+Salmini <b>Wadi</b> N asibo	0	50
+Kombo <b>Wadi</b> Eikirine	0	50
+Salmini <b>Wadi</b> Nasibo	0	50
+Kombo <b>Wadi</b> Eikirine	0	50
+Taufique	0	50
+Ali Bakara	0	50
+Umar bin Hamissi	0	50
+Earaji <b>Wadi</b> Salmini	0	50
+Bakari <b>Wadi</b> Nassibo	0	50
+Makasi <b>Wadi</b> Salmini	0	50
+Sheha Eundi Yacut y	2	00
+Said bin Abdalla	2	00
+Mohammed bin Said	1	00
+Juma bin Said	1	00
+Juma bin Mohammed	2	00
+Umari bin Selimani	1	00
+Mohamed bin Juma	1	00
+Kombo bin Makame	1	00
+Hamisi Maktubo	0	50
+Ambari <b>Wadi</b> Mafta	0	50
+Ali bin Ambari	0	50
+Eundi Mambo	0	50
+Nheto bin Tarifu	0	50
+Musivaque	0	.50
+Sudi <b>Wadi</b> Songoro	0	.25
+Sudi	0	25
+Salmini <b>Wadi</b> Kiringa	0	50
+Hassani Juma	0	50
+Pin go <b>Wadi</b> Nassibo	0	50
+Mabruki	0	25
+Upata <b>Wadi</b> Saburi	0	50
+Juma Kombo	0	50
+Shibo Pingo	0	50
+Feruzi <b>Wadi</b> Esmaili	0	25
+Subeti <b>Wadi</b> Uledi	0	25
+Sueedi <b>Wadi</b> Abdalla	0	25
+Sheah Juma	1	00
+Kombo Ali	1	00
+Hamad l Shoka	I	00
+Makame bin Faki	1	00
+Abdalla bin Kombo ' ...	0	50
+Juma bin Athmani	0	50
+Mulla Alibhoy Adamji	10	25
+Hassanaly Dadabhoy	9	00
+Carried forward Es:' ...	47,891	481
+	Es. ots<i	
+Brought forward Es.	,47,891	48
+Mohammedbhoy Adamji	5	00
+Waliji Mitabhoy	2	00
+Hassanaly Ismailji	1	00
+Adamji Sulemanji	I	00
+Yusuf ali Sulemanji	1	00
+Eaj abali Adamji	1	00
+Fazil Kassim	1	00
+Fazil Biman	1	00
+Ibrahim Ladak	1	00
+Gulamhusein Waliji	1	00
+Abdulhusein Adamji	0	50
+Mula Abdulali Hassanbhai	10	00
+Karimjee Jafforji	10	00
+Jafforjee Karimjee	6	00
+Mohammed Ali Karimjee	7	00
+Hakimjee Alibhai	6	00
+Peerbhai Alibhai	6	00
+Ismaljee Jafforjee	6	00
+Alibhai Karimjee	6	00
+Abdulhussein V alij ee	5	00
+Abdulhussein Tajbhai	5	00
+Taiarali Noorbhai	4	00
+Ibramjee Mohamedbhai	3	00
+Abdoolhussein Dossajee	2	00
+J afforjee Alibhai	2	00
+Abdoolhussein Luckmanjee ...	5	00
+Ibramjee Jafforjee	6	00
+Hassanali Ibramjee	2	00
+Kadarbhai Karimjee	4	00
+Hassanali Yalijee	2	00
+Hassanali Noorbhai	1	00
+Hassanali Mohadbhai	2	00
+Eemanjee Karimjee	1	00
+Mohammed bin Salim	1	00
+Juma Hamed	1	00
+Ali bin Hamissi	1	00
+Shehe Mohammed	0	50
+Mohammed bin Mohammed ... </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 8 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:2766296?n=108' target='_blank'>1. Bd. ZWEITER ABSCHNITT.  DIE RÖMERSTRASSE VON MÂDEBÂ BIS PETRA  NEBST DEN ANGRENZENDEN ROUTEN. page 78. 108</a></h3>
+        <!-- Score 8.269628524780273 -->
+        <div class='result_context' style='clear:both'>April 1898. 
+0 ab Dät Ras (kleiner Tempel), hinab. 1122 m. 
+5 Fuß des Hügels von Dät Ras, Ebene. 1096 m 
+15 kleines flaches, nach Osten laufendes <b>Wadi</b>. 
+18 wieder kleines <b>Wadi</b>. Die ganze Ebene ist von derartigen kleinen Wasserläufen durch 
+setzt, die alle ostwärts in das <b>Wädi</b>-1-Medaibiye einmünden. 
+33 größeres aus den Höhen im Westen kommendes <b>Wadi</b>. 
+42 <b>Wadi</b>. 
+48 <b>Wadi</b>. 1039 m 
+51 <b>Wadi</b>. 
+1 2 breites, flaches <b>Wadi</b>, welches unmittelbar südlich von der Ruine Umm el-Hammär 
+vorbeigeht. 
+1 7 wieder auf der Ebene. 1038 m 
+1 9 <b>Wadi</b>. 
+1 12 Wadikopf 
+1 18 größeres <b>Wadi</b>, geht südlich an der Ruine Nihel vorbei (<b>Wädi</b> Nihel). 
+1 25 kleines <b>Wadi</b>. 
+1 30 kleines <b>Wadi</b> 
+145 Rand des <b>Wädi</b>-1-Medaibiyc. 
+1 47 unten im Wadibett. 985 m. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 9 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HLS.LIBR:30224923?n=345' target='_blank'>No. 1350, December 10, 1917. p. 315. 345</a></h3>
+        <!-- Score 8.207006454467773 -->
+        <div class='result_context' style='clear:both'>Amount previously acknowledged ...	69,245 54
+Par Mr. A. H. White, Mlcoani.
+Hamisi bin Kombo	...	0	50
+Juma <b>Wadi</b> Silimo	...	0	50
+<b>Wadi</b> Mabruki	...	0	50
+Haji bin Machano	...	0	50
+Nubi <b>Wadi</b> Zaidi	...	0	50
+Nasiri bin Salim	...	0	50
+Fundi Saburi	...	0	50
+° Fereji <b>Wadi</b> Mussa	...	0	50
+Ismaili	...	0	50
+Magapi	...	0	50
+Mussa	...	0	50
+Farahani <b>Wadi</b> Hamissi	...	0	50
+Hamissi Mabubu	...	0	50
+Ali bin Kombo	...	0	60
+Uvai bin Haji	...	050
+Athmani <b>Wadi</b> Hamadi	...	0	50
+Swedi <b>Wadi</b> Barazi	...	0	50
+'Arazaque <b>Wadi</b> Salimo	...	0	50
+Sadi Adim Masudi	...	0	50
+Imponda- <b>Wadi</b> Farjala	...	050
+Said bin Issuf	...	0	50
+Hamisi bin Hamadi	...	0	50
+Rashid bin Mussa	...	0	50
+Sadi <b>Wadi</b> Semaquele	...	0	50
+Assaheri <b>Wadi</b> Baraka	...	0	50
+Selique <b>Wadi</b> Mabruki	...	0	39
+Mussa <b>Wadi</b> Athman	...	0	50
+Bakari <b>Wadi</b> Hassani	...	0	50
+Hamisi bin Nassibo	...	0	50
+Kombo <b>Wadi</b> Kadamo	...	0	50
+Farjala	...	0	50
+Obumo <b>Wadi</b> Hamissi	...	0	-50
+Ahahli	...	0	50
+Afandi	...	0	50
+Hamisi <b>Wadi</b> Zalini	...	0	50
+Wuedampa <b>Wadi</b> Athmani ...	0	50
+Heri Adim Mohammed	...	0	50
+Mabruki Zarani	...	0	50
+Eornba Mujindo	...	0	50
+Majaliwa Zaramo	...	0	50
+Faraji <b>Wadi</b> Juma	...	0	50
+Farahani <b>Wadi</b> Salimo	...	0	50
+Mtwana <b>Wadi</b> Hassani	...	0	50
+Marzuku <b>Wadi</b> Ohoranbo	...	0	50
+Ramazani <b>Wadi</b> Chongo	...	0	50
+Mwfcwana <b>Wadi</b> Mabruki	...	0	50
+Fundi Nassibo	...	0	50
+Muze Farjala	...	0	50
+Urembua <b>Wadi</b> Tousiri	...	1	00
+Macasi bin Miaka	...	0	50
+Maringo <b>Wadi</b> Athmani	...	0	50
+Mganga <b>Wadi</b> Athmani	...	0	50
+Tacopo	...	0	40
+Akilmali	...	0	50
+Juma bin Kombo	...	0	50
+Bwana bin Shali	...	0	50
+Feruzi <b>Wadi</b> Mocktubo	...	0	50
+Salum bin Bakari	...	050
+Carried forward Bs. ...	69,274 83</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 10 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HLS.LIBR:30224923?n=285' target='_blank'>No. 1345, November 5, 1917. p. 257. 285</a></h3>
+        <!-- Score 8.203119277954102 -->
+        <div class='result_context' style='clear:both'>Es ots. 45,776 16
+Yusuf bin Ahmed „		1 00
+Wazir bin Ahmed „	• • ♦	' 1 00
+Salim bin Suleiman „	,,,	1 00
+Yusuf bin Ali , „		1 00
+Nasor bin Suleiman „		1 00
+Khamis bin Juma El-Bahsani...		1 00
+Juma bin Khamis „		1 00
+Kasim bin Suleiman „		1 00
+Musa bin Alawi „		L 00
+Seif bin Alawi „		.1 00
+Alawi bin Salim „		1 00
+Ali bin Salim „	, „	l 00
+Seif bin Said > „		1 00
+Omar bin Said „		1 00
+Alawi bin Musa „		1 00
+Said bin Musa „		1 00
+Abdulla bin Eidarus „		1 00
+Ahmed bin Eidarus „		1 00
+Ali bin Ali ,,		1 00
+Yusuf bin Ali „		1 00
+Suleiman bin Said ,,		1 00
+Salim bin Ahmed		1 00
+Suleiman bin Ahmed „		1 00
+Abdulrehman bin Said „		1 00
+Yusuf bin Abdulrehman		1 .00
+Yusuf bin Said „		2 00
+Ali bin Said „		1 00
+Alawi bin Said „		1 00
+Said bin Omar „		1 00
+Juma bin Eizik Batawi,,		1 00
+Faraji <b>Wadi</b> Serengue		0 50
+Z aidi <b>Wadi</b> Job a ri		0 50
+Sehaine <b>Wadi</b> Serboko		0 50
+Sudi <b>Wadi</b> Faraji		0 31
+Kombo <b>Wadi</b> Bakari		0 50
+Umari bin Ismaili		0 50
+Hamissi Toufique		0 50
+Babir <b>Wadi</b> Katema	...	0 50
+Wazir <b>Wadi</b> Abushiri		0 50
+Saburi		0 50
+Maticko bin Malim		0 50
+Shaba-n <b>Wadi</b> Shante		0 50
+Nasibo bin Hamadi		8 50
+Usmari <b>Wadi</b> Fundi		0 50
+Mgapi	t>o	0 50
+Salimo		0 50
+Funguo <b>Wadi</b> Baraka		0 50
+Juma <b>Wadi</b> Eayani		0 50
+Hamadi Muqueto	a**	0 50
+Mtwana bin Ali		0 50
+Sain bin Ali		0 50
+Nassor bin Ali		0 50
+Athman Sadiki		0 50
+Malim Hamissi		0 50
+Athman Babehogo	• ••	0 50
+Hamissi Mata		0 50
+Bakari bin Hamissi		0 50
+Fundi Sudi		0 50
+Hamissi Maneno		0 50
+Kipenda Mussa		0 50
+Hamissi Mali		0 50
+Sadalla <b>Wadi</b> Farani		0 50
+Hassani		0 50
+Selimani		0 50
+Kamna <b>Wadi</b> Mtwana		0 50
+Sunda <b>Wadi</b> Athmani		0 50
+Hamisi Kimanga		0 50
+Y acute <b>Wadi</b> Sadiki		0 50
+Yacuti <b>wadi</b> Kimhio		0 50
+Sadi bin Abdalla	...	0 50
+Sadi <b>Wadi</b> Farahoni		0 50
+Brought forward Es,	Es. ots, . 45,835 47
+Marzuku Landa " " / "	.. ' 0 50
+Akilmali •	• • • ' P 5o
+Fundi Suejibo	•• ' 0 50
+Kipego <b>Wadi</b> Sadiki	’ 0 5o
+Muze bin Hamadi	■ • ' " 0 50
+Hassani Kabamba •' • ■	• • ' o 50
+Sadiki Baba Athmani	0 50
+Juma bin Malim	0 50
+Juma Songoro	0 50
+Bungola Songoro	0 so
+Mtwana Mabruki'	0 50
+Mselim <b>Wadi</b> Avali	0 so
+Baruku bin Jumo	1 Oo
+Sitaje bin Juma	0 50
+Ame bin Juma	0 50
+Musa <b>Wadi</b> Mabruki	0 5o
+Nassibo bin Mtwana	0 5o
+Mirisho <b>Wadi</b> Sheaba	0 5o
+Ngufu <b>Wadi</b> Akilmali	0 5q
+Mabruki <b>Wadi</b> Kamba	0- 5q
+■ Hamissi <b>Wadi</b> Mabruki	Ü 5o
+Hamissi <b>Wadi</b> Songoro	0 50
+Arne <b>Wadi</b> Songoro	0 50
+Dume	0 50
+Uledi Babe Choko	0. 50
+Majaliwa	0 5o
+Mtwana <b>Wadi</b> Nassibo	1 00
+Kombo bin Cuza	L 00
+Ali bin Kombo	0.50
+Hatibo bin Cuza	1 00
+Sheriffo bin Hatibo	0 50
+Juma bin Hamadi	0 50
+Seif bin Saleh	1 00
+Ali Barawa	5 00
+Karimjee Isssjee Mkoani	1 00
+Mabruki	0 50
+,Towcali	0 50
+Kassondo	0 50
+Jiuna bin Hassani	0 .50
+Mgongo	0 50
+Juma	0 50
+Mwesero	0 50
+Uledi <b>Wadi</b> Bazi	0 50
+Faraji	0 31
+Makame Hamadi	1 00
+Punga Tamu	1 00
+Abdalla bin Nassibo	1 00
+Yssuff bin Abdalla	1 00
+Kombo <b>Wadi</b> Maneno	1 00
+Songoro Uledi	1 00
+Babe Juma	1 00
+Juma	1 00
+Mtwana Maulé Saleh	1 00
+Eamazani <b>Wadi</b> Nassibo	1 00
+Bezi Maulali	1 00
+Sudi Uledi	1 00
+Farahani	0 50
+Kombo <b>Wadi</b> Baraka	0 62
+Karani <b>Wadi</b> Kambura	1 00
+Songoro <b>Wadi</b> Damungu	1 00
+Faraji Wagonga	0 47
+Faki bin Mafta	0 50
+Hadi Makame	0 50
+Eajabo bin Kombo	2 00
+Juma bin Shame	1 00
+Ussufu Mgosi	1 00
+Umari bin Hamissi	1 00
+Haji Dhaw	2 00
+Makame Haji	1 00
+Faki Simai	■ 1 00
+Dhaw Juma	1 00
+Carried forward' Es.
+45,835 47
+Carried forward Ks.
+45,894 37</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Wadi%20Jahnam%20Christiansen&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Wadi%20Jahnam%20Christiansen&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Wadi%20Jahnam%20Christiansen&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Wadi%20Jahnam%20Christiansen&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Wadi%20Jahnam%20Christiansen&page=749'>749</a></li>
+      <li class='next'><a href='/fts/search?query=Wadi%20Jahnam%20Christiansen&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

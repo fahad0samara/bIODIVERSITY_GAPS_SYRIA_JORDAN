@@ -1,0 +1,24 @@
+{
+  "phase": 34,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "checks": {
+    "upstream_manifests_clean": true,
+    "57_candidate_polygons": true,
+    "unique_phase20_ids": true,
+    "raw_batch_payloads_preserved": true,
+    "direct_fallback_payloads_preserved": true,
+    "unreturned_ids_all_confirmed_404": true,
+    "no_unexpected_ids": true,
+    "revalidation_ids_unique": true,
+    "no_upstream_files_modified": true,
+    "no_field_authorisation_inferred": true
+  },
+  "counts": {
+    "phase20_ids": 8495,
+    "live_records": 8491,
+    "404_ids": 4,
+    "valid_coordinates": 8491,
+    "spatial_rows": 8491,
+    "assignment_differences": 0
+  }
+}

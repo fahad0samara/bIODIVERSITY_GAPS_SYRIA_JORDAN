@@ -1,0 +1,220 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/1706038109",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:19.637634+00:00",
+  "data": {
+    "key": 1706038109,
+    "datasetKey": "9368f520-0e2d-11de-b8e6-b8a03c50a862",
+    "publishingOrgKey": "24c3dc90-822b-11d8-b7ed-b8a03c50a862",
+    "installationKey": "834a30a5-9170-415c-8411-ea85db9157fb",
+    "hostingOrganizationKey": "17fba53b-3c1b-4689-82e1-4d66ad4f445c",
+    "publishingCountry": "PL",
+    "protocol": "EML",
+    "lastCrawled": "2026-11-26T01:35:51.399+00:00",
+    "lastParsed": "2026-11-26T01:36:29.844+00:00",
+    "crawlId": 391,
+    "extensions": {},
+    "basisOfRecord": "LIVING_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "8VTKZ",
+          "name": "Allium L.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "formattedName": "<i>Allium</i> L."
+        },
+        "acceptedUsage": {
+          "key": "8VTKZ",
+          "name": "Allium L.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "formattedName": "<i>Allium</i> L."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2L",
+            "name": "Liliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "SP",
+            "name": "Asparagales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "694",
+            "name": "Amaryllidaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "8VTKZ",
+            "name": "Allium",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "9624496",
+          "name": "Allium L.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "formattedName": "<i>Allium</i> L."
+        },
+        "acceptedUsage": {
+          "key": "9624496",
+          "name": "Allium L.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "formattedName": "<i>Allium</i> L."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "196",
+            "name": "Liliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1169",
+            "name": "Asparagales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "7682",
+            "name": "Amaryllidaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "9624496",
+            "name": "Allium",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 9624496,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 196,
+    "orderKey": 1169,
+    "familyKey": 7682,
+    "genusKey": 9624496,
+    "acceptedTaxonKey": 9624496,
+    "scientificName": "Allium L.",
+    "scientificNameAuthorship": "L.",
+    "acceptedScientificName": "Allium L.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Asparagales",
+    "family": "Amaryllidaceae",
+    "genus": "Allium",
+    "taxonRank": "GENUS",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.91,
+    "decimalLongitude": 35.93,
+    "coordinateUncertaintyInMeters": 8000.0,
+    "elevation": 330.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.11_1",
+        "name": "Lattakia"
+      },
+      "level2": {
+        "gid": "SYR.11.3_1",
+        "name": "Latakia"
+      }
+    },
+    "year": 1999,
+    "month": 7,
+    "day": 29,
+    "eventDate": "1999-07-29",
+    "startDayOfYear": 210,
+    "endDayOfYear": 210,
+    "issues": [
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "INSTITUTION_MATCH_NONE"
+    ],
+    "modified": "2017-10-06T19:11:56.797+00:00",
+    "lastInterpreted": "2026-11-26T01:36:29.844+00:00",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "POL030227707"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "preparations": "field collection",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Liliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "POL030227707",
+    "institutionID": "IHAR",
+    "http://unknown.org/crawl_attempt": "391",
+    "institutionCode": "IHAR",
+    "locality": "As Samra, Kassab 3W",
+    "ownerInstitutionCode": "IHAR",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "gbifID": "1706038109",
+    "occurrenceID": "POL030227707"
+  }
+}

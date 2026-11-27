@@ -1,0 +1,226 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/2989692368",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:25.666776+00:00",
+  "data": {
+    "key": 2989692368,
+    "datasetKey": "4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+    "publishingOrgKey": "215fad6d-884d-4127-9635-fad209824cdf",
+    "networkKeys": [
+      "8e30b684-6a54-4aba-aa73-66201c2c736e"
+    ],
+    "installationKey": "19893c10-381e-4534-9bb8-6c37d03ad29e",
+    "hostingOrganizationKey": "3c5e4331-7f2f-4a8d-aa56-81ece7014fc8",
+    "publishingCountry": "AU",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-20T01:40:40.182+00:00",
+    "lastParsed": "2026-11-20T01:59:52.965+00:00",
+    "crawlId": 691,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "622G7",
+          "name": "Boraginaceae Juss.",
+          "rank": "FAMILY",
+          "code": "BOTANICAL",
+          "authorship": "Juss.",
+          "formattedName": "<i>Boraginaceae</i> Juss."
+        },
+        "acceptedUsage": {
+          "key": "622G7",
+          "name": "Boraginaceae Juss.",
+          "rank": "FAMILY",
+          "code": "BOTANICAL",
+          "authorship": "Juss.",
+          "formattedName": "<i>Boraginaceae</i> Juss."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "TW",
+            "name": "Boraginales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "622G7",
+            "name": "Boraginaceae",
+            "rank": "FAMILY"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2498",
+          "name": "Boraginaceae",
+          "rank": "FAMILY",
+          "code": "BOTANICAL",
+          "formattedName": "<i>Boraginaceae</i>"
+        },
+        "acceptedUsage": {
+          "key": "2498",
+          "name": "Boraginaceae",
+          "rank": "FAMILY",
+          "code": "BOTANICAL",
+          "formattedName": "<i>Boraginaceae</i>"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "7226464",
+            "name": "Boraginales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "2498",
+            "name": "Boraginaceae",
+            "rank": "FAMILY"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 2498,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 7226464,
+    "familyKey": 2498,
+    "acceptedTaxonKey": 2498,
+    "scientificName": "Boraginaceae",
+    "acceptedScientificName": "Boraginaceae",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Boraginales",
+    "family": "Boraginaceae",
+    "taxonRank": "FAMILY",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.5102,
+    "decimalLongitude": 36.29128,
+    "coordinatePrecision": 1.0,
+    "coordinateUncertaintyInMeters": 25000.0,
+    "continent": "ASIA",
+    "stateProvince": "Dimashq",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_CONCEPT_ID_NOT_FOUND"
+    ],
+    "modified": "2020-11-19T14:31:00.000+00:00",
+    "lastInterpreted": "2026-11-20T01:59:52.965+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "93704cce-4095-4a0f-8770-5c00a6d9c1ea"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "collectionKey": "7777d910-553a-45ac-b0e5-635261c1e992",
+    "isInCluster": false,
+    "recordedBy": "Gaillardot, C.",
+    "preparations": "Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "OCEANIA",
+    "rightsHolder": "Royal Botanic Gardens Board",
+    "eventID": "b191b15b-a3f3-476b-9041-90314daea306",
+    "institutionID": "https://scientific-collections.gbif.org/institution/70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "gbifID": "2989692368",
+    "type": "PhysicalObject",
+    "catalogNumber": "MEL 2490121A",
+    "vernacularName": "Borage",
+    "institutionCode": "MEL",
+    "taxonConceptID": "https://id.biodiversity.org.au/taxon/apni/51750220",
+    "identifier": "93704cce-4095-4a0f-8770-5c00a6d9c1ea",
+    "recordNumber": "2066",
+    "nomenclaturalCode": "ICN",
+    "http://unknown.org/crawl_attempt": "691",
+    "http://unknown.org/taxonRankID": "5000",
+    "georeferenceProtocol": "GeoNames",
+    "verbatimSRS": "epsg:4326",
+    "locality": "Damascus. [?]Apr. m.",
+    "verbatimCoordinateSystem": "decimal degrees",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "verbatimLocality": "Damascus. [?]Apr. m.",
+    "collectionCode": "MEL",
+    "occurrenceID": "93704cce-4095-4a0f-8770-5c00a6d9c1ea",
+    "locationID": "564c2196-b4af-446c-867f-d3c6a62ee72c",
+    "higherClassification": "Eukarya | Plantae | Viridaeplantae | Streptophyta | Embryophyta | Tracheophyta | Spermatophytina | Angiospermae | Magnoliopsida | Boraginales | Boraginaceae | Asperugo",
+    "collectionID": "https://scientific-collections.gbif.org/collection/7777d910-553a-45ac-b0e5-635261c1e992",
+    "identificationID": "cd4fe92f-e5a8-40f1-a865-bd69777bf469"
+  }
+}

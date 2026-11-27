@@ -1,0 +1,42 @@
+{
+  "phase": 22,
+  "phase_name": "Ecological Evidence Discovery and Regional Source Framework",
+  "created_utc": "2026-11-26T08:04:17.648685+00:00",
+  "phase20_manifest_entries_before_after": [
+    11,
+    11
+  ],
+  "phase21_manifest_entries_before_after": [
+    12,
+    12
+  ],
+  "phase20_failures_before_after": [
+    0,
+    0
+  ],
+  "phase21_failures_before_after": [
+    0,
+    0
+  ],
+  "unique_taxa_input": 2262,
+  "species_rank_taxa": 1919,
+  "nonmatched_taxa_in_review_queue": 270,
+  "focal_species_selected": 40,
+  "focal_species_with_unverified_conservation_leads": 40,
+  "openalex_queries_attempted": 40,
+  "openalex_queries_succeeded": 40,
+  "openalex_queries_failed": 0,
+  "literature_candidate_rows": 77,
+  "literature_hits_with_exact_canonical_name_in_title": 1,
+  "ecological_traits_independently_verified": 0,
+  "iucn_assessments_independently_verified": 0,
+  "status": "PARTIAL_EVIDENCE_DISCOVERY_ONLY",
+  "interpretation": "This phase produces a transparent literature-discovery queue and group-specific source framework. OpenAlex metadata hits are not ecological evidence until full-text and geographic relevance are screened. GBIF IUCN category values remain unverified leads. No site/species priority or field approval is inferred.",
+  "title_field_queries_attempted": 40,
+  "title_field_queries_succeeded": 40,
+  "title_field_queries_failed": 0,
+  "title_field_candidate_rows": 156,
+  "literal_canonical_name_title_matches": 154,
+  "taxa_with_literal_canonical_name_title_matches": 40,
+  "literature_screening_status": "ALL_METADATA_CANDIDATES_UNSCREENED"
+}

@@ -1,0 +1,479 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Bahrat-el-Atebe' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 21 - 30 of 774075</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=1'>1</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=2'>2</a></li>
+      <li class='active'><a href='#'>3</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=77408'>77408</a></li>
+      <li class='next'><a href='/fts/search?query=Bahrat-el-Atebe&page=4'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 21 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14839632?n=38' target='_blank'>Fischwaid. Allgemeine Fischerei-Zeitung. Jahrg.15 (1890).  38</a></h3>
+        <!-- Score 5.584872722625732 -->
+        <div class='result_context' style='clear:both'>Sffifttaflen. »efte gerb= 
+mäufe'Wäncbefapparate nacb Xaufenben 
+»on äSeferenjen. 6ignaI=3lIarTO=äl)»)arat 
+für <b>atebe</b>. g^ufeangeln. SRei(^l^. tauftt. 
+SPreiScourant gratiö gegen 10 ^(.sSKarfe. 
+»rof(^üre, 220 ©dten, über anleitung« 
+)um tJang, franto gegen SeUd^Iug bon 
+2 aßl. 7« SPf. 
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 22 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HLS.LIBR:34306011?n=584' target='_blank'>Rönne, Ludwig von, Das  Staatsrecht der Preussischen Monarchie. 2.Bd.  Leipzig: F.A. Brockhaus, 1906. Harvard Law School Library. p. 574. 584</a></h3>
+        <!-- Score 5.566799163818359 -->
+        <div class='result_context' style='clear:both'>Zbe. 1825 fein
+3etenben befaften  fo~le. 3n bet &ofgeieit finb
+jebod  aatflrei )e, bie in  <b>atebe</b> ftelenben Oau-
+angeLegen~eiten, in~tbefonbere bie Wufftefunng bet
+O3atpfdne, bie (inteidjung  bet 2tnfc fge unb
+3rojette ufnw.  </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 23 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34690604?n=422' target='_blank'>AUTHOR AND TITLE LISTING. page 412. 422</a></h3>
+        <!-- Score 5.472593307495117 -->
+        <div class='result_context' style='clear:both'>
+<b>El</b> misterio ontologico. (Marcel, Gabriel.) Tucuman, 1959. Phil 5545.54.10 
+La mistica dell’avenire. (Vellani, Giovanni E.) Phil 5545.54 
+Modena, 1936. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 24 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:13391265?n=325' target='_blank'>Alphabetisches Namenverzeichnis . page 13. 325</a></h3>
+        <!-- Score 5.2696685791015625 -->
+        <div class='result_context' style='clear:both'>Smyrna).
+59, @
+Aspropötamos, Fl. 53, G/H5
+Aspros, Fl. 53, G/H 5
+Aspy Bay. 84, K 21/22
+Asquillies. 40, ©
+Asra, <b>El</b>-. 69, B/C8
+Asrar, Tisi-, P. 69, D 6/7
+Asreg, Sahan <b>el</b> -. 69, D 15
+Asrek, Bahr <b>el</b> -, Fl. (z. Nil).
+70, N/M 27
+Asret-baschir. 61, E13
+Asrir. 69, D 8
+Asru. 69, C 8
+Assa, Fl. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 25 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HLS.LIBR:34306025?n=268' target='_blank'>Rönne, Ludwig von, Das  Staatsrecht der Preussischen Monarchie. 1.Bd.  Leipzig: F.A. Brockhaus, 1899. Harvard Law School Library. p. 246. 268</a></h3>
+        <!-- Score 5.098837852478027 -->
+        <div class='result_context' style='clear:both'>egef ern~oben war. tund  rar bie .on,
+ftituierung bet Wtbteifhngen nnnae r flit jeben
+ein3elnen Raff gana in bie hnbe bet Regierung
+gelegt. t3on bern Staatrate a16 einen 1Bdiften
+legifatiben 1e1 Brbe, im 2inne bet 3t. D.
+20. Jairi 1817, onnte  ierna  atio nid)t mebr
+bie <b>atebe</b> icin.
+   I Zer 2taat~jefretar nnterridctet Ifierbon bie
+Nitglieber, ben betr. Zepart.,TUinifter unb ben
+9?eferenten (�. 21 bet 3bg. b. 20. fUMdtq 1817).
+   1  er   etr. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 26 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:HLS.LIBR:103917509?n=958' target='_blank'>Hudson, Manley Ottmer. Papers, 1894-1960. Contingent I. Harvard Research in International Law (Addenda): Responsibility of States. Chronological file, including documents, comments and minutes, 1956 - Feb. 1959. Box 61, Folder 3 - Box 63, Folder 2, Harvard Law School Library.  958</a></h3>
+        <!-- Score 4.886221885681152 -->
+        <div class='result_context' style='clear:both'>And in xI7h ce) a
+T hove os moh tredhle ee over with the selection of “spineipal plece of business"
+ <. the aole teat of mobinwl lity of corperetions for olsine } pposeeg a ven ve
+| dweet, Teor fon undo the lews of the elaiming stake shomid be aq xy be
+ea ae 9 seriots objection °o 9 het which Sehes acasumt of elvher ¢
+ dworporation, or shehe of prt: odtpel glee of bastnsas, cmd which might Slee
+Lintted by vequiring © “substantial” oweranip ictoeet in matiowla ef the ole ime A
+ing ate te, Bub a test whieh ignores ormorekip emi ulse igmores stots of immerperee
+tom, seen to a incoupebible with the oresadante amd partdoulurly the practice
+ef tha G.8e Shem o peveeretien. eS imerooysteh mi or tho lows of hbes ite)
+form hig re aoeiel” or privetipsl effiee in <b>atebe</b> ZT, ani principel plees of
+1a (fastory, mina, obo.) in ate ZT, but fo 90% owned by nablomis of By then
+i howe the greabest aif! foul ty is srying San enly % (or, for thet matter only ¥)
+one lets on ite Dehelf, Tf 100% of the «tockmel (ara are sleo maiianeia of A, bh:
+ease fot letiing & proas the olatew bavenee oven stronger, O¢ course I'd like to
+
+oo “be evidones om which you heve sexe te the conclaaton of Article A111 (34), mr
+
+you say hove more im supvert of "prin igal place af dasiness” then I'm ewere of.
+in the abgenee of any chums to oe: eagh e:idence ty tub readily avatleble a
+ia the books I*ya ao eat Tt wale believe theb of* ¥ the state of inéor cretion,
+or the etete of slags gocial Ginieet, ie this the some en "seta pad pis ee of
+ Dbominess”, or is “Tatter ‘arm te cesertbe wate | in iy eae wages sted?)
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 27 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:13391265?n=328' target='_blank'>Alphabetisches Namenverzeichnis . page 16. 328</a></h3>
+        <!-- Score 4.882165908813477 -->
+        <div class='result_context' style='clear:both'>Bai. 60, E/F12
+Bahrain (Persien). 61,16
+Bahram-Ghat, 0. (Vorder-
+indien). 63, M 10
+Bahr-Assoli-Bai. 70, N 32
+<b>Bahrat</b>-<b>el</b>-<b>Atebe</b>, Sumpf. 59,
+E 7
+Bahr-bela-ma, Ldsch. 70,
+I/H 27
+Bahr-bela-ma, Oase. 70, E25
+Bahrdorf. 9, D 7/8
+Bahrein, I. 55, F8
+Bahr-<b>el</b>-Benat, In. 55, F 8
+Bahr-<b>el</b>-Fars, MB. 60, D/F
+11/14
+Bahr - <b>el</b> - Ghazal, Prov. 72,
+P/Q 24/26
+Bahr-ei-Hedjas, MB. 70, F/L
+28/30
+Bahr - <b>el</b> - Hule , See. 59,
+E 6/7
+Bahr-es-Safi, "Wüste. 60, K
+10/12
+Bahret-il-Kat, See. 59, D 7
+Bahri, <b>El</b> -. 60, K9
+Bahr-Jussuf, Can. 70, E 26
+Bahr-Lut, See. 60, ®, f/g2/3
+Bahr-Nedjef,Sumpf. 59,@,c2
+Bahu, 0. 81, c 9
+Bahu, Monte -, Bg (Rio de
+Janeiro). 98, R23
+Bahu, Morro do -, Bge (Santa
+Catharina). 100, ®, b 10
+Bahus, 0. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 28 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HLS.LIBR:34306011?n=278' target='_blank'>Rönne, Ludwig von, Das  Staatsrecht der Preussischen Monarchie. 2.Bd.  Leipzig: F.A. Brockhaus, 1906. Harvard Law School Library. p. 268. 278</a></h3>
+        <!-- Score 4.690627098083496 -->
+        <div class='result_context' style='clear:both'>eidj&
+prfeft ettaffenen &r3ebot juroibetge~aubeft ixb; d) roertn bet -antjaft eintet Ztu6t
+fdjtift ben T atbeftanb einet bet in ben ��. 85 (Uffentfidje W(uffotberung an  Odjberrat),
+95 (R~ajeftbeteibigung), 111 (iiifenttlidje Wtuffotbetnng iu fttafbaten . aubluugeu), 130
+(liffeutfidje 2tufreiaung aum SMaffenfantp4) obet 184 (58etbteitung unaiidjtget Zarfteffungen,
+
+
+31edjtgrunbfdt~e angenoninen: a) Zer roat~teite-
+getretien Zerid~ten Don ben biffentfid~en (Situnngen
+bert Stnmetn 3ugefid)ettecd)u4 ftmmtfetbfitinbigen
+9fu~iil~tungen iub W[n~eruugen We ZerfafferO
+
+mann $reftejet, (2. 227). b) Wfg ,Vericbte bon
+ben bffentfidjen eiturtgen be6 2anbtagell ifnb
+nut einfadje 31eferate ftber bie in bet be-
+tteffenben   &er~anbfung    borgefommenen     Tat,
+fadjen itub barin gefjaftenieu 31cbeit u iDer,
+fteijen; bagegen fitub teffeftietenbe Beitungpartifef
+bejafb njdjt ftraftoa, lucif bie ftafitaten Stelleit
+au   bet <b>atebe</b> einea %bgeorbneten tinter 91camlaft,
+macfiung beietben entfe~nt finb (&ft. b. 31. Or
+
+QZervu. 1864, e. 157; Zppenjoft 91ed~tfpred~ung,
+Zb. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 29 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:13391265?n=397' target='_blank'>Alphabetisches Namenverzeichnis . page 85. 397</a></h3>
+        <!-- Score 3.508258581161499 -->
+        <div class='result_context' style='clear:both'>Ödenburg).
+17, E 7
+Hideg-Szamos, Fl. 20, F14
+Hidegu, Fl. 20, G 13
+Hidegvölgy. 20, ©
+Hide Peak, Raw-,Bg. 87,123
+Hideung, Batoe -, 0. 67, ©,
+b 2/3
+Hidinge. 42, E 11
+Hidin-Majdan, Bg.
+Hidjane, <b>Bahrat</b> <b>el</b> -
+59, E 7
+Hidvög. 19, F 8
+Hidvög, Raba-. 17, E 7
+Hidvög, Varos-. 19, F 9
+Hieflau. 15, B 19
+Hiendelaencina. 32, C 7/8
+Hienghene. 76, @, a 2/3
+Hieraka. 50, E 6
+Hierakas, Akröterion -, C.
+63,	15
+Hierakas, Hörmos -, Hafen.
+64,	G 7
+Hierapolis(Wil. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 30 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34684359?n=423' target='_blank'>CLASSIFIED LISTING BY CALL NUMBER. page 409. 423</a></h3>
+        <!-- Score 3.4750795364379883 -->
+        <div class='result_context' style='clear:both'>Phil 9515.3.9 Zimmermann, J.G. Solitude. N.Y., 1813. 
+Phil 9515.3.80 <b>Bahrat</b>, Karl F. Mit dem Herrn [von] Zimmermann. 
+n.p., 1790. 
+Phil 9515.3.83 Bodemann, E. J.G. Zimmermann. Hannover, 1878. 
+Phil 9515.3.88 Ischer, R. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=1'>1</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=2'>2</a></li>
+      <li class='active'><a href='#'>3</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=77408'>77408</a></li>
+      <li class='next'><a href='/fts/search?query=Bahrat-el-Atebe&page=4'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

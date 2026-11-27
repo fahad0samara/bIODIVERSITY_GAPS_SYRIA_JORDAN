@@ -1,0 +1,69 @@
+{
+  "phase": 29,
+  "title": "Taxonomic Decision Integration and Site-Linkage Reassessment",
+  "phase26_input_rows": 30,
+  "phase28_external_authority_rows": 18,
+  "integrated_source_taxa": 30,
+  "phase20_taxon_site_link_rows": 32,
+  "candidate_site_rows": 57,
+  "decision_counts": {
+    "NAME_SUPPORTED_EXTERNALLY_BUT_NO_PHASE20_SITE_LINK": 13,
+    "EXACT_NAME_PHASE20_SITE_LINK": 9,
+    "DOCUMENTED_SYNONYM_TO_PHASE20_ACCEPTED_NAME": 3,
+    "MANUAL_TAXONOMIC_REVIEW_REQUIRED": 3,
+    "DOCUMENTED_SYNONYM_NO_PHASE20_SITE_LINK": 1,
+    "REGIONAL_SOURCE_CLAIM_REJECTED_BY_TAXONOMIC_REVISION": 1
+  },
+  "upstream_manifest_checks": [
+    {
+      "phase": "PHASE_20_SITE_LEVEL_TAXONOMIC_LINKAGE",
+      "entries": 11,
+      "failures": []
+    },
+    {
+      "phase": "PHASE_21_SPECIES_ECOLOGICAL_EVIDENCE",
+      "entries": 12,
+      "failures": []
+    },
+    {
+      "phase": "PHASE_22_ECOLOGICAL_TRAITS_AND_REGIONAL_EVIDENCE",
+      "entries": 21,
+      "failures": []
+    },
+    {
+      "phase": "PHASE_24_REGIONAL_LITERATURE_VERIFICATION",
+      "entries": 23,
+      "failures": []
+    },
+    {
+      "phase": "PHASE_25_HISTORICAL_EVIDENCE_RECONCILIATION",
+      "entries": 4,
+      "failures": []
+    },
+    {
+      "phase": "PHASE_26_TAXONOMIC_SYNONYM_RECONCILIATION",
+      "entries": 5,
+      "failures": []
+    },
+    {
+      "phase": "PHASE_27_UNRESOLVED_TAXON_EVIDENCE_INVESTIGATION",
+      "entries": 4,
+      "failures": []
+    },
+    {
+      "phase": "PHASE_28_EXTERNAL_TAXONOMIC_AUTHORITY_VERIFICATION",
+      "entries": 5,
+      "failures": []
+    }
+  ],
+  "upstream_manifest_entries_verified": 85,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "rules": [
+    "Only literal species_name_field matches and explicitly documented synonym-to-accepted-name links were used.",
+    "No fuzzy matching, substring matching, or inferred synonyms.",
+    "Source-country evidence is not transferred to Phase20 candidate polygons.",
+    "Phase20 links represent GBIF occurrence taxon evidence within candidate polygons only; row-level record sums are not deduplicated across taxonomic ranks.",
+    "No current occupancy, abundance, ecological suitability, or field priority inferred.",
+    "No upstream phase files modified."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-11-26T06:40:58.051667+00:00",
+  "country_quality": {
+    "total_records": 78047,
+    "coordinate_uncertainty_missing": 65879,
+    "coordinate_uncertainty_missing_pct": 84.409,
+    "uncertainty_le_100m": 3559,
+    "uncertainty_le_100m_pct": 4.56,
+    "uncertainty_le_1km": 7875,
+    "uncertainty_le_1km_pct": 10.09,
+    "uncertainty_le_10km": 10632,
+    "uncertainty_le_10km_pct": 13.623,
+    "event_year_missing": 22108,
+    "event_year_missing_pct": 28.327,
+    "recorded_by_missing": 44313,
+    "recorded_by_missing_pct": 56.777,
+    "sampling_protocol_missing": 77058,
+    "sampling_protocol_missing_pct": 98.733,
+    "species_key_missing": 4720,
+    "species_key_missing_pct": 6.048,
+    "geospatial_issue_true": 63,
+    "year_group_counts": {
+      "Before_2000": 22516,
+      "Missing": 22108,
+      "2021_2026": 18458,
+      "2000_2014": 11118,
+      "2015_2020": 3847
+    },
+    "uncertainty_class_counts": {
+      "Missing": 65879,
+      "100m_1km": 4316,
+      "<=100m": 3559,
+      "1km_10km": 2757,
+      ">10km": 1536
+    }
+  },
+  "hex_count": 2289,
+  "hex_record_count_sum": 78047,
+  "hex_cells_with_records": 1237,
+  "interpretation": "Coordinate uncertainty, date completeness, recorder and protocol metadata are indicators of record metadata quality, not guarantees of biological identification or positional accuracy. Missing uncertainty is unknown, not zero. GBIF geospatial issue flag false does not establish positional accuracy.",
+  "thresholds": "Sensitivity descriptors at <=100 m, <=1 km and <=10 km; no single threshold is designated as universally fit for all analyses."
+}

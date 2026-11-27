@@ -1,0 +1,309 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/5147293463",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:20.270814+00:00",
+  "data": {
+    "key": 5147293463,
+    "datasetKey": "0daed095-478a-4af6-abf5-18acb790fbb2",
+    "publishingOrgKey": "8edbbde0-055e-11d8-b850-b8a03c50a862",
+    "networkKeys": [
+      "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+      "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e",
+      "1f2c0cbe-40df-43f6-ba07-e76133e78c31"
+    ],
+    "installationKey": "a957a663-2f17-415f-b1c8-5cf6398df8ed",
+    "hostingOrganizationKey": "2053a639-84c3-4be5-b8bc-96b6d88a976c",
+    "publishingCountry": "US",
+    "protocol": "EML",
+    "lastCrawled": "2026-11-04T08:56:29.069+00:00",
+    "lastParsed": "2026-11-06T02:04:22.510+00:00",
+    "crawlId": 543,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "sex": "Indeterminate",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "3L2WF",
+          "name": "Herpestes ichneumon (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Herpestes",
+          "specificEpithet": "ichneumon",
+          "formattedName": "<i>Herpestes</i> <i>ichneumon</i> (Linnaeus, 1758)"
+        },
+        "acceptedUsage": {
+          "key": "3L2WF",
+          "name": "Herpestes ichneumon (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Herpestes",
+          "specificEpithet": "ichneumon",
+          "formattedName": "<i>Herpestes</i> <i>ichneumon</i> (Linnaeus, 1758)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CH2",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "8V4V3",
+            "name": "Vertebrata",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "8V4V5",
+            "name": "Gnathostomata",
+            "rank": "INFRAPHYLUM"
+          },
+          {
+            "key": "8VVWB",
+            "name": "Osteichthyes",
+            "rank": "PARVPHYLUM"
+          },
+          {
+            "key": "9CK8W",
+            "name": "Tetrapoda",
+            "rank": "MEGACLASS"
+          },
+          {
+            "key": "6224G",
+            "name": "Mammalia",
+            "rank": "CLASS"
+          },
+          {
+            "key": "6226C",
+            "name": "Theria",
+            "rank": "SUBCLASS"
+          },
+          {
+            "key": "LG",
+            "name": "Eutheria",
+            "rank": "INFRACLASS"
+          },
+          {
+            "key": "VS",
+            "name": "Carnivora",
+            "rank": "ORDER"
+          },
+          {
+            "key": "4DL",
+            "name": "Feliformia",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "624SY",
+            "name": "Herpestidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "JNL",
+            "name": "Herpestinae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "4VWT",
+            "name": "Herpestes",
+            "rank": "GENUS"
+          },
+          {
+            "key": "3L2WF",
+            "name": "Herpestes ichneumon",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "LC",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2434255",
+          "name": "Herpestes ichneumon (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Herpestes",
+          "specificEpithet": "ichneumon",
+          "formattedName": "<i>Herpestes</i> <i>ichneumon</i> (Linnaeus, 1758)"
+        },
+        "acceptedUsage": {
+          "key": "2434255",
+          "name": "Herpestes ichneumon (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Herpestes",
+          "specificEpithet": "ichneumon",
+          "formattedName": "<i>Herpestes</i> <i>ichneumon</i> (Linnaeus, 1758)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "44",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "359",
+            "name": "Mammalia",
+            "rank": "CLASS"
+          },
+          {
+            "key": "732",
+            "name": "Carnivora",
+            "rank": "ORDER"
+          },
+          {
+            "key": "9678",
+            "name": "Herpestidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2434243",
+            "name": "Herpestes",
+            "rank": "GENUS"
+          },
+          {
+            "key": "2434255",
+            "name": "Herpestes ichneumon",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "LC",
+        "issues": []
+      }
+    },
+    "taxonKey": 2434255,
+    "kingdomKey": 1,
+    "phylumKey": 44,
+    "classKey": 359,
+    "orderKey": 732,
+    "familyKey": 9678,
+    "genusKey": 2434243,
+    "speciesKey": 2434255,
+    "acceptedTaxonKey": 2434255,
+    "scientificName": "Herpestes ichneumon (Linnaeus, 1758)",
+    "scientificNameAuthorship": "(Linnaeus, 1758)",
+    "acceptedScientificName": "Herpestes ichneumon (Linnaeus, 1758)",
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "order": "Carnivora",
+    "family": "Herpestidae",
+    "genus": "Herpestes",
+    "species": "Herpestes ichneumon",
+    "genericName": "Herpestes",
+    "specificEpithet": "ichneumon",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "LC",
+    "dateIdentified": "1999-01-27T00:00:00",
+    "decimalLatitude": 33.5,
+    "decimalLongitude": 36.3,
+    "coordinateUncertaintyInMeters": 22412.0,
+    "continent": "ASIA",
+    "stateProvince": "Damascus",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "higherGeography": "Syria, Damascus",
+    "georeferencedBy": "Andrea Caiozzi-Cofre",
+    "year": 1942,
+    "month": 8,
+    "day": 11,
+    "eventDate": "1942-08-11",
+    "startDayOfYear": 223,
+    "endDayOfYear": 223,
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "INSTITUTION_MATCH_FUZZY",
+      "INSTITUTION_COLLECTION_MISMATCH"
+    ],
+    "modified": "2025-10-09T12:12:00.013+00:00",
+    "lastInterpreted": "2026-11-06T02:04:22.510+00:00",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "https://arctos.database.museum/guid/MVZ:Mamm:100027"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "59175240-4500-42b9-9e98-42ae299a5e9b",
+    "isInCluster": false,
+    "otherCatalogNumbers": "Thane A. Riney collector number 134",
+    "recordedBy": "Collector(s): Thane A. Riney",
+    "identifiedBy": "Museum of Vertebrate Zoology",
+    "preparations": "skin, study",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Mammalia",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "institutionID": "MVZ",
+    "dynamicProperties": "[{\"attribute_date\": null, \"attribute_type\": \"sex\", \"attribute_units\": null, \"attribute_value\": \"unknown\", \"attribute_method\": null, \"attribute_remark\": null, \"attribute_determiner\": {\"agentID\": \"https://arctos.database.museum/agent/10014238\", \"agent_name\": \"Museum of Vertebrate Zoology\"}}]",
+    "gbifID": "5147293463",
+    "language": "en",
+    "type": "PhysicalObject",
+    "locationAccordingTo": "Andrea Caiozzi-Cofre",
+    "catalogNumber": "MVZ:Mamm:100027",
+    "institutionCode": "MVZ",
+    "eventTime": "1942-08-11",
+    "identificationRemarks": "Former nature_of_id: legacy.",
+    "identifier": "https://arctos.database.museum/guid/MVZ:Mamm:100027",
+    "georeferencedDate": "2003-08-01 00:00:00",
+    "recordNumber": "Thane A. Riney 134",
+    "verbatimEventDate": "11 Aug 1942",
+    "http://unknown.org/crawl_attempt": "544",
+    "georeferenceProtocol": "MaNIS georeferencing guidelines",
+    "locality": "near Dimashq",
+    "verbatimCoordinateSystem": "decimal degrees",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "verbatimLocality": "near Damascus",
+    "collectionCode": "Mammalogy",
+    "occurrenceID": "https://arctos.database.museum/guid/MVZ:Mamm:100027",
+    "previousIdentifications": "[{\"made_date\": \"1999-01-27\", \"taxa_formula\": \"A\", \"taxon_concept\": null, \"scientific_name\": \"Herpestes ichneumon\", \"identificationID\": \"https://arctos.database.museum/guid/MVZ:Mamm:100027/IID10338253\", \"sensu_publication\": null, \"identification_taxa\": [{\"taxon\": {\"ftn\": \"Animalia, Chordata, Mammalia, Carnivora, Feliformia, Herpestidae, Herpestinae, Herpestes, Herpestes ichneumon\", \"name\": \"Herpestes ichneumon\", \"ctrms\": [{\"psn\": 1, \"typ\": \"kingdom\", \"term\": \"Animalia\"}, {\"psn\": 2, \"typ\": \"phylum\", \"term\": \"Chordata\"}, {\"psn\": 3, \"typ\": \"class\", \"term\": \"Mammalia\"}, {\"psn\": 4, \"typ\": \"order\", \"term\": \"Carnivora\"}, {\"psn\": 5, \"typ\": \"suborder\", \"term\": \"Feliformia\"}, {\"psn\": 6, \"typ\": \"family\", \"term\": \"Herpestidae\"}, {\"psn\": 7, \"typ\": \"subfamily\", \"term\": \"Herpestinae\"}, {\"psn\": 8, \"typ\": \"genus\", \"term\": \"Herpestes\"}, {\"psn\": 9, \"typ\": \"species\", \"term\": \"Herpestes ichneumon\"}], \"nctrms\": [{\"typ\": \"author_text\", \"term\": \"(Linnaeus, 1758)\"}, {\"typ\": \"display_name\", \"term\": \"<i>Herpestes ichneumon</i> (Linnaeus, 1758)\"}, {\"typ\": \"nomenclatural_code\", \"term\": \"ICZN\"}, {\"typ\": \"scientific_name\", \"term\": \"Herpestes ichneumon\"}, {\"typ\": \"source_authority\", \"term\": \"ITIS\"}, {\"typ\": \"taxon_status\", \"term\": \"valid\"}], \"source\": \"Arctos\", \"classification_id\": \"https://arctos.database.museum/name/Herpestes ichneumon#Arctos\"}, \"taxon_id\": \"https://arctos.database.museum/name/Herpestes ichneumon\", \"variable\": \"A\"}], \"identification_order\": 1, \"identification_agents\": [{\"agentID\": \"https://arctos.database.museum/agent/10014238\", \"agent_name\": \"Museum of Vertebrate Zoology\"}], \"identification_remarks\": \"Former nature_of_id: legacy.\", \"identification_attributes\": null}]",
+    "occurrenceRemarks": "PURCHASED 11 AUG",
+    "accessRights": "http://mvz.berkeley.edu/mvzdata_terms",
+    "higherClassification": "Animalia, Chordata, Mammalia, Carnivora, Feliformia, Herpestidae, Herpestinae, Herpestes, Herpestes ichneumon",
+    "collectionID": "https://arctos.database.museum/collection/MVZ:Mamm",
+    "georeferenceSources": "gazetteer"
+  }
+}

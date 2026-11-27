@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="55b2b0bc-d79f-48e3-8be1-81424185dea7"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/t6gmv8</alternateIdentifier>
+        <alternateIdentifier>55748</alternateIdentifier>
+        <alternateIdentifier>E54DFFE6FFF5FFD9FFB6EA15FFE8FFA6</alternateIdentifier>
+        <title>On the Palaearctic and Oriental species of Scymbalium and Micrillus (Coleoptera: Staphylinidae: Paederinae)</title>
+        <creator>
+            <individualName>
+                <givenName>V.</givenName>
+                <surName>Assing</surName>
+            </individualName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>marcus</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <pubDate>
+                2013-12-20
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Assing, V. (2013): On the Palaearctic and Oriental species of Scymbalium and Micrillus (Coleoptera: Staphylinidae: Paederinae). Linzer biologische Beiträge 45 (2): 1479-1520, DOI: 10.5281/zenodo.5301289</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Micrillus</keyword>
+            <keyword>new species</keyword>
+            <keyword>Afrotropical region</keyword>
+            <keyword>Staphylinidae</keyword>
+            <keyword>Coleoptera</keyword>
+            <keyword>new combinations</keyword>
+            <keyword>checklist</keyword>
+            <keyword>distribution</keyword>
+            <keyword>key to species</keyword>
+            <keyword>Oriental region</keyword>
+            <keyword>lectotype designations</keyword>
+            <keyword>Palaearctic</keyword>
+            <keyword>Scymbalium</keyword>
+            <keyword>new synonymies</keyword>
+            <keyword>new records</keyword>
+            <keyword>Paederinae</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/E54DFFE6FFF5FFD9FFB6EA15FFE8FFA6</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/E54DFFE6FFF5FFD9FFB6EA15FFE8FFA6.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:19Z</dateStamp>
+                <citation>Assing V, marcus (2013). On the Palaearctic and Oriental species of Scymbalium and Micrillus (Coleoptera: Staphylinidae: Paederinae). Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.15468/t6gmv8 accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

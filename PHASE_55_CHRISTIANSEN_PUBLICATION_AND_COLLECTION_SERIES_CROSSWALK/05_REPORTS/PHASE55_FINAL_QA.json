@@ -1,0 +1,26 @@
+{
+  "phase": 55,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "checks": {
+    "psyche_63_64_volume_acquired": true,
+    "mcz_bulletin_113_volume_acquired": true,
+    "bahr_atibe_1953_record_verified_in_full_text": true,
+    "wilson_mcz_ant_collector_context_verified": true,
+    "no_135c_series_crosswalk_found": true,
+    "upstream_manifests_pass": true,
+    "no_previous_phase_modified": true,
+    "no_specimen_georeference_or_candidate_change": true,
+    "no_external_contact_sent": true,
+    "psyche_63_64_page_count_matches_source_metadata": true,
+    "mcz_bulletin_113_page_count_matches_source_metadata": true
+  },
+  "upstream_files_audited": 124,
+  "upstream_failures": 0,
+  "limitations": [
+    "The 1957 Cyphoderus locality entry does not provide a collection number or specimen count; collector attribution is author-associated, not explicit in the entry itself.",
+    "Wilson 1955 ant records are from Lebanon and cannot be transferred to the Syrian MCZ 135-c records.",
+    "No original MCZ 135-c labels or specimen-specific collection date were acquired.",
+    "Harvard FTS multi-term queries return noisy OR-like results; the decisive evidence is the full-text PDF extraction, not raw hit counts."
+  ],
+  "bahr_atibe_exact_full_text_count": 1
+}

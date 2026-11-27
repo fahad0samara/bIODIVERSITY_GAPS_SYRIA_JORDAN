@@ -1,0 +1,62 @@
+{
+  "created_utc": "2026-11-26T06:50:19.393052+00:00",
+  "files_count": 11,
+  "total_bytes": 1432542,
+  "files": [
+    {
+      "path": "PHASE_13_SYRIA_PILOT_FIELD_DESIGN\\00_CONTROL\\__pycache__\\run_phase13.cpython-313.pyc",
+      "bytes": 19302,
+      "sha256": "46e5edd046225b43af39036aa4ebb2b9d87562e7ec8ce7bee6b68822394ecd6e"
+    },
+    {
+      "path": "PHASE_13_SYRIA_PILOT_FIELD_DESIGN\\00_CONTROL\\PHASE_13_QA_VERIFICATION.json",
+      "bytes": 1088,
+      "sha256": "22411e63b776d9300da6d75fd31a21ce67388fed3f1c6a99caaf325ca6a99699"
+    },
+    {
+      "path": "PHASE_13_SYRIA_PILOT_FIELD_DESIGN\\00_CONTROL\\run_phase13.py",
+      "bytes": 10136,
+      "sha256": "5baa261348bc90840e3331570faf52594086c7e4b0bb2d7336951c5d8ed1bf7c"
+    },
+    {
+      "path": "PHASE_13_SYRIA_PILOT_FIELD_DESIGN\\01_SAMPLING_FRAME\\ENVIRONMENTAL_STRATUM_CANDIDATE_ALLOCATION.csv",
+      "bytes": 774,
+      "sha256": "559b1c08fa89eecea9c2e266a93875641498f4b8ae13c560e627045a632db055"
+    },
+    {
+      "path": "PHASE_13_SYRIA_PILOT_FIELD_DESIGN\\01_SAMPLING_FRAME\\SYRIA_ALL_HEXAGON_SAMPLING_FRAME.csv",
+      "bytes": 381389,
+      "sha256": "bc58ac59e75ac4df1fa103cc33a1432bb0aaa7ee59d46c7c753f8c979e641350"
+    },
+    {
+      "path": "PHASE_13_SYRIA_PILOT_FIELD_DESIGN\\02_CANDIDATE_SITES\\FIELD_VISIT_DATA_DICTIONARY.csv",
+      "bytes": 530,
+      "sha256": "cedb13da8731d5207138b82cdec1aa24af1acbeaa8742c593005058eb46a0ce0"
+    },
+    {
+      "path": "PHASE_13_SYRIA_PILOT_FIELD_DESIGN\\02_CANDIDATE_SITES\\SYRIA_PILOT_CANDIDATE_HEXAGONS.gpkg",
+      "bytes": 126976,
+      "sha256": "03a583b8e203bd3f60555b05aebb382fcda5d91efbec05c9edbec37fe21423f1"
+    },
+    {
+      "path": "PHASE_13_SYRIA_PILOT_FIELD_DESIGN\\02_CANDIDATE_SITES\\SYRIA_PILOT_PRIMARY_AND_RESERVE_CANDIDATES.csv",
+      "bytes": 19514,
+      "sha256": "9823dbd040d2d52fd6a7417757616a90fba4e2871298960b22189b3f4b14c065"
+    },
+    {
+      "path": "PHASE_13_SYRIA_PILOT_FIELD_DESIGN\\03_MAPS\\SYRIA_PILOT_STRATIFIED_CANDIDATES.png",
+      "bytes": 868290,
+      "sha256": "e483c8deef98a9b400e68398a99d81bbc7c5a3707742795c5e38e5920e461dd9"
+    },
+    {
+      "path": "PHASE_13_SYRIA_PILOT_FIELD_DESIGN\\04_REPORTS\\PHASE13_SUMMARY.json",
+      "bytes": 2594,
+      "sha256": "2e9b458c57ff8a85eda3b1cfa42b245599a88aab2116a9466b27cecfde1bcc7e"
+    },
+    {
+      "path": "PHASE_13_SYRIA_PILOT_FIELD_DESIGN\\PHASE_13_REPORT.md",
+      "bytes": 1949,
+      "sha256": "185747df494c538988fccdb9f342f6677da3752164d481db5159ba8205c15a80"
+    }
+  ]
+}

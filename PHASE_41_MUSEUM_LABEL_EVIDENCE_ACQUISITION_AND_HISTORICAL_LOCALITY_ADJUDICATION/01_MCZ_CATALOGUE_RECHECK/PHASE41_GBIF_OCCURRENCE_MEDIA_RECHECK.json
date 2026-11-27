@@ -1,0 +1,136 @@
+[
+  {
+    "gbifID": "1065317768",
+    "status": 200,
+    "key": 1065317768,
+    "catalogNumber": "543984",
+    "institutionCode": "MCZ",
+    "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "title": "MCZ:Ent:543984 Tetramorium caespitum",
+        "description": "MCZ-ENT00543984",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "rightsHolder": "© President and Fellows of Harvard College",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/256595/full/max/0/default.jpg"
+      }
+    ],
+    "references": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ent:543984",
+    "occurrenceID": "MCZ:Ent:543984",
+    "verbatimLocality": "Bahr Ataibe; Syria",
+    "recordedBy": "Kenneth A. Christiansen"
+  },
+  {
+    "gbifID": "1065317791",
+    "status": 200,
+    "key": 1065317791,
+    "catalogNumber": "543840",
+    "institutionCode": "MCZ",
+    "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "title": "MCZ:Ent:543840 Tetramorium caespitum",
+        "description": "MCZ-ENT00543840",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "rightsHolder": "© President and Fellows of Harvard College",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/256424/full/max/0/default.jpg"
+      }
+    ],
+    "references": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ent:543840",
+    "occurrenceID": "MCZ:Ent:543840",
+    "verbatimLocality": "Damaskus Syr.",
+    "recordedBy": "W. Wittmer"
+  },
+  {
+    "gbifID": "6181874806",
+    "status": 200,
+    "key": 6181874806,
+    "catalogNumber": "843621",
+    "institutionCode": "MCZ",
+    "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+    "media": [],
+    "references": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843621",
+    "occurrenceID": "MCZ:Ent:843621",
+    "verbatimLocality": "Bahr Ataibe 135-c; Christiansen leg. Syria",
+    "recordedBy": "Keith Christianson"
+  },
+  {
+    "gbifID": "6181874812",
+    "status": 200,
+    "key": 6181874812,
+    "catalogNumber": "843624",
+    "institutionCode": "MCZ",
+    "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+    "media": [],
+    "references": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843624",
+    "occurrenceID": "MCZ:Ent:843624",
+    "verbatimLocality": "Bahr Ataibe 135-c; Christiansen leg. Syria",
+    "recordedBy": "Keith Christianson"
+  },
+  {
+    "gbifID": "863118734",
+    "status": 200,
+    "key": 863118734,
+    "catalogNumber": "25609",
+    "institutionCode": "MCZ",
+    "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+    "media": [],
+    "references": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ich:25609",
+    "occurrenceID": "MCZ:Ich:25609",
+    "verbatimLocality": "Lac du Damas [= Lake at Damascas or Lake Damascas]",
+    "recordedBy": null
+  },
+  {
+    "gbifID": "863123654",
+    "status": 200,
+    "key": 863123654,
+    "catalogNumber": "25539",
+    "institutionCode": "MCZ",
+    "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "title": "MCZ:Ich:25539 Rhodeus syriacus labels",
+        "description": "photograph  labels",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "rightsHolder": "© President and Fellows of Harvard College",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/3865557/full/max/0/default.jpg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "title": "MCZ:Ich:25539 Rhodeus syriacus",
+        "description": "Cat Num: 25539",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "rightsHolder": "© President and Fellows of Harvard College",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/7293/full/max/0/default.jpg"
+      }
+    ],
+    "references": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ich:25539",
+    "occurrenceID": "MCZ:Ich:25539",
+    "verbatimLocality": "Lac du Damas [=Damascus]",
+    "recordedBy": "Louis C. E. Lortet"
+  },
+  {
+    "gbifID": "863123735",
+    "status": 200,
+    "key": 863123735,
+    "catalogNumber": "25520",
+    "institutionCode": "MCZ",
+    "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+    "media": [],
+    "references": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ich:25520",
+    "occurrenceID": "MCZ:Ich:25520",
+    "verbatimLocality": "Lac du Damas [=Damascus]",
+    "recordedBy": null
+  }
+]

@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="837f8ba2-f762-11e1-a439-00145eb45e9a"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/inhesf</alternateIdentifier>
+        <alternateIdentifier>https://ipt.gbif.es/resource?r=env</alternateIdentifier>
+        <alternateIdentifier>837f8ba2-f762-11e1-a439-00145eb45e9a</alternateIdentifier>
+        <alternateIdentifier>295</alternateIdentifier>
+        <title>Laboratorio de Entomología y Control de Plagas del Instituto Cavanilles de Biodiversidad y Biología Evolutiva de la Universidad de Valencia: ENV</title>
+        <creator>
+            <individualName>
+                <givenName>Natalia</givenName>
+                <surName>Conejero Ortega</surName>
+            </individualName>
+            <organizationName>Cavanilles Institute of Biodiversity and Evolutionary Biology, University of Valencia</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+            <electronicMailAddress>natalia.conejero@uv.es</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ricardo</givenName>
+                <surName>Jiménez Peydró</surName>
+            </individualName>
+            <organizationName>Cavanilles Institute of Biodiversity and Evolutionary Biology, University of Valencia</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Julia</givenName>
+                <surName>Garzón García</surName>
+            </individualName>
+            <organizationName>Cavanilles Institute of Biodiversity and Evolutionary Biology, University of Valencia</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Natalia</givenName>
+                <surName>Conejero Ortega</surName>
+            </individualName>
+            <organizationName>Cavanilles Institute of Biodiversity and Evolutionary Biology, University of Valencia</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+            <electronicMailAddress>natalia.conejero@uv.es</electronicMailAddress>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Ricardo</givenName>
+                <surName>Jiménez Peydró</surName>
+            </individualName>
+            <organizationName>Cavanilles Institute of Biodiversity and Evolutionary Biology, University of Valencia</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Julia</givenName>
+                <surName>Garzón García</surName>
+            </individualName>
+            <organizationName>Cavanilles Institute of Biodiversity and Evolutionary Biology, University of Valencia</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+        </metadataProvider>
+        <pubDate>
+                2020-06-18
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>Los datos mostrados en la presente base de datos son propiedad del Laboratorio de Entomología y Control de Plagas de la Universidad de Valencia. Cada dato representa un artrópodo o parte de este, perteneciente a uno de los siguientes ordenes: Hymenoptera, Coleoptera, Lepidoptera, Orthoptera, Hemiptera, Diptera, Neuroptera, Dyctioptera y Odonata. La colección se halla conformada por ejemplares recolectados y/o trabajados en el propio Laboratorio y otros procedentes de colecciones donadas al laboratorio. En cuanto al área geográfica de recolección que abarca esta colección, la mayoría de ejemplares fueron recolectados en España y en el resto de Europa. La presente colección constaba de más de 425.000 ejemplares, pero tras la inundación sufrida en las instalaciones de los Institutos Universitarios de Investigación en septiembre de 2001, pasó a estar constituida por algo más de 60.000 ejemplares, los cuales son material recuperado de dicha inundación por lo que precisa de una compleja labor de recuperación, catalogación e informatización. En la actualidad se hallan introducidos en la base de datos de la colección cerca de 11.116 ejemplares, entre los que se encuentran 11 holotipos, 25 tipos (sin especificar), 87 paratipos y 1 leptotipo</para>
+<para>Note: this dataset was previously orphaned. It has been rescued by ① extracting it from the GBIF.org index (see GBIF Download in External Data) and ② republishing it on this IPT data hosting centre as version 1.0.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.gbif.es/archive.do?r=env</url>
+            </online>
+        </distribution>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Natalia</givenName>
+                <surName>Conejero Ortega</surName>
+            </individualName>
+            <organizationName>Cavanilles Institute of Biodiversity and Evolutionary Biology, University of Valencia</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+            <electronicMailAddress>natalia.conejero@uv.es</electronicMailAddress>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Ricardo</givenName>
+                <surName>Jiménez Peydró</surName>
+            </individualName>
+            <organizationName>Cavanilles Institute of Biodiversity and Evolutionary Biology, University of Valencia</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Julia</givenName>
+                <surName>Garzón García</surName>
+            </individualName>
+            <organizationName>Cavanilles Institute of Biodiversity and Evolutionary Biology, University of Valencia</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:41Z</dateStamp>
+                <citation>Conejero Ortega N, Jiménez Peydró R, Garzón García J (2020). Laboratorio de Entomología y Control de Plagas del Instituto Cavanilles de Biodiversidad y Biología Evolutiva de la Universidad de Valencia: ENV. Cavanilles Institute of Biodiversity and Evolutionary Biology, University of Valencia. Occurrence dataset https://doi.org/10.15468/inhesf accessed via GBIF.org on 2026-11-26.</citation>
+                <physical>
+                    <objectName>GBIF Occurrence Download</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>Darwin Core Archive</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">http://api.gbif.org/v1/occurrence/download/request/0002140-180131172636756.zip</url>
+                        </online>
+                    </distribution>
+                </physical>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

@@ -1,0 +1,77 @@
+{
+  "name": "Ophisops elegans",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Ophisops+elegans&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:38:03.583548+00:00",
+  "response": {
+    "usage": {
+      "key": "2469702",
+      "name": "Ophisops elegans Ménétries, 1832",
+      "canonicalName": "Ophisops elegans",
+      "authorship": "Ménétries, 1832",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Ophisops",
+      "specificEpithet": "elegans",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Ophisops</i> <i>elegans</i> Ménétries, 1832"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "44",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "11592253",
+        "name": "Squamata",
+        "rank": "CLASS"
+      },
+      {
+        "key": "5201",
+        "name": "Lacertidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "2469698",
+        "name": "Ophisops",
+        "rank": "GENUS"
+      },
+      {
+        "key": "2469702",
+        "name": "Ophisops elegans",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; singleMatch=5",
+      "timeTaken": 6,
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 7,
+        "nameParse": 1,
+        "luceneMatch": 6
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "LEAST_CONCERN",
+        "statusCode": "LC",
+        "sourceId": "157279"
+      }
+    ],
+    "synonym": false
+  }
+}

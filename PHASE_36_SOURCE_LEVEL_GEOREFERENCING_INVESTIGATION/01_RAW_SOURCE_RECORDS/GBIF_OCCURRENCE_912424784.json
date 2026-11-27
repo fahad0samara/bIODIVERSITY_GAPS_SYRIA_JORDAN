@@ -1,0 +1,271 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/912424784",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:47.499721+00:00",
+  "data": {
+    "key": 912424784,
+    "datasetKey": "cd6e21c8-9e8a-493a-8a76-fbf7862069e5",
+    "publishingOrgKey": "061b4f20-f241-11da-a328-b8a03c50a862",
+    "networkKeys": [
+      "17abcf75-2f1e-46dd-bf75-a5b21dd02655"
+    ],
+    "installationKey": "996e30f8-f762-11e1-a439-00145eb45e9a",
+    "hostingOrganizationKey": "061b4f20-f241-11da-a328-b8a03c50a862",
+    "publishingCountry": "GB",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-25T22:43:08.328+00:00",
+    "lastParsed": "2026-11-25T23:07:24.391+00:00",
+    "crawlId": 549,
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/identifier": "https://d2jcv3kl45hlgi.cloudfront.net/bb61ba8b4adee70be9a45032dc1b2c88.jpg",
+          "http://purl.org/dc/terms/references": "http://specimens.kew.org/Herbarium/K000511707",
+          "http://purl.org/dc/terms/rightsHolder": "Royal Botanic Gardens, Kew",
+          "http://purl.org/dc/terms/license": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "HXDH",
+          "name": "Astragalus deinacanthus Boiss.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Boiss.",
+          "genericName": "Astragalus",
+          "specificEpithet": "deinacanthus",
+          "formattedName": "<i>Astragalus</i> <i>deinacanthus</i> Boiss."
+        },
+        "acceptedUsage": {
+          "key": "9CPPJ",
+          "name": "Astragalus oleifolius DC.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "DC.",
+          "genericName": "Astragalus",
+          "specificEpithet": "oleifolius",
+          "formattedName": "<i>Astragalus</i> <i>oleifolius</i> DC."
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "383",
+            "name": "Fabales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "623QT",
+            "name": "Fabaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "34JM",
+            "name": "Astragalus",
+            "rank": "GENUS"
+          },
+          {
+            "key": "9CPPJ",
+            "name": "Astragalus oleifolius",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "5352908",
+          "name": "Astragalus deinacanthus Boiss.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Boiss.",
+          "genericName": "Astragalus",
+          "specificEpithet": "deinacanthus",
+          "formattedName": "<i>Astragalus</i> <i>deinacanthus</i> Boiss."
+        },
+        "acceptedUsage": {
+          "key": "5352774",
+          "name": "Astragalus oleifolius DC.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "DC.",
+          "genericName": "Astragalus",
+          "specificEpithet": "oleifolius",
+          "formattedName": "<i>Astragalus</i> <i>oleifolius</i> DC."
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1370",
+            "name": "Fabales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "5386",
+            "name": "Fabaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2933951",
+            "name": "Astragalus",
+            "rank": "GENUS"
+          },
+          {
+            "key": "5352774",
+            "name": "Astragalus oleifolius",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 5352908,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 1370,
+    "familyKey": 5386,
+    "genusKey": 2933951,
+    "speciesKey": 5352774,
+    "acceptedTaxonKey": 5352774,
+    "scientificName": "Astragalus deinacanthus Boiss.",
+    "scientificNameAuthorship": "Boiss.",
+    "acceptedScientificName": "Astragalus oleifolius DC.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Astragalus",
+    "species": "Astragalus oleifolius",
+    "genericName": "Astragalus",
+    "specificEpithet": "deinacanthus",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "SYNONYM",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 36.215555,
+    "decimalLongitude": 37.159166,
+    "coordinateUncertaintyInMeters": 40000.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.2_1",
+        "name": "Aleppo"
+      },
+      "level2": {
+        "gid": "SYR.2.6_1",
+        "name": "Jabal Sam'an"
+      }
+    },
+    "higherGeography": "Aleppo (Halab)",
+    "year": 1841,
+    "month": 1,
+    "day": 1,
+    "eventDate": "1841-01-01T00:00",
+    "startDayOfYear": 1,
+    "endDayOfYear": 1,
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "INSTITUTION_MATCH_FUZZY",
+      "INSTITUTION_COLLECTION_MISMATCH"
+    ],
+    "modified": "2025-11-20T06:05:42.053+00:00",
+    "lastInterpreted": "2026-11-25T23:07:24.391+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "K000511707"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "http://specimens.kew.org/Herbarium/K000511707",
+        "license": "http://creativecommons.org/licenses/by/4.0/",
+        "rightsHolder": "Royal Botanic Gardens, Kew",
+        "identifier": "https://d2jcv3kl45hlgi.cloudfront.net/bb61ba8b4adee70be9a45032dc1b2c88.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "fa252605-26f6-426c-9892-94d071c2c77f",
+    "isInCluster": true,
+    "recordedBy": "Kotschy, K.G.T.",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "K000511707",
+    "recordNumber": "267",
+    "http://unknown.org/crawl_attempt": "549",
+    "georeferenceProtocol": "others",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "eventRemarks": "Calyx: 16mm.,Standard: 22mm.,Wings: 21mm.,Keel: 19.5mm.,Teeth ± = tube",
+    "collectionCode": "Herbarium",
+    "gbifID": "912424784",
+    "occurrenceID": "http://specimens.kew.org/herbarium/K000511707",
+    "catalogNumber": "K000511707",
+    "locationRemarks": "Aleppo",
+    "institutionCode": "K",
+    "higherClassification": "Fabaceae"
+  }
+}

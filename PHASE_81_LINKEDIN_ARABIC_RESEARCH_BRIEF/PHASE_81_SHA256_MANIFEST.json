@@ -1,0 +1,26 @@
+{
+  "phase": "81",
+  "created_local": "2026-11-26T20:41:50",
+  "files": {
+    "README.md": {
+      "bytes": 1336,
+      "sha256": "e07cefbce41341d18587b701b6f10265f4c4d6f81eaea876f9ba1374a13180da"
+    },
+    "build_phase81_pdf.py": {
+      "bytes": 19038,
+      "sha256": "8ca4691e9d741f28da11aa89d3af10dcaa9bb1520f12296d5983128ac2963bb9"
+    },
+    "01_PDF\\SYRIA_JORDAN_BIODIVERSITY_RESEARCH_BRIEF_AR.pdf": {
+      "bytes": 2361159,
+      "sha256": "dadbfaf3222329f932dd287fbdd0cd842b8acb41907ad5a0d9b319c528301c11"
+    },
+    "02_QA\\PHASE_81_QA.json": {
+      "bytes": 1019,
+      "sha256": "dc7e8fba243fbde5722539c25d99d383a50af731f26069fd1705ba35abf44620"
+    },
+    "02_QA\\PHASE_81_INDEPENDENT_VERIFICATION.json": {
+      "bytes": 1019,
+      "sha256": "dc7e8fba243fbde5722539c25d99d383a50af731f26069fd1705ba35abf44620"
+    }
+  }
+}

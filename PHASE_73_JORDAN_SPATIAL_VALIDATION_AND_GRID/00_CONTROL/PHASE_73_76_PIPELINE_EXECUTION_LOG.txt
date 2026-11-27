@@ -1,0 +1,50 @@
+2026-11-26T19:52:28.929106 | WAITING_FOR_PHASE72_COMPLETE
+2026-11-26T20:06:10.918438 | WAITING_FOR_PHASE72_COMPLETE
+2026-11-26T20:09:55.927455 | PHASE72_READY {"phase": 72, "status": "PASS_WITH_API_SNAPSHOT_LIMITATIONS", "checks": {"all_rows_retrieved": true, "unique_ids_equal_rows": true, "no_duplicate_ids": true, "no_wrong_country_code": true, "no_invalid_coordinates": true, "no_count_drift": true, "all_pages_registered": true}, "summary": {"phase": 72, "status": "ACQUISITION_COMPLETE_WITH_API_SNAPSHOT_LIMITATIONS", "api_endpoint": "https://api.gbif.org/v1/occurrence/search", "query": {"country": "JO", "hasCoordinate": "true"}, "initial_count": 193490, "final_count": 193490, "records_retrieved": 193490, "dataset_facet_count": 268, "partition_count": 315, "page_count": 915, "page_files": 915, "unique_gbif_ids": 193490, "duplicate_id_rows": 0, "missing_id_rows": 0, "wrong_country_rows": 0, "invalid_coordinate_rows": 0, "count_drift_during_retrieval": false, "page_size": 300, "workers": 16, "raw_page_directory": "PHASE_72_JORDAN_GBIF_PUBLIC_API_ACQUISITION\\01_API_RAW\\PAGES_BY_DATASET", "csv_gzip": {"path": "PHASE_72_JORDAN_GBIF_PUBLIC_API_ACQUISITION\\02_NORMALISED\\GBIF_JORDAN_COORDINATE_RECORDS_PARTITIONED.csv.gz", "size_bytes": 9478409, "sha256": "73217e6392609cedf9cc53e8834ed61e85b4449aab6ea3af74efe06aa8b020dc"}, "interpretation": "Public GBIF occurrence-search API snapshot, not a registered bulk download and no GBIF download DOI. Individual datasetKey partitions were used, with year facets only where a dataset exceeded the 100,000 search-offset limit. Counts are time-bounded."}}
+2026-11-26T20:09:55.928169 | START PHASE73
+2026-11-26T20:10:16.026439 | STDOUT PHASE73
+{"phase": 73, "status": "SPATIAL_VALIDATION_AND_GRID_COMPLETE_WITH_QUALIFICATIONS", "api_coordinate_rows": 193490, "valid_numeric_coordinate_rows": 193490, "invalid_or_missing_coordinate_rows": 0, "inside_jordan_polygon": 188939, "outside_jordan_polygon": 4551, "inside_share_of_api_rows_pct": 97.6479, "country_boundary_source": "Natural Earth Admin 0 Countries 1:10m v5.1.1", "country_boundary_feature": "Jordan (SOVEREIGNT=Jordan)", "boundary_crs": "EPSG:4326", "boundary_valid": true, "shared_lattice_origin_epsg6933": {"x": 3435270.909543402, "y": 3900651.331334994}, "lattice_alignment_reference": "Syria Phase 04 grid origin and orientation", "grid_cells": 1136, "grid_definition": "10 km across-flats hexagons; EPSG:6933; clipped to Natural Earth Jordan polygon; exact lattice origin and orientation shared with Syria Phase 04 grid", "records_assigned_to_grid": 188939, "records_unassigned_after_country_filter": 0, "cells_with_records": 643, "cells_without_records": 493, "area_cells_with_records_km2": 53038.01, "area_cells_without_records_km2": 35824.646, "max_records_per_cell": 12834, "median_records_nonempty_cell": 18.0, "outputs": {"inside_csv_gzip": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\01_COUNTRY_VALIDATION\\GBIF_JORDAN_OCCURRENCES_POINT_IN_POLYGON.csv.gz", "outside_review_csv_gzip": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\01_COUNTRY_VALIDATION\\GBIF_JORDAN_COORDINATES_OUTSIDE_COUNTRY_REVIEW.csv.gz", "grid_csv": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\02_HEX_COVERAGE\\JORDAN_GBIF_10KM_HEX_COVERAGE.csv", "grid_gpkg": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\02_HEX_COVERAGE\\JORDAN_GBIF_10KM_HEX_COVERAGE.gpkg", "map": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\03_MAPS\\JORDAN_GBIF_10KM_HEX_RECORD_COVERAGE.png"}, "interpretation": "Point-in-polygon country scope screen only; no claim of coordinate precision or ecological validity. Zero-record cells are observation-coverage gaps, not species absence."}
+
+2026-11-26T20:10:16.026929 | EXIT PHASE73 0
+2026-11-26T20:10:16.170774 | START PHASE74
+2026-11-26T20:10:22.431109 | STDOUT PHASE74
+{"phase": 74, "status": "RECORD_PROFILE_AND_SOURCE_BIAS_COMPLETE_WITH_METADATA_LIMITATIONS", "records": 188939, "unique_datasets": 232, "top4_share": 81.127, "top10_share": 91.271, "cells": 1136}
+
+2026-11-26T20:10:22.431463 | EXIT PHASE74 0
+2026-11-26T20:10:22.563879 | START PHASE76
+2026-11-26T20:18:22.102866 | STDOUT PHASE76
+
+2026-11-26T20:18:22.103904 | STDERR PHASE76
+Traceback (most recent call last):
+  File "C:\Users\fahad\Documents\BIODIVERSITY_GAPS_SYRIA_JORDAN\PHASE_76_JORDAN_ENVIRONMENTAL_REPRESENTATION\00_CONTROL\run_phase76.py", line 84, in <module>
+    gdf=grid.merge(env.drop(columns="geometry"),on="cell_id",how="left")
+                   ~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fahad\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 5581, in drop
+    return super().drop(
+           ~~~~~~~~~~~~^
+        labels=labels,
+        ^^^^^^^^^^^^^^
+    ...<5 lines>...
+        errors=errors,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\fahad\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\generic.py", line 4788, in drop
+    obj = obj._drop_axis(labels, axis, level=level, errors=errors)
+  File "C:\Users\fahad\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\generic.py", line 4830, in _drop_axis
+    new_axis = axis.drop(labels, errors=errors)
+  File "C:\Users\fahad\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\indexes\base.py", line 7070, in drop
+    raise KeyError(f"{labels[mask].tolist()} not found in axis")
+KeyError: "['geometry'] not found in axis"
+
+2026-11-26T20:18:22.104458 | EXIT PHASE76 1
+2026-11-26T20:18:22.117209 | PIPELINE_FAILED RuntimeError('PHASE76 failed with exit 1')
+Traceback (most recent call last):
+  File "C:\Users\fahad\Documents\BIODIVERSITY_GAPS_SYRIA_JORDAN\PHASE_72_JORDAN_GBIF_PUBLIC_API_ACQUISITION\00_CONTROL\orchestrate_phases73_76.py", line 51, in <module>
+    run(label,script)
+    ~~~^^^^^^^^^^^^^^
+  File "C:\Users\fahad\Documents\BIODIVERSITY_GAPS_SYRIA_JORDAN\PHASE_72_JORDAN_GBIF_PUBLIC_API_ACQUISITION\00_CONTROL\orchestrate_phases73_76.py", line 28, in run
+    if p.returncode!=0: raise RuntimeError(label+" failed with exit "+str(p.returncode))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: PHASE76 failed with exit 1
+

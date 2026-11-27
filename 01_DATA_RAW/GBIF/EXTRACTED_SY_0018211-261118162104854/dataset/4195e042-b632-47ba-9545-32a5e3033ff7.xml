@@ -1,0 +1,3055 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="4195e042-b632-47ba-9545-32a5e3033ff7"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/4njn8b</alternateIdentifier>
+        <title>Phylogenomics and the rise of the angiosperms</title>
+        <creator>
+            <individualName>
+                <givenName>Alexandre R.</givenName>
+                <surName>Zuntini</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <electronicMailAddress>a.zuntini@kew.org</electronicMailAddress>
+            <userId directory="http://orcid.org/">0000-0003-0705-8902</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Tom</givenName>
+                <surName>Carruthers</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-1586-3557</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Olivier</givenName>
+                <surName>Maurin</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-4151-6164</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Paul C.</givenName>
+                <surName>Bailey</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-4650-9668</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Kevin</givenName>
+                <surName>Leempoel</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-7335-7930</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Grace E.</givenName>
+                <surName>Brewer</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Niroshini</givenName>
+                <surName>Epitawalage</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Elaine</givenName>
+                <surName>Françoso</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK;Centre for Ecology, Evolution and Behaviour, Department of Biological Sciences, School of Life Sciences and the Environment, Royal Holloway University of London, Egham, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-6464-1240</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Berta</givenName>
+                <surName>Gallego-Paramo</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-2016-7161</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Catherine</givenName>
+                <surName>McGinnie</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Raquel</givenName>
+                <surName>Negrão</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-4758-8038</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Shyamali R.</givenName>
+                <surName>Roy</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Lalita</givenName>
+                <surName>Simpson</surName>
+            </individualName>
+            <organizationName>Australian Tropical Herbarium, James Cook University, Smithfield, Queensland, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-3165-881X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Eduardo</givenName>
+                <surName>Toledo Romero</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Vanessa M. A.</givenName>
+                <surName>Barber</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Laura</givenName>
+                <surName>Botigué</surName>
+            </individualName>
+            <organizationName>Centre for Research in Agricultural Genomics (CRAG), CSIC-IRTA-UAB-UB, Campus UAB, Bellaterra, Barcelona, Spain</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-7114-5168</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>James J.</givenName>
+                <surName>Clarkson</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-1780-5599</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Robyn S.</givenName>
+                <surName>Cowan</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Steven</givenName>
+                <surName>Dodsworth</surName>
+            </individualName>
+            <organizationName>School of Biological Sciences, University of Portsmouth, Portsmouth, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-6531-3540</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Matthew G.</givenName>
+                <surName>Johnson</surName>
+            </individualName>
+            <organizationName>Texas Tech University, Lubbock, TX, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-1958-6334</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jan T.</givenName>
+                <surName>Kim</surName>
+            </individualName>
+            <organizationName>School of Physics, Engineering and Computer Science, University of Hertfordshire, Hatfield, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-8539-0666</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Lisa</givenName>
+                <surName>Pokorny</surName>
+            </individualName>
+            <organizationName>Department of Biodiversity and Conservation, Real Jardín Botánico (RJB-CSIC), Madrid, Spain;Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-2478-8555</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Norman J.</givenName>
+                <surName>Wickett</surName>
+            </individualName>
+            <organizationName>Department of Biological Sciences, Clemson University, Clemson, SC, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-0944-1956</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Guilherme M.</givenName>
+                <surName>Antar</surName>
+            </individualName>
+            <organizationName>Departamento de Botânica, Instituto de Biociências, Universidade de São Paulo, São Paulo, São Paulo, Brazil;Departamento de Ciências Agrárias e Biológicas, Centro Universitário Norte do Espírito Santo, Universidade Federal do Espírito Santo, São Mateus, Espírito Santo, Brazil</organizationName>
+            <address>
+                <country>BRAZIL</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-8109-4544</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Lucinda</givenName>
+                <surName>DeBolt</surName>
+            </individualName>
+            <organizationName>Smith College, Northampton, MA, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Karime</givenName>
+                <surName>Gutierrez</surName>
+            </individualName>
+            <organizationName>Smith College, Northampton, MA, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-1748-8108</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Kasper P.</givenName>
+                <surName>Hendriks</surName>
+            </individualName>
+            <organizationName>Department of Biology, University of Osnabrück, Osnabrück, Germany;Naturalis Biodiversity Center, Leiden, Netherlands</organizationName>
+            <address>
+                <country>NETHERLANDS</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-0245-8368</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Alina</givenName>
+                <surName>Hoewener</surName>
+            </individualName>
+            <organizationName>Plant Biodiversity, Technical University Munich, Freising, Bayern, Germany</organizationName>
+            <address>
+                <country>GERMANY</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ai-Qun</givenName>
+                <surName>Hu</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-9564-878X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Elizabeth M.</givenName>
+                <surName>Joyce</surName>
+            </individualName>
+            <organizationName>Australian Tropical Herbarium, James Cook University, Smithfield, Queensland, Australia;Systematic, Biodiversity and Evolution of Plants, Ludwig Maximilian University of Munich, Munich, Bayern, Germany</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-8291-8058</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Izai A. B. S.</givenName>
+                <surName>Kikuchi</surName>
+            </individualName>
+            <organizationName>Department of Botany, University of British Columbia, Vancouver, British Columbia, Canada</organizationName>
+            <address>
+                <country>CANADA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-0258-1537</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Isabel</givenName>
+                <surName>Larridon</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-0285-722X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Drew A.</givenName>
+                <surName>Larson</surName>
+            </individualName>
+            <organizationName>Department of Ecology &amp; Evolutionary Biology, University of Michigan, Ann Arbor, MI, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-7557-9999</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Elton John</givenName>
+                <surName>de Lírio</surName>
+            </individualName>
+            <organizationName>Departamento de Botânica, Instituto de Biociências, Universidade de São Paulo, São Paulo, São Paulo, Brazil</organizationName>
+            <address>
+                <country>BRAZIL</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-9986-9640</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jing-Xia</givenName>
+                <surName>Liu</surName>
+            </individualName>
+            <organizationName>Germplasm Bank of Wild Species, Kunming Institute of Botany, Chinese Academy of Sciences, Kunming, Yunnan, China</organizationName>
+            <address>
+                <country>CHINA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-4205-6400</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Panagiota</givenName>
+                <surName>Malakasi</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Natalia A. S.</givenName>
+                <surName>Przelomska</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK;School of Biological Sciences, University of Portsmouth, Portsmouth, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-9207-4565</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Toral</givenName>
+                <surName>Shah</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-2913-0522</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Juan</givenName>
+                <surName>Viruel</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-5658-8411</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Theodore R.</givenName>
+                <surName>Allnutt</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens Victoria, Melbourne, Victoria, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Gabriel K.</givenName>
+                <surName>Ameka</surName>
+            </individualName>
+            <organizationName>Department of Plant and Environmental Biology, University of Ghana, Legon, Accra, Ghana</organizationName>
+            <address>
+                <country>GHANA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-6659-9982</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Rose L.</givenName>
+                <surName>Andrew</surName>
+            </individualName>
+            <organizationName>Botany and N.C.W. Beadle Herbarium, University of New England, New South Wales, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-0099-8336</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Marc S.</givenName>
+                <surName>Appelhans</surName>
+            </individualName>
+            <organizationName>Department of Systematics, Biodiversity and Evolution of Plants, Albrecht-von-Haller Institute of Plant Sciences, University of Göttingen, Göttingen, Germany</organizationName>
+            <address>
+                <country>GERMANY</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-4864-5003</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Montserrat</givenName>
+                <surName>Arista</surName>
+            </individualName>
+            <organizationName>Departamento de Biología Vegetal y Ecología, Facultad de Biología, Universidad de Sevilla, Seville, Spain</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-0914-9525</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>María Jesús</givenName>
+                <surName>Ariza</surName>
+            </individualName>
+            <organizationName>General Research Services, Herbario SEV, CITIUS, Universidad de Sevilla, Seville, Spain</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-2934-0095</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Juan</givenName>
+                <surName>Arroyo</surName>
+            </individualName>
+            <organizationName>Departamento de Biología Vegetal y Ecología, Facultad de Biología, Universidad de Sevilla, Seville, Spain</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-4749-2519</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Watchara</givenName>
+                <surName>Arthan</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-6941-2199</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Julien B.</givenName>
+                <surName>Bachelier</surName>
+            </individualName>
+            <organizationName>Institute of Biology, Freie Universität, Berlin, Germany</organizationName>
+            <address>
+                <country>GERMANY</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-9472-1615</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>C. Donovan</givenName>
+                <surName>Bailey</surName>
+            </individualName>
+            <organizationName>Department of Biology, New Mexico State University, Las Cruces, NM, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Helen F.</givenName>
+                <surName>Barnes</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens Victoria, Melbourne, Victoria, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-6671-3201</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Matthew D.</givenName>
+                <surName>Barrett</surName>
+            </individualName>
+            <organizationName>Australian Tropical Herbarium, James Cook University, Smithfield, Queensland, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-2926-4291</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Russell L.</givenName>
+                <surName>Barrett</surName>
+            </individualName>
+            <organizationName>National Herbarium of NSW, Botanic Gardens of Sydney, Mount Annan, New South Wales, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-0360-8321</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Randall J.</givenName>
+                <surName>Bayer</surName>
+            </individualName>
+            <organizationName>Department of Biological Sciences, University of Memphis, Memphis, TN, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-7827-5886</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Michael J.</givenName>
+                <surName>Bayly</surName>
+            </individualName>
+            <organizationName>School of BioSciences, The University of Melbourne, Parkville, Victoria, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-6836-5493</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ed</givenName>
+                <surName>Biffin</surName>
+            </individualName>
+            <organizationName>State Herbarium of South Australia, Botanic Gardens and State Herbarium, Adelaide, South Australia, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-6582-716X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Nicky</givenName>
+                <surName>Biggs</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Joanne L.</givenName>
+                <surName>Birch</surName>
+            </individualName>
+            <organizationName>School of BioSciences, The University of Melbourne, Parkville, Victoria, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-8226-6085</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Diego</givenName>
+                <surName>Bogarín</surName>
+            </individualName>
+            <organizationName>Jardín Botánico Lankester, Universidad de Costa Rica,Cartago, Costa Rica;Naturalis Biodiversity Center, Leiden, Netherlands</organizationName>
+            <address>
+                <country>COSTA_RICA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-8408-8841</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Renata</givenName>
+                <surName>Borosova</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Alexander M. C.</givenName>
+                <surName>Bowles</surName>
+            </individualName>
+            <organizationName>School of Geographical Sciences, University of Bristol, Bristol, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-7487-3811</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Peter C.</givenName>
+                <surName>Boyce</surName>
+            </individualName>
+            <organizationName>Centro Studi Erbario Tropicale, Dipartimento di Biologia, University of Florence, Firenze, Italy</organizationName>
+            <address>
+                <country>ITALY</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Gemma L. C.</givenName>
+                <surName>Bramley</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-0893-6789</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Marie</givenName>
+                <surName>Briggs</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-2988-0032</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Linda</givenName>
+                <surName>Broadhurst</surName>
+            </individualName>
+            <organizationName>Centre for Australian National Biodiversity Research, National Research Collections Australia, CSIRO, Canberra, Australian Capital Territory, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-9853-3328</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Gillian K.</givenName>
+                <surName>Brown</surName>
+            </individualName>
+            <organizationName>Queensland Herbarium, Department of Environment and Science, Toowong, Queensland, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-7940-5435</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jeremy J.</givenName>
+                <surName>Bruhl</surName>
+            </individualName>
+            <organizationName>Botany and N.C.W. Beadle Herbarium, University of New England, New South Wales, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-9112-4436</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Anne</givenName>
+                <surName>Bruneau</surName>
+            </individualName>
+            <organizationName>Institut de recherche en biologie végétale and Département de Sciences biologiques, University of Montreal, Montreal, Quebec, Canada</organizationName>
+            <address>
+                <country>CANADA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-5547-0796</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sven</givenName>
+                <surName>Buerki</surName>
+            </individualName>
+            <organizationName>Department of Biological Sciences, Boise State University, Boise, ID, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-8299-6539</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Edie</givenName>
+                <surName>Burns</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Margaret</givenName>
+                <surName>Byrne</surName>
+            </individualName>
+            <organizationName>Biodiversity and Conservation Science, Department of Biodiversity, Conservation and Attractions, Kensington, Western Australia, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-7197-5409</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Stuart</givenName>
+                <surName>Cable</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ainsley</givenName>
+                <surName>Calladine</surName>
+            </individualName>
+            <organizationName>State Herbarium of South Australia, Botanic Gardens and State Herbarium, Adelaide, South Australia, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-4724-8110</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Martin W.</givenName>
+                <surName>Callmander</surName>
+            </individualName>
+            <organizationName>Conservatoire et Jardin botaniques de Genève, Chambésy, Switzerland</organizationName>
+            <address>
+                <country>SWITZERLAND</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-3641-112X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ángela</givenName>
+                <surName>Cano</surName>
+            </individualName>
+            <organizationName>Cambridge University Botanic Garden, Cambridge, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-5090-7730</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>David J</givenName>
+                <surName>Cantrill</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens Victoria, Melbourne, Victoria, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-1185-4015</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Warren M.</givenName>
+                <surName>Cardinal-McTeague</surName>
+            </individualName>
+            <organizationName>Department of Forest and Conservation Sciences, University of British Columbia, Vancouver, British Columbia, Canada</organizationName>
+            <address>
+                <country>CANADA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-3558-9794</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Mónica M.</givenName>
+                <surName>Carlsen</surName>
+            </individualName>
+            <organizationName>Missouri Botanical Garden, St. Louis, MO, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-1663-0475</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Abigail J. A.</givenName>
+                <surName>Carruthers</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-2586-9733</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Alejandra</givenName>
+                <surName>de Castro Mateo</surName>
+            </individualName>
+            <organizationName>Departamento de Biología Vegetal y Ecología, Facultad de Biología, Universidad de Sevilla, Seville, Spain</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-9094-2963</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Mark W.</givenName>
+                <surName>Chase</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK;Department of Environment and Agriculture, Curtin University, Bentley, Western Australia, Australia</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-9927-4938</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Lars W.</givenName>
+                <surName>Chatrou</surName>
+            </individualName>
+            <organizationName>Department of Biology, Ghent University, Ghent, Belgium</organizationName>
+            <address>
+                <country>BELGIUM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-0131-0302</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Martin</givenName>
+                <surName>Cheek</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-4343-3124</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Shilin</givenName>
+                <surName>Chen</surName>
+            </individualName>
+            <organizationName>Institute of Herbgenomics, Chengdu University of Traditional Chinese medicine, Chengdu, Sichuan, China;Institute of medicinal plant development, Chinese academy of medical sciences, Beijing, China</organizationName>
+            <address>
+                <country>CHINA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-0449-236X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Maarten J. M.</givenName>
+                <surName>Christenhusz</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK;Department of Environment and Agriculture, Curtin University, Perth, Western Australia, Australia; Plant Gateway, Den Haag, Netherlands</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-1398-8743</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Pascal-Antoine</givenName>
+                <surName>Christin</surName>
+            </individualName>
+            <organizationName>Ecology and Evolutionary Biology, School of Biosciences, University of Sheffield, Sheffield, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-6292-8734</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Mark A.</givenName>
+                <surName>Clements</surName>
+            </individualName>
+            <organizationName>Centre for Australian National Biodiversity Research, National Research Collections Australia, CSIRO, Canberra, Australian Capital Territory, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Skye C.</givenName>
+                <surName>Coffey</surName>
+            </individualName>
+            <organizationName>Western Australian Herbarium, Department of Biodiversity, Conservation and Attractions, Kensington, Western Australia, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>John G.</givenName>
+                <surName>Conran</surName>
+            </individualName>
+            <organizationName>School of Biological Sciences, The University of Adelaide, Adelaide, South Australia, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-2268-2703</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Xavier</givenName>
+                <surName>Cornejo</surName>
+            </individualName>
+            <organizationName>Herbario GUAY, Facultad de Ciencias Naturales, Universidad de Guayaquil, Guayaquil, Ecuador</organizationName>
+            <address>
+                <country>ECUADOR</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-4081-4047</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Thomas L. P.</givenName>
+                <surName>Couvreur</surName>
+            </individualName>
+            <organizationName>DIADE, Université Montpellier, CIRAD, IRD, Montpellier, France</organizationName>
+            <address>
+                <country>FRANCE</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-8509-6587</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ian D.</givenName>
+                <surName>Cowie</surName>
+            </individualName>
+            <organizationName>Northern Territory Herbarium, Department of Environment, Parks &amp; Water Security, Palmerston, Northern Territory, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-5295-9596</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Laszlo</givenName>
+                <surName>Csiba</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Iain</givenName>
+                <surName>Darbyshire</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-5514-9561</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Gerrit</givenName>
+                <surName>Davidse</surName>
+            </individualName>
+            <organizationName>Missouri Botanical Garden, St. Louis, MO, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Nina M. J.</givenName>
+                <surName>Davies</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Aaron P.</givenName>
+                <surName>Davis</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-9213-4353</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Kor-jent</givenName>
+                <surName>van Dijk</surName>
+            </individualName>
+            <organizationName>The University of Adelaide, North Terrace, South Australia, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-6521-2843</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Stephen R.</givenName>
+                <surName>Downie</surName>
+            </individualName>
+            <organizationName>Department of Plant Biology, University of Illinois at Urbana-Champaign, Urbana, IL, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-4772-0625</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Marco F.</givenName>
+                <surName>Duretto</surName>
+            </individualName>
+            <organizationName>National Herbarium of NSW, Botanic Gardens of Sydney, Mount Annan, New South Wales, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-1013-4291</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Melvin R.</givenName>
+                <surName>Duvall</surName>
+            </individualName>
+            <organizationName>Department of Biological Sciences and Institute for the Study of the Environment, Sustainability, and Energy, Northern Illinois University, DeKalb, IL, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-8143-9442</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sara L.</givenName>
+                <surName>Edwards</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Urs</givenName>
+                <surName>Eggli</surName>
+            </individualName>
+            <organizationName>Sukkulenten-Sammlung Zürich / Grün Stadt Zürich, Zürich, Switzerland</organizationName>
+            <address>
+                <country>SWITZERLAND</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-8842-8188</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Roy H. J.</givenName>
+                <surName>Erkens</surName>
+            </individualName>
+            <organizationName>Maastricht Science Programme, Maastricht University, Maastricht, Netherlands;System Earth Science, Maastricht University, Venlo, Netherlands;Naturalis Biodiversity Center, Leiden, Netherlands</organizationName>
+            <address>
+                <country>NETHERLANDS</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-1093-0370</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Marcial</givenName>
+                <surName>Escudero</surName>
+            </individualName>
+            <organizationName>Departamento de Biología Vegetal y Ecología, Facultad de Biología, Universidad de Sevilla, Seville, Spain</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-2541-5427</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Manuel</givenName>
+                <surName>de la Estrella</surName>
+            </individualName>
+            <organizationName>Departamento de Botánica, Ecología y Fisiología Vegetal, Facultad de Ciencias, Universidad de Córdoba, Córdoba, Spain</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-4484-3566</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Federico</givenName>
+                <surName>Fabriani</surName>
+            </individualName>
+            <organizationName>Department of Biology, Ghent University, Ghent, Belgium</organizationName>
+            <address>
+                <country>BELGIUM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-5844-7484</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Michael F.</givenName>
+                <surName>Fay</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-3491-9093</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Paola de L.</givenName>
+                <surName>Ferreira</surName>
+            </individualName>
+            <organizationName>Departamento de Biologia, Faculdade de Ciências e Letras de Ribeirão Preto, Universidade de São Paulo, São Paulo, São Paulo, Brazil;Department of Biology, Aarhus University, Aarhus C, Denmark</organizationName>
+            <address>
+                <country>BRAZIL</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-6957-4243</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sarah Z.</givenName>
+                <surName>Ficinski</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Rachael M.</givenName>
+                <surName>Fowler</surName>
+            </individualName>
+            <organizationName>School of BioSciences, The University of Melbourne, Parkville, Victoria, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-8953-7036</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sue</givenName>
+                <surName>Frisby</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Lin</givenName>
+                <surName>Fu</surName>
+            </individualName>
+            <organizationName>South China Botanical Garden, Chinese Academy of Sciences, Guangzhou, Guangdong, China</organizationName>
+            <address>
+                <country>CHINA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-4933-221X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Tim</givenName>
+                <surName>Fulcher</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Mercè</givenName>
+                <surName>Galbany-Casals</surName>
+            </individualName>
+            <organizationName>Systematics and Evolution of Vascular Plants (UAB) – Associated Unit to CSIC by IBB, Departament de Biologia Animal, Biologia Vegetal i Ecologia, Facultat de Biociències, Universitat Autònoma de Barcelona, Bellaterra, Spain</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-7267-3330</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Elliot M.</givenName>
+                <surName>Gardner</surName>
+            </individualName>
+            <organizationName>Department of Biology, Case Western Reserve University, Cleveland, OH, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-1133-5167</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Dmitry A.</givenName>
+                <surName>German</surName>
+            </individualName>
+            <organizationName>Altai State University, Barnaul, Russia</organizationName>
+            <address>
+                <country>RUSSIAN_FEDERATION</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-7951-1644</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Augusto</givenName>
+                <surName>Giaretta</surName>
+            </individualName>
+            <organizationName>Faculdade de Ciências Biológicas e Ambientais, Universidade Federal da Grande Dourados, Dourados, Mato Grosso do Sul, Brazil</organizationName>
+            <address>
+                <country>BRAZIL</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-8263-9806</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Marc</givenName>
+                <surName>Gibernau</surName>
+            </individualName>
+            <organizationName>Laboratoire Sciences Pour l’Environnement, Université de Corse, Ajaccio, Corsica, France</organizationName>
+            <address>
+                <country>FRANCE</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-3866-3099</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Lynn J.</givenName>
+                <surName>Gillespie</surName>
+            </individualName>
+            <organizationName>Canadian Museum of Nature, Ottawa, Ontario, Canada</organizationName>
+            <address>
+                <country>CANADA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-3129-434X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Cynthia C.</givenName>
+                <surName>González</surName>
+            </individualName>
+            <organizationName>Herbario Trelew, Universidad Nacional de la Patagonia San Juan Bosco, Trelew, Chubut, Argentina</organizationName>
+            <address>
+                <country>ARGENTINA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>David J.</givenName>
+                <surName>Goyder</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-3449-7313</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sean W.</givenName>
+                <surName>Graham</surName>
+            </individualName>
+            <organizationName>Department of Botany, University of British Columbia, Vancouver, British Columbia, Canada</organizationName>
+            <address>
+                <country>CANADA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-8209-5231</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Aurélie</givenName>
+                <surName>Grall</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-1613-4703</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Laura</givenName>
+                <surName>Green</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-0774-9498</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Bee F.</givenName>
+                <surName>Gunn</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens Victoria, Melbourne, Victoria, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-9591-3085</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Diego G.</givenName>
+                <surName>Gutiérrez</surName>
+            </individualName>
+            <organizationName>Museo Argentino de Ciencias Naturales (MACN-CONICET), Buenos Aires, Argentina</organizationName>
+            <address>
+                <country>ARGENTINA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-9292-235X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jan</givenName>
+                <surName>Hackel</surName>
+            </individualName>
+            <organizationName>Department of Biology, Universität Marburg, Marburg, Germany;Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-9657-5372</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Thomas</givenName>
+                <surName>Haevermans</surName>
+            </individualName>
+            <organizationName>Institut de Systématique, Evolution, Biodiversité, Muséum National d’Histoire Naturelle, Paris, France</organizationName>
+            <address>
+                <country>FRANCE</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-8934-4544</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Anna</givenName>
+                <surName>Haigh</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>GERMANY</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-3435-3501</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jocelyn C.</givenName>
+                <surName>Hall</surName>
+            </individualName>
+            <organizationName>Department of Biological Sciences, University of Alberta, Edmonton, Alberta, Canada</organizationName>
+            <address>
+                <country>CANADA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-5279-4346</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Tony</givenName>
+                <surName>Hall</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Melissa J.</givenName>
+                <surName>Harrison</surName>
+            </individualName>
+            <organizationName>Australian Tropical Herbarium, James Cook University, Smithfield, Queensland, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-2847-4342</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sebastian A.</givenName>
+                <surName>Hatt</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-4887-3508</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Oriane</givenName>
+                <surName>Hidalgo</surName>
+            </individualName>
+            <organizationName>Institut Botànic de Barcelona (IBB, CSIC-Ajuntament de Barcelona), Barcelona, Spain</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-1547-8627</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Trevor R.</givenName>
+                <surName>Hodkinson</surName>
+            </individualName>
+            <organizationName>Botany, School of Natural Sciences, Trinity College Dublin, The University of Dublin, Dublin, Ireland</organizationName>
+            <address>
+                <country>IRELAND</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-1384-7270</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Gareth D.</givenName>
+                <surName>Holmes</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens Victoria, Melbourne, Victoria, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-1120-8731</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Helen C. F.</givenName>
+                <surName>Hopkins</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Christopher J.</givenName>
+                <surName>Jackson</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens Victoria, Melbourne, Victoria, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-5785-6465</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Shelley A.</givenName>
+                <surName>James</surName>
+            </individualName>
+            <organizationName>Western Australian Herbarium, Department of Biodiversity, Conservation and Attractions, Kensington, Western Australia, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-1105-1850</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Richard W.</givenName>
+                <surName>Jobson</surName>
+            </individualName>
+            <organizationName>National Herbarium of NSW, Botanic Gardens of Sydney, Mount Annan, New South Wales, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Gudrun</givenName>
+                <surName>Kadereit</surName>
+            </individualName>
+            <organizationName>Prinzessin Therese von Bayern-Lehrstuhl für Systematik, Biodiversität &amp; Evolution der Pflanzen, Ludwig-Maximilians-Universität München, Botanische Staatssammlung München, Botanischer Garten München-Nymphenburg, Munich, Bayern, Germany</organizationName>
+            <address>
+                <country>GERMANY</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-0094-8769</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Imalka M.</givenName>
+                <surName>Kahandawala</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Kent</givenName>
+                <surName>Kainulainen</surName>
+            </individualName>
+            <organizationName>Gothenburg Botanical Garden, Gothenburg, Sweden</organizationName>
+            <address>
+                <country>SWEDEN</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-4271-1778</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Masahiro</givenName>
+                <surName>Kato</surName>
+            </individualName>
+            <organizationName>National Museum of Nature and Science, Tsukuba, Japan</organizationName>
+            <address>
+                <country>JAPAN</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-7752-2745</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Elizabeth A.</givenName>
+                <surName>Kellogg</surName>
+            </individualName>
+            <organizationName>Donald Danforth Plant Science Center, St. Louis, MO, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-1671-7447</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Graham J.</givenName>
+                <surName>King</surName>
+            </individualName>
+            <organizationName>Southern Cross University, Lismore, New South Wales, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-5975-6051</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Beata</givenName>
+                <surName>Klejevskaja</surName>
+            </individualName>
+            <organizationName>Synergy SRG, Luton, Bedfordshire, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Bente B.</givenName>
+                <surName>Klitgaard</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-8509-0556</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ronell R.</givenName>
+                <surName>Klopper</surName>
+            </individualName>
+            <organizationName>Foundational Biodiversity Science Division, South African National Biodiversity Institute, Pretoria, South Africa;Department of Plant and Soil Sciences, University of Pretoria, Pretoria, South Africa</organizationName>
+            <address>
+                <country>SOUTH_AFRICA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-0948-5038</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sandra</givenName>
+                <surName>Knapp</surName>
+            </individualName>
+            <organizationName>Natural History Museum, London, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-7698-3945</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Marcus A.</givenName>
+                <surName>Koch</surName>
+            </individualName>
+            <organizationName>Centre for Organismal Studies, Biodiversity and Plant Systematics, Heidelberg University, Heidelberg, Germany</organizationName>
+            <address>
+                <country>GERMANY</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-1693-6829</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>James H.</givenName>
+                <surName>Leebens-Mack</surName>
+            </individualName>
+            <organizationName>Department of Plant Biology, University of Georgia, Athens, GA, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-4811-2231</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Frederic</givenName>
+                <surName>Lens</surName>
+            </individualName>
+            <organizationName>Naturalis Biodiversity Center, Leiden, Netherlands</organizationName>
+            <address>
+                <country>NETHERLANDS</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-5001-0149</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Christine J.</givenName>
+                <surName>Leon</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-3298-9063</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Étienne</givenName>
+                <surName>Léveillé-Bourret</surName>
+            </individualName>
+            <organizationName>Institut de Recherche en Biologie Végétale, University of Montreal, Montreal, Quebec, Canada</organizationName>
+            <address>
+                <country>CANADA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-0069-0430</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Gwilym P.</givenName>
+                <surName>Lewis</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-2599-4577</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>De-Zhu</givenName>
+                <surName>Li</surName>
+            </individualName>
+            <organizationName>Germplasm Bank of Wild Species, Kunming Institute of Botany, Chinese Academy of Sciences, Kunming, Yunnan, China</organizationName>
+            <address>
+                <country>CHINA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-4990-724X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Lan</givenName>
+                <surName>Li</surName>
+            </individualName>
+            <organizationName>CSIRO, Canberra, Australian Capital Territory, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sigrid</givenName>
+                <surName>Liede-Schumann</surName>
+            </individualName>
+            <organizationName>Department of Plant Systematics, University of Bayreuth, Bayreuth, Germany</organizationName>
+            <address>
+                <country>GERMANY</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-2707-0335</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Tatyana</givenName>
+                <surName>Livshultz</surName>
+            </individualName>
+            <organizationName>Department of Biodiversity, Earth, and Environmental Sciences, Drexel University, Philadelphia, PA, USA;Academy of Natural Science, Drexel University, Philadelphia, PA, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>David</givenName>
+                <surName>Lorence</surName>
+            </individualName>
+            <organizationName>National Tropical Botanical Garden, Kalaheo, HI, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Meng</givenName>
+                <surName>Lu</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-2921-1632</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Patricia</givenName>
+                <surName>Lu-Irving</surName>
+            </individualName>
+            <organizationName>National Herbarium of NSW, Botanic Gardens of Sydney, Mount Annan, New South Wales, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-1116-9402</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jaquelini</givenName>
+                <surName>Luber</surName>
+            </individualName>
+            <organizationName>Instituto de Pesquisas Jardim Botânico do Rio de Janeiro, Rio de Janeiro, Rio de Janeiro, Brazil</organizationName>
+            <address>
+                <country>BRAZIL</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-6662-1710</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Eve J.</givenName>
+                <surName>Lucas</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-7603-435X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Manuel</givenName>
+                <surName>Luján</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-6822-7269</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Mabel</givenName>
+                <surName>Lum</surName>
+            </individualName>
+            <organizationName>Bioplatforms Australia Ltd., Sydney, New South Wales, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Terry D.</givenName>
+                <surName>Macfarlane</surName>
+            </individualName>
+            <organizationName>Western Australian Herbarium, Department of Biodiversity, Conservation and Attractions, Kensington, Western Australia, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-7023-9231</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Carlos</givenName>
+                <surName>Magdalena</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Vidal F.</givenName>
+                <surName>Mansano</surName>
+            </individualName>
+            <organizationName>Instituto de Pesquisas Jardim Botânico do Rio de Janeiro, Rio de Janeiro, Rio de Janeiro, Brazil</organizationName>
+            <address>
+                <country>BRAZIL</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-7204-0744</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Lizo E.</givenName>
+                <surName>Masters</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Simon J.</givenName>
+                <surName>Mayo</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-1969-4984</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Kristina</givenName>
+                <surName>McColl</surName>
+            </individualName>
+            <organizationName>National Herbarium of NSW, Botanic Gardens of Sydney, Mount Annan, New South Wales, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Angela J.</givenName>
+                <surName>McDonnell</surName>
+            </individualName>
+            <organizationName>Department of Biological Sciences, Saint Cloud State University, Saint Cloud, MN, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-2549-9253</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Andrew E.</givenName>
+                <surName>McDougall</surName>
+            </individualName>
+            <organizationName>The University of Adelaide, North Terrace, South Australia, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-7713-2800</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Todd G. B.</givenName>
+                <surName>McLay</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens Victoria, Melbourne, Victoria, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-6405-8007</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Hannah</givenName>
+                <surName>McPherson</surName>
+            </individualName>
+            <organizationName>National Herbarium of NSW, Botanic Gardens of Sydney, Mount Annan, New South Wales, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-0254-4573</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Rosa I.</givenName>
+                <surName>Meneses</surName>
+            </individualName>
+            <organizationName>Instituto de Arqueología y Antropología, Universidad Católica del Norte, San Pedro de Atacama, Chile</organizationName>
+            <address>
+                <country>BOLIVIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-8779-2757</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Vincent S. F. T.</givenName>
+                <surName>Merckx</surName>
+            </individualName>
+            <organizationName>Naturalis Biodiversity Center, Leiden, Netherlands</organizationName>
+            <address>
+                <country>NETHERLANDS</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-3959-8623</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Fabián A.</givenName>
+                <surName>Michelangeli</surName>
+            </individualName>
+            <organizationName>New York Botanical Garden, Bronx, NY, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-7348-143X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>John D</givenName>
+                <surName>Mitchell</surName>
+            </individualName>
+            <organizationName>New York Botanical Garden, Bronx, NY, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Alexandre K.</givenName>
+                <surName>Monro</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-4013-3804</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Michael J.</givenName>
+                <surName>Moore</surName>
+            </individualName>
+            <organizationName>Department of Biology, Oberlin College, Oberlin, OH, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-2222-8332</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Taryn L.</givenName>
+                <surName>Mueller</surName>
+            </individualName>
+            <organizationName>Department of Ecology, Evolution, &amp; Behavior, University of Minnesota, St. Paul, MN, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-3148-4776</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Klaus</givenName>
+                <surName>Mummenhoff</surName>
+            </individualName>
+            <organizationName>Department of Biology, University of Osnabrück, Osnabrück, Germany</organizationName>
+            <address>
+                <country>GERMANY</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-8449-1593</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jérôme</givenName>
+                <surName>Munzinger</surName>
+            </individualName>
+            <organizationName>AMAP, Université Montpellier, IRD, CIRAD, CNRS, INRAE, Montpellier, France</organizationName>
+            <address>
+                <country>FRANCE</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-5300-2702</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Priscilla</givenName>
+                <surName>Muriel</surName>
+            </individualName>
+            <organizationName>Laboratorio de Ecofisiología, Escuela de Ciencias Biológicas, Pontificia Universidad Católica del Ecuador, Quito, Ecuador</organizationName>
+            <address>
+                <country>ECUADOR</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-7874-8057</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Daniel J.</givenName>
+                <surName>Murphy</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens Victoria, Melbourne, Victoria, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-8358-363X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Katharina</givenName>
+                <surName>Nargar</surName>
+            </individualName>
+            <organizationName>Australian Tropical Herbarium, James Cook University, Smithfield, Queensland, Australia;Centre for Australian National Biodiversity Research, National Research Collections Australia, CSIRO, Canberra, Australian Capital Territory, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-0459-5991</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Lars</givenName>
+                <surName>Nauheimer</surName>
+            </individualName>
+            <organizationName>Australian Tropical Herbarium, James Cook University, Smithfield, Queensland, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-2847-0966</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Francis J.</givenName>
+                <surName>Nge</surName>
+            </individualName>
+            <organizationName>State Herbarium of South Australia, Botanic Gardens and State Herbarium, Adelaide, South Australia, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-0361-8709</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Reto</givenName>
+                <surName>Nyffeler</surName>
+            </individualName>
+            <organizationName>Department of Systematic and Evolutionary Botany, University of Zürich, Zürich, Switzerland</organizationName>
+            <address>
+                <country>SWITZERLAND</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-9293-5967</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Andrés</givenName>
+                <surName>Orejuela</surName>
+            </individualName>
+            <organizationName>Royal Botanic Garden Edinburgh, Edinburgh, UK;Grupo de Investigación en Recursos Naturales Amazónicos, Instituto Tecnológico del Putumayo, Mocoa, Putumayo, Colombia</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-3511-1478</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Edgardo M.</givenName>
+                <surName>Ortiz</surName>
+            </individualName>
+            <organizationName>Plant Biodiversity, Technical University Munich, Freising, Bayern, Germany</organizationName>
+            <address>
+                <country>GERMANY</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-8052-1671</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Luis</givenName>
+                <surName>Palazzesi</surName>
+            </individualName>
+            <organizationName>Museo Argentino de Ciencias Naturales (MACN-CONICET), Buenos Aires, Argentina</organizationName>
+            <address>
+                <country>ARGENTINA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-8026-4679</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ariane Luna</givenName>
+                <surName>Peixoto</surName>
+            </individualName>
+            <organizationName>Instituto de Pesquisas Jardim Botânico do Rio de Janeiro, Rio de Janeiro, Rio de Janeiro, Brazil</organizationName>
+            <address>
+                <country>BRAZIL</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-1959-8543</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Susan K.</givenName>
+                <surName>Pell</surName>
+            </individualName>
+            <organizationName>U.S. Botanic Garden, Washington DC, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-7214-3225</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jaume</givenName>
+                <surName>Pellicer</surName>
+            </individualName>
+            <organizationName>Institut Botànic de Barcelona (IBB, CSIC-Ajuntament de Barcelona), Barcelona, Spain</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-7632-9775</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Darin S.</givenName>
+                <surName>Penneys</surName>
+            </individualName>
+            <organizationName>Department of Biology and Marine Biology, University of North Carolina Wilmington, Wilmington, NC, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-0727-2829</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Oscar A.</givenName>
+                <surName>Perez-Escobar</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Claes</givenName>
+                <surName>Persson</surName>
+            </individualName>
+            <organizationName>Department of Biological and Environmental Sciences, University of Gothenburg, Gothenburg, Sweden</organizationName>
+            <address>
+                <country>SWEDEN</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Marc</givenName>
+                <surName>Pignal</surName>
+            </individualName>
+            <organizationName>Institut de Systématique, Evolution, Biodiversité, Muséum National d’Histoire Naturelle, Paris, France</organizationName>
+            <address>
+                <country>FRANCE</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-6772-9299</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Yohan</givenName>
+                <surName>Pillon</surName>
+            </individualName>
+            <organizationName>LSTM, Université Montpellier, CIRAD, IRD, Montpellier, France</organizationName>
+            <address>
+                <country>FRANCE</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-1760-329X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>José R.</givenName>
+                <surName>Pirani</surName>
+            </individualName>
+            <organizationName>Departamento de Botânica, Instituto de Biociências, Universidade de São Paulo, São Paulo, São Paulo, Brazil</organizationName>
+            <address>
+                <country>BRAZIL</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-7984-4457</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Gregory M.</givenName>
+                <surName>Plunkett</surName>
+            </individualName>
+            <organizationName>New York Botanical Garden, Bronx, NY, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-0751-4309</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Robyn F.</givenName>
+                <surName>Powell</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ghillean T.</givenName>
+                <surName>Prance</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-5999-3591</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Carmen</givenName>
+                <surName>Puglisi</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-0304-1812</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ming</givenName>
+                <surName>Qin</surName>
+            </individualName>
+            <organizationName>South China Botanical Garden, Chinese Academy of Sciences, Guangzhou, Guangdong, China</organizationName>
+            <address>
+                <country>CHINA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Richard K.</givenName>
+                <surName>Rabeler</surName>
+            </individualName>
+            <organizationName>Department of Ecology &amp; Evolutionary Biology, University of Michigan, Ann Arbor, MI, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-6765-0353</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Paul E. J.</givenName>
+                <surName>Rees</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Matthew</givenName>
+                <surName>Renner</surName>
+            </individualName>
+            <organizationName>National Herbarium of NSW, Botanic Gardens of Sydney, Mount Annan, New South Wales, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-2286-7257</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Eric H.</givenName>
+                <surName>Roalson</surName>
+            </individualName>
+            <organizationName>School of Biological Sciences, Washington State University, Pullman, WA, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-1655-3681</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Michele</givenName>
+                <surName>Rodda</surName>
+            </individualName>
+            <organizationName>National Parks Board, Singapore Botanic Gardens, Singapore</organizationName>
+            <address>
+                <country>SINGAPORE</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-4130-6685</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Zachary S.</givenName>
+                <surName>Rogers</surName>
+            </individualName>
+            <organizationName>New Mexico State University, Las Cruces, NM, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-1136-0960</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Saba</givenName>
+                <surName>Rokni</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Rolf</givenName>
+                <surName>Rutishauser</surName>
+            </individualName>
+            <organizationName>Department of Systematic and Evolutionary Botany, University of Zürich, Zürich, Switzerland</organizationName>
+            <address>
+                <country>SWITZERLAND</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Miguel F.</givenName>
+                <surName>de Salas</surName>
+            </individualName>
+            <organizationName>Tasmanian Herbarium, University of Tasmania, Sandy Bay, Tasmania, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-7148-639X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Hanno</givenName>
+                <surName>Schaefer</surName>
+            </individualName>
+            <organizationName>Plant Biodiversity, Technical University Munich, Freising, Bayern, Germany</organizationName>
+            <address>
+                <country>GERMANY</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-7231-3987</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Rowan J.</givenName>
+                <surName>Schley</surName>
+            </individualName>
+            <organizationName>University of Exeter, Exeter, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-1532-5353</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Alexander</givenName>
+                <surName>Schmidt-Lebuhn</surName>
+            </individualName>
+            <organizationName>Centre for Australian National Biodiversity Research, National Research Collections Australia, CSIRO, Canberra, Australian Capital Territory, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-7402-8941</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Alison</givenName>
+                <surName>Shapcott</surName>
+            </individualName>
+            <organizationName>School of Science Technology and Engineering, Center for Bioinnovation, University Sunshine Coast, Queensland, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-3734-052X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ihsan</givenName>
+                <surName>Al-Shehbaz</surName>
+            </individualName>
+            <organizationName>Missouri Botanical Garden, St. Louis, MO, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-1822-4005</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Kelly A.</givenName>
+                <surName>Shepherd</surName>
+            </individualName>
+            <organizationName>Western Australian Herbarium, Department of Biodiversity, Conservation and Attractions, Kensington, Western Australia, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-1627-7891</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Mark P.</givenName>
+                <surName>Simmons</surName>
+            </individualName>
+            <organizationName>Department of Biology, Colorado State University, Fort Collins, CO, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-3896-4633</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Andre O.</givenName>
+                <surName>Simões</surName>
+            </individualName>
+            <organizationName>Departamento de Biologia Vegetal, Universidade Estadual de Campinas, Campinas, São Paulo, Brazil</organizationName>
+            <address>
+                <country>BRAZIL</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-6555-8759</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ana Rita G.</givenName>
+                <surName>Simões</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-7267-8353</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Michelle</givenName>
+                <surName>Siros</surName>
+            </individualName>
+            <organizationName>University of California - San Francisco, San Francisco, CA, USA;Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-4275-1641</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Eric C.</givenName>
+                <surName>Smidt</surName>
+            </individualName>
+            <organizationName>Departamento de Botânica, Universidade Federal do Paraná, Curitiba, Paraná, Brazil</organizationName>
+            <address>
+                <country>BRAZIL</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-1177-1682</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>James F.</givenName>
+                <surName>Smith</surName>
+            </individualName>
+            <organizationName>Department of Biological Sciences, Boise State University, Boise, ID, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Neil</givenName>
+                <surName>Snow</surName>
+            </individualName>
+            <organizationName>Pittsburg State University, Pittsburg, KS, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-8824-7259</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Douglas E.</givenName>
+                <surName>Soltis</surName>
+            </individualName>
+            <organizationName>Florida Museum of Natural History, University of Florida, Gainesville, FL, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Pamela S.</givenName>
+                <surName>Soltis</surName>
+            </individualName>
+            <organizationName>Florida Museum of Natural History, University of Florida, Gainesville, FL, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-9310-8659</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Robert J.</givenName>
+                <surName>Soreng</surName>
+            </individualName>
+            <organizationName>Smithsonian Institution, Washington DC, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-8358-4915</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Cynthia A.</givenName>
+                <surName>Sothers</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Julian R.</givenName>
+                <surName>Starr</surName>
+            </individualName>
+            <organizationName>Department of Biology, University of Ottawa, Ottawa, Ontario, Canada</organizationName>
+            <address>
+                <country>CANADA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Peter F.</givenName>
+                <surName>Stevens</surName>
+            </individualName>
+            <organizationName>Missouri Botanical Garden, St. Louis, MO, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Shannon C. K.</givenName>
+                <surName>Straub</surName>
+            </individualName>
+            <organizationName>Hobart and William Smith Colleges, Geneva, NY, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-7506-9043</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Lena</givenName>
+                <surName>Struwe</surName>
+            </individualName>
+            <organizationName>Rutgers University, New Brunswick, NJ, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-6074-5758</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jennifer M.</givenName>
+                <surName>Taylor</surName>
+            </individualName>
+            <organizationName>CSIRO, Black Mountain, Canberra, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-4231-0181</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ian R. H.</givenName>
+                <surName>Telford</surName>
+            </individualName>
+            <organizationName>Botany and N.C.W. Beadle Herbarium, University of New England, New South Wales, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Andrew H.</givenName>
+                <surName>Thornhill</surName>
+            </individualName>
+            <organizationName>Botany and N.C.W. Beadle Herbarium, University of New England, New South Wales, Australia;State Herbarium of South Australia, Botanic Gardens and State Herbarium, Adelaide, South Australia, Australia;School of Biological Sciences, The University of Adelaide, Adelaide, South Australia, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-0325-5725</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ifeanna</givenName>
+                <surName>Tooth</surName>
+            </individualName>
+            <organizationName>National Herbarium of NSW, Botanic Gardens of Sydney, Mount Annan, New South Wales, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Anna</givenName>
+                <surName>Trias-Blasi</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-9745-3222</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Frank</givenName>
+                <surName>Udovicic</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens Victoria, Melbourne, Victoria, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-1697-8444</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Timothy M. A.</givenName>
+                <surName>Utteridge</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-2823-0337</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jose C.</givenName>
+                <surName>Del Valle</surName>
+            </individualName>
+            <organizationName>Departamento de Biología Vegetal y Ecología, Facultad de Biología, Universidad de Sevilla, Seville, Spain</organizationName>
+            <address>
+                <country>SPAIN</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-6023-6208</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>G. Anthony</givenName>
+                <surName>Verboom</surName>
+            </individualName>
+            <organizationName>Department of Biological Sciences and Bolus Herbarium, University of Cape Town, Cape Town, South Africa</organizationName>
+            <address>
+                <country>SOUTH_AFRICA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-1363-9781</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Helen P.</givenName>
+                <surName>Vonow</surName>
+            </individualName>
+            <organizationName>State Herbarium of South Australia, Botanic Gardens and State Herbarium, Adelaide, South Australia, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-3507-4101</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Maria S.</givenName>
+                <surName>Vorontsova</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-0899-1120</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jurriaan M.</givenName>
+                <surName>de Vos</surName>
+            </individualName>
+            <organizationName>Department of Environmental Sciences - Botany, University of Basel, Basel, Switzerland</organizationName>
+            <address>
+                <country>SWITZERLAND</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-6428-7774</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Noor</givenName>
+                <surName>Al-Wattar</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Michelle</givenName>
+                <surName>Waycott</surName>
+            </individualName>
+            <organizationName>School of Biological Sciences, The University of Adelaide, Adelaide, South Australia, Australia;State Herbarium of South Australia, Botanic Gardens and State Herbarium, Adelaide, South Australia, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-0822-0564</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Cassiano A. D.</givenName>
+                <surName>Welker</surName>
+            </individualName>
+            <organizationName>Instituto de Biologia, Universidade Federal de Uberlândia, Uberlândia, Minas Gerais, Brazil</organizationName>
+            <address>
+                <country>BRAZIL</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-6347-341X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Adam J.</givenName>
+                <surName>White</surName>
+            </individualName>
+            <organizationName>Australian National Herbarium, Centre for Australian National Biodiversity Research, National Research Collections Australia, CSIRO, Canberra, Australian Capital Territory, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jan J.</givenName>
+                <surName>Wieringa</surName>
+            </individualName>
+            <organizationName>Naturalis Biodiversity Center, Leiden, Netherlands</organizationName>
+            <address>
+                <country>NETHERLANDS</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-0566-372X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Luis T.</givenName>
+                <surName>Williamson</surName>
+            </individualName>
+            <organizationName>The University of Adelaide, North Terrace, South Australia, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-0172-6773</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Trevor C.</givenName>
+                <surName>Wilson</surName>
+            </individualName>
+            <organizationName>National Herbarium of NSW, Botanic Gardens of Sydney, Mount Annan, New South Wales, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-9026-0521</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sin Yeng</givenName>
+                <surName>Wong</surName>
+            </individualName>
+            <organizationName>Institute of Biodiversity And Environmental Conservation, Universiti Malaysia Sarawak, Samarahan, Sarawak, Malaysia</organizationName>
+            <address>
+                <country>MALAYSIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-4042-9672</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Lisa A.</givenName>
+                <surName>Woods</surName>
+            </individualName>
+            <organizationName>National Herbarium of NSW, Botanic Gardens of Sydney, Mount Annan, New South Wales, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Roseina</givenName>
+                <surName>Woods</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Stuart</givenName>
+                <surName>Worboys</surName>
+            </individualName>
+            <organizationName>Australian Tropical Herbarium, James Cook University, Smithfield, Queensland, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-6706-4509</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Martin</givenName>
+                <surName>Xanthos</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ya</givenName>
+                <surName>Yang</surName>
+            </individualName>
+            <organizationName>University of Minnesota-Twin Cities, St. Paul, MN, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-6221-0984</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Yu-Xiao</givenName>
+                <surName>Zhang</surName>
+            </individualName>
+            <organizationName>Southwest Forestry University, Kunming, Yunnan, China</organizationName>
+            <address>
+                <country>CHINA</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Meng-Yuan</givenName>
+                <surName>Zhou</surName>
+            </individualName>
+            <organizationName>Germplasm Bank of Wild Species, Kunming Institute of Botany, Chinese Academy of Sciences, Kunming, Yunnan, China</organizationName>
+            <address>
+                <country>CHINA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-1492-8494</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sue</givenName>
+                <surName>Zmarzty</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Fernando O.</givenName>
+                <surName>Zuloaga</surName>
+            </individualName>
+            <organizationName>Instituto de Botánica Darwinion, San Isidro, Buenos Aires, Argentina</organizationName>
+            <address>
+                <country>ARGENTINA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-2794-539X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Alexandre</givenName>
+                <surName>Antonelli</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK;Department of Biological and Environmental Sciences, University of Gothenburg, Gothenburg, Sweden;Gothenburg Global Biodiversity Centre, University of Gothenburg, Gothenburg, Sweden;Department of Biology, University of Oxford, Oxford, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-1842-9297</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sidonie</givenName>
+                <surName>Bellot</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-6355-237X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Darren M.</givenName>
+                <surName>Crayn</surName>
+            </individualName>
+            <organizationName>Australian Tropical Herbarium, James Cook University, Smithfield, Queensland, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-6614-4216</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Olwen M.</givenName>
+                <surName>Grace</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK;Royal Botanic Garden Edinburgh, Edinburgh, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-1431-2761</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Paul J.</givenName>
+                <surName>Kersey</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-7054-800X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ilia J.</givenName>
+                <surName>Leitch</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-3837-8186</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Hervé</givenName>
+                <surName>Sauquet</surName>
+            </individualName>
+            <organizationName>National Herbarium of NSW, Botanic Gardens of Sydney, Mount Annan, New South Wales, Australia</organizationName>
+            <address>
+                <country>AUSTRALIA</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-8305-3236</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Stephen A.</givenName>
+                <surName>Smith</surName>
+            </individualName>
+            <organizationName>Department of Ecology &amp; Evolutionary Biology, University of Michigan, Ann Arbor, MI, USA</organizationName>
+            <address>
+                <country>UNITED_STATES</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0003-2035-9531</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Wolf L.</givenName>
+                <surName>Eiserhardt</surName>
+            </individualName>
+            <organizationName>Department of Biology, Aarhus University, Aarhus C, Denmark;Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>DENMARK</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-8136-5233</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Félix</givenName>
+                <surName>Forest</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0002-2004-433X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>William J.</givenName>
+                <surName>Baker</surName>
+            </individualName>
+            <organizationName>Royal Botanic Gardens, Kew, Richmond, UK</organizationName>
+            <address>
+                <country>UNITED_KINGDOM</country>
+            </address>
+            <userId directory="http://orcid.org/">0000-0001-6727-1831</userId>
+        </creator>
+        <language>ENGLISH</language>
+        <abstract>
+            Angiosperms are the cornerstone of most terrestrial ecosystems and human livelihoods. A robust understanding of angiosperm evolution is required to explain their rise to ecological dominance. So far, the angiosperm tree of life has been determined primarily by means of analyses of the plastid genome. Many studies have drawn on this foundational work, such as classification and first insights into angiosperm diversification since their Mesozoic origins. However, the limited and biased sampling of both taxa and genomes undermines confidence in the tree and its implications. Here, we build the tree of life for almost 8,000 (about 60%) angiosperm genera using a standardized set of 353 nuclear genes. This 15-fold increase in genus-level sampling relative to comparable nuclear studies provides a critical test of earlier results and brings notable change to key groups, especially in rosids, while substantiating many previously predicted relationships. Scaling this tree to time using 200 fossils, we discovered that early angiosperm evolution was characterized by high gene tree conflict and explosive diversification, giving rise to more than 80% of extant angiosperm orders. Steady diversification ensued through the remaining Mesozoic Era until rates resurged in the Cenozoic Era, concurrent with decreasing global temperatures and tightly linked with gene tree conflict. Taken together, our extensive sampling combined with advanced phylogenomic methods shows the deep history and full complexity in the evolution of a megadiverse clade.
+        </abstract>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://hosted-datasets.gbif.org/phylogenetic/bigtree.zip</url>
+            </online>
+        </distribution>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:39Z</dateStamp>
+                <citation>Zuntini A R, Carruthers T, Maurin O, Bailey P C, Leempoel K, Brewer G E, Epitawalage N, Françoso E, Gallego-Paramo B, McGinnie C, Negrão R, Roy S R, Simpson L, Toledo Romero E, Barber V M A, Botigué L, Clarkson J J, Cowan R S, Dodsworth S, Johnson M G, Kim J T, Pokorny L, Wickett N J, Antar G M, DeBolt L, Gutierrez K, Hendriks K P, Hoewener A, Hu A, Joyce E M, Kikuchi I A B S, Larridon I, Larson D A, de Lírio E J, Liu J, Malakasi P, Przelomska N A S, Shah T, Viruel J, Allnutt T R, Ameka G K, Andrew R L, Appelhans M S, Arista M, Ariza M J, Arroyo J, Arthan W, Bachelier J B, Bailey C D, Barnes H F, Barrett M D, Barrett R L, Bayer R J, Bayly M J, Biffin E, Biggs N, Birch J L, Bogarín D, Borosova R, Bowles A M C, Boyce P C, Bramley G L C, Briggs M, Broadhurst L, Brown G K, Bruhl J J, Bruneau A, Buerki S, Burns E, Byrne M, Cable S, Calladine A, Callmander M W, Cano Á, Cantrill D J, Cardinal-McTeague W M, Carlsen M M, Carruthers A J A, de Castro Mateo A, Chase M W, Chatrou L W, Cheek M, Chen S, Christenhusz M J M, Christin P, Clements M A, Coffey S C, Conran J G, Cornejo X, Couvreur T L P, Cowie I D, Csiba L, Darbyshire I, Davidse G, Davies N M J, Davis A P, van Dijk K, Downie S R, Duretto M F, Duvall M R, Edwards S L, Eggli U, Erkens R H J, Escudero M, de la Estrella M, Fabriani F, Fay M F, Ferreira P D L, Ficinski S Z, Fowler R M, Frisby S, Fu L, Fulcher T, Galbany-Casals M, Gardner E M, German D A, Giaretta A, Gibernau M, Gillespie L J, González C C, Goyder D J, Graham S W, Grall A, Green L, Gunn B F, Gutiérrez D G, Hackel J, Haevermans T, Haigh A, Hall J C, Hall T, Harrison M J, Hatt S A, Hidalgo O, Hodkinson T R, Holmes G D, Hopkins H C F, Jackson C J, James S A, Jobson R W, Kadereit G, Kahandawala I M, Kainulainen K, Kato M, Kellogg E A, King G J, Klejevskaja B, Klitgaard B B, Klopper R R, Knapp S, Koch M A, Leebens-Mack J H, Lens F, Leon C J, Léveillé-Bourret É, Lewis G P, Li D, Li L, Liede-Schumann S, Livshultz T, Lorence D, Lu M, Lu-Irving P, Luber J, Lucas E J, Luján M, Lum M, Macfarlane T D, Magdalena C, Mansano V F, Masters L E, Mayo S J, McColl K, McDonnell A J, McDougall A E, McLay T G B, McPherson H, Meneses R I, Merckx V S F T, Michelangeli F A, Mitchell J D, Monro A K, Moore M J, Mueller T L, Mummenhoff K, Munzinger J, Muriel P, Murphy D J, Nargar K, Nauheimer L, Nge F J, Nyffeler R, Orejuela A, Ortiz E M, Palazzesi L, Peixoto A L, Pell S K, Pellicer J, Penneys D S, Perez-Escobar O A, Persson C, Pignal M, Pillon Y, Pirani J R, Plunkett G M, Powell R F, Prance G T, Puglisi C, Qin M, Rabeler R K, Rees P E J, Renner M, Roalson E H, Rodda M, Rogers Z S, Rokni S, Rutishauser R, de Salas M F, Schaefer H, Schley R J, Schmidt-Lebuhn A, Shapcott A, Al-Shehbaz I, Shepherd K A, Simmons M P, Simões A O, Simões A R G, Siros M, Smidt E C, Smith J F, Snow N, Soltis D E, Soltis P S, Soreng R J, Sothers C A, Starr J R, Stevens P F, Straub S C K, Struwe L, Taylor J M, Telford I R H, Thornhill A H, Tooth I, Trias-Blasi A, Udovicic F, Utteridge T M A, Del Valle J C, Verboom G A, Vonow H P, Vorontsova M S, de Vos J M, Al-Wattar N, Waycott M, Welker C A D, White A J, Wieringa J J, Williamson L T, Wilson T C, Wong S Y, Woods L A, Woods R, Worboys S, Xanthos M, Yang Y, Zhang Y, Zhou M, Zmarzty S, Zuloaga F O, Antonelli A, Bellot S, Crayn D M, Grace O M, Kersey P J, Leitch I J, Sauquet H, Smith S A, Eiserhardt W L, Forest F, Baker W J. Phylogenomics and the rise of the angiosperms. Royal Botanic Gardens, Kew. Occurrence dataset https://doi.org/10.15468/4njn8b accessed via GBIF.org on 2026-11-26.</citation>
+                <bibliography>
+                <citation identifier="DOI:10.1038/s41586-024-07324-0">Zuntini, A.R., Carruthers, T., Maurin, O. et al. Phylogenomics and the rise of the angiosperms. Nature (2024).</citation>
+                </bibliography>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

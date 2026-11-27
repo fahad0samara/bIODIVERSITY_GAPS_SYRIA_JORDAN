@@ -1,0 +1,35 @@
+{
+  "phase": 20,
+  "checks": {
+    "site_rows_57": true,
+    "taxon_pair_unique": true,
+    "linked_pair_unique": true,
+    "linked_count_matches": true,
+    "site_occurrence_sum_matches": true,
+    "taxa_pair_count_matches": true,
+    "upstream_manifests_valid": true
+  },
+  "upstream_integrity": {
+    "phase13": {
+      "entries": 11,
+      "failures": 0,
+      "bad_paths": []
+    },
+    "phase18": {
+      "entries": 10,
+      "failures": 0,
+      "bad_paths": []
+    },
+    "phase19": {
+      "entries": 15,
+      "failures": 0,
+      "bad_paths": []
+    }
+  },
+  "site_count": 57,
+  "site_taxon_pairs": 3396,
+  "linked_occurrence_rows": 8495,
+  "pass": true,
+  "manifest_entries": 11,
+  "manifest_failures": []
+}

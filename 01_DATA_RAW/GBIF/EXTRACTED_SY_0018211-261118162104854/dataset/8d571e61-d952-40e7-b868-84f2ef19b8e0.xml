@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="8d571e61-d952-40e7-b868-84f2ef19b8e0"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/a3e4xp</alternateIdentifier>
+        <alternateIdentifier>313793</alternateIdentifier>
+        <alternateIdentifier>4862AF722B228634C05EFFB2FFB1C230</alternateIdentifier>
+        <title>On some western Palaearctic species of the genus Omalium Gravenhorst, 1802 (Coleoptera: Omaliinae: Omaliini)</title>
+        <creator>
+            <individualName>
+                <givenName>Alexey V.</givenName>
+                <surName>Shavrin</surName>
+            </individualName>
+            <electronicMailAddress>ashavrin@hotmail.com</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-6487-4530</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>plazi</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Magnolia Press</organizationName>
+            <address>
+                <deliveryPoint>St. Lukes 1346</deliveryPoint>
+                <city>Auckland</city>
+                <country>NEW_ZEALAND</country>
+            </address>
+            <electronicMailAddress>magnolia@mapress.com</electronicMailAddress>
+            <onlineUrl>https://www.mapress.com/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2025-12-12
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Shavrin, Alexey V. (2025): On some western Palaearctic species of the genus Omalium Gravenhorst, 1802 (Coleoptera: Omaliinae: Omaliini). Zootaxa 5729 (1): 188-200, DOI: 10.11646/zootaxa.5729.1.9, URL: https://doi.org/10.11646/zootaxa.5729.1.9</para><para>Abstract</para><para>Taxonomic and faunistic notes for 13 species of the genus Omalium Gravenhorst, 1802 of the western Palaearctic region are provided. Two species are redescribed and illustrated: North European O. muensteri Bernhauer, 1901 and Iberian O. asturicum Fauvel, 1900. Two new synonymies are proposed: O. allardi Fairmaire &amp; Brisout de Barneville, 1859 &amp;#61; O. vaulogeri Fauvel, 1905 syn. nov., and O. funebre Fauvel, 1871 &amp;#61; O. deubeli Bernhauer, 1915 syn. nov. Lectotypes for O. muensteri and O. deubeli are designated. The habitus of the types of O. vaulogeri and O. deubeli, and, in addition, the aedeagus of the holotype of O. vaulogeri are illustrated. The aedeagus of O. muensteri is illustrated for the first time. First records are provided for the following eight species: O. asturicum from Badajos, Málaga and Granada (Spain), O. funebre from Moldavia, O. italicum Bernhauer, 1902 from Algeria, O. rugatum Mulsant &amp; Rey, 1880 from Crimea (Ukraine), and Bolu and Ordu (Turkey), O. wunderlei Zanetti, 2002 from Izmir, Bolu, Niğde and Van (Turkey), O. cinnamomeum Kraatz, 1857 from Bulgaria, Hatay (Turkey), Lebanon and Syria, O. falsum Eppelsheim, 1889 from Tehran (Iran), and O. rivulare (Paykull, 1789) from Ordu, Yozgat, Tokat and Van (Turkey).</para>
+        </abstract>
+        <keywordSet>
+            <keyword>rove beetles</keyword>
+            <keyword>West Asia</keyword>
+            <keyword>lectotypes</keyword>
+            <keyword>fauna</keyword>
+            <keyword>Europe</keyword>
+            <keyword>redescriptions</keyword>
+            <keyword>North Africa</keyword>
+            <keyword>taxonomy</keyword>
+            <keyword>Mediterranean Region</keyword>
+            <keyword>distribution</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/4862AF722B228634C05EFFB2FFB1C230</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/4862AF722B228634C05EFFB2FFB1C230.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:57Z</dateStamp>
+                <citation>Shavrin A V, plazi (2025). On some western Palaearctic species of the genus Omalium Gravenhorst, 1802 (Coleoptera: Omaliinae: Omaliini). Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.15468/a3e4xp accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

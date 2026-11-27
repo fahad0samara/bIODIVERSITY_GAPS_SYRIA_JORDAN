@@ -1,0 +1,22 @@
+{
+  "phase": 53,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "checks": {
+    "public_fts_endpoint_http200": true,
+    "focused_fts_followup_completed": true,
+    "catalogue_search_completed": true,
+    "target_specimen_label_recovered": false,
+    "exact_catalogue_hits_adjudicated_as_false_positives": true,
+    "upstream_manifest_hashes_all_pass": true,
+    "no_upstream_files_modified": true,
+    "no_specimen_or_geospatial_decisions_changed": true,
+    "no_external_contact_sent": true
+  },
+  "upstream_files_audited": 84,
+  "upstream_failures": 0,
+  "limitations": [
+    "Search coverage limited to publicly indexed text and reachable endpoints.",
+    "No result does not prove original labels, unpublished images or analog records are absent.",
+    "FTS OCR numeric matches are noisy and not specimen-level evidence."
+  ]
+}

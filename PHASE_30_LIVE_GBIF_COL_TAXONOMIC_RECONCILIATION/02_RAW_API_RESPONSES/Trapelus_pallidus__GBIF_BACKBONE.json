@@ -1,0 +1,2810 @@
+{
+  "name": "Trapelus pallidus",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Trapelus+pallidus&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:38:01.744941+00:00",
+  "response": {
+    "usage": {
+      "key": "7236949",
+      "name": "Trapelus Cuvier, 1817",
+      "canonicalName": "Trapelus",
+      "authorship": "Cuvier, 1817",
+      "rank": "GENUS",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Trapelus</i> Cuvier, 1817"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "44",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "11592253",
+        "name": "Squamata",
+        "rank": "CLASS"
+      },
+      {
+        "key": "9199",
+        "name": "Agamidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "7236949",
+        "name": "Trapelus",
+        "rank": "GENUS"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "HIGHERRANK",
+      "confidence": 94,
+      "note": "Similarity: name=100; classification=-2; rank=0; status=1; score=99; nextMatch=3",
+      "timeTaken": 10,
+      "alternatives": [
+        {
+          "usage": {
+            "key": "5787132",
+            "name": "Tragulus pallidus Miller, 1901",
+            "canonicalName": "Tragulus pallidus",
+            "authorship": "Miller, 1901",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Tragulus",
+            "specificEpithet": "pallidus",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Tragulus</i> <i>pallidus</i> Miller, 1901"
+          },
+          "acceptedUsage": {
+            "key": "7261464",
+            "name": "Tragulus kanchil (Raffles, 1821)",
+            "canonicalName": "Tragulus kanchil",
+            "authorship": "(Raffles, 1821)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Tragulus",
+            "specificEpithet": "kanchil",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Tragulus</i> <i>kanchil</i> (Raffles, 1821)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "359",
+              "name": "Mammalia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "731",
+              "name": "Artiodactyla",
+              "rank": "ORDER"
+            },
+            {
+              "key": "9672",
+              "name": "Tragulidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2441231",
+              "name": "Tragulus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "7261464",
+              "name": "Tragulus kanchil",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 74,
+            "note": "Similarity: name=65; authorship=0; classification=-2; rank=6; status=0; score=69; singleMatch=5",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true
+        },
+        {
+          "usage": {
+            "key": "3238516",
+            "name": "Trapelus Kaup, 1827",
+            "canonicalName": "Trapelus",
+            "authorship": "Kaup, 1827",
+            "rank": "GENUS",
+            "code": "ZOOLOGICAL",
+            "status": "PROVISIONALLY_ACCEPTED",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> Kaup, 1827"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "3238516",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "EXACT",
+            "confidence": 90,
+            "note": "Similarity: name=100; classification=-2; rank=0; status=-5; score=93",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "9204508",
+            "name": "Trapelus agilis (Olivier, 1807)",
+            "canonicalName": "Trapelus agilis",
+            "authorship": "(Olivier, 1807)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "agilis",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>agilis</i> (Olivier, 1807)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "9204508",
+              "name": "Trapelus agilis",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "LEAST_CONCERN",
+              "statusCode": "LC",
+              "sourceId": "164600"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "7190371",
+            "name": "Trapelus agilis agilis (Olivier, 1807)",
+            "canonicalName": "Trapelus agilis agilis",
+            "authorship": "(Olivier, 1807)",
+            "rank": "SUBSPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "agilis",
+            "infraspecificEpithet": "agilis",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>agilis</i> <i>agilis</i> (Olivier, 1807)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "9204508",
+              "name": "Trapelus agilis",
+              "rank": "SPECIES"
+            },
+            {
+              "key": "7190371",
+              "name": "Trapelus agilis agilis",
+              "rank": "SUBSPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "6160090",
+            "name": "Trapelus agilis isolepis (Boulenger, 1885)",
+            "canonicalName": "Trapelus agilis isolepis",
+            "authorship": "(Boulenger, 1885)",
+            "rank": "SUBSPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "agilis",
+            "infraspecificEpithet": "isolepis",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>agilis</i> <i>isolepis</i> (Boulenger, 1885)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "9204508",
+              "name": "Trapelus agilis",
+              "rank": "SPECIES"
+            },
+            {
+              "key": "6160090",
+              "name": "Trapelus agilis isolepis",
+              "rank": "SUBSPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "6160089",
+            "name": "Trapelus agilis khuzistanensis Rastegar-Pouyani, 1999",
+            "canonicalName": "Trapelus agilis khuzistanensis",
+            "authorship": "Rastegar-Pouyani, 1999",
+            "rank": "SUBSPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "agilis",
+            "infraspecificEpithet": "khuzistanensis",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>agilis</i> <i>khuzistanensis</i> Rastegar-Pouyani, 1999"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "9204508",
+              "name": "Trapelus agilis",
+              "rank": "SPECIES"
+            },
+            {
+              "key": "6160089",
+              "name": "Trapelus agilis khuzistanensis",
+              "rank": "SUBSPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "6160088",
+            "name": "Trapelus agilis pakistanensis Rastegar-Pouyani, 1999",
+            "canonicalName": "Trapelus agilis pakistanensis",
+            "authorship": "Rastegar-Pouyani, 1999",
+            "rank": "SUBSPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "agilis",
+            "infraspecificEpithet": "pakistanensis",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>agilis</i> <i>pakistanensis</i> Rastegar-Pouyani, 1999"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "9204508",
+              "name": "Trapelus agilis",
+              "rank": "SPECIES"
+            },
+            {
+              "key": "6160088",
+              "name": "Trapelus agilis pakistanensis",
+              "rank": "SUBSPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "8392187",
+            "name": "Trapelus agnetae (Werner, 1929)",
+            "canonicalName": "Trapelus agnetae",
+            "authorship": "(Werner, 1929)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "agnetae",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>agnetae</i> (Werner, 1929)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "8392187",
+              "name": "Trapelus agnetae",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "LEAST_CONCERN",
+              "statusCode": "LC",
+              "sourceId": "203802"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "7394750",
+            "name": "Trapelus bibronii Fitzinger, 1843",
+            "canonicalName": "Trapelus bibronii",
+            "authorship": "Fitzinger, 1843",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "bibronii",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>bibronii</i> Fitzinger, 1843"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "7394750",
+              "name": "Trapelus bibronii",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "7629469",
+            "name": "Trapelus boehmei Wagner, Melville, Wilms & Schmitz, 2011",
+            "canonicalName": "Trapelus boehmei",
+            "authorship": "Wagner, Melville, Wilms & Schmitz, 2011",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "boehmei",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>boehmei</i> Wagner, Melville, Wilms & Schmitz, 2011"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "7629469",
+              "name": "Trapelus boehmei",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "LEAST_CONCERN",
+              "statusCode": "LC",
+              "sourceId": "203803"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "5225954",
+            "name": "Trapelus flavimaculatus Rüppell, 1835",
+            "canonicalName": "Trapelus flavimaculatus",
+            "authorship": "Rüppell, 1835",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "flavimaculatus",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>flavimaculatus</i> Rüppell, 1835"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5225954",
+              "name": "Trapelus flavimaculatus",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "LEAST_CONCERN",
+              "statusCode": "LC",
+              "sourceId": "198524"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "5225944",
+            "name": "Trapelus lessonae (De Filippi, 1865)",
+            "canonicalName": "Trapelus lessonae",
+            "authorship": "(De Filippi, 1865)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "lessonae",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>lessonae</i> (De Filippi, 1865)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5225944",
+              "name": "Trapelus lessonae",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "LEAST_CONCERN",
+              "statusCode": "LC",
+              "sourceId": "164690"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "5225925",
+            "name": "Trapelus megalonyx Günther, 1864",
+            "canonicalName": "Trapelus megalonyx",
+            "authorship": "Günther, 1864",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "megalonyx",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>megalonyx</i> Günther, 1864"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5225925",
+              "name": "Trapelus megalonyx",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "LEAST_CONCERN",
+              "statusCode": "LC",
+              "sourceId": "164588"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "5225930",
+            "name": "Trapelus mutabilis (Merrem, 1820)",
+            "canonicalName": "Trapelus mutabilis",
+            "authorship": "(Merrem, 1820)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "mutabilis",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>mutabilis</i> (Merrem, 1820)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5225930",
+              "name": "Trapelus mutabilis",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "LEAST_CONCERN",
+              "statusCode": "LC",
+              "sourceId": "198525"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "9139499",
+            "name": "Trapelus mutabilis mutabilis (Merrem, 1820)",
+            "canonicalName": "Trapelus mutabilis mutabilis",
+            "authorship": "(Merrem, 1820)",
+            "rank": "SUBSPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "mutabilis",
+            "infraspecificEpithet": "mutabilis",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>mutabilis</i> <i>mutabilis</i> (Merrem, 1820)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5225930",
+              "name": "Trapelus mutabilis",
+              "rank": "SPECIES"
+            },
+            {
+              "key": "9139499",
+              "name": "Trapelus mutabilis mutabilis",
+              "rank": "SUBSPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "8911452",
+            "name": "Trapelus mutabilis pallidus (Reuss, 1834)",
+            "canonicalName": "Trapelus mutabilis pallidus",
+            "authorship": "(Reuss, 1834)",
+            "rank": "SUBSPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "mutabilis",
+            "infraspecificEpithet": "pallidus",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>mutabilis</i> <i>pallidus</i> (Reuss, 1834)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5225930",
+              "name": "Trapelus mutabilis",
+              "rank": "SPECIES"
+            },
+            {
+              "key": "8911452",
+              "name": "Trapelus mutabilis pallidus",
+              "rank": "SUBSPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "8751590",
+            "name": "Trapelus mutabilis poppeki Wagner, Melville, Wilms & Schmitz, 2011",
+            "canonicalName": "Trapelus mutabilis poppeki",
+            "authorship": "Wagner, Melville, Wilms & Schmitz, 2011",
+            "rank": "SUBSPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "mutabilis",
+            "infraspecificEpithet": "poppeki",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>mutabilis</i> <i>poppeki</i> Wagner, Melville, Wilms & Schmitz, 2011"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5225930",
+              "name": "Trapelus mutabilis",
+              "rank": "SPECIES"
+            },
+            {
+              "key": "8751590",
+              "name": "Trapelus mutabilis poppeki",
+              "rank": "SUBSPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "5225921",
+            "name": "Trapelus persicus (Blanford, 1881)",
+            "canonicalName": "Trapelus persicus",
+            "authorship": "(Blanford, 1881)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "persicus",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>persicus</i> (Blanford, 1881)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5225921",
+              "name": "Trapelus persicus",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "6160093",
+            "name": "Trapelus persicus fieldii (Haas & Werner, 1969)",
+            "canonicalName": "Trapelus persicus fieldii",
+            "authorship": "(Haas & Werner, 1969)",
+            "rank": "SUBSPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "persicus",
+            "infraspecificEpithet": "fieldii",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>persicus</i> <i>fieldii</i> (Haas & Werner, 1969)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5225921",
+              "name": "Trapelus persicus",
+              "rank": "SPECIES"
+            },
+            {
+              "key": "6160093",
+              "name": "Trapelus persicus fieldii",
+              "rank": "SUBSPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "6160080",
+            "name": "Trapelus persicus persicus (Blanford, 1881)",
+            "canonicalName": "Trapelus persicus persicus",
+            "authorship": "(Blanford, 1881)",
+            "rank": "SUBSPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "persicus",
+            "infraspecificEpithet": "persicus",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>persicus</i> <i>persicus</i> (Blanford, 1881)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5225921",
+              "name": "Trapelus persicus",
+              "rank": "SPECIES"
+            },
+            {
+              "key": "6160080",
+              "name": "Trapelus persicus persicus",
+              "rank": "SUBSPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "5225937",
+            "name": "Trapelus rubrigularis Blanford, 1875",
+            "canonicalName": "Trapelus rubrigularis",
+            "authorship": "Blanford, 1875",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "rubrigularis",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>rubrigularis</i> Blanford, 1875"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5225937",
+              "name": "Trapelus rubrigularis",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "DATA_DEFICIENT",
+              "statusCode": "DD",
+              "sourceId": "164727"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "9780750",
+            "name": "Trapelus ruderatus (Olivier, 1804)",
+            "canonicalName": "Trapelus ruderatus",
+            "authorship": "(Olivier, 1804)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "ruderatus",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>ruderatus</i> (Olivier, 1804)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "9780750",
+              "name": "Trapelus ruderatus",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "LEAST_CONCERN",
+              "statusCode": "LC",
+              "sourceId": "164567"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "9623926",
+            "name": "Trapelus ruderatus fieldii (Haas & Werner, 1969)",
+            "canonicalName": "Trapelus ruderatus fieldii",
+            "authorship": "(Haas & Werner, 1969)",
+            "rank": "SUBSPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "ruderatus",
+            "infraspecificEpithet": "fieldii",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>ruderatus</i> <i>fieldii</i> (Haas & Werner, 1969)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "9780750",
+              "name": "Trapelus ruderatus",
+              "rank": "SPECIES"
+            },
+            {
+              "key": "9623926",
+              "name": "Trapelus ruderatus fieldii",
+              "rank": "SUBSPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "7062147",
+            "name": "Trapelus ruderatus ruderatus",
+            "canonicalName": "Trapelus ruderatus ruderatus",
+            "rank": "SUBSPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "ruderatus",
+            "infraspecificEpithet": "ruderatus",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>ruderatus</i> <i>ruderatus</i>"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "9780750",
+              "name": "Trapelus ruderatus",
+              "rank": "SPECIES"
+            },
+            {
+              "key": "7062147",
+              "name": "Trapelus ruderatus ruderatus",
+              "rank": "SUBSPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "5225915",
+            "name": "Trapelus sanguinolentus (Pallas, 1814)",
+            "canonicalName": "Trapelus sanguinolentus",
+            "authorship": "(Pallas, 1814)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "sanguinolentus",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>sanguinolentus</i> (Pallas, 1814)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5225915",
+              "name": "Trapelus sanguinolentus",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "LEAST_CONCERN",
+              "statusCode": "LC",
+              "sourceId": "164777"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "6160086",
+            "name": "Trapelus sanguinolentus aralensis (Lichtenstein, 1823)",
+            "canonicalName": "Trapelus sanguinolentus aralensis",
+            "authorship": "(Lichtenstein, 1823)",
+            "rank": "SUBSPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "sanguinolentus",
+            "infraspecificEpithet": "aralensis",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>sanguinolentus</i> <i>aralensis</i> (Lichtenstein, 1823)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5225915",
+              "name": "Trapelus sanguinolentus",
+              "rank": "SPECIES"
+            },
+            {
+              "key": "6160086",
+              "name": "Trapelus sanguinolentus aralensis",
+              "rank": "SUBSPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "7190370",
+            "name": "Trapelus sanguinolentus sanguinolentus (Pallas, 1827)",
+            "canonicalName": "Trapelus sanguinolentus sanguinolentus",
+            "authorship": "(Pallas, 1827)",
+            "rank": "SUBSPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "sanguinolentus",
+            "infraspecificEpithet": "sanguinolentus",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>sanguinolentus</i> <i>sanguinolentus</i> (Pallas, 1827)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5225915",
+              "name": "Trapelus sanguinolentus",
+              "rank": "SPECIES"
+            },
+            {
+              "key": "7190370",
+              "name": "Trapelus sanguinolentus sanguinolentus",
+              "rank": "SUBSPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "5225939",
+            "name": "Trapelus savignii (Duméril & Bibron, 1837)",
+            "canonicalName": "Trapelus savignii",
+            "authorship": "(Duméril & Bibron, 1837)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "savignii",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>savignii</i> (Duméril & Bibron, 1837)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5225939",
+              "name": "Trapelus savignii",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NEAR_THREATENED",
+              "statusCode": "NT",
+              "sourceId": "61587"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "7747868",
+            "name": "Trapelus schmitzi Wagner & Böhme, 2006",
+            "canonicalName": "Trapelus schmitzi",
+            "authorship": "Wagner & Böhme, 2006",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "schmitzi",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>schmitzi</i> Wagner & Böhme, 2006"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "7747868",
+              "name": "Trapelus schmitzi",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "DATA_DEFICIENT",
+              "statusCode": "DD",
+              "sourceId": "203805"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "5225958",
+            "name": "Trapelus tournevillei (Lataste, 1880)",
+            "canonicalName": "Trapelus tournevillei",
+            "authorship": "(Lataste, 1880)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Trapelus",
+            "specificEpithet": "tournevillei",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>tournevillei</i> (Lataste, 1880)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5225958",
+              "name": "Trapelus tournevillei",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=1; score=-1",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "LEAST_CONCERN",
+              "statusCode": "LC",
+              "sourceId": "61588"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "5225931",
+            "name": "Trapelus aegyptius Cuvier, 1829",
+            "canonicalName": "Trapelus aegyptius",
+            "authorship": "Cuvier, 1829",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Trapelus",
+            "specificEpithet": "aegyptius",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>aegyptius</i> Cuvier, 1829"
+          },
+          "acceptedUsage": {
+            "key": "5225930",
+            "name": "Trapelus mutabilis (Merrem, 1820)",
+            "canonicalName": "Trapelus mutabilis",
+            "authorship": "(Merrem, 1820)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Trapelus",
+            "specificEpithet": "mutabilis",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>mutabilis</i> (Merrem, 1820)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5225930",
+              "name": "Trapelus mutabilis",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=0; score=-2",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true
+        },
+        {
+          "usage": {
+            "key": "5789467",
+            "name": "Trapelus blandfordi (Anderson, 1966)",
+            "canonicalName": "Trapelus blandfordi",
+            "authorship": "(Anderson, 1966)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Trapelus",
+            "specificEpithet": "blandfordi",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>blandfordi</i> (Anderson, 1966)"
+          },
+          "acceptedUsage": {
+            "key": "9780750",
+            "name": "Trapelus ruderatus (Olivier, 1804)",
+            "canonicalName": "Trapelus ruderatus",
+            "authorship": "(Olivier, 1804)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Trapelus",
+            "specificEpithet": "ruderatus",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>ruderatus</i> (Olivier, 1804)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "9780750",
+              "name": "Trapelus ruderatus",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=0; score=-2",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true
+        },
+        {
+          "usage": {
+            "key": "7862009",
+            "name": "Trapelus blanfordi Moody, 1980",
+            "canonicalName": "Trapelus blanfordi",
+            "authorship": "Moody, 1980",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Trapelus",
+            "specificEpithet": "blanfordi",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>blanfordi</i> Moody, 1980"
+          },
+          "acceptedUsage": {
+            "key": "5225921",
+            "name": "Trapelus persicus (Blanford, 1881)",
+            "canonicalName": "Trapelus persicus",
+            "authorship": "(Blanford, 1881)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Trapelus",
+            "specificEpithet": "persicus",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>persicus</i> (Blanford, 1881)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5225921",
+              "name": "Trapelus persicus",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=0; score=-2",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true
+        },
+        {
+          "usage": {
+            "key": "5226270",
+            "name": "Trapelus hispidus Kaup, 1827",
+            "canonicalName": "Trapelus hispidus",
+            "authorship": "Kaup, 1827",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Trapelus",
+            "specificEpithet": "hispidus",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>hispidus</i> Kaup, 1827"
+          },
+          "acceptedUsage": {
+            "key": "9029350",
+            "name": "Agama hispida (Kaup, 1827)",
+            "canonicalName": "Agama hispida",
+            "authorship": "(Kaup, 1827)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Agama",
+            "specificEpithet": "hispida",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Agama</i> <i>hispida</i> (Kaup, 1827)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "9196151",
+              "name": "Agama",
+              "rank": "GENUS"
+            },
+            {
+              "key": "9029350",
+              "name": "Agama hispida",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=0; score=-2",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true
+        },
+        {
+          "usage": {
+            "key": "11274991",
+            "name": "Trapelus jayakari (Anderson, 1896)",
+            "canonicalName": "Trapelus jayakari",
+            "authorship": "(Anderson, 1896)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Trapelus",
+            "specificEpithet": "jayakari",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>jayakari</i> (Anderson, 1896)"
+          },
+          "acceptedUsage": {
+            "key": "5225954",
+            "name": "Trapelus flavimaculatus Rüppell, 1835",
+            "canonicalName": "Trapelus flavimaculatus",
+            "authorship": "Rüppell, 1835",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Trapelus",
+            "specificEpithet": "flavimaculatus",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>flavimaculatus</i> Rüppell, 1835"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5225954",
+              "name": "Trapelus flavimaculatus",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=0; score=-2",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true
+        },
+        {
+          "usage": {
+            "key": "5225956",
+            "name": "Trapelus microtympanum (Werner, 1895)",
+            "canonicalName": "Trapelus microtympanum",
+            "authorship": "(Werner, 1895)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Trapelus",
+            "specificEpithet": "microtympanum",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>microtympanum</i> (Werner, 1895)"
+          },
+          "acceptedUsage": {
+            "key": "5225925",
+            "name": "Trapelus megalonyx Günther, 1864",
+            "canonicalName": "Trapelus megalonyx",
+            "authorship": "Günther, 1864",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Trapelus",
+            "specificEpithet": "megalonyx",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>megalonyx</i> Günther, 1864"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5225925",
+              "name": "Trapelus megalonyx",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=0; score=-2",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true
+        },
+        {
+          "usage": {
+            "key": "6160081",
+            "name": "Trapelus ruderatus baluchianus (Smith, 1935)",
+            "canonicalName": "Trapelus ruderatus baluchianus",
+            "authorship": "(Smith, 1935)",
+            "rank": "SUBSPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Trapelus",
+            "specificEpithet": "ruderatus",
+            "infraspecificEpithet": "baluchianus",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>ruderatus</i> <i>baluchianus</i> (Smith, 1935)"
+          },
+          "acceptedUsage": {
+            "key": "5225925",
+            "name": "Trapelus megalonyx Günther, 1864",
+            "canonicalName": "Trapelus megalonyx",
+            "authorship": "Günther, 1864",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Trapelus",
+            "specificEpithet": "megalonyx",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>megalonyx</i> Günther, 1864"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5225925",
+              "name": "Trapelus megalonyx",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=0; score=-2",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true
+        },
+        {
+          "usage": {
+            "key": "6160082",
+            "name": "Trapelus ruderatus megalonyx Günther, 1864",
+            "canonicalName": "Trapelus ruderatus megalonyx",
+            "authorship": "Günther, 1864",
+            "rank": "SUBSPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Trapelus",
+            "specificEpithet": "ruderatus",
+            "infraspecificEpithet": "megalonyx",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>ruderatus</i> <i>megalonyx</i> Günther, 1864"
+          },
+          "acceptedUsage": {
+            "key": "5225925",
+            "name": "Trapelus megalonyx Günther, 1864",
+            "canonicalName": "Trapelus megalonyx",
+            "authorship": "Günther, 1864",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Trapelus",
+            "specificEpithet": "megalonyx",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>megalonyx</i> Günther, 1864"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7236949",
+              "name": "Trapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5225925",
+              "name": "Trapelus megalonyx",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=0; score=-2",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true
+        },
+        {
+          "usage": {
+            "key": "8383571",
+            "name": "Trapelus savignyi Audouin, 1827",
+            "canonicalName": "Trapelus savignyi",
+            "authorship": "Audouin, 1827",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Trapelus",
+            "specificEpithet": "savignyi",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>savignyi</i> Audouin, 1827"
+          },
+          "acceptedUsage": {
+            "key": "5221497",
+            "name": "Stenodactylus sthenodactylus (Lichtenstein, 1823)",
+            "canonicalName": "Stenodactylus sthenodactylus",
+            "authorship": "(Lichtenstein, 1823)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Stenodactylus",
+            "specificEpithet": "sthenodactylus",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Stenodactylus</i> <i>sthenodactylus</i> (Lichtenstein, 1823)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "5666",
+              "name": "Gekkonidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2447055",
+              "name": "Stenodactylus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "5221497",
+              "name": "Stenodactylus sthenodactylus",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=0; score=-2",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true
+        },
+        {
+          "usage": {
+            "key": "5225797",
+            "name": "Trapelus sinaiticus Tristram, 1888",
+            "canonicalName": "Trapelus sinaiticus",
+            "authorship": "Tristram, 1888",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Trapelus",
+            "specificEpithet": "sinaiticus",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Trapelus</i> <i>sinaiticus</i> Tristram, 1888"
+          },
+          "acceptedUsage": {
+            "key": "9475968",
+            "name": "Pseudotrapelus sinaitus (Heyden, 1827)",
+            "canonicalName": "Pseudotrapelus sinaitus",
+            "authorship": "(Heyden, 1827)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Pseudotrapelus",
+            "specificEpithet": "sinaitus",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Pseudotrapelus</i> <i>sinaitus</i> (Heyden, 1827)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9199",
+              "name": "Agamidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2465494",
+              "name": "Pseudotrapelus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "9475968",
+              "name": "Pseudotrapelus sinaitus",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 0,
+            "note": "Similarity: name=0; classification=-2; rank=0; status=0; score=-2",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true
+        }
+      ],
+      "timings": {
+        "sciNameMatch": 11
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "NOT_EVALUATED",
+        "statusCode": "NE"
+      }
+    ],
+    "synonym": false
+  }
+}

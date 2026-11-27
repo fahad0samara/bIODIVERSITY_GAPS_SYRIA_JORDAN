@@ -1,0 +1,116 @@
+{
+  "phase": 22,
+  "status": "PASS_WITH_METADATA_COVERAGE_LIMITATIONS",
+  "source_unique_taxa": 2262,
+  "queried_usage_keys": 2258,
+  "unique_source_taxon_keys_in_response": 2258,
+  "site_taxon_rows": 3396,
+  "site_rows_all_linked": true,
+  "api_errors": 0,
+  "not_found": 0,
+  "raw_response_lines": 2258,
+  "phase21_unchanged": true,
+  "phase21_manifest_before": [
+    {
+      "path": "00_CONTROL/finalize_phase21.py",
+      "pass": true
+    },
+    {
+      "path": "00_CONTROL/PHASE21_QA.json",
+      "pass": true
+    },
+    {
+      "path": "00_CONTROL/run_phase21.py",
+      "pass": true
+    },
+    {
+      "path": "01_TAXONOMY/PHASE21_COLXR_MATCH_STATUS_COUNTS.csv",
+      "pass": true
+    },
+    {
+      "path": "01_TAXONOMY/PHASE21_SOURCE_RANK_COUNTS.csv",
+      "pass": true
+    },
+    {
+      "path": "01_TAXONOMY/PHASE21_TAXONOMIC_REVIEW_QUEUE.csv",
+      "pass": true
+    },
+    {
+      "path": "01_TAXONOMY/PHASE21_UNIQUE_TAXON_COLXR_REGISTER.csv",
+      "pass": true
+    },
+    {
+      "path": "02_CONSERVATION_CONTEXT/PHASE21_IUCN_VERIFICATION_QUEUE.csv",
+      "pass": true
+    },
+    {
+      "path": "02_CONSERVATION_CONTEXT/PHASE21_SOURCE_REGISTER.csv",
+      "pass": true
+    },
+    {
+      "path": "03_SITE_EVIDENCE/PHASE21_SITE_TAXON_EVIDENCE_WITH_COLXR.csv",
+      "pass": true
+    },
+    {
+      "path": "04_REPORTS/PHASE21_SUMMARY.json",
+      "pass": true
+    },
+    {
+      "path": "04_REPORTS/PHASE_21_REPORT.md",
+      "pass": true
+    }
+  ],
+  "phase21_manifest_after": [
+    {
+      "path": "00_CONTROL/finalize_phase21.py",
+      "pass": true
+    },
+    {
+      "path": "00_CONTROL/PHASE21_QA.json",
+      "pass": true
+    },
+    {
+      "path": "00_CONTROL/run_phase21.py",
+      "pass": true
+    },
+    {
+      "path": "01_TAXONOMY/PHASE21_COLXR_MATCH_STATUS_COUNTS.csv",
+      "pass": true
+    },
+    {
+      "path": "01_TAXONOMY/PHASE21_SOURCE_RANK_COUNTS.csv",
+      "pass": true
+    },
+    {
+      "path": "01_TAXONOMY/PHASE21_TAXONOMIC_REVIEW_QUEUE.csv",
+      "pass": true
+    },
+    {
+      "path": "01_TAXONOMY/PHASE21_UNIQUE_TAXON_COLXR_REGISTER.csv",
+      "pass": true
+    },
+    {
+      "path": "02_CONSERVATION_CONTEXT/PHASE21_IUCN_VERIFICATION_QUEUE.csv",
+      "pass": true
+    },
+    {
+      "path": "02_CONSERVATION_CONTEXT/PHASE21_SOURCE_REGISTER.csv",
+      "pass": true
+    },
+    {
+      "path": "03_SITE_EVIDENCE/PHASE21_SITE_TAXON_EVIDENCE_WITH_COLXR.csv",
+      "pass": true
+    },
+    {
+      "path": "04_REPORTS/PHASE21_SUMMARY.json",
+      "pass": true
+    },
+    {
+      "path": "04_REPORTS/PHASE_21_REPORT.md",
+      "pass": true
+    }
+  ],
+  "regional_distribution_rows": 842,
+  "unique_taxa_with_regional_distribution_evidence": 839,
+  "regional_codes_and_text_distinguished": true
+}

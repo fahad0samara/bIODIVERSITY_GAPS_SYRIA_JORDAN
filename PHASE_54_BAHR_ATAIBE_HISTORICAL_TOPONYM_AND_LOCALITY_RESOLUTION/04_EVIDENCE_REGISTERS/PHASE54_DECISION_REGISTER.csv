@@ -1,0 +1,8 @@
+decision_id,topic,decision,qualification,action
+D54-01,Historical toponym,Bahr Ataibe is likely associated with the historical lake feature Bahrat el-Atêbe / modern Buḩayrat al ‘Utaybah.,MODERATE_TO_HIGH historical name match; Kment & Jindra retain '?=' and 'env.'; exact locality extent unquantified.,ACCEPT_AS_HISTORICAL_LOCALITY_INTERPRETATION_ONLY
+D54-02,Lake vs village,Treat Buḩayrat al ‘Utaybah (GeoNames 162763) and ‘Utaybah settlement (GeoNames 162764) as separate features; approx. 4.93 km between gazetteer points.,Historical sources distinguish basin from village; GeoNames alternate names overlap but feature types differ.,KEEP_SEPARATE
+D54-03,1952 event,Coranus aegyptius one-male record (NMPC; American University Beirut collection) is a separate 1952 event by K. Christiansen.,Not an ant specimen and not MCZ 135-c.,CONTEXT_ONLY
+D54-04,1953 event,"Patapius spinosus series 235-c (18 males, 27 females) is a separate 1953 event by K. Christiansen.",Not MCZ 235-b and not MCZ 135-c.,KEEP_SEPARATE
+D54-05,135-c target,"Six MCZ Ent 843621–843626 remain unresolved; no date, original label or specimen-specific ledger page recovered.",No coordinate transfer from 1952/1953 literature or lake point.,NO_CHANGE
+D54-06,Spatial use,Lake and village points are reference features only; the lake is intermittent and its historical outline is variable/provisional.,Do not treat GeoNames point as exact specimen georeference; no point-in-polygon reassessment.,REFERENCE_ONLY
+D54-07,Project controls,"No specimen taxon, source locality, coordinate, candidate site, priority or field authorisation changed.",No external contact sent.,NO_CHANGE

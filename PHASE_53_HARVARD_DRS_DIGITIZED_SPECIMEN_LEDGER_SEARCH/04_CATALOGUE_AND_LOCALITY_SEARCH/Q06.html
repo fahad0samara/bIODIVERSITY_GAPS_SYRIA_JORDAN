@@ -1,0 +1,355 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='843626' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 1 - 5 of 5</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <!-- only 1 page of results (or none), no page links -->
+    <p>&nbsp;</p>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 1 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HUL.ARCH:30128325?n=216' target='_blank'>1921-1922. Funds and Gifts. page 214. 216</a></h3>
+        <!-- Score 9.001770973205566 -->
+        <div class='result_context' style='clear:both'>Sch...    199.76........    3,632.15
+1815 (Kirkland)(1852),.   7,996.48...   439.78..............    <b>8,436.26</b>
+"    1817 (1852),.......    5,891.93            "..      324.06,,.  300.00.......    5,915.99
+"    1828 (1882),.....           3,664.40...   201.52   "   ".        201.52........    3,664.40
+" 1835 (1853),.......    6,158.02               "...   338.69    ".. 325.00........    6,171.71
+" 1841 (1871),.5,933.10."..    326.32    "'.     326.32........    5,933.10
+1844 (1896).......   14,735.11          "..    777.92   "   ".      750.00........   14,763.03
+1852 (Dana) (1876),..       5,934.79  Gifts Cap...    155.00
+Interest..      330.60    "   ".      330.60........    6,089.79
+1856 (1885),.                18,508.01'..    1,017.94   "..         700.00........      18,825.95
+Scholarship Fund of the Class of
+1863 (1915).,    8,895.79                         "..       489.28   "..       400.00.......      8,985.07
+Class of 1867 (1886)........ 8,160.03              "...   448.80    ",.  425.00........    8,183.83
+" 1877 (1902),.....    6,460.43    "...   355.30   ",.    325.00........    6,490.73
+"    1883 (1900 ),..        7,106.12'..       390.83        ",,.     375.00........    7,121.95
+Classical Department (Gift),...       200.00....................         200.00
+Clement Harlow Condell (1911),   27,951.36...  1,537.30,,,.   1,400.00........   28,088.66
+Lindsay Crawford, 1923, Memorial
+(1922),............... </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 2 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HUL.ARCH:30128595?n=223' target='_blank'>1922-1923. Funds and Gifts. page 221. 223</a></h3>
+        <!-- Score 7.905458450317383 -->
+        <div class='result_context' style='clear:both'>Sch.                 196.13 8.......    3,632.15
+c    1815 (]Kirkland) (1852),    <b>8,436.26</b>    ".        455.54   "   "         400.00........    8,491.80
+"    1817 (1852),.......    5,915.99         "            319.46   "   ".       300.00........    5,935.45
+1828 (1882)..       3,664.40    "...    197.86   "   ".    197.86........   3,664.40
+"    1835 (1853),.......         6,171.71    "..        333.29   "   ".    325.00........    6,180.00
+1841 (1871),...         5,933.10    ".       320.38......              6,253.48
+"    1844 (1896)...          14,763.03    ".       771.20   "   "         750.00........   14,784.23
+"    1852 (Dana) (1876),.       6,089.79...   328.86 Engin. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 3 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:8896269?n=2501' target='_blank'>1939:July. BODY. page 31. 2501</a></h3>
+        <!-- Score 7.254967212677002 -->
+        <div class='result_context' style='clear:both'> 
+_ 48,256 ~~ 396,766 _ 343,150 — 
+28,398 
+Kgs. 
+70,265 
+166,601 
+76,900 
+6,628 
+2,437 
+435,750 
+297,372 
+59,926 
+Kgs. 
+364 924 
+1,031,777 
+1,136,473 
+280,984 
+77,695 
+43,644 
+16,388 
+70,826 
+16,282 
+342,068 
+269,264 
+13,517 
+738,038 
+Kgs. 
+<b>843,626</b> 
+1,252,255 
+52,234 
+34,481 
+1,010,514 
+162,162 
+273,067 
+37,767 
+Of Sheep and Goats and Undyed 
+Skins of Hares and Rabbits (excluding 
+Astrakhan and Imitation 
+Manufactures of Fur Sldns 
+Leather, Dyed or Coloured, and Lacquered 
+or Enamelled. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 4 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HLS.LIBR:41347269?n=1127' target='_blank'>Past Conferences: U.S. Tax Court, Washington, D.C., Nov. 25, 1986. 1127</a></h3>
+        <!-- Score 7.061290740966797 -->
+        <div class='result_context' style='clear:both'>﻿•from such sales totaled $754,240 (8 x $31,780),,
+THOMAS Hr SHRIVER, PETITIONER
+85 T„ CNo,, i
+END OF DOCUMENT
+Citation	Rank(R)	Page(P)	Database	Mode
+784 FT, 2d 1.523	R 2 OF' 30	P 1 OF 18	CTA	T
+54 U.S.L.W. 2501
+Nos,, 84.3625, <b>84..3626</b>,,
+United States Court o-f Appeals,
+El event,h Ci rcui t „
+March 25,	5.986,-
+Rehearing Fin Banc Granted and Opinion Vacated May 27,	1906,,
+Dennis l<„ l...arry, Donald H„ Part 1 ngton,, Pensacola, Fla», for
+p I a i n t i f -f s.a p p e 11 a n t s,,
+Thomas E„ Scott, Joseph W„ Womack, R„ Benjamin Reid, Miami, R a., Robert P„
+Baines, Joe J„ Harrel I , Pensacola, F'l a«, for defendants....appellees,,
+Appeals from the United States District Court for the Northern District of
+F'l or i da „
+Before F'AY and JOHNSON, Circuit Judges, and HOFFMAN CFM&}, Senior
+D i s 11" i c t J u d q e»
+FM® Honorable Walter E„ Hoffman, Senior U„S,- District Judge for the
+Eastern District of Virginia, sitting by designation,,
+Barbara Ann Rainey and Donald Bruce R'nowl ton died on July '13,	1982 in a fiery
+plane crash at Middleton Field, Alabama,, Their spouses, John Charles Rainey
+C0PR„	(C5 WEST 5 986 NO CLAIM TO 0EI6„ U„8„ GOVT,, WORKS
+784 F„2d 3523	R 2 OF 30	P 2 OF 18	CTA	P
+("Rainey") and Rondi M,. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 5 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:8896269?n=4179' target='_blank'>1940:July. BODY. page 31. 4179</a></h3>
+        <!-- Score 7.061290740966797 -->
+        <div class='result_context' style='clear:both'>18 _ 17,737 — 90 ' 5 *3 — 70,826 — Others 18 
+19 — 22,965 _ 588,011 _ 269,264 _ Plants and Roots, Stems, Twigs or 19 
+>P other parts thereof, Living. 
+»*« ' . 
+20 _ 101,733 - 963,094 _ - <b>843,626</b> _ Seeds and Nuts 20 
+21 — 57,549 _ 616,436 — 273,067 _ Coir, Straws, Rushes, Reeds, Bamboo 21 
+|,f 1 Sheaths, Palm Leaves, Vines, Willow 
+\P Wickers and similar Vegetable Mate! 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <!-- only 1 page of results (or none), no page links -->
+    <p>&nbsp;</p>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

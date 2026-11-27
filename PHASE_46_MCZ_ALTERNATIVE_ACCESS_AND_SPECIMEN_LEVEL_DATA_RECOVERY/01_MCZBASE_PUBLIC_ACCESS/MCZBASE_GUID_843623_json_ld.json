@@ -1,0 +1,9 @@
+{
+  "catalog_number": "843623",
+  "representation": "/json-ld",
+  "url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843623/json-ld",
+  "http_status": 403,
+  "final_url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843623/json-ld",
+  "content_type": "text/html; charset=iso-8859-1",
+  "body_preview": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden</h1>\n<p>You don't have permission to access this resource.</p>\n<p>Additionally, a 403 Forbidden\nerror was encountered while trying to use an ErrorDocument to handle the request.</p>\n</body></html>\n"
+}

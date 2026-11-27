@@ -1,0 +1,259 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/2436587312",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:24.636521+00:00",
+  "data": {
+    "key": 2436587312,
+    "datasetKey": "4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+    "publishingOrgKey": "215fad6d-884d-4127-9635-fad209824cdf",
+    "networkKeys": [
+      "8e30b684-6a54-4aba-aa73-66201c2c736e"
+    ],
+    "installationKey": "19893c10-381e-4534-9bb8-6c37d03ad29e",
+    "hostingOrganizationKey": "3c5e4331-7f2f-4a8d-aa56-81ece7014fc8",
+    "publishingCountry": "AU",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-20T01:40:40.182+00:00",
+    "lastParsed": "2026-11-20T01:59:51.246+00:00",
+    "crawlId": 691,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "62LM5",
+          "name": "Chrozophora Neck.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "Neck.",
+          "formattedName": "<i>Chrozophora</i> Neck."
+        },
+        "acceptedUsage": {
+          "key": "62LM5",
+          "name": "Chrozophora Neck.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "Neck.",
+          "formattedName": "<i>Chrozophora</i> Neck."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "MLP",
+            "name": "Malpighiales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "9Y7",
+            "name": "Euphorbiaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "V5BJG",
+            "name": "Acalyphoideae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "V5R9B",
+            "name": "Chrozophoreae",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "V5P6R",
+            "name": "Chrozophorinae",
+            "rank": "SUBTRIBE"
+          },
+          {
+            "key": "62LM5",
+            "name": "Chrozophora",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "3054428",
+          "name": "Chrozophora Neck. ex A.Juss.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "Neck. ex A.Juss.",
+          "formattedName": "<i>Chrozophora</i> Neck. ex A.Juss."
+        },
+        "acceptedUsage": {
+          "key": "3054428",
+          "name": "Chrozophora Neck. ex A.Juss.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "Neck. ex A.Juss.",
+          "formattedName": "<i>Chrozophora</i> Neck. ex A.Juss."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1414",
+            "name": "Malpighiales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "4691",
+            "name": "Euphorbiaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3054428",
+            "name": "Chrozophora",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 3054428,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 1414,
+    "familyKey": 4691,
+    "genusKey": 3054428,
+    "acceptedTaxonKey": 3054428,
+    "scientificName": "Chrozophora Neck. ex A.Juss.",
+    "scientificNameAuthorship": "Neck. ex A.Juss.",
+    "acceptedScientificName": "Chrozophora Neck. ex A.Juss.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Malpighiales",
+    "family": "Euphorbiaceae",
+    "genus": "Chrozophora",
+    "taxonRank": "GENUS",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "2011-01-01T00:00:00",
+    "decimalLatitude": 33.5,
+    "decimalLongitude": 36.3,
+    "coordinatePrecision": 1e-07,
+    "coordinateUncertaintyInMeters": 10000.0,
+    "continent": "ASIA",
+    "stateProvince": "Dimashq",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_CONCEPT_ID_NOT_FOUND"
+    ],
+    "modified": "2013-07-11T17:15:57.000+00:00",
+    "lastInterpreted": "2026-11-20T01:59:51.246+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "8af5071c-b6f7-4286-8835-362edc4f797d"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "collectionKey": "7777d910-553a-45ac-b0e5-635261c1e992",
+    "isInCluster": false,
+    "recordedBy": "Aucher-Eloy, P.M.R.",
+    "identifiedBy": "Berry, P.E.",
+    "preparations": "Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "OCEANIA",
+    "rightsHolder": "Royal Botanic Gardens Board",
+    "eventID": "83099cec-1abc-11e3-90a2-6c626d51f2da",
+    "institutionID": "https://scientific-collections.gbif.org/institution/70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "gbifID": "2436587312",
+    "type": "PhysicalObject",
+    "catalogNumber": "MEL 2369862A",
+    "institutionCode": "MEL",
+    "taxonConceptID": "https://id.biodiversity.org.au/node/apni/2886815",
+    "reproductiveCondition": "flowers | buds",
+    "identifier": "8af5071c-b6f7-4286-8835-362edc4f797d",
+    "recordNumber": "225",
+    "nomenclaturalCode": "ICN",
+    "http://unknown.org/crawl_attempt": "691",
+    "http://unknown.org/taxonRankID": "6000",
+    "georeferenceProtocol": "GEOLocate",
+    "verbatimSRS": "epsg:4326",
+    "locality": "Damas [Damascus].",
+    "verbatimCoordinateSystem": "decimal degrees",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "verbatimLocality": "Damas [Damascus].",
+    "collectionCode": "MEL",
+    "occurrenceID": "8af5071c-b6f7-4286-8835-362edc4f797d",
+    "previousIdentifications": "Croton",
+    "locationID": "bf1b800f-1abc-11e3-90a2-6c626d51f2da",
+    "higherClassification": "Eukarya | Plantae | Viridaeplantae | Streptophyta | Embryophyta | Tracheophyta | Spermatophytina | Angiospermae | Magnoliopsida | Malpighiales | Euphorbiaceae",
+    "collectionID": "https://scientific-collections.gbif.org/collection/7777d910-553a-45ac-b0e5-635261c1e992",
+    "identificationID": "4ae99640-1abd-11e3-90a2-6c626d51f2da"
+  }
+}

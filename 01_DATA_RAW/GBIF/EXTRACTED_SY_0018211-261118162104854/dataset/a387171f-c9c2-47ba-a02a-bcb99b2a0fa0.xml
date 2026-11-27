@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="a387171f-c9c2-47ba-a02a-bcb99b2a0fa0"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/m47aaa</alternateIdentifier>
+        <alternateIdentifier>https://ipt.gbif.es/resource?r=formicidae</alternateIdentifier>
+        <alternateIdentifier>http://ipt.gbif.es/resource?r=formicidae</alternateIdentifier>
+        <alternateIdentifier>a387171f-c9c2-47ba-a02a-bcb99b2a0fa0</alternateIdentifier>
+        <alternateIdentifier>http://www.gbif.es/ipt/resource?r=formicidae</alternateIdentifier>
+        <title>Formicidae Collection Univesity of Granada</title>
+        <creator>
+            <individualName>
+                <givenName>Daniel</givenName>
+                <surName>Aguayo Becerra</surName>
+            </individualName>
+            <organizationName>Universidad de Granada</organizationName>
+            <positionName>Técnico</positionName>
+            <address>
+                <deliveryPoint>Departamento de Zoología, Campus Universitario de Fuentenueva s/n</deliveryPoint>
+                <city>Granada</city>
+                <administrativeArea>Andalucía</administrativeArea>
+                <postalCode>18071</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <phone>958 244151</phone>
+            <electronicMailAddress>daguayo@ugr.es</electronicMailAddress>
+            <onlineUrl>http://NA</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Daniel</givenName>
+                <surName>Aguayo Becerra</surName>
+            </individualName>
+            <organizationName>Universidad de Granada</organizationName>
+            <positionName>Técnico</positionName>
+            <address>
+                <deliveryPoint>Departamento de Zoología, Campus Universitario de Fuentenueva s/n</deliveryPoint>
+                <city>Granada</city>
+                <administrativeArea>Andalucía</administrativeArea>
+                <postalCode>18071</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <phone>958 244151</phone>
+            <electronicMailAddress>daguayo@ugr.es</electronicMailAddress>
+            <onlineUrl>http://NA</onlineUrl>
+        </metadataProvider>
+        <pubDate>
+                2018-11-30
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            Catalogue and distribution of Formicidae deposited in the Departament of Zoology (University of Granada, Spain). In this proyect we are informatizing alls specimens database, 8196 items are accesible through the GBIF website.
+        </abstract>
+        <keywordSet>
+            <keyword>Formicidae</keyword>
+            <keyword>Myrmicinae</keyword>
+            <keyword>Leptanillinae</keyword>
+            <keyword>Insecta</keyword>
+            <keyword>Ponerinae</keyword>
+            <keyword>Dolichoderinae</keyword>
+            <keyword>Formicinae</keyword>
+            <keyword>Invertebrate collections</keyword>
+            <keywordThesaurus>NA</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <additionalInfo>
+            <para>Los datos de la colección están disponibles en el Centro Virtual de Colecciones de la Universidad de Granada: http://cccn.ugr.es/colecciones</para>
+        </additionalInfo>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">http://NA</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.gbif.es/archive.do?r=formicidae</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Southern Iberian Peninsula, Mediterranean coast, Iberian Peninsula, Northern Africa</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1925
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2013
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>All collection was identified to species. Infraspecific ranks are considered</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Formicidae</taxonRankName>
+                    <taxonRankValue>Familia</taxonRankValue>
+                    <commonName>Hormigas</commonName>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>daily</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Alberto</givenName>
+                <surName>Tinaut Ranera</surName>
+            </individualName>
+            <organizationName>Universidad de Granada</organizationName>
+            <positionName>Responsable</positionName>
+            <address>
+                <deliveryPoint>Departamento de Zoología, Campus Universitario de Fuentenueva s/n</deliveryPoint>
+                <city>Granada</city>
+                <administrativeArea>Andalucía</administrativeArea>
+                <postalCode>18071</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <phone>958 243231</phone>
+            <electronicMailAddress>hormiga@ugr.es</electronicMailAddress>
+            <onlineUrl>http://www.ugr.es/~zoologia/</onlineUrl>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Alberto</givenName>
+                <surName>Tinaut Ranera</surName>
+            </individualName>
+            <organizationName>Universidad de Granada</organizationName>
+            <positionName>Responsable</positionName>
+            <address>
+                <deliveryPoint>Departamento de Zoología, Campus Universitario de Fuentenueva s/n</deliveryPoint>
+                <city>Granada</city>
+                <administrativeArea>Andalucía</administrativeArea>
+                <postalCode>18071</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <phone>958 243231</phone>
+            <electronicMailAddress>hormiga@ugr.es</electronicMailAddress>
+            <onlineUrl>http://NA</onlineUrl>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>La colección ha sido catalogada e informatizada con Zoorbar, software para informatizar y gestionar colecciones de historia natural recomendado y apoyado por el nodo español de GBIF, compatible con DarwinCorev2 o Darwincore 1.4</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>La colección está identificada mayoritariamente hasta nivel de especie por el investigador Dr. Alberto Tinaut Ranera, bajo criterios taxonómicos del Catálogo Formicidae de Bolton: Bolton B., Alpert G., Ward P.S., Naskrecki P.2007 (CD-ROM) Bolton´s Catalogue of the Ants of the World. Harvard University Press.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>La colección se inicia a partir de la tesis doctoral del investigador Dr. José Alberto Tinaut Ranera realizada a finales de los años 70.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Campañas de recolección: tramaps de caída, muestreos directos. material preservado con alcohol de 96º y montado posterioemente en seco y con alfileres</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>La colección está identificada mayoritariamente hasta nivel de especie por el investigador Dr. Alberto Tinaut Ranera</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+            <project >
+                <title>Integración de la colección de Insectos del Departamento de Zoología (Biología Animal) de la Universidad de Granada en la Red GBIF (EUI2008-03912)</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Alberto</givenName>
+                    <surName>Tinaut Ranera</surName>
+                    </individualName>
+                    <role>ADMINISTRATIVE_POINT_OF_CONTACT</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para>Ministerio de Ciencia e Innovación, Programa Nacional de Internacionalización de la I+D (Plan Nacional de Investigación Científica, Desarrollo e Innovación Tecnológica 2008)</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>generic</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>generic</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:34Z</dateStamp>
+                <citation identifier="NA">Aguayo Becerra D (2018). Formicidae Collection Univesity of Granada. Version 1.6. Dept. of Zoology, Faculty of Science, University of Granada. Occurrence dataset https://doi.org/10.15468/m47aaa accessed via GBIF.org on 2026-11-26.</citation>
+                <bibliography>
+                <citation identifier="NA">Tinaut, A. (1979) Estudio de la mirmecofauna de los borreguiles del S. Juan (Sierra Nevada, Granada) (Hym. Formicidae). Boln. Asoc. Esp. Entom. 3: 173-183.</citation>
+                <citation identifier="NA">Tinaut, A. y Jimenez Millán, F. (1980) Estudio de varios ejemplares de Pheidole pallidula (Nylander, 1848) (Hym. Formicidae) parasitados por mermítidos. Rev. Iberica Parasitología. 40: 527-537.</citation>
+                <citation identifier="NA">Tinaut, A. (1981) Rossomyrmex minuchae nov. sp. (Hym. Formicidae) encontrada en Sierra Nevada, España. Boln. Asoc. esp. Entom. 4: 195-203.</citation>
+                <citation identifier="NA">Tinaut, A. (1982). Descripción de una nueva especie de Leptothorax Mayr, 1855, del sur de la Península Ibérica. (Hymenoptera, Formicidae).  Eos 58: 319-325.</citation>
+                <citation identifier="NA">Tinaut, A. (1985) Descripción de los sexuados de Messor lusitanicus Santschi, 1929 (Hymenoptera, Formicidae). Nouv. Revue Ent. (N.S.) 2: 85-90.</citation>
+                <citation identifier="NA">Tinaut, A. (1985) Descripción del macho de Aphaenogaster cardenai Espadaler, 1981 (Hymenoptera, Formicidae). Misc. Zool. 9: 245-249.</citation>
+                <citation identifier="NA">Tinaut, A. (1986) Confirmación de la presencia de Aphaenogaster splendida (Roger, 1859) en la Península Ibérica (Hymenoptera, Formicidae). Nouv. Revue Ent. (N.S.) 3: 189-192.</citation>
+                <citation identifier="NA">Tinaut, A. y  X. Espadaler. (1987) Descripción del macho de Myrmica aloba Forel, 1909 (Hymenoptera, Formicidae). Nouv. Revue Ent. (N.S.). 4: 61-69.</citation>
+                <citation identifier="NA">Ortiz, F.J. y A. Tinaut. (1987) Citas nuevas o interesantes de Formícidos (Hym. Formicidae) para Andalucía. Boln. Asoc. esp. Entom. 11: 31-34.</citation>
+                <citation identifier="NA">Tinaut, A. (1987) Leptanilla revelierei Emery, 1870 en la Península Ibérica. Nueva cita de la subfamilia Leptanillinae Emery, 1910. (Hymenoptera, Formicidae). Eos 63: 321-323.</citation>
+                <citation identifier="NA">Tinaut, A. (1987) Descripción de Leptothorax pardoi  nov. sp. (Hym. Formicidae). Eos. 63: 315-320.</citation>
+                <citation identifier="NA">Tinaut, A. y F.J. Ortiz. (1988) Descripción del macho de Monomorium algiricum  (Bernard, 1955) y consideraciones sobre el valor taxonómico del género Epixenus  Emery, 1908 (Hymenoptera, Formicidae). Boln. Asoc. esp. Entom.12: 165-174.</citation>
+                <citation identifier="NA">Tinaut, A. y F.J. Ortiz. (1988) Introducción al conocimiento de las hormigas de la provincia de Almería (Hymenoptera, Formicidae). Bol. Inst. Estudios Almerienses. 8: 223-231.</citation>
+                <citation identifier="NA">Ortiz, F. J. y A. Tinaut. 1988 (1989). Formícidos del litoral granadino. Orsis. 3: 145-163.</citation>
+                <citation identifier="NA">Tinaut, A. (1989) Descripción del macho de Leptothorax baeticus  Emery, 1924 (Hymenoptera, Formicidae).Nouv. Revue Ent. (N.S.). 6: 51-55.</citation>
+                <citation identifier="NA">Plaza, J. y A. Tinaut (1989). Descripción de los hormigueros de Cataglyphis rosenhaueri  (Emery, 1906) y Cataglyphis iberica (Emery, 1906) en diferentes biotopos de la provincia de Granada (Hym. Formicidae).Boln Asoc. esp. Entom. 13: 109-116.</citation>
+                <citation identifier="NA">Tinaut, A. 1988 (1990). El género Amblyopone Erichson en la Península Ibérica (Hymenoptera, Formicidae). Misc. Zool. 12: 189-193.</citation>
+                <citation identifier="NA">Tinaut, A. 1989 (1990). Contribución al estudio de los Formícidos de la región del estrecho de Gibraltar y su interés biogeográfico (Hym.Formicidae). Graellsia. 45:19-29.</citation>
+                <citation identifier="NA">Tinaut, A. y J. L. PLaza. 1989 (1990). Situación taxonómica del género Cataglyphis Förster, 1850 en la Península Ibérica. I. Las especies del subgénero Cataglyphis Förster (Hym. Formicidae). Eos. 65: 189-199.</citation>
+                <citation identifier="NA">Tinaut, A. (1990). Teleutomyrmex kutteri, spec. nov. A new species from Sierra Nevada (Granada, Spain). Spixiana. 13: 201-208.</citation>
+                <citation identifier="NA">Tinaut, A. 1989 (1990). Descripción del macho de Formica subrufa  Roger, 1859 y creación de un nuevo subgénero (Hymenoptera, Formicidae). Eos. 65: 281-291.</citation>
+                <citation identifier="NA">Tinaut, A. (1990). Taxonomic situation of the genus Cataglyphis  Förster, 1850 in the Iberian peninsula II. New position for C. viatica (Fabricius, 1787) and redescription of C. velox Santschi, 1929 stat. n. (Hymenoptera, Formicidae). Eos. 66: 49-59.</citation>
+                <citation identifier="NA">Tinaut, A. 1990 (1991). Situación taxonómica del género Cataglyphis Förster, 1850 en la Península Ibérica III. El grupo de C. velox Santschi, 1929 y descripción de Cataglyphis humeya, sp. n. (Hymenoptera, Formicidae). Eos. 66: 215-227.</citation>
+                <citation identifier="NA">Tinaut, A. y J. Jimenez Rojas. (1990). Redescripción de Aphaenogaster striativentris Forel, 1895 y consideraciones sobre su polimorfismo (Hymenoptera, Formicidae). Eos. 66: 117-126.</citation>
+                <citation identifier="NA">Tinaut, A. (1991). Contribución al conocimiento de los formícidos del Parque Nacional de Doñana (Hymenoptera, Formicidae). Boln. Asoc. esp. Ent. 15: 57-63.</citation>
+                <citation identifier="NA">Jiménez Rojas, J. y A. Tinaut. (1992). Mirmecofauna de la sierra de Loja (Granada) (Hymenoptera, Formicidae). Orsis. 7: 97-111.</citation>
+                <citation identifier="NA">Tinaut, A., X. Espadaler, y J. J. Jimenez. (1992)Camponotus universitatis Forel, 1891, en la Península Ibérica. Descripción de sus sexuados (Hymenoptera, Formicidae). Nouv. Revue Ent. (N.S.). 9: 233-238.</citation>
+                <citation identifier="NA">Tinaut, A. (1993). Cataglyphis floricola  nov. sp. new species for the genus Cataglyphis  Förster, 1850 (Hymenoptera, Formicidae) in the Iberian Peninsula.  Mitt. Schweiz. Ent. Gesellschaft. 66: 123-134.</citation>
+                <citation identifier="NA">Tinaut, A., F. Ruano e I. Fernández Escudero. (1994). Descripción del macho del género Rossomyrmex Arnoldi, 1928 (Hymenoptera, Formicidae). Nouv. Revue Ent. 4: 347-351.</citation>
+                <citation identifier="NA">Tinaut, A. (1994). Nueva especie de Leptothorax (Mayr, 1855) del grupo laurae Emery, 1884 Leptothorax crepuscularis n.sp. (Hymenoptera, Formicidae). Zool. baetica. 5: 89-98.</citation>
+                <citation identifier="NA">Martínez Ibáñez, M.D. y A. Tinaut. (1996). Nuevas especies de Formícidos (Hymenoptera, Formicidae) para la Sierra de Albarracín (Teruel). Tomo Extraordinario. Real Sociedad Espñola de Historia Natural. 174-177.</citation>
+                <citation identifier="NA">Tinaut, A. y M.D. Martínez Ibáñez. (1998). Distribution of Dorylus fulvus (Westwood, 1839) in Mediterranean Europe (Hymenoptera, Formicidae). Nouvelle Revue d’Entomologie. 14: 331 – 335.</citation>
+                <citation identifier="NA">Tinaut, A. y M. D. Martínez-Ibáñez. (1998). Taxonomy and distribution of Formica dusmeti Emery, 1909 and of F. frontalis Santschi, 1919 (Hymenoptera, Formicidae). Graellsia. 54: 31 - 41.</citation>
+                <citation identifier="NA">Carpintero, S., Tinaut, A., Herrera-Grao, A. y M. Ferreras-Romero. (2000)Estudio faunístico y ecológico de las hormigas de la cuenca superior del río Hozgarganta (Parque Natural de los Alcornocales, Cádiz). Boletín Asociación española de Entomología. 24: 125-138.</citation>
+                <citation identifier="NA">Tinaut, A. (2001). Hypoponera ragusai a cavernicolous ant new for the Iberian Peninsula (Hymenoptera, Formicidae). Graellsia, 57 (1): 3-8.</citation>
+                <citation identifier="NA">Carpintero, S., Tinaut, A. J. Reyes y L. Arias de Reyna. (2001). Estudio faunístico de los formícidos (Hymenoptera, Formicidae) del Parque Nacional de Doñana. Boletín Asociación española de Entomología. 25 (1/2): 133-152.</citation>
+                <citation identifier="NA">Heinze, J., Schrempf, A., Seifert, B. y A. Tinaut. (2002). Queen morphology and dispersal tactics in the ant, Cardiocondyla batesii. Insectes Sociaux, 49: 129-132.</citation>
+                <citation identifier="NA">Tinaut, A. (2007). A new species of the genus Rossomyrmex Arnoldi, 1928 from Turkey (Hymenoptera, Formicidae). Graellsia, 63(1): 135-142.</citation>
+                <citation identifier="NA">Mª Dolores Martínez Suárez, Alberto Tinaut y Francisca Ruano. (2007). El género Paratrechina Motschoulsky, 1863,  en España (Hymenoptera Formicidae). Boln. Asoc. esp. Ent., 31(3-4): 93-100.</citation>
+                <citation identifier="NA">Tinaut, A., Martínez,-Ibáñez, M.D. y F. Ruano. (2007). Inventario de las especies de formícidos de Sierra Nevada, Granada (España) (Hymenoptera, Formicidae). Zoologica Baetica, 18: 49-68.</citation>
+                <citation identifier="NA">Martínez, M.D. y Tinaut A. (2006). Amblyopone emeryi (Saunders, 1890). En Verdú, J.R. y Galante E. (eds.). Libro Rojo de los Invertebrados de España. Dirección General para la Biodiversidad, Ministerio de Medio Ambiente, Madrid. 411 pp. NIPO:311-06-003-5, ISBN-10: 84-8014-644-3, ISBN-13: 978-84-8014-644-9. Depósito Legal: M-34.421-2006.</citation>
+                <citation identifier="NA">Martínez, M. D. y Tinaut A. (2006). Anochetus ghilianii (Spinola, 1851). En Verdú, J.R. y Galante E. (eds.). Libro Rojo de los Invertebrados de España. Dirección General para la Biodiversidad, Ministerio de Medio Ambiente, Madrid. 411 pp. NIPO:311-06-003-5, ISBN-10: 84-8014-644-3, ISBN-13: 978-84-8014-644-9. Depósito Legal: M-34.421-2006.</citation>
+                <citation identifier="NA">Martínez M. D. y Tinaut A. (2006). Myrmoxenus bernardi (Espadaler, 1982). En Verdú, J.R. y Galante E. (eds.). Libro Rojo de los Invertebrados de España. Dirección General para la Biodiversidad, Ministerio de Medio Ambiente, Madrid. 411 pp. NIPO:311-06-003-5, ISBN-10: 84-8014-644-3, ISBN-13: 978-84-8014-644-9. Depósito Legal: M-34.421-2006.</citation>
+                <citation identifier="NA">Martínez, M. D. y  Tinaut A. (2006). Formica dusmeti Emery, 1909. En Verdú, J.R. y Galante E. (eds.). Libro Rojo de los Invertebrados de España. Dirección General para la Biodiversidad, Ministerio de Medio Ambiente, Madrid. 411 pp. NIPO:311-06-003-5, ISBN-10: 84-8014-644-3, ISBN-13: 978-84-8014-644-9. Depósito Legal: M-34.421-2006.</citation>
+                <citation identifier="NA">Martínez, M. D. y Tinaut A. (2006). Goniomma compressisquama Tinaut, 1994. En Verdú, J.R. y Galante E. (eds.). Libro Rojo de los Invertebrados de España. Dirección General para la Biodiversidad, Ministerio de Medio Ambiente, Madrid. 411 pp. NIPO:311-06-003-5, ISBN-10: 84-8014-644-3, ISBN-13: 978-84-8014-644-9. Depósito Legal: M-34.421-2006.</citation>
+                <citation identifier="NA">Martínez, M.D., Tinaut, A. y Ruano F. (2006). Rossomyrmex minuchae Tinaut, 1981. En Verdú, J.R. y Galante E. (eds.). Libro Rojo de los Invertebrados de España. Dirección General para la Biodiversidad, Ministerio de Medio Ambiente, Madrid. 411 pp. NIPO:311-06-003-5, ISBN-10: 84-8014-644-3, ISBN-13: 978-84-8014-644-9. Depósito Legal: M-34.421-2006.</citation>
+                </bibliography>
+                <physical>
+                    <objectName>NA</objectName>
+                    <characterEncoding>utf-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>Darwin Core Archive</formatName>
+                            <formatVersion>1.0</formatVersion>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">http://NA</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <resourceLogoUrl>http://www.gbif.es/ipt/logo.do?r=formicidae</resourceLogoUrl>
+                <collection>
+                    <parentCollectionIdentifier>NA</parentCollectionIdentifier>
+                    <collectionIdentifier>http://data.gbif.org/datasets/resource/11281</collectionIdentifier>
+                    <collectionName>Formicidae Col. Tinaut</collectionName>
+                </collection>
+                <formationPeriod>NA</formationPeriod>
+                <specimenPreservationMethod>MOUNTED</specimenPreservationMethod>
+                <livingTimePeriod>NA</livingTimePeriod>
+                <jgtiCuratorialUnit>
+                    <jgtiUnitType>Items</jgtiUnitType>
+                    <jgtiUnits>8,196</jgtiUnits>
+                </jgtiCuratorialUnit>
+                <jgtiCuratorialUnit>
+                    <jgtiUnitType>Specimens</jgtiUnitType>
+                    <jgtiUnits>44,934</jgtiUnits>
+                </jgtiCuratorialUnit>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

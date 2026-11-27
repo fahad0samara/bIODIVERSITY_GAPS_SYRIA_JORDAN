@@ -1,0 +1,63 @@
+{
+  "created_utc": "2026-11-26T06:33:28.799459+00:00",
+  "scope": "Phase 08 spatial blocked model scripts, OOF predictions, diagnostics, QA, report and residual map",
+  "files_count": 11,
+  "total_bytes": 2971392,
+  "files": [
+    {
+      "path": "PHASE_08_SPATIAL_BIAS_MODELLING\\00_CONTROL\\build_phase08_manifest.py",
+      "bytes": 1108,
+      "sha256": "313494625991cc0382fb4d5362a8add6b8faa95d2fbdde0225c6c39a2dc541bc"
+    },
+    {
+      "path": "PHASE_08_SPATIAL_BIAS_MODELLING\\00_CONTROL\\PHASE_08_QA_VERIFICATION.json",
+      "bytes": 445,
+      "sha256": "27ee325b27f6017712977b072ec4148e8f95ddb65bd00b89042f6735b1c0be52"
+    },
+    {
+      "path": "PHASE_08_SPATIAL_BIAS_MODELLING\\00_CONTROL\\verify_phase08.py",
+      "bytes": 1599,
+      "sha256": "2148767af8ad6959b2a2027436b49332bea57a537a0cec1e9a616ad99787f190"
+    },
+    {
+      "path": "PHASE_08_SPATIAL_BIAS_MODELLING\\02_SPATIAL_CV\\run_spatial_blocked_poisson_models.py",
+      "bytes": 5180,
+      "sha256": "57ae5a74aa41a3f223bf0aadf70655d081364750eaf987063d3e3379c9be74ca"
+    },
+    {
+      "path": "PHASE_08_SPATIAL_BIAS_MODELLING\\02_SPATIAL_CV\\SPATIAL_BLOCKED_MODEL_METRICS.csv",
+      "bytes": 795,
+      "sha256": "9ff8bc64cef5aad23f4198d918ee406254492c448eb4969502201c377816c76b"
+    },
+    {
+      "path": "PHASE_08_SPATIAL_BIAS_MODELLING\\02_SPATIAL_CV\\SPATIAL_BLOCKED_MODEL_SUMMARY.json",
+      "bytes": 3368,
+      "sha256": "17bf54779bd9c46964d7f269f4b05331b35a6d45e2e03400a6a5b68217746e9f"
+    },
+    {
+      "path": "PHASE_08_SPATIAL_BIAS_MODELLING\\02_SPATIAL_CV\\SPATIAL_BLOCKED_OOF_PREDICTIONS.csv",
+      "bytes": 729776,
+      "sha256": "4afe48ab51d72a387c7043dcc827437f6582032f6a23cc0ad76936c181cf157f"
+    },
+    {
+      "path": "PHASE_08_SPATIAL_BIAS_MODELLING\\03_RESIDUAL_DIAGNOSTICS\\build_residual_diagnostic_map.py",
+      "bytes": 1830,
+      "sha256": "babb22ee9c7ca56c4eb6b8c3803fbfad9f91a543df56ea1ad1cd35560dcde358"
+    },
+    {
+      "path": "PHASE_08_SPATIAL_BIAS_MODELLING\\03_RESIDUAL_DIAGNOSTICS\\SPATIAL_BIAS_OOF_RESIDUALS.gpkg",
+      "bytes": 1232896,
+      "sha256": "871bef3597107c592e933ce36dad5be71992f355babb8085024b44a225ce3463"
+    },
+    {
+      "path": "PHASE_08_SPATIAL_BIAS_MODELLING\\PHASE_08_REPORT.md",
+      "bytes": 4409,
+      "sha256": "42c82f287a200928c4af2976a0a945b348531dcde72fac019978db0a1f05feff"
+    },
+    {
+      "path": "04_MAPS\\SYRIA_SPATIAL_BLOCKED_GBIF_RECORD_RESIDUALS.png",
+      "bytes": 989986,
+      "sha256": "2ea28b0f69aa952ba29cd87e1359880c9cc81c4afc7a8b223b1a812ffa8f6c22"
+    }
+  ]
+}

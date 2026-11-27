@@ -1,0 +1,194 @@
+{
+  "created_utc": "2026-11-26T06:36:47.528531+00:00",
+  "hex_cells": 2289,
+  "source_keys": [
+    "07044577-bd82-4089-9f3a-f4a9d2170b2e",
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+    "85818aea-f762-11e1-a439-00145eb45e9a",
+    "4fa7b334-ce0d-4e88-aaae-2e0c138d049e"
+  ],
+  "source_names": [
+    "[MISSING]",
+    "iNaturalist research-grade observations",
+    "[MISSING]",
+    "eBird"
+  ],
+  "top4_occurrence_records_assigned_to_hexes": 41591,
+  "top4_source_records_per_dataset": {
+    "07044577-bd82-4089-9f3a-f4a9d2170b2e": 13706,
+    "50c9509d-22c7-4a22-a47d-8c48425ef4a7": 12381,
+    "85818aea-f762-11e1-a439-00145eb45e9a": 8927,
+    "4fa7b334-ce0d-4e88-aaae-2e0c138d049e": 6577
+  },
+  "spatial_blocks_50km": 96,
+  "methods": {
+    "validation": "5-fold GroupKFold with 50 km spatial blocks",
+    "source_sensitivity": "re-fit the same count model after removing each of the four largest datasets from the hexagon response; retain all other records",
+    "source_adjustment": "add number of unique datasets, dominant dataset share and top-four dataset share as predictors",
+    "spatial_effect": "inner 4-fold spatial cross-fitting on each outer training fold; interpolate training residuals to held-out cells with a 12-neighbour exponential kernel (30 km scale)"
+  },
+  "metrics": [
+    {
+      "target": "all_records",
+      "feature_variant": "access_environment_only",
+      "n_cells": 2289,
+      "mae": 32.64879256798824,
+      "mae_mean_baseline": 50.51208726904616,
+      "poisson_deviance": 94.65219384982292,
+      "poisson_deviance_mean_baseline": 136.18926184232984,
+      "r2_oof": 0.05935522143949612
+    },
+    {
+      "target": "all_records",
+      "feature_variant": "plus_source_concentration",
+      "n_cells": 2289,
+      "mae": 22.440304247575213,
+      "mae_mean_baseline": 50.51208726904616,
+      "poisson_deviance": 36.252519766964376,
+      "poisson_deviance_mean_baseline": 136.18926184232984,
+      "r2_oof": 0.3684567914146557
+    },
+    {
+      "target": "excluding_top_dataset_1",
+      "feature_variant": "access_environment_only",
+      "n_cells": 2289,
+      "mae": 27.561459311350756,
+      "mae_mean_baseline": 42.261185325910525,
+      "poisson_deviance": 87.33390711494935,
+      "poisson_deviance_mean_baseline": 119.09338570864351,
+      "r2_oof": 0.038521424245353986
+    },
+    {
+      "target": "excluding_top_dataset_1",
+      "feature_variant": "plus_source_concentration",
+      "n_cells": 2289,
+      "mae": 19.28357480684829,
+      "mae_mean_baseline": 42.261185325910525,
+      "poisson_deviance": 32.35726009948783,
+      "poisson_deviance_mean_baseline": 119.09338570864351,
+      "r2_oof": 0.35198819755699606
+    },
+    {
+      "target": "excluding_top_dataset_2",
+      "feature_variant": "access_environment_only",
+      "n_cells": 2289,
+      "mae": 27.137488785145273,
+      "mae_mean_baseline": 41.82804076937567,
+      "poisson_deviance": 76.71525074822755,
+      "poisson_deviance_mean_baseline": 109.08022124212783,
+      "r2_oof": 0.06710440361546599
+    },
+    {
+      "target": "excluding_top_dataset_2",
+      "feature_variant": "plus_source_concentration",
+      "n_cells": 2289,
+      "mae": 20.010242550666547,
+      "mae_mean_baseline": 41.82804076937567,
+      "poisson_deviance": 34.78771327437278,
+      "poisson_deviance_mean_baseline": 109.08022124212783,
+      "r2_oof": 0.23770349411596026
+    },
+    {
+      "target": "excluding_top_dataset_3",
+      "feature_variant": "access_environment_only",
+      "n_cells": 2289,
+      "mae": 29.12676356380621,
+      "mae_mean_baseline": 45.12679765955705,
+      "poisson_deviance": 92.40151248257999,
+      "poisson_deviance_mean_baseline": 125.1414993524805,
+      "r2_oof": 0.04244610297840945
+    },
+    {
+      "target": "excluding_top_dataset_3",
+      "feature_variant": "plus_source_concentration",
+      "n_cells": 2289,
+      "mae": 20.319436917278768,
+      "mae_mean_baseline": 45.12679765955705,
+      "poisson_deviance": 33.78977756773444,
+      "poisson_deviance_mean_baseline": 125.1414993524805,
+      "r2_oof": 0.3457541600439039
+    },
+    {
+      "target": "excluding_top_dataset_4",
+      "feature_variant": "access_environment_only",
+      "n_cells": 2289,
+      "mae": 29.54331510783677,
+      "mae_mean_baseline": 46.53750753169994,
+      "poisson_deviance": 82.07702559520723,
+      "poisson_deviance_mean_baseline": 126.623864926743,
+      "r2_oof": 0.07280484848488511
+    },
+    {
+      "target": "excluding_top_dataset_4",
+      "feature_variant": "plus_source_concentration",
+      "n_cells": 2289,
+      "mae": 21.375797746561993,
+      "mae_mean_baseline": 46.53750753169994,
+      "poisson_deviance": 33.50030420991789,
+      "poisson_deviance_mean_baseline": 126.623864926743,
+      "r2_oof": 0.32711978983066314
+    },
+    {
+      "target": "all_records",
+      "feature_variant": "access_environment_plus_spatial_residual_kernel",
+      "fold": 1,
+      "n_cells": 458,
+      "mae": 47.59583356096103,
+      "mae_mean_baseline": null,
+      "poisson_deviance": 413.4358787608809,
+      "poisson_deviance_mean_baseline": null,
+      "r2_oof": -0.23051994668212572
+    },
+    {
+      "target": "all_records",
+      "feature_variant": "access_environment_plus_spatial_residual_kernel",
+      "fold": 2,
+      "n_cells": 458,
+      "mae": 18.362004767399874,
+      "mae_mean_baseline": null,
+      "poisson_deviance": 79.48940802851217,
+      "poisson_deviance_mean_baseline": null,
+      "r2_oof": 0.07863114037327157
+    },
+    {
+      "target": "all_records",
+      "feature_variant": "access_environment_plus_spatial_residual_kernel",
+      "fold": 3,
+      "n_cells": 458,
+      "mae": 61.42017005263432,
+      "mae_mean_baseline": null,
+      "poisson_deviance": 255.00376266789382,
+      "poisson_deviance_mean_baseline": null,
+      "r2_oof": -0.11351745880656217
+    },
+    {
+      "target": "all_records",
+      "feature_variant": "access_environment_plus_spatial_residual_kernel",
+      "fold": 4,
+      "n_cells": 458,
+      "mae": 37.25138507910906,
+      "mae_mean_baseline": null,
+      "poisson_deviance": 355.9104780964026,
+      "poisson_deviance_mean_baseline": null,
+      "r2_oof": 0.059755336790186075
+    },
+    {
+      "target": "all_records",
+      "feature_variant": "access_environment_plus_spatial_residual_kernel",
+      "fold": 5,
+      "n_cells": 457,
+      "mae": 32.017693186514904,
+      "mae_mean_baseline": null,
+      "poisson_deviance": 190.7440913537699,
+      "poisson_deviance_mean_baseline": null,
+      "r2_oof": -0.03680050974531479
+    }
+  ],
+  "caveats": [
+    "This is a model of GBIF record intensity, not species richness, abundance or occupancy.",
+    "Removing large datasets is a sensitivity analysis, not proof that remaining records are unbiased.",
+    "Spatial residual kernel is exploratory and must be compared with the uncorrected spatially blocked model.",
+    "OSM, population and land-cover layers are imperfect and temporally mismatched proxies.",
+    "No absence or independent survey-effort data are available."
+  ]
+}

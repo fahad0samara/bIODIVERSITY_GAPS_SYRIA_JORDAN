@@ -1,0 +1,28 @@
+{
+  "catalog_number": "843625",
+  "autocomplete_status": 200,
+  "autocomplete_matches": [
+    {
+      "meta": "MCZ:Ent:843625 (Monomorium Bahr Ataibe)",
+      "id": 5930572,
+      "value": "MCZ:Ent:843625"
+    }
+  ],
+  "collection_object_id": "5930572",
+  "media_queries": [
+    {
+      "query": "all_media",
+      "status": 200,
+      "url": "https://mczbase.mcz.harvard.edu/media/component/search.cfc?method=getMedia&collection_object_id=5930572&related_cataloged_item=MCZ%3AEnt%3A843625&media_relationship_type=ANY+cataloged_item&returnformat=json",
+      "body": [],
+      "result_count": 0
+    },
+    {
+      "query": "image_only",
+      "status": 200,
+      "url": "https://mczbase.mcz.harvard.edu/media/component/search.cfc?method=getMedia&collection_object_id=5930572&related_cataloged_item=MCZ%3AEnt%3A843625&media_relationship_type=ANY+cataloged_item&returnformat=json&media_type=image",
+      "body": [],
+      "result_count": 0
+    }
+  ]
+}

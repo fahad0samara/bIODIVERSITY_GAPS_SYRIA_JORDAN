@@ -1,0 +1,262 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/1934578734",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:23.343910+00:00",
+  "data": {
+    "key": 1934578734,
+    "datasetKey": "ae24fb7b-af3c-478c-a1ed-2215a90793cc",
+    "publishingOrgKey": "9630292c-c8ef-4efa-adda-399638be3b19",
+    "networkKeys": [
+      "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+      "0479d6b2-a4f4-4307-8346-0b80e8c88c66"
+    ],
+    "installationKey": "3056a1fb-d172-4927-8f52-92246f9c768b",
+    "hostingOrganizationKey": "96710dc8-fecb-440d-ae3e-c34ae8a9616f",
+    "publishingCountry": "US",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-03T21:26:29.100+00:00",
+    "lastParsed": "2026-11-05T18:16:56.011+00:00",
+    "crawlId": 399,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "KV8LF",
+          "name": "Diaperis Geoffroy, 1762",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Geoffroy, 1762",
+          "formattedName": "<i>Diaperis</i> Geoffroy, 1762"
+        },
+        "acceptedUsage": {
+          "key": "KV8LF",
+          "name": "Diaperis Geoffroy, 1762",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Geoffroy, 1762",
+          "formattedName": "<i>Diaperis</i> Geoffroy, 1762"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "C2L",
+            "name": "Coleoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "DDHNW",
+            "name": "Polyphaga",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "KZYT4",
+            "name": "Cucujiformia",
+            "rank": "SERIES_ZOOLOGY"
+          },
+          {
+            "key": "KVWC5",
+            "name": "Tenebrionoidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "KVV3T",
+            "name": "Tenebrionidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "DDM6P",
+            "name": "Diaperinae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "DDM8H",
+            "name": "Diaperini",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "DDM8T",
+            "name": "Diaperina",
+            "rank": "SUBTRIBE"
+          },
+          {
+            "key": "KV8LF",
+            "name": "Diaperis",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "7809830",
+          "name": "Diaperis Geoffroy, 1762",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Geoffroy, 1762",
+          "formattedName": "<i>Diaperis</i> Geoffroy, 1762"
+        },
+        "acceptedUsage": {
+          "key": "7809830",
+          "name": "Diaperis Geoffroy, 1762",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Geoffroy, 1762",
+          "formattedName": "<i>Diaperis</i> Geoffroy, 1762"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1470",
+            "name": "Coleoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "7857",
+            "name": "Tenebrionidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "7809830",
+            "name": "Diaperis",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      }
+    },
+    "taxonKey": 7809830,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 1470,
+    "familyKey": 7857,
+    "genusKey": 7809830,
+    "acceptedTaxonKey": 7809830,
+    "scientificName": "Diaperis Geoffroy, 1762",
+    "scientificNameAuthorship": "Geoffroy, 1762",
+    "acceptedScientificName": "Diaperis Geoffroy, 1762",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Coleoptera",
+    "family": "Tenebrionidae",
+    "genus": "Diaperis",
+    "taxonRank": "GENUS",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 36.201241,
+    "decimalLongitude": 37.161173,
+    "coordinateUncertaintyInMeters": 40259.0,
+    "continent": "ASIA",
+    "stateProvince": "Aleppo Governorate",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.2_1",
+        "name": "Aleppo"
+      },
+      "level2": {
+        "gid": "SYR.2.6_1",
+        "name": "Jabal Sam'an"
+      }
+    },
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_MATCH_HIGHERRANK",
+      "INSTITUTION_MATCH_FUZZY"
+    ],
+    "modified": "2016-05-19T19:11:39.000+00:00",
+    "lastInterpreted": "2026-11-05T18:16:56.011+00:00",
+    "references": "https://ecdysis.org/collections/individual/index.php?occid=4371380",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "4371380"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "0cfc95dc-3461-40d0-9bcf-84e1a75a9fee",
+    "collectionKey": "b0e39d60-c841-485c-a7ff-8bd71dc78472",
+    "isInCluster": false,
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "rightsHolder": "Monte L. Bean Life Science Museum",
+    "identifier": "4371380",
+    "http://unknown.org/crawl_attempt": "399",
+    "http://unknown.org/recordID": "03e35d72-a7a5-4f41-8b63-39f1e6d41571",
+    "locality": "Aleppo",
+    "county": "Mount Simeon",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "BYUC",
+    "gbifID": "1934578734",
+    "occurrenceID": "0ddf0233-edc9-49c0-9365-036bb8078c3a",
+    "catalogNumber": "BYUC053686",
+    "institutionCode": "BYU",
+    "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "accessRights": "Not-for-profit use only.",
+    "http://unknown.org/recordEnteredBy": "tidwellja2",
+    "collectionID": "4c2f1b43-7cae-43c0-a388-f4e3c068e299",
+    "georeferenceSources": "GeoLocate"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "phase": 29,
+  "algorithm": "SHA-256",
+  "manifest_self_excluded": true,
+  "file_count": 7,
+  "files": [
+    {
+      "path": "00_CONTROL/run_phase29.py",
+      "bytes": 12746,
+      "sha256": "3996f9d9a274f51451573b7e6c689a989d338d1de84ce9dd360aca8dddddcc8d"
+    },
+    {
+      "path": "00_CONTROL/patch_phase29.py",
+      "bytes": 573,
+      "sha256": "a3936fe8cf7ddc67dd5963b1992e0968bcd835e0c1d8a4f52521cfbb55b393a6"
+    },
+    {
+      "path": "01_INTEGRATED_DECISIONS/PHASE29_INTEGRATED_TAXON_DECISIONS.csv",
+      "bytes": 13842,
+      "sha256": "c5db5c69ee2e5d349c0b78394a6e6bdba171443a92e354644211110bb23258b5"
+    },
+    {
+      "path": "02_SITE_LINKAGE_REASSESSMENT/PHASE29_TAXON_TO_CANDIDATE_SITE_LINKS.csv",
+      "bytes": 7602,
+      "sha256": "6d101019b0c8d1cac74f8714245ac5d77a167533f9fc466c4b19fb9eff4c0ea3"
+    },
+    {
+      "path": "03_SITE_SUMMARY/PHASE29_CANDIDATE_TAXON_OVERLAP_SUMMARY.csv",
+      "bytes": 12366,
+      "sha256": "bc8e8889170d3a3aafd614cf572a2580333e301444cffafcea44a55fec624536"
+    },
+    {
+      "path": "04_REPORTS/PHASE29_SUMMARY.json",
+      "bytes": 2296,
+      "sha256": "ca672c1114991b42016bb7589636e83a5a4e65659f458770a3fc273db7269a73"
+    },
+    {
+      "path": "04_REPORTS/PHASE_29_REPORT.md",
+      "bytes": 1507,
+      "sha256": "e4ef13c20251677779e8292aa84f8762aace5e93fa697696fa25a1d68f2923ba"
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/3326686328",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:22.277636+00:00",
+  "data": {
+    "key": 3326686328,
+    "datasetKey": "f534f8bf-b84c-4412-bfee-536c000528c6",
+    "publishingOrgKey": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "installationKey": "2a3f6a56-7591-4f05-8c4c-a1bb77aa4ea6",
+    "hostingOrganizationKey": "6c4a0bb0-2a4d-11d8-aa2d-b8a03c50a862",
+    "publishingCountry": "ES",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-29T09:29:58.028+00:00",
+    "lastParsed": "2026-11-05T15:43:15.220+00:00",
+    "crawlId": 119,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "clemens",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Tul.) A.Massal.",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Conida clemens (Tul.) A.Massal.",
+          "http://rs.tdwg.org/dwc/terms/genus": "Conida",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "BB0B55AD-DABF-483F-99BB-010371203FC5",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Single label"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "clemens",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Conida clemens",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "1",
+          "http://rs.tdwg.org/dwc/terms/genus": "Conida",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "DCD13B8C-7871-4344-8C48-004B7D7A68B7",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Stored under name"
+        }
+      ],
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpg",
+          "http://purl.org/dc/terms/identifier": "http://www.ibb.csic.es/herbari/JPEG/Werner/BC978808.jpg",
+          "http://purl.org/dc/terms/title": "Conida clemens - BC978808",
+          "http://purl.org/dc/terms/rightsHolder": "© Institut Botànic de Barcelona (IBB, CSIC-Ajuntament de Barcelona)",
+          "http://purl.org/dc/terms/creator": "Diana Muñiz",
+          "http://purl.org/dc/terms/created": "22/12/2020",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "5ZTL8",
+          "name": "Conida clemens (Tul.) A. Massal.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Tul.) A. Massal.",
+          "genericName": "Conida",
+          "specificEpithet": "clemens",
+          "formattedName": "<i>Conida</i> <i>clemens</i> (Tul.) A. Massal."
+        },
+        "acceptedUsage": {
+          "key": "GXF7",
+          "name": "Arthonia clemens (Tul.) Th. Fr.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Tul.) Th. Fr.",
+          "genericName": "Arthonia",
+          "specificEpithet": "clemens",
+          "formattedName": "<i>Arthonia</i> <i>clemens</i> (Tul.) Th. Fr."
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "F",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "SM",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "84",
+            "name": "Arthoniomycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "R7",
+            "name": "Arthoniales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "6RD",
+            "name": "Arthoniaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "33BB",
+            "name": "Arthonia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "GXF7",
+            "name": "Arthonia clemens",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2592716",
+          "name": "Conida clemens (Tul.) A.Massal.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Tul.) A.Massal.",
+          "genericName": "Conida",
+          "specificEpithet": "clemens",
+          "formattedName": "<i>Conida</i> <i>clemens</i> (Tul.) A.Massal."
+        },
+        "acceptedUsage": {
+          "key": "2592712",
+          "name": "Arthonia clemens (Tul.) Th.Fr.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Tul.) Th.Fr.",
+          "genericName": "Arthonia",
+          "specificEpithet": "clemens",
+          "formattedName": "<i>Arthonia</i> <i>clemens</i> (Tul.) Th.Fr."
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "5",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "95",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "313",
+            "name": "Arthoniomycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1273",
+            "name": "Arthoniales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "8363",
+            "name": "Arthoniaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2581942",
+            "name": "Arthonia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "2592712",
+            "name": "Arthonia clemens",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 2592716,
+    "kingdomKey": 5,
+    "phylumKey": 95,
+    "classKey": 313,
+    "orderKey": 1273,
+    "familyKey": 8363,
+    "genusKey": 2581942,
+    "speciesKey": 2592712,
+    "acceptedTaxonKey": 2592712,
+    "scientificName": "Conida clemens (Tul.) A.Massal.",
+    "scientificNameAuthorship": "(Tul.) A.Massal.",
+    "acceptedScientificName": "Arthonia clemens (Tul.) Th.Fr.",
+    "kingdom": "Fungi",
+    "phylum": "Ascomycota",
+    "order": "Arthoniales",
+    "family": "Arthoniaceae",
+    "genus": "Arthonia",
+    "species": "Arthonia clemens",
+    "genericName": "Conida",
+    "specificEpithet": "clemens",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "SYNONYM",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.8423,
+    "decimalLongitude": 35.9865,
+    "coordinateUncertaintyInMeters": 8000.0,
+    "elevation": 1250.0,
+    "elevationAccuracy": 50.0,
+    "continent": "ASIA",
+    "stateProvince": "Al lādhiqīyah",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.11_1",
+        "name": "Lattakia"
+      },
+      "level2": {
+        "gid": "SYR.11.3_1",
+        "name": "Latakia"
+      }
+    },
+    "year": 1938,
+    "month": 8,
+    "day": 27,
+    "eventDate": "1938-08-27",
+    "startDayOfYear": 239,
+    "endDayOfYear": 239,
+    "issues": [
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "INSTITUTION_MATCH_NONE"
+    ],
+    "modified": "2020-09-23T13:42:52.000+00:00",
+    "lastInterpreted": "2026-11-05T15:43:15.220+00:00",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "BA737A6D-F084-4662-8C4F-45F0FA446A21"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpg",
+        "title": "Conida clemens - BC978808",
+        "created": "2020-12-22T00:00:00.000+00:00",
+        "creator": "Diana Muñiz",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "© Institut Botànic de Barcelona (IBB, CSIC-Ajuntament de Barcelona)",
+        "identifier": "http://www.ibb.csic.es/herbari/JPEG/Werner/BC978808.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetID": "doi:10.15470/gufuyr",
+    "datasetName": "Institut Botanic de Barcelona (IBB-CSIC-ICUB), BC-Lichen-Werner",
+    "preparations": "Herbarium specimen",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Arthoniomycetes",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "BA737A6D-F084-4662-8C4F-45F0FA446A21",
+    "habitat": "sur calcaire",
+    "institutionID": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "verbatimEventDate": "27/08/1938",
+    "http://unknown.org/crawl_attempt": "148",
+    "locality": "Alaouites, Monts Ansariéh, Cedretum près de Slenfé, vessant Est",
+    "collectionCode": "BC-Lichen-Werner",
+    "gbifID": "3326686328",
+    "occurrenceID": "BA737A6D-F084-4662-8C4F-45F0FA446A21",
+    "type": "Collection",
+    "catalogNumber": "BC-Lichen-Werner-978808-3",
+    "institutionCode": "BC",
+    "fieldNotes": "Lichenes libano-syriaci",
+    "identificationRemarks": "Stored under name"
+  }
+}

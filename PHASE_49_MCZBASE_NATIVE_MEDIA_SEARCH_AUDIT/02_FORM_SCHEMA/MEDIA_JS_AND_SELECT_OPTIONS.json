@@ -1,0 +1,611 @@
+{
+  "select_options": [
+    {
+      "select": "media_type",
+      "value": null,
+      "text": ""
+    },
+    {
+      "select": "media_type",
+      "value": "3D model",
+      "text": ""
+    },
+    {
+      "select": "media_type",
+      "value": "audio",
+      "text": ""
+    },
+    {
+      "select": "media_type",
+      "value": "image",
+      "text": ""
+    },
+    {
+      "select": "media_type",
+      "value": "spectrometer data",
+      "text": ""
+    },
+    {
+      "select": "media_type",
+      "value": "text",
+      "text": ""
+    },
+    {
+      "select": "media_type",
+      "value": "video",
+      "text": ""
+    },
+    {
+      "select": "media_type",
+      "value": "!3D model",
+      "text": ""
+    },
+    {
+      "select": "media_type",
+      "value": "!audio",
+      "text": ""
+    },
+    {
+      "select": "media_type",
+      "value": "!image",
+      "text": ""
+    },
+    {
+      "select": "media_type",
+      "value": "!spectrometer data",
+      "text": ""
+    },
+    {
+      "select": "media_type",
+      "value": "!text",
+      "text": ""
+    },
+    {
+      "select": "media_type",
+      "value": "!video",
+      "text": ""
+    },
+    {
+      "select": "mime_type",
+      "value": null,
+      "text": ""
+    },
+    {
+      "select": "mime_type",
+      "value": "application/pdf",
+      "text": ""
+    },
+    {
+      "select": "mime_type",
+      "value": "application/vnd.ms-excel",
+      "text": ""
+    },
+    {
+      "select": "mime_type",
+      "value": "application/zip",
+      "text": ""
+    },
+    {
+      "select": "mime_type",
+      "value": "audio/mpeg",
+      "text": ""
+    },
+    {
+      "select": "mime_type",
+      "value": "image/dng",
+      "text": ""
+    },
+    {
+      "select": "mime_type",
+      "value": "image/jpeg",
+      "text": ""
+    },
+    {
+      "select": "mime_type",
+      "value": "image/png",
+      "text": ""
+    },
+    {
+      "select": "mime_type",
+      "value": "image/tiff",
+      "text": ""
+    },
+    {
+      "select": "mime_type",
+      "value": "image/x-nikon-nef",
+      "text": ""
+    },
+    {
+      "select": "mime_type",
+      "value": "model/vrml",
+      "text": ""
+    },
+    {
+      "select": "mime_type",
+      "value": "text/csv",
+      "text": ""
+    },
+    {
+      "select": "mime_type",
+      "value": "text/html",
+      "text": ""
+    },
+    {
+      "select": "mime_type",
+      "value": "video/avi",
+      "text": ""
+    },
+    {
+      "select": "mime_type",
+      "value": "video/mp4",
+      "text": ""
+    },
+    {
+      "select": "protocol",
+      "value": null,
+      "text": ""
+    },
+    {
+      "select": "protocol",
+      "value": "http",
+      "text": ""
+    },
+    {
+      "select": "protocol",
+      "value": "https",
+      "text": ""
+    },
+    {
+      "select": "protocol",
+      "value": "httphttps",
+      "text": ""
+    },
+    {
+      "select": "protocol",
+      "value": "NULL",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": null,
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": ".jpg",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": ".pdf",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "asp",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "avi",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "CO;2",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "csv",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "docx",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "full",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "htm",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "html",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "JPEG",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "jpeg",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "jpg",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "JPG",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "jpgh",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "MOV",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "mp3",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "mp4",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "MP4",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "nef",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "nex",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "PA4",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "PDF",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "pdf",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "php",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "PNG",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "png",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "tif",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "tiff",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "txt",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "wrl",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "xls",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "xlsx",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "zip",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "Select All",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "NULL",
+      "text": ""
+    },
+    {
+      "select": "extension",
+      "value": "NOT NULL",
+      "text": ""
+    },
+    {
+      "select": "media_label_type",
+      "value": null,
+      "text": ""
+    },
+    {
+      "select": "media_label_type",
+      "value": "ac:resourceCreationTechnique",
+      "text": ""
+    },
+    {
+      "select": "media_label_type",
+      "value": "dcterms:identifier",
+      "text": ""
+    },
+    {
+      "select": "media_label_type",
+      "value": "spectrometer",
+      "text": ""
+    },
+    {
+      "select": "media_label_type",
+      "value": "spectrometer reading location",
+      "text": ""
+    },
+    {
+      "select": "media_label_type",
+      "value": "size per pixel (μm)",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type",
+      "value": null,
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type",
+      "value": "ANY cataloged_item",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type",
+      "value": "ledger entry for cataloged_item",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type",
+      "value": "physical object created by agent",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type",
+      "value": "related to media",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type",
+      "value": "shows agent",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type",
+      "value": "shows collecting_event",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type",
+      "value": "shows container",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type",
+      "value": "shows handwriting of agent",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type",
+      "value": "shows locality",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type",
+      "value": "shows project",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type",
+      "value": "shows publication",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type",
+      "value": "shows specimen_part",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type",
+      "value": "shows underscore_collection",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type",
+      "value": "transcript for audio media",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type_1",
+      "value": null,
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type_1",
+      "value": "ANY cataloged_item",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type_1",
+      "value": "ledger entry for cataloged_item",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type_1",
+      "value": "physical object created by agent",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type_1",
+      "value": "related to media",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type_1",
+      "value": "shows agent",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type_1",
+      "value": "shows collecting_event",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type_1",
+      "value": "shows container",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type_1",
+      "value": "shows handwriting of agent",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type_1",
+      "value": "shows locality",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type_1",
+      "value": "shows project",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type_1",
+      "value": "shows publication",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type_1",
+      "value": "shows specimen_part",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type_1",
+      "value": "shows underscore_collection",
+      "text": ""
+    },
+    {
+      "select": "media_relationship_type_1",
+      "value": "transcript for audio media",
+      "text": ""
+    }
+  ],
+  "media_js_status": 200,
+  "media_js_bytes": 16524,
+  "relevant_js_lines": [
+    {
+      "line": 9,
+      "text": "\t\t\t$.ajax({"
+    },
+    {
+      "line": 43,
+      "text": "\t\t\t$.ajax({"
+    },
+    {
+      "line": 48,
+      "text": "\t\t\t\t\tmethod: 'getMediaLabelAutocomplete' "
+    },
+    {
+      "line": 82,
+      "text": "\t\t\t$.ajax({"
+    },
+    {
+      "line": 87,
+      "text": "\t\t\t\t\tmethod: 'getMediaLabelAutocomplete' "
+    },
+    {
+      "line": 131,
+      "text": "\t\t\t\t$.ajax({"
+    },
+    {
+      "line": 236,
+      "text": "function getMediaMetadata(targetDiv, media_id) { "
+    },
+    {
+      "line": 238,
+      "text": "\tjQuery.ajax({"
+    },
+    {
+      "line": 241,
+      "text": "\t\t\tmethod : \"getMediaMetadata\","
+    },
+    {
+      "line": 261,
+      "text": "\tjQuery.ajax({"
+    },
+    {
+      "line": 264,
+      "text": "\t\t\tmethod : \"getMediaBlockHtml\","
+    },
+    {
+      "line": 319,
+      "text": "\tjQuery.ajax({"
+    },
+    {
+      "line": 352,
+      "text": "\tjQuery.ajax({"
+    },
+    {
+      "line": 355,
+      "text": "\t\t\tmethod : \"getMediaRelationsHtml\","
+    },
+    {
+      "line": 386,
+      "text": "\t\t\tmethod : \"getMediaRelationsHtml\","
+    },
+    {
+      "line": 431,
+      "text": "\tjQuery.ajax({"
+    },
+    {
+      "line": 449,
+      "text": "\tjQuery.ajax({"
+    }
+  ]
+}

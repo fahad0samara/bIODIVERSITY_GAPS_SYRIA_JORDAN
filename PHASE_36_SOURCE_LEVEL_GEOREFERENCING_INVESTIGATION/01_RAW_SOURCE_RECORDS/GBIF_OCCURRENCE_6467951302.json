@@ -1,0 +1,285 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/6467951302",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:23.289057+00:00",
+  "data": {
+    "key": 6467951302,
+    "datasetKey": "4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+    "publishingOrgKey": "215fad6d-884d-4127-9635-fad209824cdf",
+    "networkKeys": [
+      "8e30b684-6a54-4aba-aa73-66201c2c736e"
+    ],
+    "installationKey": "19893c10-381e-4534-9bb8-6c37d03ad29e",
+    "hostingOrganizationKey": "3c5e4331-7f2f-4a8d-aa56-81ece7014fc8",
+    "publishingCountry": "AU",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-20T01:40:40.182+00:00",
+    "lastParsed": "2026-11-20T02:00:13.307+00:00",
+    "crawlId": 691,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "B7GN",
+          "name": "Agrimonia eupatoria L.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "genericName": "Agrimonia",
+          "specificEpithet": "eupatoria",
+          "formattedName": "<i>Agrimonia</i> <i>eupatoria</i> L."
+        },
+        "acceptedUsage": {
+          "key": "B7GN",
+          "name": "Agrimonia eupatoria L.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "genericName": "Agrimonia",
+          "specificEpithet": "eupatoria",
+          "formattedName": "<i>Agrimonia</i> <i>eupatoria</i> L."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "3Z6",
+            "name": "Rosales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "FTK",
+            "name": "Rosaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "628NC",
+            "name": "Rosoideae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "KTWNX",
+            "name": "Agrimonieae",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "KTWNY",
+            "name": "Agrimoniinae",
+            "rank": "SUBTRIBE"
+          },
+          {
+            "key": "QXS",
+            "name": "Agrimonia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "B7GN",
+            "name": "Agrimonia eupatoria",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "3001956",
+          "name": "Agrimonia eupatoria L.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "genericName": "Agrimonia",
+          "specificEpithet": "eupatoria",
+          "formattedName": "<i>Agrimonia</i> <i>eupatoria</i> L."
+        },
+        "acceptedUsage": {
+          "key": "3001956",
+          "name": "Agrimonia eupatoria L.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "genericName": "Agrimonia",
+          "specificEpithet": "eupatoria",
+          "formattedName": "<i>Agrimonia</i> <i>eupatoria</i> L."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "691",
+            "name": "Rosales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "5015",
+            "name": "Rosaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3001953",
+            "name": "Agrimonia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "3001956",
+            "name": "Agrimonia eupatoria",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 3001956,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 691,
+    "familyKey": 5015,
+    "genusKey": 3001953,
+    "speciesKey": 3001956,
+    "acceptedTaxonKey": 3001956,
+    "scientificName": "Agrimonia eupatoria L.",
+    "scientificNameAuthorship": "L.",
+    "acceptedScientificName": "Agrimonia eupatoria L.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Rosales",
+    "family": "Rosaceae",
+    "genus": "Agrimonia",
+    "species": "Agrimonia eupatoria",
+    "genericName": "Agrimonia",
+    "specificEpithet": "eupatoria",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.51,
+    "decimalLongitude": 36.291111,
+    "coordinateUncertaintyInMeters": 25000.0,
+    "continent": "ASIA",
+    "stateProvince": "Dimashq",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "year": 1816,
+    "month": 7,
+    "day": 20,
+    "eventDate": "1816-07-20",
+    "startDayOfYear": 202,
+    "endDayOfYear": 202,
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_CONCEPT_ID_NOT_FOUND"
+    ],
+    "modified": "2026-07-29T09:35:33.000+00:00",
+    "lastInterpreted": "2026-11-20T02:00:13.307+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "ea72031c-a986-4451-9d90-5f655d051550"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "collectionKey": "7777d910-553a-45ac-b0e5-635261c1e992",
+    "isInCluster": false,
+    "recordedBy": "Gaillardot, C.",
+    "preparations": "Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "OCEANIA",
+    "rightsHolder": "Royal Botanic Gardens Board",
+    "eventID": "8617f02b-2aa7-4336-baef-cacdc7bce490",
+    "institutionID": "https://scientific-collections.gbif.org/institution/70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "gbifID": "6467951302",
+    "type": "PhysicalObject",
+    "catalogNumber": "MEL 2591213A",
+    "vernacularName": "Agrimony",
+    "institutionCode": "MEL",
+    "taxonConceptID": "https://id.biodiversity.org.au/node/apni/2910696",
+    "identificationRemarks": "[Given as:] Agrimonia Eupatorium L. var.",
+    "reproductiveCondition": "flowers | fruit | buds",
+    "identifier": "ea72031c-a986-4451-9d90-5f655d051550",
+    "recordNumber": "940 bis",
+    "nomenclaturalCode": "ICN",
+    "http://unknown.org/crawl_attempt": "691",
+    "http://unknown.org/taxonRankID": "7000",
+    "georeferenceProtocol": "GeoNames",
+    "verbatimSRS": "epsg:4326",
+    "locality": "Jardin de [?]Catona ouest de Dama. [=Garden of ?Catona west of Damascus].",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "verbatimLocality": "Jardin de [?]Catona ouest de Dama. [=Garden of ?Catona west of Damascus].",
+    "collectionCode": "MEL",
+    "occurrenceID": "ea72031c-a986-4451-9d90-5f655d051550",
+    "locationID": "0c701f8b-b63e-4473-af36-b494f5d12d08",
+    "http://unknown.org/species": "Agrimonia eupatoria",
+    "higherClassification": "Eukarya | Plantae | Viridaeplantae | Streptophyta | Embryophyta | Tracheophyta | Spermatophytina | Angiospermae | Magnoliopsida | Rosales | Rosaceae | Agrimonia",
+    "collectionID": "https://scientific-collections.gbif.org/collection/7777d910-553a-45ac-b0e5-635261c1e992",
+    "identificationID": "ae7cf945-b93c-409c-a430-14525ddd7959"
+  }
+}

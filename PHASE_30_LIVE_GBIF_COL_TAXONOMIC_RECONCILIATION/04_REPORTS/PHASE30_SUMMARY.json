@@ -1,0 +1,34 @@
+{
+  "phase": 30,
+  "completed_utc": "2026-11-26T10:39:25.823396+00:00",
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "source_rows": 30,
+  "distinct_source_names": 29,
+  "api_queries": 58,
+  "api_failures": 0,
+  "upstream_manifests_verified": 9,
+  "upstream_entries_verified": 92,
+  "upstream_manifest_failures": 0,
+  "manual_review_unique_names": 8,
+  "manual_review_source_rows": 8,
+  "decision_counts": {
+    "COL_XR_EXACT_ACCEPTED_MATCH": 22,
+    "COL_XR_SYNONYM_REQUIRES_ACCEPTED_CONCEPT_REVIEW": 5,
+    "COL_XR_VARIANT_OR_HIGHER_RANK_REVIEW": 2
+  },
+  "comparison_counts": {
+    "SAME_ACCEPTED_CANONICAL_NAME_AND_STATUS": 23,
+    "SAME_SYNONYM_TARGET_AND_STATUS": 4,
+    "SAME_CANONICAL_NAME_BUT_STATUS_DIFFERENCE": 2
+  },
+  "col_xr_checklist_key": "7ddf754f-d193-4cc9-b351-99906754a03b",
+  "backbone_checklist_key": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+  "interpretation": "Different usage keys are expected because checklist identifiers are scoped to different taxonomies; they are not by themselves a taxonomic conflict.",
+  "safeguards": [
+    "No upstream data modified",
+    "No fuzzy or variant match auto-promoted",
+    "All 30 source rows and country scopes retained",
+    "No Phase20 site linkage changed",
+    "Name matching is not proof of specimen identity, historical locality, current occupancy, or abundance"
+  ]
+}

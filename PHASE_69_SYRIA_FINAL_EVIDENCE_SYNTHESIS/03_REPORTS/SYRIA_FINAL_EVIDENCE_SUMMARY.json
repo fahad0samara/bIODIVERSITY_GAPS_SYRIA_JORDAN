@@ -1,0 +1,122 @@
+{
+  "project": "Biodiversity Observation Coverage and Spatial Monitoring Gaps in Syria and Jordan",
+  "phase": 69,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "scope_delivered": "Syria-only observation-coverage and monitoring-design pilot synthesis",
+  "scope_not_delivered": "Harmonised Syria-Jordan comparative analysis",
+  "syria": {
+    "gbif_archive_rows": 171706,
+    "download_key": "0018211-261118162104854",
+    "doi": "10.15468/dl.db66ec",
+    "in_country_analytical_records": 78047,
+    "grid_cells": 2289,
+    "grid_resolution_km": 10,
+    "crs": "EPSG:6933",
+    "cells_with_records": 1237,
+    "cells_without_records": 1052,
+    "cells_with_records_pct": 54.04,
+    "cells_without_records_pct": 45.96,
+    "area_with_records_km2": 102294.06,
+    "area_without_records_km2": 83645.54,
+    "top10_dataset_share_pct": 81.493,
+    "top4_dataset_share_pct": 53.29,
+    "coordinate_uncertainty_missing_pct": 84.409,
+    "event_year_missing_pct": 28.327,
+    "recorder_missing_pct": 56.777,
+    "sampling_protocol_missing_pct": 98.733,
+    "spatial_blocked_all_records_oof_r2": 0.059,
+    "residual_morans_i": 0.1162,
+    "residual_morans_p": 0.002,
+    "rejected_residual_kernel_mae": 39.33,
+    "original_model_mae": 32.65
+  },
+  "candidate_screening": {
+    "candidate_count": 57,
+    "primary_count": 30,
+    "reserve_count": 27,
+    "environmental_strata": 23,
+    "no_record_candidate_count": 19,
+    "all_satellite_matched": true,
+    "median_valid_spectral_pixel_fraction_pct": 100.0,
+    "field_status_counts": {
+      "NOT_APPROVED": 57
+    },
+    "permission_status_counts": {
+      "UNKNOWN": 57
+    },
+    "safety_status_counts": {
+      "UNKNOWN": 57
+    },
+    "field_approved_count": 0,
+    "composite_priority_score_created": false
+  },
+  "phase18_qa_pass": true,
+  "jordan": {
+    "discovery_snapshot_all_records": 226610,
+    "discovery_snapshot_coordinate_records": 193440,
+    "bulk_download_found": false,
+    "harmonised_analysis_found": false
+  },
+  "mcz": {
+    "enquiry_submitted": true,
+    "recipient_delivery_verified": false,
+    "reply_received": false
+  },
+  "inputs": [
+    {
+      "path": "PHASE_18_INTEGRATED_MONITORING_GAP_SYNTHESIS\\01_INTEGRATED_TABLES\\SYRIA_57_CANDIDATE_INTEGRATED_SCREENING.csv",
+      "size_bytes": 42826,
+      "sha256": "2c9e0522fc5f998b816da513ca64a480a5a4317c30fff7aa8e69304ed2a0c42e"
+    },
+    {
+      "path": "PHASE_18_INTEGRATED_MONITORING_GAP_SYNTHESIS\\02_SPATIAL_OUTPUTS\\SYRIA_INTEGRATED_CANDIDATE_SCREENING.gpkg",
+      "size_bytes": 180224,
+      "sha256": "cb5198d4aa30bbf8311744be75204077763535d8808b079de592935582df9c3b"
+    },
+    {
+      "path": "PHASE_18_INTEGRATED_MONITORING_GAP_SYNTHESIS\\04_SUMMARIES\\PHASE18_INTEGRATED_SUMMARY.json",
+      "size_bytes": 1655,
+      "sha256": "5915464652fbf872a9a7ea4b2da9dff040dd0dca712bad66e30e485edfc049e9"
+    },
+    {
+      "path": "PHASE_18_INTEGRATED_MONITORING_GAP_SYNTHESIS\\00_CONTROL\\PHASE18_FINAL_QA.json",
+      "size_bytes": 484,
+      "sha256": "37057f7723c88945c2683e091a9c4e70a4f5cb7c22677019e8b1057475f816f8"
+    },
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\01_PROFILE\\SYRIA_IN_COUNTRY_RECORD_PROFILE.json",
+      "size_bytes": 4319,
+      "sha256": "856b0cc62c587f681cbe95d14030d004025a7715ffb6e87287ff170a08ab0933"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\01_QA\\GBIF_SYRIA_POINT_IN_POLYGON_SUMMARY.json",
+      "size_bytes": 5709,
+      "sha256": "a6eb5404cedcb779a3d26211ab18263266e40fc6343c32b241c09df151b12ac8"
+    },
+    {
+      "path": "PHASE_09_SOURCE_AND_SPATIAL_EFFECTS\\04_REPORTS\\PHASE09_SUMMARY.json",
+      "size_bytes": 7232,
+      "sha256": "0a1ab10356bcba9bcd0a2ff1b166e689657e3fcda6df3bb6a9f06546f9ba8530"
+    },
+    {
+      "path": "PHASE_10_ENVIRONMENTAL_REPRESENTATION_GAPS\\04_REPORTS\\PHASE10_SUMMARY.json",
+      "size_bytes": 21343,
+      "sha256": "34b3a96122471a9a141138cf88cba44c6a758d7851a452bccb0a782f63c8c327"
+    },
+    {
+      "path": "PHASE_11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE\\04_REPORTS\\PHASE11_SUMMARY.json",
+      "size_bytes": 1665,
+      "sha256": "f0c4d313f5df133af58dbb5825f67bd3c0581643c29c3a4871f0efdd37c5590c"
+    },
+    {
+      "path": "PHASE_12_MONITORING_DESIGN_FRAMEWORK\\04_REPORTS\\PHASE12_SUMMARY.json",
+      "size_bytes": 4616,
+      "sha256": "86debc404013fb9ffd3216a146a2c7b1b38c422efb43464a704e9ab3dba81aa2"
+    },
+    {
+      "path": "PHASE_13_SYRIA_PILOT_FIELD_DESIGN\\04_REPORTS\\PHASE13_SUMMARY.json",
+      "size_bytes": 2594,
+      "sha256": "2e9b458c57ff8a85eda3b1cfa42b245599a88aab2116a9466b27cecfde1bcc7e"
+    }
+  ]
+}

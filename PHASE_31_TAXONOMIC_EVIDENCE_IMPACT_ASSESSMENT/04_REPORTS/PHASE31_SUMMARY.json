@@ -1,0 +1,42 @@
+{
+  "phase": 31,
+  "completed_utc": "2026-11-26T10:47:09.153123+00:00",
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "source_rows_assessed": 30,
+  "unique_source_taxa": 29,
+  "phase29_decision_rows": 30,
+  "existing_site_link_rows_assessed": 32,
+  "candidate_sites_reviewed": 57,
+  "sites_with_existing_taxon_links": 13,
+  "cross_country_source_rows": 12,
+  "jordan_source_rows_linked_to_syrian_gbif_candidate_records": 4,
+  "unique_taxa_flagged_for_human_or_synonym_review": 8,
+  "taxonomic_impact_counts": {
+    "NO_SITE_LINK_AND_NO_NEW_TAXONOMIC_CONFLICT": 12,
+    "NO_TAXONOMIC_CONFLICT_EXISTING_SITE_LINK": 9,
+    "SYNONYM_ACCEPTED_CONCEPT_CROSSWALK": 4,
+    "NONEXACT_OR_HIGHER_RANK_MATCH_REQUIRES_MANUAL_REVIEW": 2,
+    "CROSS_CHECKLIST_STATUS_CONFLICT": 2,
+    "PRESERVE_EXISTING_REGIONAL_REJECTION": 1
+  },
+  "country_scope_counts": {
+    "NO_CROSS_COUNTRY_SITE_LINK_TRANSFER": 18,
+    "SYRIA_SOURCE_SCOPE_AND_SYRIAN_GBIF_CANDIDATE_LINK_BUT_NOT_LOCALITY_EQUIVALENCE": 7,
+    "BROAD_LEVANT_SCOPE_NOT_COUNTRY_SPECIFIC": 1,
+    "JORDAN_SOURCE_EVIDENCE_NOT_SYRIAN_SITE_VALIDATION": 4
+  },
+  "synonym_link_rows": 10,
+  "nonexact_or_higher_rank_existing_site_link_rows": 0,
+  "status_conflict_existing_site_link_rows": 5,
+  "upstream_manifests_verified": 10,
+  "upstream_entries_verified": 163,
+  "upstream_manifest_failures": 0,
+  "safeguards": [
+    "No upstream files modified",
+    "No source taxon names overwritten",
+    "No site IDs, ranks, or priority scores changed",
+    "No synonym or variant automatically promoted into a new site link",
+    "Jordan and Levant source scope kept separate from Syrian candidate GBIF records",
+    "GBIF occurrences do not prove present occupancy or abundance"
+  ]
+}

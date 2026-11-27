@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="311b0e61-7a98-4f8d-8979-2f527d275fa8"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/ejkfx6</alternateIdentifier>
+        <alternateIdentifier>313878</alternateIdentifier>
+        <alternateIdentifier>EA2BFFB9FFDC4873DF1DFFE9E37D8666</alternateIdentifier>
+        <title>The ground beetle genus Zuphium and subgenus Chlaenius (Trichochlaenius) (Coleoptera: Carabidae) from Iran, with the description of two new species</title>
+        <creator>
+            <individualName>
+                <givenName>Farhad Eshraghi</givenName>
+                <surName>Mofrad</surName>
+            </individualName>
+            <electronicMailAddress>mofrad.f@modares.ac.ir</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-4301-0327</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jan</givenName>
+                <surName>Muilwijk</surName>
+            </individualName>
+            <electronicMailAddress>Jan.Muilwijk@naturalis.nl</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-0230-226X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ali Asghar</givenName>
+                <surName>Talebi</surName>
+            </individualName>
+            <electronicMailAddress>talebia@modares.ac.ir</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-5749-6391</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sayeh</givenName>
+                <surName>Serri</surName>
+            </individualName>
+            <electronicMailAddress>serrisayeh@gmail.com</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-8130-6869</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>plazi</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Magnolia Press</organizationName>
+            <address>
+                <deliveryPoint>St. Lukes 1346</deliveryPoint>
+                <city>Auckland</city>
+                <country>NEW_ZEALAND</country>
+            </address>
+            <electronicMailAddress>magnolia@mapress.com</electronicMailAddress>
+            <onlineUrl>https://www.mapress.com/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2025-12-17
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Mofrad, Farhad Eshraghi, Muilwijk, Jan, Talebi, Ali Asghar, Serri, Sayeh (2025): The ground beetle genus Zuphium and subgenus Chlaenius (Trichochlaenius) (Coleoptera: Carabidae) from Iran, with the description of two new species. Zootaxa 5729 (4): 566-580, DOI: 10.11646/zootaxa.5729.4.5, URL: https://doi.org/10.11646/zootaxa.5729.4.5</para><para>Abstract</para><para>Two new species of ground beetle from Iran are described and illustrated. Zuphium seiedyae sp. nov., collected from the Zagros Mountains in the Fars Province, and Chlaenius (Trichochlaenius) shimbarensis sp. nov., found in Khuzestan Province, are presented with detailed morphological descriptions and illustrations. In addition, identification keys and images of all Iranian species are provided. The country record for Chlaenius (T.) gotschii Chaudoir, 1846 is corrected from Iran in Azerbaijan, Chlaenius (T.) albissoni Reitter, 1908 is recorded for the first time from Jordan.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>new species</keyword>
+            <keyword>identification keys</keyword>
+            <keyword>Zuphiini</keyword>
+            <keyword>new country records</keyword>
+            <keyword>Khuzestan</keyword>
+            <keyword>Chlaeniini</keyword>
+            <keyword>ground beetles</keyword>
+            <keyword>Fars</keyword>
+            <keyword>distribution maps</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/EA2BFFB9FFDC4873DF1DFFE9E37D8666</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/EA2BFFB9FFDC4873DF1DFFE9E37D8666.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:28Z</dateStamp>
+                <citation>Mofrad F E, Muilwijk J, Talebi A A, Serri S, plazi (2025). The ground beetle genus Zuphium and subgenus Chlaenius (Trichochlaenius) (Coleoptera: Carabidae) from Iran, with the description of two new species. Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.15468/ejkfx6 accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

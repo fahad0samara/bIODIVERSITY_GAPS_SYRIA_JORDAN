@@ -1,0 +1,29 @@
+{
+  "phase": 75,
+  "status": "COMPARATIVE_COVERAGE_SYNTHESIS_COMPLETE_WITH_DATASET_AND_SCOPE_LIMITATIONS",
+  "country_comparison": {
+    "syria_records": 78047,
+    "jordan_records": 188939,
+    "syria_grid_cells": 2289,
+    "jordan_grid_cells": 1136,
+    "syria_cells_with_records": 1237,
+    "jordan_cells_with_records": 643,
+    "syria_cell_coverage_pct": 54.04,
+    "jordan_cell_coverage_pct": 56.602
+  },
+  "data_retrieval_asymmetry": {
+    "syria": "GBIF registered bulk download DOI 10.15468/dl.db66ec",
+    "jordan": "GBIF public occurrence search API snapshot; no bulk-download DOI",
+    "warning": "Country comparison is useful but not perfectly time-synchronised or identical in acquisition provenance. Interpret counts as dated snapshots."
+  },
+  "environmental_comparison_available": false,
+  "field_validation_available": false,
+  "outputs": [
+    "PHASE_75_SYRIA_JORDAN_COMPARATIVE_COVERAGE_SYNTHESIS\\01_COMPARATIVE_TABLES\\SYRIA_JORDAN_COMPARATIVE_METRICS.csv",
+    "PHASE_75_SYRIA_JORDAN_COMPARATIVE_COVERAGE_SYNTHESIS\\02_REGIONAL_SPATIAL_DATA\\SYRIA_JORDAN_REGIONAL_10KM_GBIF_COVERAGE.gpkg",
+    "PHASE_75_SYRIA_JORDAN_COMPARATIVE_COVERAGE_SYNTHESIS\\03_REGIONAL_MAPS\\SYRIA_JORDAN_REGIONAL_GBIF_RECORD_COVERAGE.png",
+    "PHASE_75_SYRIA_JORDAN_COMPARATIVE_COVERAGE_SYNTHESIS\\03_REGIONAL_MAPS\\SYRIA_JORDAN_REGIONAL_BINARY_OBSERVATION_FOOTPRINT.png",
+    "PHASE_75_SYRIA_JORDAN_COMPARATIVE_COVERAGE_SYNTHESIS\\03_REGIONAL_MAPS\\SYRIA_JORDAN_CELL_COVERAGE_COMPARISON.png"
+  ],
+  "interpretation": "The comparison concerns occurrence-record footprint and metadata/source diagnostics only. It does not compare true biodiversity richness, abundance, occupancy, ecological condition or confirmed species absences. Environmental covariates and monitoring candidates are not yet harmonised for Jordan."
+}

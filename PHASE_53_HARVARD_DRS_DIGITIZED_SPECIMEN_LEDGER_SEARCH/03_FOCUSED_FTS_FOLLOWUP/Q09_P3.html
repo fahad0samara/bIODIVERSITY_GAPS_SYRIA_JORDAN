@@ -1,0 +1,363 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Bahrat 1953' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 21 - 30 of 124765</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Bahrat%201953&page=1'>1</a></li>
+      <li><a href='/fts/search?query=Bahrat%201953&page=2'>2</a></li>
+      <li class='active'><a href='#'>3</a></li>
+      <li><a href='/fts/search?query=Bahrat%201953&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahrat%201953&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahrat%201953&page=12477'>12477</a></li>
+      <li class='next'><a href='/fts/search?query=Bahrat%201953&page=4'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 21 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:33892672?n=582' target='_blank'>CHRONOLOGICAL LISTING. page 568. 582</a></h3>
+        <!-- Score 4.848379135131836 -->
+        <div class='result_context' style='clear:both'>
+<b>1953</b> 3VANIDZE, B. IM ENGSTEN KREIS. STUTTGART, <b>1953</b>. 
+<b>1953</b> SVANIDZE, B. NY UNCLE JOSEPH STALIN. N.Y., <b>1953</b>. 
+<b>1953</b> SWANK, E.C. MCSCGW-PEKING AXIS. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 22 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34731409?n=303' target='_blank'>Chronological Listing. 195-. page 293. 303</a></h3>
+        <!-- Score 4.84589958190918 -->
+        <div class='result_context' style='clear:both'>Warszawa, <b>1953</b>. 
+Slav 8973.2.100 Ciplic, Bogdan. Jaruga. Beograd, <b>1953</b>. 
+Slav 1705.660 Commentary. New Red anti-semitism. Boston, <b>1953</b>. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 23 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:33892672?n=684' target='_blank'>CHRONOLOGICAL LISTING. page 670. 684</a></h3>
+        <!-- Score 4.845088958740234 -->
+        <div class='result_context' style='clear:both'>KRESTOMATIIA PO ISTDRII SSSR. MOSKVA, <b>1953</b> 
+<b>1953</b> COHEN, FRANCIS. L URSS EN MOUVEMENT. PARIS, <b>1953</b>. 
+<b>1953</b> COMTE, G. REVOLUTION RUSSE PAR SES TEMOINS. PARIS, <b>1953</b>. 
+<b>1953</b> CRANKSHAW, E. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 24 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34688121?n=591' target='_blank'>Chronological Listing of the AL, ALA, ALB, PZ, and PZB Classes No date. 1900 –. page 575. 591</a></h3>
+        <!-- Score 4.84493350982666 -->
+        <div class='result_context' style='clear:both'>Boston, <b>1953</b>. 
+AL 2469.50.010 Johnson, Alva. The legendary Mizners. N.Y., <b>1953</b>. 
+ALB 3234.301 Johnson, Crane. Past sixty. San Francisco, <b>1953</b>. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 25 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34672029?n=698' target='_blank'>Chronological Listing of the Educ Class. page 686. 698</a></h3>
+        <!-- Score 4.84480094909668 -->
+        <div class='result_context' style='clear:both'>IST ED. N.Y., <b>1953</b>. EDUC 148.11.30 
+<b>1953</b> RIEGER. E. MODERN HEBREW. N.Y., <b>1953</b>. EDUC 2260.10 
+<b>1953</b> ROY, ELIAS. LE COLLEGE DE LEVIS. LEVIS, <b>1953</b>. EDUC 5852.10 
+<b>1953</b> RU, CORNELIS DE. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 26 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34701184?n=339' target='_blank'>CHRONOLOGICAL LISTING. page 325. 339</a></h3>
+        <!-- Score 4.844611644744873 -->
+        <div class='result_context' style='clear:both'>Bamberg, <b>1953</b>. 
+Euripides. Gr. <b>1953</b>. Garzya. Andromaca. Napoli, <b>1953</b>. 
+<b>1953</b> - cont. 
+Ge 36.620.11 Euripides. Gr. <b>1953</b>. Scharold. Troerinnen. Bamberg, <b>1953</b>. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 27 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34731409?n=307' target='_blank'>Chronological Listing. 195-. page 297. 307</a></h3>
+        <!-- Score 4.843844890594482 -->
+        <div class='result_context' style='clear:both'>Moskva, <b>1953</b>. 
+Slav 4347.17.390 Mamin, D.N. Izbrannye sochineniia. Moskva, <b>1953</b>. 
+Slav 4347.17.5 Mamin, D.N. Sobranie sochinenii. Moskva, <b>1953</b>. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 28 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34706136?n=619' target='_blank'>CHRONOLOGICAL LISTING. page 605. 619</a></h3>
+        <!-- Score 4.843824863433838 -->
+        <div class='result_context' style='clear:both'>London, <b>1953</b>. 
+Pearl, M.L. William Cobbett. London, <b>1953</b>. 
+Pepys, Samuel. Diary. London, <b>1953</b>. 3v. 
+Piper, John. Oxfordshire. London, <b>1953</b>. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 29 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34731409?n=309' target='_blank'>Chronological Listing. 195-. page 299. 309</a></h3>
+        <!-- Score 4.84242582321167 -->
+        <div class='result_context' style='clear:both'>Moskva, <b>1953</b>. 
+Slav 6815.3 Rombowski, Aleksander. Ludycje wiesne. Wroclaw, <b>1953</b>. 
+Slav 1729.53.35 Romer, Alfred. Moscou sous Lenine. Paris, <b>1953</b>. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 30 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34677404?n=470' target='_blank'>CHRONOLOGICAL LISTING. page 454. 470</a></h3>
+        <!-- Score 4.841700553894043 -->
+        <div class='result_context' style='clear:both'>Moskva, <b>1953</b>. 
+Jaspers, Karl. The origin and goal of history. 
+London, <b>1953</b>. 
+Jaspers, Karl. The origin and goal of history. New 
+Haven, <b>1953</b>. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Bahrat%201953&page=1'>1</a></li>
+      <li><a href='/fts/search?query=Bahrat%201953&page=2'>2</a></li>
+      <li class='active'><a href='#'>3</a></li>
+      <li><a href='/fts/search?query=Bahrat%201953&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahrat%201953&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahrat%201953&page=12477'>12477</a></li>
+      <li class='next'><a href='/fts/search?query=Bahrat%201953&page=4'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

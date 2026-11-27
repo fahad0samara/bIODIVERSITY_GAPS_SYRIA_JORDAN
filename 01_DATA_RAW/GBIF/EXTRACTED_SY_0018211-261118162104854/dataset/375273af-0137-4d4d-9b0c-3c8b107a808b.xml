@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="375273af-0137-4d4d-9b0c-3c8b107a808b"  system="http://gbif.org" scope="system"
+xml:lang="pt">
+    <dataset>
+        <alternateIdentifier>10.15468/7lklen</alternateIdentifier>
+        <alternateIdentifier>https://ipt.sibbr.gov.br/colecoes-cientificas/resource?r=entomologica_1</alternateIdentifier>
+        <alternateIdentifier>375273af-0137-4d4d-9b0c-3c8b107a808b</alternateIdentifier>
+        <alternateIdentifier>https://ipt.sibbr.gov.br/mnrj/resource?r=entomologica_1</alternateIdentifier>
+        <alternateIdentifier>b1399ac7-ec77-4ce9-ace2-0c0f7a297ce8</alternateIdentifier>
+        <title>Coleção Entomológica do Museu Nacional / UFRJ</title>
+        <creator>
+            <individualName>
+                <givenName>André</givenName>
+                <surName>Hoffmann</surName>
+            </individualName>
+            <organizationName>MNRJ - UFRJ</organizationName>
+            <positionName>Técnico</positionName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Cátia</givenName>
+                <surName>Mello-Patiu</surName>
+            </individualName>
+            <organizationName>MNRJ - UFRJ</organizationName>
+            <positionName>Curadora</positionName>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>André</givenName>
+                <surName>Hoffmann</surName>
+            </individualName>
+            <organizationName>MNRJ - UFRJ</organizationName>
+            <positionName>Tércnico</positionName>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Cátia</givenName>
+                <surName>Patiu</surName>
+            </individualName>
+            <electronicMailAddress>mnrj.colentomo@mn.ufrj.br</electronicMailAddress>
+            <role>USER</role>
+        </associatedParty>
+        <pubDate>
+                2026-10-02
+        </pubDate>
+        <language>PORTUGUESE</language>
+        <abstract>
+            <para>&amp;#34;Museu Nacional/UFRJ está vinculado ao Ministério da Educação. É a mais antiga instituição científica do Brasil e o maior museu de história natural e antropológica da América Latina. Criado por D. João VI, em 06 de junho de 1818 e, inicialmente, sediado no Campo de Sant&amp;#39;Anna, serviu para atender aos interesses de promoção do progresso cultural e econômico no país.
+
+Originalmente denominado de Museu Real, foi incorporado à Universidade do Brasil em 1946. Atualmente o Museu integra a estrutura acadêmica da Universidade Federal do Rio de Janeiro.
+
+“O Departamento de Entomologia do Museu Nacional teve a sua origem em 1842, em princípio como um dos setores da antiga Seção de Zoologia, tendo em 1916 adquirido o status de Laboratório de Entomologia Geral e Agrícola. A partir de 1971, já no âmbito da UFRJ, passou a ser reconhecido como um departamento distinto. Atuando na pesquisa, ensino e extensão, suas principais missões relacionam-se a manutenção, preservação e estudo da Coleção Entomológica do Museu Nacional, uma das maiores e mais representativas da América Latina, onde cerca de cinco milhões de exemplares ou lotes estão depositados. No Departamento, diversas linhas de pesquisa envolvendo insetos vêm sendo desenvolvidas, com enfoque na sistemática, morfologia, biologia, ecologia, biodiversidade e história natural.
+Atualmente, o Departamento de Entomologia conta com dez docentes, um docente aposentado em atividade, seis técnicos e dezenas de estudantes e estagiários dos mais variados níveis, desde iniciação científica a pós-doutorado, os quais desenvolvem pesquisas em diferentes grupos de insetos. Os docentes atuam principalmente no Programa de Pós-Graduação em Ciências Biológicas-Zoologia do Museu Nacional/UFRJ, onde ministram disciplinas e orientam alunos de Mestrado e Doutorado, além de participarem de outros programas e cursos regulares em diversas partes do Brasil.
+As atividades de pesquisa desenvolvidas no Departamento de Entomologia têm resultado em um considerável número de artigos científicos, divulgados em periódicos nacionais e internacionais qualificados, e também em comunicações em congressos, simpósios e palestras. Seus docentes e técnicos estão fortemente comprometidos com a identificação de material entomológico, a composição de corpos editoriais de revistas científicas, a emissão de pareceres para órgãos de fomento, assim como a apreciação de manuscritos para revistas científicas como consultores ad hoc.”
+
+fonte: http://www.museunacional.ufrj.br/</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.sibbr.gov.br/colecoes-cientificas/archive.do?r=entomologica_1</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>A coleção de Entomologia possui material de diversas partes do mundo. A maior parte, entretanto, é proveniente das Américas, principalmente América do Sul.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-165.04</westBoundingCoordinate>
+                    <eastBoundingCoordinate>168.75</eastBoundingCoordinate>
+                    <northBoundingCoordinate>73.825</northBoundingCoordinate>
+                    <southBoundingCoordinate>-57.44</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <taxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Diptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Blattaria</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Hemiptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Lepidoptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Orthoptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Coleoptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Hymenoptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Dermaptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Megaloptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Neuroptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Mecoptera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Raphidioptera</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>notPlanned</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Cátia</givenName>
+                <surName>Mello-Patiu</surName>
+            </individualName>
+            <organizationName>MNRJ - UFRJ</organizationName>
+            <positionName>Curadora</positionName>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Andre</givenName>
+                <surName>Hoffmann</surName>
+            </individualName>
+            <organizationName>MNRJ - UFRJ</organizationName>
+            <positionName>Técnico</positionName>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Gabriela</givenName>
+                <surName>Jardim</surName>
+            </individualName>
+            <organizationName>MNRJ</organizationName>
+            <positionName>Gerente de Coleções</positionName>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Gabriel</givenName>
+                <surName>Queiroz</surName>
+            </individualName>
+            <organizationName>MNRJ - UFRJ</organizationName>
+            <positionName>Técnico</positionName>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:11Z</dateStamp>
+                <citation>Hoffmann A, Mello-Patiu C (2026). Coleção Entomológica do Museu Nacional / UFRJ. Version 1.17. Museu Nacional / UFRJ. Occurrence dataset https://doi.org/10.15468/7lklen accessed via GBIF.org on 2026-11-26.</citation>
+                <resourceLogoUrl>https://collectory.sibbr.gov.br/collectory/data/institution/LogomarcaMNRJ.png</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

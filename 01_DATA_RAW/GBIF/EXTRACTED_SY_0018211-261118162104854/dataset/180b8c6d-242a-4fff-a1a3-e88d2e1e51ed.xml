@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="180b8c6d-242a-4fff-a1a3-e88d2e1e51ed"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/tg7f7v</alternateIdentifier>
+        <alternateIdentifier>54147</alternateIdentifier>
+        <alternateIdentifier>50374C65FFBD834DFFC45860FF90FFFB</alternateIdentifier>
+        <title>Typification of Edmond Boissier’s Cruciferae (Brassicaceae) names enumerated in Flora Orientalis</title>
+        <creator>
+            <individualName>
+                <givenName>Ihsan A.</givenName>
+                <surName>AL-Shehbaz</surName>
+            </individualName>
+            <electronicMailAddress>ihsan.al-shehbaz@mobot.org</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Gabrielle</givenName>
+                <surName>Barriera</surName>
+            </individualName>
+            <electronicMailAddress>gabrielle.barriera@ville-ge.ch</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>carolina</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <pubDate>
+                2019-12-23
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article AL-Shehbaz, Ihsan A., Barriera, Gabrielle (2019): Typification of Edmond Boissier’s Cruciferae (Brassicaceae) names enumerated in Flora Orientalis. Boissiera 72: 1-193, ISBN: 978-2-8277-0088-2, DOI: 10.5281/zenodo.7630433</para><para>Abstract</para><para>The Cruciferae account in the Flora Orientalis and its Supplementum treated 118 genera, 784 species, and 155 varieties. Of these, 28 genera, 411 species, and 121 varieties were described by Edmond Boissier (1810–1885) either alone or in collaboration with other botanists and collectors to 1888. The present tribal affiliation and latest number of species are given here for each genus that included taxa described by Boissier. The new names Draba antilibanotica Al-Shehbaz and Draba edmondii Al-Shehbaz, and the new combinations Acuston petalodes (DC.) Al-Shehbaz and Lepidium cartilagineum subsp. crenatifolium (Boiss. &amp; Balansa) Al-Shehbaz are proposed. The following new synonyms are proposed: Aethionema heterophyllum (Boiss. &amp; Buhse) Boiss. is synonymized with Noccaea trinervia (DC.) Steud., Malcolmia ciliaris Boiss. with Pseudodraba hystrix (Hook. f. &amp; Thomson) Al-Shehbaz et al., and Erysimum canescens var. latifolium Boiss. with Erysimum bulgaricum (Velen.) Ančev &amp; Polatschek. A neotype for Aethionema schistosum Boiss. &amp; Kotschy is designated.</para><para>All prior typifications of Boissier’s species and varieties are critically evaluated here. Of the total 500 Boissier’s novelties, the type collections of seven names (three species and four varieties) were not found. Fifty-one names were correctly typified by earlier authors, 280 holotypes are located, 161 lectotypes and one neotype are designated herein. Further details are provided in the section “Concluding remarks”.</para>
+        </abstract>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/50374C65FFBD834DFFC45860FF90FFFB</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/50374C65FFBD834DFFC45860FF90FFFB.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:06Z</dateStamp>
+                <citation>AL-Shehbaz I A, Barriera G, carolina (2019). Typification of Edmond Boissier’s Cruciferae (Brassicaceae) names enumerated in Flora Orientalis. Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.15468/tg7f7v accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

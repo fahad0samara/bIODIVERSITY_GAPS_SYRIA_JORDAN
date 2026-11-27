@@ -1,0 +1,3 @@
+import fitz
+p=r"C:\Users\fahad\Documents\BIODIVERSITY_GAPS_SYRIA_JORDAN\PHASE_84_VISUAL_ATLAS_REPORT\01_REPORT_PDF\SYRIA_JORDAN_BIODIVERSITY_VISUAL_GIS_ATLAS_EN.pdf"
+d=fitz.open(p); d[13].get_pixmap(matrix=fitz.Matrix(0.65,0.65),alpha=False).save(r"C:\Users\fahad\Documents\BIODIVERSITY_GAPS_SYRIA_JORDAN\PHASE_84_VISUAL_ATLAS_REPORT\03_QA\VISUAL_PAGE_14.png")

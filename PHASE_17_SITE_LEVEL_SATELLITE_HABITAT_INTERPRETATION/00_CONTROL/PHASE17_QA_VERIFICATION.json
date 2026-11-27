@@ -1,0 +1,50 @@
+{
+  "phase": 17,
+  "candidate_count": 57,
+  "unique_candidate_ids": 57,
+  "site_scene_matches": 645,
+  "unique_scenes": 254,
+  "extracted_sites": 57,
+  "no_usable_scene_sites": 0,
+  "search_failed_sites": 0,
+  "failure_log_rows": 0,
+  "analysis_resolution_m": 20,
+  "chip_half_extent_m": 2000,
+  "stac_date_window_utc": [
+    "2025-11-26T00:00:00Z",
+    "2026-11-26T23:59:59Z"
+  ],
+  "max_items_per_site": 12,
+  "scl_clear_classes": [
+    4,
+    5,
+    6
+  ],
+  "ndvi_formula": "(B08-B04)/(B08+B04)",
+  "ndwi_formula": "(B03-B08)/(B03+B08)",
+  "interpretation_limit": "Spectral indices are surface screening indicators only; not species presence, richness, abundance, habitat suitability, or ecological priority.",
+  "permissions": "UNKNOWN",
+  "safety": "UNKNOWN",
+  "field_status": "NOT_APPROVED",
+  "phase15_manifest_before": {
+    "files": 11,
+    "failures": [],
+    "all_pass": true
+  },
+  "phase15_manifest_after": {
+    "files": 11,
+    "failures": [],
+    "all_pass": true
+  },
+  "phase16_manifest_before": {
+    "files": 37,
+    "failures": [],
+    "all_pass": true
+  },
+  "phase16_manifest_after": {
+    "files": 37,
+    "failures": [],
+    "all_pass": true
+  },
+  "upstream_integrity_pass": true
+}

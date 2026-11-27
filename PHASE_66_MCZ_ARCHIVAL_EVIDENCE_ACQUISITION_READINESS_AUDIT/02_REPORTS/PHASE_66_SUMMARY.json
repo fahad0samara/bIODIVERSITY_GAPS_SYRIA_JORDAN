@@ -1,0 +1,22 @@
+{
+  "phase": 66,
+  "status": "PASS_READY_TO_SEND_ONCE_MAILBOX_CONNECTED",
+  "primary_targets": 6,
+  "comparison_only": [
+    "MCZ:Ent:843668 / 235-f",
+    "MCZ:Ent:543980 / 235-b"
+  ],
+  "to": [
+    "mcz_entomology@fas.harvard.edu",
+    "mcz_collections_operations@oeb.harvard.edu"
+  ],
+  "cc_optional": [
+    "mayrlib@oeb.harvard.edu"
+  ],
+  "phase52_integrity": "PASS",
+  "phase65_integrity": "PASS",
+  "independent_corroboration": "not established in local corpus",
+  "authorization_received": true,
+  "email_sent": false,
+  "next_action": "Connect Gmail or Outlook; then send the Phase 65 draft unchanged."
+}

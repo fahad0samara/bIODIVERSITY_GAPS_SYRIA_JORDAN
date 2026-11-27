@@ -1,0 +1,517 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/1436115618",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:30.107199+00:00",
+  "data": {
+    "key": 1436115618,
+    "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+    "publishingOrgKey": "b4640710-8e03-11d8-b956-b8a03c50a862",
+    "networkKeys": [
+      "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+      "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+    ],
+    "installationKey": "b0f5183c-5ed0-47f4-b75f-65e0c1036cb5",
+    "hostingOrganizationKey": "b4640710-8e03-11d8-b956-b8a03c50a862",
+    "publishingCountry": "US",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-31T18:54:24.430+00:00",
+    "lastParsed": "2026-11-05T14:14:10.917+00:00",
+    "crawlId": 745,
+    "extensions": {
+      "http://rs.tdwg.org/ac/terms/Multimedia": [
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Aphaenogaster kervillei",
+          "http://purl.org/dc/terms/identifier": "http://mczbase.mcz.harvard.edu/media/1310924",
+          "http://purl.org/dc/terms/title": "MCZ:Ent:30876 Aphaenogaster kervillei habitus dorsal",
+          "http://ns.adobe.com/xap/1.0/rights/Owner": "© President and Fellows of Harvard College",
+          "http://rs.tdwg.org/ac/terms/serviceExpectation": "online",
+          "http://iptc.org/std/Iptc4xmpExt/2008-02-29/CountryName": "Syria",
+          "http://rs.tdwg.org/ac/terms/providerLiteral": "Museum of Comparative Zoology, Harvard University",
+          "http://ns.adobe.com/exif/1.0/PixelXDimension": "1000",
+          "http://ns.adobe.com/exif/1.0/PixelYDimension": "948",
+          "http://purl.org/dc/elements/1.1/rights": "http://creativecommons.org/licences/by-nc-sa/4.0/legalcode",
+          "http://purl.org/dc/terms/rights": "http://creativecommons.org/licences/by-nc-sa/3.0/legalcode",
+          "http://ns.adobe.com/photoshop/1.0/Credit": "Museum of Comparative Zoology, Harvard University",
+          "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "Available under Creative Commons Attribution Share Alike Non Commerical (CC-BY-NC-SA 4.0) license",
+          "http://purl.org/dc/terms/modified": "2017-02-02",
+          "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+          "http://purl.org/dc/terms/description": "habitus dorsal",
+          "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ent:30876",
+          "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+          "http://rs.tdwg.org/ac/terms/hashValue": "AB9E516C86E935DD8CEA183DE4AFF973",
+          "http://iptc.org/std/Iptc4xmpExt/2008-02-29/ProvinceState": "Damascus",
+          "http://iptc.org/std/Iptc4xmpExt/2008-02-29/WorldRegion": "Asia",
+          "http://rs.tdwg.org/ac/terms/metadataProviderLiteral": "Museum of Comparative Zoology, Harvard University",
+          "http://ns.adobe.com/xap/1.0/rights/WebStatement": "http://creativecommons.org/licences/by-nc-sa/4.0/",
+          "http://rs.tdwg.org/ac/terms/variant": "ac:BestQuality",
+          "http://rs.tdwg.org/ac/terms/variantLiteral": "Best Quality",
+          "http://rs.tdwg.org/ac/terms/accessURI": "https://iiif.mcz.harvard.edu/iiif/3/1310924/full/max/0/default.jpg",
+          "http://purl.org/dc/elements/1.1/type": "StillImage",
+          "http://purl.org/dc/terms/type": "http://purl.org/dc/dcmitype/StillImage"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Aphaenogaster kervillei",
+          "http://purl.org/dc/terms/identifier": "http://mczbase.mcz.harvard.edu/media/1310925",
+          "http://purl.org/dc/terms/title": "MCZ:Ent:30876 Aphaenogaster kervillei habitus lateral view 2",
+          "http://ns.adobe.com/xap/1.0/rights/Owner": "© President and Fellows of Harvard College",
+          "http://rs.tdwg.org/ac/terms/serviceExpectation": "online",
+          "http://iptc.org/std/Iptc4xmpExt/2008-02-29/CountryName": "Syria",
+          "http://rs.tdwg.org/ac/terms/providerLiteral": "Museum of Comparative Zoology, Harvard University",
+          "http://ns.adobe.com/exif/1.0/PixelXDimension": "1000",
+          "http://ns.adobe.com/exif/1.0/PixelYDimension": "659",
+          "http://purl.org/dc/elements/1.1/rights": "http://creativecommons.org/licences/by-nc-sa/4.0/legalcode",
+          "http://purl.org/dc/terms/rights": "http://creativecommons.org/licences/by-nc-sa/3.0/legalcode",
+          "http://ns.adobe.com/photoshop/1.0/Credit": "Museum of Comparative Zoology, Harvard University",
+          "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "Available under Creative Commons Attribution Share Alike Non Commerical (CC-BY-NC-SA 4.0) license",
+          "http://purl.org/dc/terms/modified": "2017-02-02",
+          "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+          "http://purl.org/dc/terms/description": "habitus lateral view 2",
+          "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ent:30876",
+          "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+          "http://rs.tdwg.org/ac/terms/hashValue": "DB666A5A034AA7A7C9F8BB4166936E16",
+          "http://iptc.org/std/Iptc4xmpExt/2008-02-29/ProvinceState": "Damascus",
+          "http://iptc.org/std/Iptc4xmpExt/2008-02-29/WorldRegion": "Asia",
+          "http://rs.tdwg.org/ac/terms/metadataProviderLiteral": "Museum of Comparative Zoology, Harvard University",
+          "http://ns.adobe.com/xap/1.0/rights/WebStatement": "http://creativecommons.org/licences/by-nc-sa/4.0/",
+          "http://rs.tdwg.org/ac/terms/variant": "ac:BestQuality",
+          "http://rs.tdwg.org/ac/terms/variantLiteral": "Best Quality",
+          "http://rs.tdwg.org/ac/terms/accessURI": "https://iiif.mcz.harvard.edu/iiif/3/1310925/full/max/0/default.jpg",
+          "http://purl.org/dc/elements/1.1/type": "StillImage",
+          "http://purl.org/dc/terms/type": "http://purl.org/dc/dcmitype/StillImage"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Aphaenogaster kervillei",
+          "http://purl.org/dc/terms/identifier": "http://mczbase.mcz.harvard.edu/media/1310926",
+          "http://purl.org/dc/terms/title": "MCZ:Ent:30876 Aphaenogaster kervillei habitus lateral view 3",
+          "http://ns.adobe.com/xap/1.0/rights/Owner": "© President and Fellows of Harvard College",
+          "http://rs.tdwg.org/ac/terms/serviceExpectation": "online",
+          "http://iptc.org/std/Iptc4xmpExt/2008-02-29/CountryName": "Syria",
+          "http://rs.tdwg.org/ac/terms/providerLiteral": "Museum of Comparative Zoology, Harvard University",
+          "http://ns.adobe.com/exif/1.0/PixelXDimension": "1000",
+          "http://ns.adobe.com/exif/1.0/PixelYDimension": "663",
+          "http://purl.org/dc/elements/1.1/rights": "http://creativecommons.org/licences/by-nc-sa/4.0/legalcode",
+          "http://purl.org/dc/terms/rights": "http://creativecommons.org/licences/by-nc-sa/3.0/legalcode",
+          "http://ns.adobe.com/photoshop/1.0/Credit": "Museum of Comparative Zoology, Harvard University",
+          "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "Available under Creative Commons Attribution Share Alike Non Commerical (CC-BY-NC-SA 4.0) license",
+          "http://purl.org/dc/terms/modified": "2017-02-02",
+          "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+          "http://purl.org/dc/terms/description": "habitus lateral view 3",
+          "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ent:30876",
+          "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+          "http://rs.tdwg.org/ac/terms/hashValue": "235C9CE6733AA92B3029879EBB2D8F2E",
+          "http://iptc.org/std/Iptc4xmpExt/2008-02-29/ProvinceState": "Damascus",
+          "http://iptc.org/std/Iptc4xmpExt/2008-02-29/WorldRegion": "Asia",
+          "http://rs.tdwg.org/ac/terms/metadataProviderLiteral": "Museum of Comparative Zoology, Harvard University",
+          "http://ns.adobe.com/xap/1.0/rights/WebStatement": "http://creativecommons.org/licences/by-nc-sa/4.0/",
+          "http://rs.tdwg.org/ac/terms/variant": "ac:BestQuality",
+          "http://rs.tdwg.org/ac/terms/variantLiteral": "Best Quality",
+          "http://rs.tdwg.org/ac/terms/accessURI": "https://iiif.mcz.harvard.edu/iiif/3/1310926/full/max/0/default.jpg",
+          "http://purl.org/dc/elements/1.1/type": "StillImage",
+          "http://purl.org/dc/terms/type": "http://purl.org/dc/dcmitype/StillImage"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Aphaenogaster kervillei",
+          "http://purl.org/dc/terms/identifier": "http://mczbase.mcz.harvard.edu/media/1310927",
+          "http://purl.org/dc/terms/title": "MCZ:Ent:30876 Aphaenogaster kervillei head frontal",
+          "http://ns.adobe.com/xap/1.0/rights/Owner": "© President and Fellows of Harvard College",
+          "http://rs.tdwg.org/ac/terms/serviceExpectation": "online",
+          "http://iptc.org/std/Iptc4xmpExt/2008-02-29/CountryName": "Syria",
+          "http://rs.tdwg.org/ac/terms/providerLiteral": "Museum of Comparative Zoology, Harvard University",
+          "http://ns.adobe.com/exif/1.0/PixelXDimension": "1000",
+          "http://ns.adobe.com/exif/1.0/PixelYDimension": "837",
+          "http://purl.org/dc/elements/1.1/rights": "http://creativecommons.org/licences/by-nc-sa/4.0/legalcode",
+          "http://purl.org/dc/terms/rights": "http://creativecommons.org/licences/by-nc-sa/3.0/legalcode",
+          "http://ns.adobe.com/photoshop/1.0/Credit": "Museum of Comparative Zoology, Harvard University",
+          "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "Available under Creative Commons Attribution Share Alike Non Commerical (CC-BY-NC-SA 4.0) license",
+          "http://purl.org/dc/terms/modified": "2017-02-02",
+          "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+          "http://purl.org/dc/terms/description": "head frontal",
+          "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ent:30876",
+          "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+          "http://rs.tdwg.org/ac/terms/hashValue": "EDFB072CE3F6E83BCB5AE174DFDA5721",
+          "http://iptc.org/std/Iptc4xmpExt/2008-02-29/ProvinceState": "Damascus",
+          "http://iptc.org/std/Iptc4xmpExt/2008-02-29/WorldRegion": "Asia",
+          "http://rs.tdwg.org/ac/terms/metadataProviderLiteral": "Museum of Comparative Zoology, Harvard University",
+          "http://ns.adobe.com/xap/1.0/rights/WebStatement": "http://creativecommons.org/licences/by-nc-sa/4.0/",
+          "http://rs.tdwg.org/ac/terms/variant": "ac:BestQuality",
+          "http://rs.tdwg.org/ac/terms/variantLiteral": "Best Quality",
+          "http://rs.tdwg.org/ac/terms/accessURI": "https://iiif.mcz.harvard.edu/iiif/3/1310927/full/max/0/default.jpg",
+          "http://purl.org/dc/elements/1.1/type": "StillImage",
+          "http://purl.org/dc/terms/type": "http://purl.org/dc/dcmitype/StillImage"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Aphaenogaster kervillei",
+          "http://purl.org/dc/terms/identifier": "http://mczbase.mcz.harvard.edu/media/1310928",
+          "http://purl.org/dc/terms/title": "MCZ:Ent:30876 Aphaenogaster kervillei labels",
+          "http://ns.adobe.com/xap/1.0/rights/Owner": "© President and Fellows of Harvard College",
+          "http://rs.tdwg.org/ac/terms/serviceExpectation": "online",
+          "http://iptc.org/std/Iptc4xmpExt/2008-02-29/CountryName": "Syria",
+          "http://rs.tdwg.org/ac/terms/providerLiteral": "Museum of Comparative Zoology, Harvard University",
+          "http://ns.adobe.com/exif/1.0/PixelXDimension": "1000",
+          "http://ns.adobe.com/exif/1.0/PixelYDimension": "851",
+          "http://purl.org/dc/elements/1.1/rights": "http://creativecommons.org/licences/by-nc-sa/4.0/legalcode",
+          "http://purl.org/dc/terms/rights": "http://creativecommons.org/licences/by-nc-sa/3.0/legalcode",
+          "http://ns.adobe.com/photoshop/1.0/Credit": "Museum of Comparative Zoology, Harvard University",
+          "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "Available under Creative Commons Attribution Share Alike Non Commerical (CC-BY-NC-SA 4.0) license",
+          "http://purl.org/dc/terms/modified": "2017-02-02",
+          "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+          "http://purl.org/dc/terms/description": "labels",
+          "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ent:30876",
+          "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+          "http://rs.tdwg.org/ac/terms/hashValue": "4C41395B1BB6E03B894B2BD299769929",
+          "http://iptc.org/std/Iptc4xmpExt/2008-02-29/ProvinceState": "Damascus",
+          "http://iptc.org/std/Iptc4xmpExt/2008-02-29/WorldRegion": "Asia",
+          "http://rs.tdwg.org/ac/terms/metadataProviderLiteral": "Museum of Comparative Zoology, Harvard University",
+          "http://ns.adobe.com/xap/1.0/rights/WebStatement": "http://creativecommons.org/licences/by-nc-sa/4.0/",
+          "http://rs.tdwg.org/ac/terms/variant": "ac:BestQuality",
+          "http://rs.tdwg.org/ac/terms/variantLiteral": "Best Quality",
+          "http://rs.tdwg.org/ac/terms/accessURI": "https://iiif.mcz.harvard.edu/iiif/3/1310928/full/max/0/default.jpg",
+          "http://purl.org/dc/elements/1.1/type": "StillImage",
+          "http://purl.org/dc/terms/type": "http://purl.org/dc/dcmitype/StillImage"
+        }
+      ],
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Aphaenogaster kervillei",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "type ID",
+          "http://rs.tdwg.org/dwc/terms/identifiedBy": "Auguste-Henri Forel",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "3246228",
+          "http://rs.tdwg.org/dwc/terms/dateIdentified": "1910-12-31"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "Forel, 1910",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Aphaenogaster kervillei",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "Type Publication",
+          "http://rs.tdwg.org/dwc/terms/identifiedBy": "Forel, 1910",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "360764446542521398Syntype",
+          "http://rs.tdwg.org/dwc/terms/identificationReferences": "Forel, A. 1910. Glanures myrmécologiques.  Annales de la Société Entomologique de Belgique 54:6–32.",
+          "http://rs.tdwg.org/dwc/terms/dateIdentified": "1910",
+          "http://rs.tdwg.org/dwc/terms/typeStatus": "Syntype of Aphaenogaster kervillei Forel, 1910",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Syntype",
+          "http://rs.tdwg.org/dwc/terms/phylum": "Arthropoda"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "individualCount": 3,
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "5VKMF",
+          "name": "Aphaenogaster kervillei Forel, 1910",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Forel, 1910",
+          "genericName": "Aphaenogaster",
+          "specificEpithet": "kervillei",
+          "formattedName": "<i>Aphaenogaster</i> <i>kervillei</i> Forel, 1910"
+        },
+        "acceptedUsage": {
+          "key": "5VKMF",
+          "name": "Aphaenogaster kervillei Forel, 1910",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Forel, 1910",
+          "genericName": "Aphaenogaster",
+          "specificEpithet": "kervillei",
+          "formattedName": "<i>Aphaenogaster</i> <i>kervillei</i> Forel, 1910"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "HYM",
+            "name": "Hymenoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "KZPW7",
+            "name": "Apocrita",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "KZMNP",
+            "name": "Aculeata",
+            "rank": "INFRAORDER"
+          },
+          {
+            "key": "VGRS7",
+            "name": "Formicoidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "CLRKP",
+            "name": "Formicidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "CMD7Z",
+            "name": "Myrmicinae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "CMV5D",
+            "name": "Stenammini",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "Y85",
+            "name": "Aphaenogaster",
+            "rank": "GENUS"
+          },
+          {
+            "key": "5VKMF",
+            "name": "Aphaenogaster kervillei",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "1315919",
+          "name": "Aphaenogaster kervillei Forel, 1910",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Forel, 1910",
+          "genericName": "Aphaenogaster",
+          "specificEpithet": "kervillei",
+          "formattedName": "<i>Aphaenogaster</i> <i>kervillei</i> Forel, 1910"
+        },
+        "acceptedUsage": {
+          "key": "1315919",
+          "name": "Aphaenogaster kervillei Forel, 1910",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Forel, 1910",
+          "genericName": "Aphaenogaster",
+          "specificEpithet": "kervillei",
+          "formattedName": "<i>Aphaenogaster</i> <i>kervillei</i> Forel, 1910"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1457",
+            "name": "Hymenoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "4342",
+            "name": "Formicidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "1315863",
+            "name": "Aphaenogaster",
+            "rank": "GENUS"
+          },
+          {
+            "key": "1315919",
+            "name": "Aphaenogaster kervillei",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 1315919,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 1457,
+    "familyKey": 4342,
+    "genusKey": 1315863,
+    "speciesKey": 1315919,
+    "acceptedTaxonKey": 1315919,
+    "scientificName": "Aphaenogaster kervillei Forel, 1910",
+    "scientificNameAuthorship": "Forel, 1910",
+    "acceptedScientificName": "Aphaenogaster kervillei Forel, 1910",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Hymenoptera",
+    "family": "Formicidae",
+    "genus": "Aphaenogaster",
+    "species": "Aphaenogaster kervillei",
+    "genericName": "Aphaenogaster",
+    "specificEpithet": "kervillei",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "1910-12-31T00:00:00",
+    "decimalLatitude": 33.55181,
+    "decimalLongitude": 36.31479,
+    "coordinatePrecision": 1e-05,
+    "coordinateUncertaintyInMeters": 4000.0,
+    "continent": "ASIA",
+    "stateProvince": "Damascus",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.5_1",
+        "name": "Damascus"
+      },
+      "level2": {
+        "gid": "SYR.5.1_1",
+        "name": "Damascus"
+      }
+    },
+    "higherGeography": "Asia: Syria: Damascus",
+    "georeferencedBy": "Nelson Rios",
+    "typeStatus": "Syntype",
+    "typifiedName": "Aphaenogaster kervillei Forel, 1910",
+    "issues": [
+      "INSTITUTION_MATCH_FUZZY",
+      "COLLECTION_MATCH_FUZZY"
+    ],
+    "modified": "2024-12-21T00:20:47.000+00:00",
+    "lastInterpreted": "2026-11-05T14:14:10.917+00:00",
+    "references": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ent:30876",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "MCZ:Ent:30876"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "title": "MCZ:Ent:30876 Aphaenogaster kervillei habitus dorsal",
+        "description": "habitus dorsal",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "rightsHolder": "© President and Fellows of Harvard College",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/1310924/full/max/0/default.jpg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "title": "MCZ:Ent:30876 Aphaenogaster kervillei habitus lateral view 2",
+        "description": "habitus lateral view 2",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "rightsHolder": "© President and Fellows of Harvard College",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/1310925/full/max/0/default.jpg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "title": "MCZ:Ent:30876 Aphaenogaster kervillei habitus lateral view 3",
+        "description": "habitus lateral view 3",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "rightsHolder": "© President and Fellows of Harvard College",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/1310926/full/max/0/default.jpg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "title": "MCZ:Ent:30876 Aphaenogaster kervillei head frontal",
+        "description": "head frontal",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "rightsHolder": "© President and Fellows of Harvard College",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/1310927/full/max/0/default.jpg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "title": "MCZ:Ent:30876 Aphaenogaster kervillei labels",
+        "description": "labels",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "rightsHolder": "© President and Fellows of Harvard College",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/1310928/full/max/0/default.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "1cfca87c-083e-4d67-8e60-cb7d311f6058",
+    "collectionKey": "42844cb6-421e-4bcf-bdeb-c56039bee08c",
+    "isInCluster": true,
+    "otherCatalogNumbers": "type number=30876",
+    "recordedBy": "M. Gadeau de Kerville",
+    "identifiedBy": "Auguste-Henri Forel",
+    "preparations": "whole animal (pointed)",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "rightsHolder": "President and Fellows of Harvard College",
+    "identifier": "MCZ:Ent:30876",
+    "institutionID": "b4640710-8e03-11d8-b956-b8a03c50a862",
+    "nomenclaturalCode": "ICZN",
+    "verbatimEventDate": "[no verbatim date data]",
+    "http://unknown.org/crawl_attempt": "746",
+    "georeferenceProtocol": "GEOLocate",
+    "subfamily": "Myrmicinae",
+    "georeferenceVerificationStatus": "verified by MCZ collection",
+    "georeferenceRemarks": "[UNDER REVIEW; GEOLOCATE_SCORE: 35; GEOLOCATE_PRECISION: Low; GEOLOCATE_NUMRESULTS: 1]",
+    "locality": "Barzeh [Berzé], Anti-Lebanon",
+    "verbatimCoordinateSystem": "decimal degrees",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Ent",
+    "verbatimLocality": "Berzé, Antiliban",
+    "gbifID": "1436115618",
+    "occurrenceID": "MCZ:Ent:30876",
+    "catalogNumber": "30876",
+    "disposition": "in collection",
+    "institutionCode": "MCZ",
+    "ownerInstitutionCode": "Museum of Comparative Zoology, Harvard University",
+    "identificationRemarks": "M.C.Z. Type 30876; Cotypus; Jan.-Jul. 2005 MCZ Image Database",
+    "higherClassification": "Animalia Arthropoda Hexapoda Insecta Pterygota Hymenoptera Apocrita Aculeata Formicoidea Formicidae Myrmicinae Aphaenogaster kervillei",
+    "georeferenceSources": "GEOLocate batch georeferencing, 2018-10-03"
+  }
+}

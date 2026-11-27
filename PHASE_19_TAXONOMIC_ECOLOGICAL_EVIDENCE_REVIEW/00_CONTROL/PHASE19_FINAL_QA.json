@@ -1,0 +1,23 @@
+{
+  "phase": 19,
+  "input_occurrences": 78047,
+  "unique_occurrence_ids": 78047,
+  "unique_species_level_taxon_keys": 5796,
+  "candidate_rows": 57,
+  "candidate_unique_ids": 57,
+  "phase13_integrity": {
+    "present": true,
+    "entries": 11,
+    "failures": 0
+  },
+  "phase18_integrity": {
+    "present": true,
+    "entries": 10,
+    "failures": 0
+  },
+  "iucn_NE_records": 49502,
+  "iucn_other_category_records": 28054,
+  "pass": true,
+  "manifest_entries": 15,
+  "manifest_failures": []
+}

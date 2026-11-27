@@ -1,0 +1,37 @@
+Continent:
+North America
+Country:
+United States
+State/Province:
+Rhode Island
+County:
+Washington
+dwc:highergeographyID:
+http://vocab.getty.edu/tgn/1002996
+Specimens with same Higher Geography
+Specimens from the same Locality
+Specimens from the same Collecting Event
+Specific Locality:
+USA:Rhode Island,Washington Co.,Exeter, entrance to Ladd School
+Verbatim Locality:
+USA:Rhode Island,Washington County,Exeter,entrance to Ladd School
+Georeference:
+41.5775000°, -71.538100°
+(Error radius: 0.773mi)
+By:
+Jonathan Polensvaig
+on 2005-02-10 (Source: Alexandria Digital Library Gazetteer)
+Datum:
+WGS84
+Radial of Feature:
+1242.413568 m
+Coordinates Entered As:
+decimal degrees
+Collecting Source:
+wild caught
+Collected On:
+1985-04-16
+Verbatim Date:
+16/4/1985-16/4/1985
+Collector:
+Judith A. Blake

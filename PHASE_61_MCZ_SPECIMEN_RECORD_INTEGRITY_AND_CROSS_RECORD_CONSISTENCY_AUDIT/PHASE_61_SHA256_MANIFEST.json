@@ -1,0 +1,27 @@
+[
+  {
+    "relative_path": "00_CONTROL\\run_phase61.py",
+    "bytes": 5078,
+    "sha256": "18dcb7414e9eb081ee5a347eccfaf3a2c5863acab62e034364ab8fd6756ff7ce"
+  },
+  {
+    "relative_path": "01_ANALYSIS\\input_hash_audit.json",
+    "bytes": 1239,
+    "sha256": "2285a4d6cfa6a2be706d392d136e9883a72692bc3024d1ae98b73a23f4261f52"
+  },
+  {
+    "relative_path": "01_ANALYSIS\\record_consistency.json",
+    "bytes": 4556,
+    "sha256": "a05e2b5180587a86fb73140c9c2f63007781ede829fa0cc31bafaf4211bb4c7f"
+  },
+  {
+    "relative_path": "02_REPORTS\\PHASE_61_REPORT.md",
+    "bytes": 1655,
+    "sha256": "90df3692ecb70c432dd17998a6faba745565106fa64fd39c2c75516d2541a618"
+  },
+  {
+    "relative_path": "02_REPORTS\\PHASE_61_SUMMARY.json",
+    "bytes": 196,
+    "sha256": "28a79731df92bd37a7cd764f3cd2b7f36d9cf09bb198ea75fc807a670cf40934"
+  }
+]

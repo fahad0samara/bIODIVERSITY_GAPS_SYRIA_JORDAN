@@ -1,0 +1,226 @@
+{
+  "audit_utc": "2026-11-26T05:59:21.424501+00:00",
+  "boundary_source": "Natural Earth Admin 0 Countries 1:10m v5.1.1",
+  "boundary_feature": "Syria (SOVEREIGNT=Syria)",
+  "boundary_crs": "EPSG:4326",
+  "boundary_geometry_valid": true,
+  "boundary_bounds": [
+    35.723399285000085,
+    32.31304168700005,
+    42.377185506000046,
+    37.324906311000106
+  ],
+  "archive_records": 171706,
+  "records_with_no_coordinate_pair": 72914,
+  "invalid_or_unparseable_coordinate_pairs": 0,
+  "coordinate_pairs_tested": 98792,
+  "point_in_syria_including_boundary": 78047,
+  "coordinate_points_outside_syria": 20745,
+  "share_of_coordinate_points_inside_syria_pct": 79.0013,
+  "share_of_all_archive_records_inside_syria_pct": 45.4539,
+  "inside_hasGeospatialIssues": {
+    "false": 77984,
+    "true": 63
+  },
+  "outside_hasGeospatialIssues": {
+    "false": 19671,
+    "true": 1074
+  },
+  "inside_basisOfRecord": {
+    "HUMAN_OBSERVATION": 29033,
+    "OCCURRENCE": 27609,
+    "PRESERVED_SPECIMEN": 12373,
+    "LIVING_SPECIMEN": 4584,
+    "MACHINE_OBSERVATION": 3483,
+    "MATERIAL_SAMPLE": 516,
+    "MATERIAL_CITATION": 409,
+    "FOSSIL_SPECIMEN": 40
+  },
+  "inside_license": {
+    "CC_BY_4_0": 50090,
+    "CC_BY_NC_4_0": 25542,
+    "CC0_1_0": 2415
+  },
+  "inside_year_top20": {
+    "[MISSING]": 22108,
+    "2026": 8056,
+    "2023": 3953,
+    "1986": 3154,
+    "1984": 2274,
+    "1980": 2160,
+    "2010": 2112,
+    "2022": 2038,
+    "2008": 1773,
+    "2006": 1740,
+    "2024": 1641,
+    "2020": 1596,
+    "1985": 1456,
+    "2021": 1416,
+    "2025": 1354,
+    "2009": 1300,
+    "1999": 1238,
+    "2004": 1237,
+    "2007": 1061,
+    "1988": 997
+  },
+  "unique_dataset_keys_inside": 274,
+  "inside_coordinate_bounds": [
+    35.733333,
+    32.353626,
+    42.340642,
+    37.311111
+  ],
+  "outside_examples_first25": [
+    {
+      "gbifID": "5105577346",
+      "latitude": 32.936321,
+      "longitude": 35.79402,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208128591",
+      "latitude": 35.851101,
+      "longitude": 35.8633,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208161780",
+      "latitude": 35.935001,
+      "longitude": 35.996399,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208200524",
+      "latitude": 36.226398,
+      "longitude": 36.5611,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208200525",
+      "latitude": 36.226398,
+      "longitude": 36.5611,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208200528",
+      "latitude": 36.227798,
+      "longitude": 36.525002,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208216162",
+      "latitude": 37.113899,
+      "longitude": 40.793301,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208233253",
+      "latitude": 35.9272,
+      "longitude": 35.977501,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208235623",
+      "latitude": 34.6647,
+      "longitude": 36.290298,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208239216",
+      "latitude": 36.794701,
+      "longitude": 36.7803,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208239220",
+      "latitude": 36.8153,
+      "longitude": 36.75,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208239639",
+      "latitude": 35.930599,
+      "longitude": 35.980598,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208241884",
+      "latitude": 35.925301,
+      "longitude": 35.996899,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208241906",
+      "latitude": 35.8522,
+      "longitude": 35.860298,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208244885",
+      "latitude": 36.887798,
+      "longitude": 38.365601,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208245091",
+      "latitude": 35.915298,
+      "longitude": 35.9972,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208304081",
+      "latitude": 36.226398,
+      "longitude": 36.5611,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208304082",
+      "latitude": 36.227798,
+      "longitude": 36.525002,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208312640",
+      "latitude": 36.689701,
+      "longitude": 38.8564,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208312641",
+      "latitude": 36.689701,
+      "longitude": 38.8564,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208312643",
+      "latitude": 36.689701,
+      "longitude": 38.8564,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208312656",
+      "latitude": 36.735298,
+      "longitude": 38.666698,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208312657",
+      "latitude": 36.735298,
+      "longitude": 38.666698,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208388376",
+      "latitude": 35.8522,
+      "longitude": 35.860298,
+      "hasGeospatialIssues": "false"
+    },
+    {
+      "gbifID": "208388378",
+      "latitude": 35.8522,
+      "longitude": 35.860298,
+      "hasGeospatialIssues": "false"
+    }
+  ],
+  "caveat": "Natural Earth is a cartographic boundary dataset showing de facto boundaries. Point-in-polygon is a country-scope QA screen, not a substitute for checking coordinate uncertainty, datum, geospatial issue flags, or disputed boundary interpretation."
+}

@@ -1,0 +1,77 @@
+{
+  "created_utc": "2026-11-26T18:10:22.562308+00:00",
+  "files_count": 14,
+  "total_bytes": 1226725,
+  "files": [
+    {
+      "path": "PHASE_74_JORDAN_RECORD_METADATA_AND_SOURCE_BIAS\\00_CONTROL\\run_phase74.py",
+      "bytes": 7795,
+      "sha256": "1cffaaabebd1349c183fcc97f237128b56632cc5060f3bb3bf645392b0da99bb"
+    },
+    {
+      "path": "PHASE_74_JORDAN_RECORD_METADATA_AND_SOURCE_BIAS\\01_RECORD_PROFILE\\BASIS_OF_RECORD_COUNTS.csv",
+      "bytes": 198,
+      "sha256": "a20b57e4c34c7122927871f453bbf00e6571c023f8f553c6e4c10b6198bc9f35"
+    },
+    {
+      "path": "PHASE_74_JORDAN_RECORD_METADATA_AND_SOURCE_BIAS\\01_RECORD_PROFILE\\JORDAN_RECORD_PROFILE.json",
+      "bytes": 1931,
+      "sha256": "268858580bc0d17e3b8cf393a0c729bcbbdfed1e8fc7db8d25b69ebddb4dc3e7"
+    },
+    {
+      "path": "PHASE_74_JORDAN_RECORD_METADATA_AND_SOURCE_BIAS\\01_RECORD_PROFILE\\LICENSE_COUNTS.csv",
+      "bytes": 204,
+      "sha256": "a64c7192b7dc28ddb1522494ad8f30b4d11005aa76ed88d07113edc3d640d6cc"
+    },
+    {
+      "path": "PHASE_74_JORDAN_RECORD_METADATA_AND_SOURCE_BIAS\\01_RECORD_PROFILE\\PUBLISHING_ORG_COUNTS.csv",
+      "bytes": 5539,
+      "sha256": "18dccc3ff20bc5ee391f07b0f9d304feca0ac39d1785c53a2628286d552dd3b6"
+    },
+    {
+      "path": "PHASE_74_JORDAN_RECORD_METADATA_AND_SOURCE_BIAS\\01_RECORD_PROFILE\\TAXON_RANK_COUNTS.csv",
+      "bytes": 166,
+      "sha256": "a238750a9f4f2d95f1d568b382760d0e97b0f3135221d3443e3e2da3771bddc4"
+    },
+    {
+      "path": "PHASE_74_JORDAN_RECORD_METADATA_AND_SOURCE_BIAS\\01_RECORD_PROFILE\\YEAR_COUNTS.csv",
+      "bytes": 1546,
+      "sha256": "3f97ce2e1b0e0e9dda4f7473881555b07c52c2c5b97dda45f33ed1f053bc59e2"
+    },
+    {
+      "path": "PHASE_74_JORDAN_RECORD_METADATA_AND_SOURCE_BIAS\\02_SOURCE_BIAS\\TOP_DATASETS_JORDAN.csv",
+      "bytes": 14313,
+      "sha256": "addfa1e213cb7bbec1960911aa330ddf1d9c8158dc53e5c0a33690890427e021"
+    },
+    {
+      "path": "PHASE_74_JORDAN_RECORD_METADATA_AND_SOURCE_BIAS\\03_HEX_DIAGNOSTICS\\JORDAN_HEX_SOURCE_BIAS.csv",
+      "bytes": 26194,
+      "sha256": "f84d214edccf0abea04568e8977be3030a0a23d0ce24d39d403d190f711aefd3"
+    },
+    {
+      "path": "PHASE_74_JORDAN_RECORD_METADATA_AND_SOURCE_BIAS\\03_HEX_DIAGNOSTICS\\JORDAN_HEX_SOURCE_BIAS.gpkg",
+      "bytes": 471040,
+      "sha256": "69b2cedcd09936e9bc65451d0429a0b8be2b0cbfe241073d4a0eb3f7ac57e6a9"
+    },
+    {
+      "path": "PHASE_74_JORDAN_RECORD_METADATA_AND_SOURCE_BIAS\\03_HEX_DIAGNOSTICS\\JORDAN_HEX_SOURCE_DOMINANCE.png",
+      "bytes": 690469,
+      "sha256": "72d9132cb19d0eb02730dbdbbaa647eb5752824db184d1f13f0e9f8810ef4060"
+    },
+    {
+      "path": "PHASE_74_JORDAN_RECORD_METADATA_AND_SOURCE_BIAS\\04_REPORTS\\PHASE_74_QA.json",
+      "bytes": 3452,
+      "sha256": "2abf82937ab2a57780a344bd25fc20d2de44e4e273e96d52a0bb7a5bec5ac9ac"
+    },
+    {
+      "path": "PHASE_74_JORDAN_RECORD_METADATA_AND_SOURCE_BIAS\\04_REPORTS\\PHASE_74_REPORT.md",
+      "bytes": 812,
+      "sha256": "623cabbf69494802d2d60ae9665b400d885566d5c8c0c4fb728740b187131096"
+    },
+    {
+      "path": "PHASE_74_JORDAN_RECORD_METADATA_AND_SOURCE_BIAS\\04_REPORTS\\PHASE_74_SUMMARY.json",
+      "bytes": 3066,
+      "sha256": "a36e4b95bfc23ec5642df2ea881e0162d2aa22979cd1cdc7014d8c9acab0216e"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "phase": 65,
+  "status": "DRAFT_CREATED_QA_PASS_NOT_SENT",
+  "revised_draft_created": true,
+  "phase52_original_modified": false,
+  "phase52_original_sent": false,
+  "external_contact_sent": false,
+  "primary_target_count": 6,
+  "comparison_only": [
+    "MCZ:Ent:843668 / 235-f",
+    "MCZ:Ent:543980 / 235-b",
+    "published 235-c Patapius series"
+  ],
+  "collector_identity_crosswalk_created": false,
+  "author_approval_required_for_external_contact": true,
+  "created_utc": "2026-11-26T16:48:30.590858+00:00"
+}

@@ -1,0 +1,399 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Bahrat 1952' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 21 - 30 of 128350</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Bahrat%201952&page=1'>1</a></li>
+      <li><a href='/fts/search?query=Bahrat%201952&page=2'>2</a></li>
+      <li class='active'><a href='#'>3</a></li>
+      <li><a href='/fts/search?query=Bahrat%201952&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahrat%201952&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahrat%201952&page=12835'>12835</a></li>
+      <li class='next'><a href='/fts/search?query=Bahrat%201952&page=4'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 21 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:26781994?n=91' target='_blank'>中共中国人民武装警察部队组织史资料总卷【1949.10～1993.12】.  91</a></h3>
+        <!-- Score 4.831164836883545 -->
+        <div class='result_context' style='clear:both'>总队
+组成后，主要担负川东地区的城市警备、党政机关警卫、看押劳改场所、守卫重要厂矿、桥梁等
+任务。川东军区公安部队由川东军区及所属各分区统一领导指挥，在业务上接受西南军区公
+安司令部和各级公安机关领导。<b>1952</b>年10月，撤销川东军区公安总队,川东军区公安总队部
+与川西军区公安总队部合并组成四川省公安总队部。
+总队长唐兴盛（未到职）
+副政治委员樊志英（<b>1952</b> • 7—<b>1952</b> • 10)
+副参谋长赵良（1952.7—1952.10)
+政治部主任樊志英（兼，<b>1952</b> • 7—<b>1952</b> • 10)
+(三)川西军区公安总队
+<b>1952</b>年4月15日至20日，川西军区公安部队进行整编，组成中国人民解放军川西军区
+公安总队，并撤销了行署(专署)武装处(科)其机构与公安总队、大队合并。</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 22 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34731409?n=298' target='_blank'>Chronological Listing. 195-. page 288. 298</a></h3>
+        <!-- Score 4.829542636871338 -->
+        <div class='result_context' style='clear:both'>Moskva, <b>1952</b>. 2\, 
+av 7953.77.2022 MarSicek, Vlastimil. Ceske jaro, <b>1952</b>. Praha, <b>1952</b>. 
+~lav 7953.78.21 Martinek, Vojtech. Pisen noveho dne. Praha, <b>1952</b>. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 23 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34684359?n=673' target='_blank'>CHRONOLOGICAL LISTING. page 659. 673</a></h3>
+        <!-- Score 4.8282952308654785 -->
+        <div class='result_context' style='clear:both'>Roma, <b>1952</b>. 
+Ghyks, M.C. Le nombre d’or. v.l-2. Paris, <b>1952</b>. 
+Gilbert, K. Aesthetic studies: architecture and poetry. 
+Durham, <b>1952</b>. 
+Gillett, H.T. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 24 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34731409?n=297' target='_blank'>Chronological Listing. 195-. page 287. 297</a></h3>
+        <!-- Score 4.8279571533203125 -->
+        <div class='result_context' style='clear:both'>N.Y., <b>1952</b>. 
+Slav 4526.80.23 Gusev, V.M. Izbrannoe. Moskva, <b>1952</b>. 
+Slav 7953.42.802 Hajek, Jin. Narodni umelkyne Marie Majerova. 
+Praha, <b>1952</b>. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 25 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34706136?n=617' target='_blank'>CHRONOLOGICAL LISTING. page 603. 617</a></h3>
+        <!-- Score 4.827107906341553 -->
+        <div class='result_context' style='clear:both'>
+<b>1952</b> - cont. 
+Douch, Robert. A handbook of local history. 
+Bristol, <b>1952</b>. 
+Douie, D.L. Archbishop Pecham. Oxford, <b>1952</b>. 
+Drabble, Phil. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 26 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HLS.LIBR:33906288?n=320' target='_blank'>Journal Officiel de l’Algérie. Deuxième Partie. 26ᵉ Année, Nos. 1-102. Alger, 1952.  320</a></h3>
+        <!-- Score 4.826365947723389 -->
+        <div class='result_context' style='clear:both'>﻿■r-
+212
+JOURNAL OFFICIEL DE L'ALGERIE	18-21 Mars <b>1952</b>
+—	Promotions au 5' échelon :
+Mlle Crivelli Mireille, à compter du 1er
+janvier <b>1952</b>,
+Mlle BoUmati Fernande, à compter du
+Tr janvier <b>1952</b>,
+Mme Tobias Gisèle, à compter du 1“
+janvier <b>1952</b></div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 27 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34731409?n=295' target='_blank'>Chronological Listing. 195-. page 285. 295</a></h3>
+        <!-- Score 4.826359272003174 -->
+        <div class='result_context' style='clear:both'>Praha, <b>1952</b>. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 28 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34684359?n=672' target='_blank'>CHRONOLOGICAL LISTING. page 658. 672</a></h3>
+        <!-- Score 4.81851863861084 -->
+        <div class='result_context' style='clear:both'>The realm of spirit and 
+the realm of Caesar. London, <b>1952</b>. 
+Bergler, Edmund. The superego. N.Y., <b>1952</b>. 
+Berkeley, G. Alciphron. Paris, <b>1952</b>. 
+Berkeley, G. Philosophical writings. Edinburgh, <b>1952</b>. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 29 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34681691?n=289' target='_blank'>CHRONOLOGICAL LISTING. page 275. 289</a></h3>
+        <!-- Score 4.81851863861084 -->
+        <div class='result_context' style='clear:both'>Kaapstad, <b>1952</b>. 3v. 
+Riebeeck, Jan van. Journal. Cape Town, <b>1952</b>. 3v. 
+Rooke, Daphne. Mittee. Boston, <b>1952</b>. 
+Rous, Jean. Tunisie...attention. Paris, <b>1952</b>. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 30 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:26781994?n=84' target='_blank'>中共中国人民武装警察部队组织史资料总卷【1949.10～1993.12】.  84</a></h3>
+        <!-- Score 4.817077159881592 -->
+        <div class='result_context' style='clear:both'>﻿62
+中国人民武装警察部队组织史资料总卷
+政治部主任罗重群（兼，1952,4—1952.10)
+绥远省公安总队党委
+<b>1952</b>年4月，绥远省公安总队正式成立，5月成立临时党委5 8月，\绥远省公安总队成立党
+委，书记张如岗，第一副书记罗重群，第二副书记杨德松。
+书	记张如岗 （兼，1952.8—1952.10)
+第一副书记罗重群	（1952.8—1952.10)
+第二副书记杨德松 （1952.8—1952.10)
+委	员（书记、副书记均为委员，从略）
+陈奋生	（1952.8—1952.10,政治部副主任）
+乜庆忠	（1952.8—1952.10,干部处副处长）
+张露	（1952.8—1952.10)
+王世俊	（1952.8—1952.10)
+巴音巴图（<b>1952</b> • 8—<b>1952</b> • 10)
+李仲玉	（1952.8—1952.10)
+(+—)蒙绥、内蒙古公安部队
+鉴于内蒙古自治政府、绥远省将实行区域行政机构的统一，蒙、绥两个公安总队竞委根据
+军委公安部队党委“原定额不增不减,结合实际情况，进行适当的调整”的指示精神，依照“合
+好、编好、接好、团结好”的要求，经过充分的思想和组织准备，<b>1952</b>年11月13日，内蒙古自治
+政府公安总队、绥远省公安总队在归绥市正式合并，番号为“中国人民解放军蒙绥公安部队”，
+内蒙古公安部部长王再天兼司令员、政委，王海山为第一副司令员，杨德松为第二副司令员，李
+仲玉为副司令员，张如岗、伍彤兼副政委，罗重群、孟琦为副政委，谷献瑞为参谋长，黎宜民为政
+治部主任。</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Bahrat%201952&page=1'>1</a></li>
+      <li><a href='/fts/search?query=Bahrat%201952&page=2'>2</a></li>
+      <li class='active'><a href='#'>3</a></li>
+      <li><a href='/fts/search?query=Bahrat%201952&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahrat%201952&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahrat%201952&page=12835'>12835</a></li>
+      <li class='next'><a href='/fts/search?query=Bahrat%201952&page=4'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="1f76c7c5-443b-44cb-9085-e44f4964da4f"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.82144/8a676024</alternateIdentifier>
+        <alternateIdentifier>10.15468/fmvc5y</alternateIdentifier>
+        <alternateIdentifier>https://ipt.env.duke.edu/resource?r=zd_1822_1deg</alternateIdentifier>
+        <alternateIdentifier>1f76c7c5-443b-44cb-9085-e44f4964da4f</alternateIdentifier>
+        <alternateIdentifier>https://obis.org/dataset/de2563c9-b74a-406d-9fa5-5a5fd251750e</alternateIdentifier>
+        <alternateIdentifier>https://www.gbif.org/dataset/1f76c7c5-443b-44cb-9085-e44f4964da4f</alternateIdentifier>
+        <alternateIdentifier>https://seamap.env.duke.edu/dataset/1822</alternateIdentifier>
+        <alternateIdentifier>http://ipt.env.duke.edu/resource?r=zd_1822_1deg</alternateIdentifier>
+        <shortName>zd_1822</shortName>
+        <title>Green Turtles in Syria (aggregated per 1-degree cell)</title>
+        <creator>
+            <individualName>
+                <givenName>ALan</givenName>
+                <surName>Rees</surName>
+            </individualName>
+            <organizationName>ARCHELON (2004-2007)</organizationName>
+            <positionName>Primary contact</positionName>
+            <electronicMailAddress>arees@seaturtle.org</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <surName>Satellite Tracking and Analysis Tool</surName>
+            </individualName>
+            <organizationName>seaturtle.org</organizationName>
+            <electronicMailAddress>mcoyne@seaturtle.org</electronicMailAddress>
+            <onlineUrl>http://www.seaturtle.org/tracking/</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>OBIS-SEAMAP</surName>
+            </individualName>
+            <organizationName>Marine Geospatial Ecology Lab, Duke University</organizationName>
+            <address>
+                <deliveryPoint>A328 LSRC building</deliveryPoint>
+                <city>Durham</city>
+                <administrativeArea>NC</administrativeArea>
+                <postalCode>27708</postalCode>
+                <country>UNITED_STATES</country>
+            </address>
+            <electronicMailAddress>seamap-contact@duke.edu</electronicMailAddress>
+            <onlineUrl>https://seamap.env.duke.edu</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <surName>OBIS-SEAMAP</surName>
+            </individualName>
+            <organizationName>Marine Geospatial Ecology Lab, Duke University</organizationName>
+            <address>
+                <deliveryPoint>A328 LSRC building</deliveryPoint>
+                <city>Durham</city>
+                <administrativeArea>NC</administrativeArea>
+                <postalCode>27708</postalCode>
+                <country>UNITED_STATES</country>
+            </address>
+            <electronicMailAddress>seamap-contact@duke.edu</electronicMailAddress>
+            <onlineUrl>https://seamap.env.duke.edu</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>ALan</givenName>
+                <surName>Rees</surName>
+            </individualName>
+            <organizationName>ARCHELON (2004-2007)</organizationName>
+            <positionName>Primary contact</positionName>
+            <electronicMailAddress>arees@seaturtle.org</electronicMailAddress>
+            <role>OWNER</role>
+        </associatedParty>
+        <pubDate>
+                2025-10-08
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>Original provider:
+ARCHELON, the Sea Turtle Protection Society of Greece
+
+Dataset credits:
+Data provider
+ARCHELON (2004-2007)
+Originating data center
+&lt;a href&amp;#61;&amp;#39;http://www.seaturtle.org/tracking/&amp;#39; target&amp;#61;&amp;#39;_blank&amp;#39;&gt;Satellite Tracking and Analysis Tool (STAT)&lt;/a&gt;
+Project partner
+ARCHELON, the Sea Turtle Protection Society of Greece has been conserving turtles in Greece since 1983. In 2004 it expanded its work to coordinate and initiate a project in Syria.
+Project sponsor or sponsor description
+The transmitter was purchased thanks to an award from the British Chelonia Group and is supported by SEATURTLE.ORG and Ford - Middle East.&lt;br&gt;&lt;br&gt;The project has been supported by the Marine Conservation Society Turtle Conservation Fund.
+
+Abstract:
+In 2004, an important new green turtle rookery was dicovered in Syria. Follow up work discovered sea turtles are being utilised as food in the country and are being negatively impacted by fisheries interaction.&lt;br&gt;In 2006 we are continuing the vital work from the last years and tracking a green turtle to identify her internesting habitat and post breeding migration. This was originally planned for 2005 but not realised due to the low nesting levels that year.&lt;br&gt;
+ This dataset is a summarized representation of the telemetry locations aggregated per species per 1-degree cell.
+</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Marine Biology</keyword>
+            <keyword>Tagged animal</keyword>
+            <keyword>Telemetry</keyword>
+            <keywordThesaurus>N/A</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <additionalInfo>
+            <para>marine, harvested by iOBIS. &lt;a href=&apos;http://www.seaturtle.org/tracking/index.shtml?project_id=76&apos; target=&apos;_new&apos;&gt;Visit STAT&apos;s project page&lt;/a&gt; for additional information.</para>
+        </additionalInfo>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://seamap.env.duke.edu/dataset/1822</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.env.duke.edu/archive.do?r=zd_1822_1deg</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Oceans</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>24.663</westBoundingCoordinate>
+                    <eastBoundingCoordinate>35.911</eastBoundingCoordinate>
+                    <northBoundingCoordinate>35.467</northBoundingCoordinate>
+                    <southBoundingCoordinate>30.901</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2006-07-09
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2006-10-08
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Scientific names are based on the Integrated Taxonomic Information System (ITIS).</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Chelonia mydas</taxonRankValue>
+                    <commonName>Green sea turtle</commonName>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para/></purpose>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>ALan</givenName>
+                <surName>Rees</surName>
+            </individualName>
+            <organizationName>ARCHELON (2004-2007)</organizationName>
+            <positionName>Primary contact</positionName>
+            <electronicMailAddress>arees@seaturtle.org</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>NA</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>NA</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>NA</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+            <project >
+                <title>Green Turtles in Syria</title>
+                <personnel>
+                    <individualName>
+                    <givenName>ALan</givenName>
+                    <surName>Rees</surName>
+                    </individualName>
+                    <role>OWNER</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para>NA</para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:50Z</dateStamp>
+                <citation identifier="https://doi.org/10.82144/8a676024">Rees A. 2024. Green Turtles in Syria. 1.0.0. Dataset published in OBIS-SEAMAP and originated from Satellite Tracking and Analysis Tool (STAT; http://www.seaturtle.org/tracking/index.shtml?project_id=76). https://doi.org/10.82144/8a676024. accessed via GBIF.org on 2025-12-16. accessed via GBIF.org on 2026-11-26.</citation>
+                <bibliography>
+                <citation identifier="https://www.int-res.com/abstracts/meps/v301/meps301001">Coyne, M. S., and B. J. Godley. 2005. Satellite Tracking and Analysis Tool (STAT): an integrated system for archiving, analyzing and mapping animal tracking data. Marine Ecology Progress Series: Vol. 301: 1-7.</citation>
+                </bibliography>
+                <physical>
+                    <objectName>OBIS-SEAMAP Dataset Page</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>Interactive map</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://seamap.env.duke.edu/dataset/1822</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <physical>
+                    <objectName>FGDC Metadata</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>XML</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://seamap.env.duke.edu/dataset/1822/fgdc</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <physical>
+                    <objectName>EML Metadata</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>XML</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://seamap.env.duke.edu/dataset/1822/eml</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <physical>
+                    <objectName>STAT Project Page</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>Original web site</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">http://www.seaturtle.org/tracking/index.shtml?project_id=76</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <collection>
+                    <parentCollectionIdentifier>OBIS-SEAMAP</parentCollectionIdentifier>
+                    <collectionIdentifier>zd_1822_1deg</collectionIdentifier>
+                    <collectionName>zd_1822_1deg</collectionName>
+                </collection>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

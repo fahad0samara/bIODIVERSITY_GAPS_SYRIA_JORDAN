@@ -1,0 +1,285 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/5956005379",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:49.599395+00:00",
+  "data": {
+    "key": 5956005379,
+    "datasetKey": "5ec402f8-fc72-41e0-bc29-8451d920db3c",
+    "publishingOrgKey": "be281c7f-7c79-4152-886d-306804ad4d8c",
+    "installationKey": "17a83780-3060-4851-9d6f-029d5fcb81c9",
+    "hostingOrganizationKey": "fbca90e3-8aed-48b1-84e3-369afbd000ce",
+    "publishingCountry": "IE",
+    "protocol": "EML",
+    "lastCrawled": "2026-11-25T20:44:38.411+00:00",
+    "lastParsed": "2026-11-25T20:46:19.204+00:00",
+    "crawlId": 120,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Arum hygrophilum Boiss.",
+          "http://rs.tdwg.org/dwc/terms/family": "Araceae",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "current",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "D48A4534-0403-4469-B628-61B5C50A89DF"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "H2PJ",
+          "name": "Arum hygrophilum Boiss.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Boiss.",
+          "genericName": "Arum",
+          "specificEpithet": "hygrophilum",
+          "formattedName": "<i>Arum</i> <i>hygrophilum</i> Boiss."
+        },
+        "acceptedUsage": {
+          "key": "H2PJ",
+          "name": "Arum hygrophilum Boiss.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Boiss.",
+          "genericName": "Arum",
+          "specificEpithet": "hygrophilum",
+          "formattedName": "<i>Arum</i> <i>hygrophilum</i> Boiss."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2L",
+            "name": "Liliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "62287",
+            "name": "Alismatales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "6M4",
+            "name": "Araceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "8VR3L",
+            "name": "Arum",
+            "rank": "GENUS"
+          },
+          {
+            "key": "H2PJ",
+            "name": "Arum hygrophilum",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NT",
+        "issues": [
+          "SCIENTIFIC_NAME_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "5330620",
+          "name": "Arum hygrophilum Boiss.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Boiss.",
+          "genericName": "Arum",
+          "specificEpithet": "hygrophilum",
+          "formattedName": "<i>Arum</i> <i>hygrophilum</i> Boiss."
+        },
+        "acceptedUsage": {
+          "key": "5330620",
+          "name": "Arum hygrophilum Boiss.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Boiss.",
+          "genericName": "Arum",
+          "specificEpithet": "hygrophilum",
+          "formattedName": "<i>Arum</i> <i>hygrophilum</i> Boiss."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "196",
+            "name": "Liliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "551",
+            "name": "Alismatales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "6979",
+            "name": "Araceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2869757",
+            "name": "Arum",
+            "rank": "GENUS"
+          },
+          {
+            "key": "5330620",
+            "name": "Arum hygrophilum",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NT",
+        "issues": [
+          "SCIENTIFIC_NAME_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 5330620,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 196,
+    "orderKey": 551,
+    "familyKey": 6979,
+    "genusKey": 2869757,
+    "speciesKey": 5330620,
+    "acceptedTaxonKey": 5330620,
+    "scientificName": "Arum hygrophilum Boiss.",
+    "scientificNameAuthorship": "Boiss.",
+    "acceptedScientificName": "Arum hygrophilum Boiss.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Alismatales",
+    "family": "Araceae",
+    "genus": "Arum",
+    "species": "Arum hygrophilum",
+    "genericName": "Arum",
+    "specificEpithet": "hygrophilum",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NT",
+    "decimalLatitude": 33.51307,
+    "decimalLongitude": 36.30958,
+    "coordinateUncertaintyInMeters": 23160.0,
+    "continent": "ASIA",
+    "stateProvince": "Damascus Governorate",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "higherGeography": "Asia|Middle East|Syria",
+    "year": 1855,
+    "month": 6,
+    "day": 14,
+    "eventDate": "1855-06-14",
+    "startDayOfYear": 165,
+    "endDayOfYear": 165,
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "SCIENTIFIC_NAME_ID_NOT_FOUND"
+    ],
+    "modified": "2026-10-31T12:54:30.000+00:00",
+    "lastInterpreted": "2026-11-25T20:46:19.204+00:00",
+    "references": "https://data.tcdherbarium.org/TCD0125577",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "9CD11402-CD55-41E9-9216-07B44712FCD6"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "identifier": "https://iiif.tcdherbarium.org/TCD0125577.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "fe0e0214-7806-44f6-b9da-c2d3212dcf71",
+    "collectionKey": "6c9e21de-37d9-4f86-b326-e237637cf936",
+    "isInCluster": true,
+    "recordedBy": "Kotschy, C.G.T.",
+    "preparations": "Herbarium Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Liliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [
+      {
+        "type": "WIKIDATA",
+        "value": "http://www.wikidata.org/entity/Q113299"
+      }
+    ],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "associatedOccurrences": "on the same sheet: https://data.tcdherbarium.org/TCD0125576",
+    "identifier": "9CD11402-CD55-41E9-9216-07B44712FCD6",
+    "recordNumber": "131",
+    "eventID": "17911929-9893-4359-8D70-584CB2E2B7C0",
+    "acceptedNameUsage": "Arum hygrophilum Boiss.",
+    "institutionID": "https://scientific-collections.gbif.org/institution/fe0e0214-7806-44f6-b9da-c2d3212dcf71",
+    "scientificNameID": "https://list.worldfloraonline.org/wfo-0000279256",
+    "nomenclaturalCode": "ICN",
+    "verbatimEventDate": "14 June 1855",
+    "http://unknown.org/crawl_attempt": "120",
+    "georeferenceProtocol": "Georeferenced from the locality description",
+    "locality": "Damascus",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "gbifID": "5956005379",
+    "occurrenceID": "9CD11402-CD55-41E9-9216-07B44712FCD6",
+    "type": "PhysicalObject",
+    "catalogNumber": "TCD0125577",
+    "locationRemarks": "Copiose in hortis ad aquaeductum alt. 4000 ped. (Abundantly in gardens near the aqueduct, at an altitude of 4,000 feet)",
+    "institutionCode": "TCD",
+    "locationID": "C30B808D-AF4E-458A-A08E-E6507519663F",
+    "namePublishedIn": "Diagn. Pl. Orient. 13: 8 (1854)",
+    "ownerInstitutionCode": "TCD",
+    "collectionID": "https://scientific-collections.gbif.org/collection/6c9e21de-37d9-4f86-b326-e237637cf936",
+    "identificationID": "D48A4534-0403-4469-B628-61B5C50A89DF"
+  }
+}

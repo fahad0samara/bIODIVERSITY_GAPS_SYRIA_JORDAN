@@ -1,0 +1,39 @@
+{
+  "created_utc": "2026-11-26T06:10:24.389592+00:00",
+  "results": [
+    {
+      "name": "OpenStreetMap Syria Geofabrik GeoPackage extract",
+      "url": "https://download.geofabrik.de/asia/syria-latest-free.gpkg.zip",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors; processed by Geofabrik",
+      "role": "road/accessibility network and selected mapped features",
+      "source_page": "https://download.geofabrik.de/asia/syria/index.html",
+      "local_path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_06_ACCESSIBILITY_ENVIRONMENT\\01_ACQUISITION\\syria-latest-free.gpkg.zip",
+      "http_status": 200,
+      "content_type": "application/zip",
+      "content_length_header": "208651290",
+      "status": "DOWNLOADED",
+      "bytes": 208651290,
+      "sha256": "bae19597418874645199d71b8d0f602f082d4cf6cdc8b29eeec3bc3f71c6f6e2",
+      "download_seconds": 98.52,
+      "verification": "SIZE_GT_ZERO_AND_SHA256_COMPUTED"
+    },
+    {
+      "name": "WorldPop Syria 2020 population density 1km",
+      "url": "https://data.worldpop.org/GIS/Population_Density/Global_2000_2020_1km/2020/SYR/syr_pd_2020_1km.tif",
+      "license": "CC BY 4.0",
+      "attribution": "WorldPop; DOI 10.5258/SOTON/WP00674",
+      "role": "population/accessibility proxy, not direct sampling effort",
+      "source_page": "https://hub.worldpop.org/geodata/summary?id=44078",
+      "local_path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_06_ACCESSIBILITY_ENVIRONMENT\\01_ACQUISITION\\syr_pd_2020_1km.tif",
+      "http_status": 200,
+      "content_type": "image/tiff",
+      "content_length_header": "1195457",
+      "status": "DOWNLOADED",
+      "bytes": 1195457,
+      "sha256": "1e2f69d5b572e81b18ce5f137eaa38e872a28ce5c2709fb292bee63db38c095f",
+      "download_seconds": 0.99,
+      "verification": "SIZE_GT_ZERO_AND_SHA256_COMPUTED"
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Bahr Ataibe 135 c' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 21 - 30 of 4875808</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=1'>1</a></li>
+      <li><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=2'>2</a></li>
+      <li class='active'><a href='#'>3</a></li>
+      <li><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=487581'>487581</a></li>
+      <li class='next'><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=4'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 21 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:29633233?n=778' target='_blank'>TROISIÈME PARTIE MALTE ET L’ÉGYPTE. LIVRE DEUXIÈME EGYPTE. CHAPITRE IV. SOUDAN ÉGYPTIEN. – HAUT-NIL. page 686. 778</a></h3>
+        <!-- Score 8.32262897491455 -->
+        <div class='result_context' style='clear:both'>Il est formé de deux rivières 
+qui paraissent avoir à peu près la 
+même importance : le <b>Bahr</b> el-Vaou 
+et le <b>Bahr</b> el-Diour. 
+Le <b>Bahr</b> el-Diour, le mieux connu 
+de ces grands tributaires, reçoit dans 
+la partie supérieure de son cours 
+le nom de Soué. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 22 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41381500?n=255' target='_blank'>Parchappe  Max. (Maximien)  1800-1866. Traité théorique et pratique de la folie : observations particulières et documens nécroscopiques. (1841).  255</a></h3>
+        <!-- Score 8.287393569946289 -->
+        <div class='result_context' style='clear:both'>FOLIE PARALYTIQDK. 237 
+
+Femme. 99^ Célil><b>ataiB</b><e. Sei'vaute. 
+
+Départ de son frère à l'armée. 425 J. Marasme. 
+
+Quatre ans avant l'entrée , premier accès d'aliénation 
+mentale, guéri après plusieurs mois. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 23 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:2798538?n=14' target='_blank'>INHALT. page XII. 14</a></h3>
+        <!-- Score 8.286568641662598 -->
+        <div class='result_context' style='clear:both'>Heuglin's Bericht über seine und Dr. Steudner's Reise von Chartum den <b>Bahr</b> el Abiad und 
+<b>Bahr</b> Ghasal hinauf bis zum See Beq , 
+25. Januar his 20. März 1863. 
+Seite 
+Seite 
+Der Kanal zwischen <b>Bahr</b> Ghasal und Ben.- See . . , (147) 
+Ausrüstung der Tinne'schen Expedition, Abfahrt von Chartum (142) 
+Aufnahme des Stromlaufes, Instrumente . . • ■ •(!</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 24 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:17837144?n=141' target='_blank'>Verein für Naturwissenschaftliche Unterhaltung (Hamburg  Germany). Verhandlungen des Vereins für Naturwissenschaftliche Unterhaltung zu Hamburg. 1.Bd. (1871-1874).  141</a></h3>
+        <!-- Score 8.28212833404541 -->
+        <div class='result_context' style='clear:both'><b>135</b> 
+
+
+
+Psithyrus campestrisPz. Berged.11.5.73. 2,Winterh.25.5.73.2 
+22.8 u. 24.8. cT, 14.9. 73. <b>c</b>#, Borstel 29.6. 73. 2 
+d* var. Leeana K. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 25 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:15426748?n=630' target='_blank'>Kaiserl. Akademie der Wissenschaften in Wien. Mathematisch-Naturwissenschaftliche Klasse. Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften. Mathematisch-Naturwissenschaftliche Classe. Abt. 1  Mineralogie  Botanik  Zoologie  Anatomie  Geologie und Paläontologie. 54. (1866).  630</a></h3>
+        <!-- Score 8.275957107543945 -->
+        <div class='result_context' style='clear:both'>Malzae 
+und seinen eigenen Jägern, ist aber eine zweite große Galago-Art von 
+diesen kürzlieh vom <b>Bahr</b>-ei-abiad gebracht worden, deren Beschreibung 
+er sich jedoch für spätere Zeiten vorbehalten muß. 
+
+<b>C</b>. Platterthiere. Chiropteri 
+
+Anmerkung. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 26 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34692519?n=212' target='_blank'>CLASSIFIED LISTING BY CALL NUMBER. page 198. 212</a></h3>
+        <!-- Score 8.254781723022461 -->
+        <div class='result_context' style='clear:both'>Berlin, 1907. 
+49564.5.14 <b>Bahr</b>, Hermann. Das Tanzchen. Berlin, 1911. 
+49564.5.15 <b>Bahr</b>, Hermann. Sanna. Berlin, 1905. 
+49564.5.16 <b>Bahr</b>, Hermann. Das Konzert. Berlin, n.d. 
+49564.5.16.5 <b>Bahr</b>, Hermann. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 27 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:18089405?n=232' target='_blank'>Verhandelingen van het Bataviaasch Genootschap der Kunsten en Wetenschappen. d.57 (1909).  232</a></h3>
+        <!-- Score 8.204841613769531 -->
+        <div class='result_context' style='clear:both'>200 
+
+Deel II van no. 257. 
+
+Soeltan <b>c</b> Arif az-zahar in <b>Bahr</b> al- <b>c</b> adjaib, ook genaamd <b>c</b> Alitn az-zahar 
+hoort van Maca '1-djamdjam in <b>Bahr</b> al- <b>c</b> alam, en wil haar ten huwelijk vragen 
+als zijne honderdste vrouw; daartoe vaardigt hij zijnen broeder Windan Kajoen- 
+dan af. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 28 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:11177934?n=82' target='_blank'>CHAPITRE II. L&#039;HOMME CONSIDÉRÉ DANS LE PREMIER ÂGE. — ENFANCE ET ÉDUCATION. — ARTS, SCIENCES ET LITTÉRATURE. page 76. 82</a></h3>
+        <!-- Score 8.19124984741211 -->
+        <div class='result_context' style='clear:both'>Ce seizième <b>bahr</b> n'est point ad- 
+* Ce <b>bahr</b> est ainsi nommé, disent 
+nos rhéteurs, soit parce que les 
+poètes ne l'emploient qu'en supprimant 
+le dernier Jo&U de chaque 
+hémistiche, soit parce qu'ainsi réduit 
+il semble extrait du <b>bahr</b> khafjf, 
+dont on aurait supprimé le pre<■ 
+' ' ' 
+inier j'jlclà dans les deux hémistiches. 
+11 en est de même du <b>bahr</b> 
+mis par )a plupart des grammairiens, 
+qui n'en reconnaissent que quinze. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 29 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:11177935?n=41' target='_blank'>§ V. Géographie du Dârfour; bassin du Nil-Blanc supérieur. page 33. 41</a></h3>
+        <!-- Score 8.186737060546875 -->
+        <div class='result_context' style='clear:both'>Selon le sultan Teima (c'est ce que nous apprennent 
+MM. de Cadalvène et Breuvery), deux rivières 
+partent du Dàrfour : la première, sous les noms de 
+Ouâdy-Solongo, Rahad-el-Ahmar et El-Nileh ; la 
+deuxième, sous les noms de <b>Bahr</b>-Guendi, Bahrel-Olou, 
+<b>Bahr</b>-el-Ada, <b>Bahr</b>-Eleiss, qu'on dit être 
+le vrai Nil; ces deux rivières se rejoignent avant 
+de tomber dans le <b>Bahr</b>-el-Abyad. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 30 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:RAD.SCHL:38781981?n=18' target='_blank'>Grace Gallatin Seton-Thompson Papers. Travel, 1912-1943, n.d. Correspondence, 1930. A-47, folder 98. Schlesinger Library, Radcliffe Institute, Harvard University, Cambridge, Mass.  18</a></h3>
+        <!-- Score 8.174714088439941 -->
+        <div class='result_context' style='clear:both'>(anglais).
+Manson-<b>Bahr</b>, P. H.: Tropical Diseases Bulletin, (Angleterre) T. 22, No. 4, p. 259, 1925. (anglais).
+Manson-<b>Bahr</b>, P. H.: „Manson’s Tropical Diseases", 8. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=1'>1</a></li>
+      <li><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=2'>2</a></li>
+      <li class='active'><a href='#'>3</a></li>
+      <li><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=487581'>487581</a></li>
+      <li class='next'><a href='/fts/search?query=Bahr%20Ataibe%20135%20c&page=4'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

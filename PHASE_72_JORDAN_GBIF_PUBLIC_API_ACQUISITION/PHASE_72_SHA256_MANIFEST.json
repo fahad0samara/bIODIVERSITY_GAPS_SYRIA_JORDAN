@@ -1,0 +1,35 @@
+{
+  "created_utc": "2026-11-26T18:09:42.879563+00:00",
+  "files": [
+    {
+      "path": "PHASE_72_JORDAN_GBIF_PUBLIC_API_ACQUISITION\\02_NORMALISED\\GBIF_JORDAN_COORDINATE_RECORDS_PARTITIONED.csv.gz",
+      "bytes": 9478409,
+      "sha256": "73217e6392609cedf9cc53e8834ed61e85b4449aab6ea3af74efe06aa8b020dc"
+    },
+    {
+      "path": "PHASE_72_JORDAN_GBIF_PUBLIC_API_ACQUISITION\\03_QA\\GBIF_JORDAN_API_PAGE_REGISTER.csv",
+      "bytes": 345545,
+      "sha256": "c21afbaf5fb3d4e7c662b66f231bf67e3d9d3a836996b0599f6e8707e312c4fa"
+    },
+    {
+      "path": "PHASE_72_JORDAN_GBIF_PUBLIC_API_ACQUISITION\\03_QA\\GBIF_JORDAN_DATASET_PARTITION_REGISTER.csv",
+      "bytes": 28054,
+      "sha256": "85171e977afe1e92b4aa4c20245ee80fa74cde3b92f6ebd0ecbaf15c1315d2c7"
+    },
+    {
+      "path": "PHASE_72_JORDAN_GBIF_PUBLIC_API_ACQUISITION\\03_QA\\GBIF_JORDAN_API_ACQUISITION_SUMMARY.json",
+      "bytes": 1268,
+      "sha256": "acbc70a9a8b8e8f346e51e248c5a2f64ee7f687e5f18303c51c7963d87d0995a"
+    },
+    {
+      "path": "PHASE_72_JORDAN_GBIF_PUBLIC_API_ACQUISITION\\03_QA\\PHASE_72_QA.json",
+      "bytes": 1671,
+      "sha256": "bbfd4522e32473e1de0f17dbf5935e77f70a873ccaf0e37d48dfdd934b1a857a"
+    },
+    {
+      "path": "PHASE_72_JORDAN_GBIF_PUBLIC_API_ACQUISITION\\04_REPORTS\\PHASE_72_REPORT.md",
+      "bytes": 1143,
+      "sha256": "9f6e8d5479f974e8f612d727906a0e21ea4a36bf42b927a68106c465172f492b"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "phase": "62",
+  "created_utc": "2026-11-26T16:38:19.552264+00:00",
+  "input_hashes_sha256": {
+    "PHASE_56_MCZBASE_READ_ONLY_SPECIMEN_METADATA_API_INVESTIGATION\\04_CROSSWALKS\\PHASE56_KEITH_CHRISTIANSON_18_FORMICIDAE_RECORDS.csv": "94229a4363bcf1d9317e2382221ef0422af3602d7883fd666206a8b270d8abcf",
+    "PHASE_56_MCZBASE_READ_ONLY_SPECIMEN_METADATA_API_INVESTIGATION\\04_CROSSWALKS\\PHASE56_COLLECTION_SERIES_CROSSWALK.csv": "50feccd0999d8ee8c67929d349ddb9722d9c3f762ef50383fa543615d5d9b9be",
+    "PHASE_56_MCZBASE_READ_ONLY_SPECIMEN_METADATA_API_INVESTIGATION\\04_CROSSWALKS\\PHASE56_COLLECTING_EVENT_REGISTER.csv": "a41b34ce02b0cc8c06997bbe40285f6bf311b7e412128206ac7a3d5c9b59d122",
+    "PHASE_58_MCZ_COLLECTION_EVENT_EXPANSION\\01_ANALYSIS\\candidate_register.csv": "691f11e26723fd44943601bd6090b188e2993895b254812259b417c40ad14def"
+  },
+  "input_rows": {
+    "phase56_keith_records": 18,
+    "phase58_candidate_register": 100
+  },
+  "deduplicated_keith_collector_records": 18,
+  "series_token_record_counts": {
+    "235-b": 3,
+    "135-c": 6,
+    "264-e": 6,
+    "235-f": 1,
+    "223": 1,
+    "229.c": 1
+  },
+  "limitations": [
+    "Phase58 is a previously acquired local extract, not a fresh MCZ query.",
+    "Collector string match does not resolve identity with Kenneth A. Christiansen.",
+    "Numbering tokens are transcribed from verbatim locality strings; numeric proximity does not establish a common expedition, chronology, or locality.",
+    "No date, locality, taxonomy, or event is transferred to target 135-c from other numbered records."
+  ]
+}

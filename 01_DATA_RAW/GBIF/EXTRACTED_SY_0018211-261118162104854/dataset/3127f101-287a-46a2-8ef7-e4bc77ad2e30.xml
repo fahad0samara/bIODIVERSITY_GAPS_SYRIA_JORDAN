@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="3127f101-287a-46a2-8ef7-e4bc77ad2e30"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/tf9yev</alternateIdentifier>
+        <alternateIdentifier>3127f101-287a-46a2-8ef7-e4bc77ad2e30</alternateIdentifier>
+        <alternateIdentifier>https://ipt.ibbr.cnr.it/ipt/resource?r=msnm-av-turati-malherbe</alternateIdentifier>
+        <shortName>MSNM-AV-Turati-Malherbe</shortName>
+        <title>Raccolta Ornitologica Ercole Turati - Picidae di Alfred Malherbe | Ercole Turati&apos;s Ornithological Collection - Alfred Malherbe&apos;s Picidae</title>
+        <creator>
+            <individualName>
+                <givenName>Giorgio</givenName>
+                <surName>Chiozzi</surName>
+            </individualName>
+            <organizationName>Museo di Storia Naturale di Milano</organizationName>
+            <positionName>Curator</positionName>
+            <address>
+                <deliveryPoint>Corso Venezia, 55</deliveryPoint>
+                <city>Milano</city>
+                <postalCode>IT-20121</postalCode>
+                <country>ITALY</country>
+            </address>
+            <userId directory="https://orcid.org/">0000-0002-1811-0254</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Chiara</givenName>
+                <surName>Vinci</surName>
+            </individualName>
+            <organizationName>Università degli Studi di Milano - Statale</organizationName>
+            <positionName>Student</positionName>
+            <address>
+                <deliveryPoint>Via Festa del Perdono, 7</deliveryPoint>
+                <city>Milano</city>
+                <postalCode>IT-20122</postalCode>
+                <country>ITALY</country>
+            </address>
+        </creator>
+        <associatedParty>
+            <individualName>
+                <givenName>Stefano</givenName>
+                <surName>Martellos</surName>
+            </individualName>
+            <organizationName>Università degli Studi di Trieste, Dipartimento di scienze della vita</organizationName>
+            <address>
+                <city>Trieste</city>
+                <postalCode>IT-34127</postalCode>
+                <country>ITALY</country>
+            </address>
+            <role>REVIEWER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Rudy</givenName>
+                <surName>Pessina</surName>
+            </individualName>
+            <address>
+                <city>Pisa</city>
+                <country>ITALY</country>
+            </address>
+            <role>REVIEWER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Stefano</givenName>
+                <surName>Schiaparelli</surName>
+            </individualName>
+            <organizationName>Università degli Studi di Genova, Dipartimento di scienze della terra, dell&apos;ambiente e della vita</organizationName>
+            <address>
+                <city>Genova</city>
+                <postalCode>IT-16132</postalCode>
+                <country>ITALY</country>
+            </address>
+            <role>REVIEWER</role>
+        </associatedParty>
+        <pubDate>
+                2026-02-27
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            Ercole Turati&amp;#39;s ornithological collection, donated in 1884 to the Natural History Museum in Milan, included more than 20,000 specimens. The Picidae were well represented in the collection and included Alfred Malherbe&amp;#39;s woodpeckers (1200 specimens acquired in 1860), at the time one of the most important collections of this family in the World. In 1943, after an air-raid, Turati&amp;#39;s collection was reduced to less than 1,700 specimens, of which woodpeckers still represent an important part (230 specimens).
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.ibbr.cnr.it/ipt/archive.do?r=msnm-av-turati-malherbe</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Woodpeckers collected in Euope, Asia, North, Central and South America, and Africa.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-123.576292</westBoundingCoordinate>
+                    <eastBoundingCoordinate>159.53144</eastBoundingCoordinate>
+                    <northBoundingCoordinate>62.858104</northBoundingCoordinate>
+                    <southBoundingCoordinate>-45.131441</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1818-12-15
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                1878-12-20
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Picidae</taxonRankValue>
+                    <commonName>Woodpeckers</commonName>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose>This dataset is aimed to be part of a collective digitization effort carried out within a ITINERIS Project training course.</purpose>
+        <acknowledgements>We thank the National Recovery and Resilience Plan of Italian Ministry of University and Research funded by EU – Next Generation EU Mission 4 “Education and Research” – Component 2: “From research to business” – Investment 3.1 (Project IR0000032 – ITINERIS, Italian Integrated Environmental Research Infrastructures System).</acknowledgements>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unknown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Lorenzo</givenName>
+                <surName>Cecchi</surName>
+            </individualName>
+            <organizationName>Università degli Studi di Firenze, Sistema museale di Ateneo, Museo di Storia naturale, Collezioni di Botanica Filippo Parlatore</organizationName>
+            <address>
+                <city>Firenze</city>
+                <postalCode>IT-50121</postalCode>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>l.cecchi@unifi.it</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-9706-0947</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Collecting, fixing, labelling, storing, then digitizing.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>World.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Usual stuffed or mounted (skin) specimen preparation.</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+            <project id="CUP B53C22002150006">
+                <title>ITINERIS - Italian Integrated Environmental Research Infrastructures System</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Lorenzo</givenName>
+                    <surName>Cecchi</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0001-9706-0947</userId>
+                    <role>REVIEWER</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Stefano</givenName>
+                    <surName>Di Natale</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0001-7962-6425</userId>
+                    <role>REVIEWER</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Enrico</givenName>
+                    <surName>Fracassi</surName>
+                    </individualName>
+                    <role>REVIEWER</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Gianna</givenName>
+                    <surName>Innocenti</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0002-4504-0765</userId>
+                    <role>REVIEWER</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Elisabetta</givenName>
+                    <surName>Lori</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0009-0004-8451-6879</userId>
+                    <role>REVIEWER</role>
+                </personnel>
+                <abstract>
+                    <para>ITINERIS is coordinated by the CNR (National Research Council). It started in November 2022, and during 30 (+6) months will carry out an ensemble of cross-disciplinary actions across the different environmental sub-domains, with the main aim to build the network of the Italian environmental Research Infrastructures, connect it to the user community and establish access, trough the ITINERIS HUB, to the vast array of knowledge, data, analytical tools, and service produced by the participating RIs.</para>
+                </abstract>
+                <funding>
+                    <para>EU – Next Generation EU PNRR - Mission 4 “Education and Research” – Component 2: “From research to business” – Investment 3.1: “Fund for the realisation of an integrated system of research and innovation infrastructures”.</para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:47Z</dateStamp>
+                <citation>Chiozzi G, Vinci C (2026). Raccolta Ornitologica Ercole Turati - Picidae di Alfred Malherbe | Ercole Turati&apos;s Ornithological Collection - Alfred Malherbe&apos;s Picidae. Version 1.1. Università degli Studi di Firenze, Sistema Museale di Ateneo. Occurrence dataset https://doi.org/10.15468/tf9yev accessed via GBIF.org on 2026-11-26.</citation>
+                <collection>
+                    <parentCollectionIdentifier>https://registry.gbif.org/collection/12271713-19c5-4225-8c2f-7742349c218d</parentCollectionIdentifier>
+                    <collectionIdentifier>https://registry.gbif.org/collection/5eaaedfb-e993-4338-b0b4-1d6f7c89f257</collectionIdentifier>
+                    <collectionName>Collezione ornitologica del Museo civico di Storia naturale di Milano | Ornithological collection of the Milan Natural History Museum</collectionName>
+                </collection>
+                <specimenPreservationMethod>MOUNTED</specimenPreservationMethod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

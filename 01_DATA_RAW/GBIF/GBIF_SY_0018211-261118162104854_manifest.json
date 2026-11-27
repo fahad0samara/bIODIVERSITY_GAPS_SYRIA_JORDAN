@@ -1,0 +1,17 @@
+{
+  "country": "SY",
+  "download_key": "0018211-261118162104854",
+  "doi": "10.15468/dl.db66ec",
+  "format": "DWCA",
+  "gbif_status": "SUCCEEDED",
+  "total_records": 171706,
+  "number_datasets": 802,
+  "license_download_metadata": "CC BY-NC 4.0",
+  "archive_file": "GBIF_SY_0018211-261118162104854.zip",
+  "archive_bytes": 55060670,
+  "sha256": "98e66d48d7418338d969e14ecd600272801934895fc85cd594ec2ade827934f2",
+  "zip_integrity": "PASS",
+  "zip_entries": 809,
+  "downloaded_utc": "2026-11-26T05:57:31.043682+00:00",
+  "extracted": false
+}

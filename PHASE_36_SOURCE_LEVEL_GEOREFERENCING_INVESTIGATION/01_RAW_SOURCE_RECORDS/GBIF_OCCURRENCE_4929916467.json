@@ -1,0 +1,357 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/4929916467",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:15.204506+00:00",
+  "data": {
+    "key": 4929916467,
+    "datasetKey": "f873ef66-231a-4ea3-bd4d-a16f182bf337",
+    "publishingOrgKey": "f9b67ad0-9c9b-11d9-b9db-b8a03c50a862",
+    "networkKeys": [
+      "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+      "0479d6b2-a4f4-4307-8346-0b80e8c88c66"
+    ],
+    "installationKey": "ac2ad091-91eb-482d-a73f-061744da5dbf",
+    "hostingOrganizationKey": "96710dc8-fecb-440d-ae3e-c34ae8a9616f",
+    "publishingCountry": "US",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-17T18:46:09.452+00:00",
+    "lastParsed": "2026-11-17T18:54:19.872+00:00",
+    "crawlId": 279,
+    "extensions": {
+      "http://rs.tdwg.org/ac/terms/Multimedia": [
+        {
+          "http://purl.org/dc/terms/identifier": "https://ans-images.ansp.org/botany/Spermatophyte/Fullsize/00050/PH00050256.jpg",
+          "http://ns.adobe.com/xap/1.0/rights/Owner": "Academy of Natural Sciences of Drexel University (ANSP-ANSP)",
+          "http://ns.adobe.com/xap/1.0/MetadataDate": "2022-09-20 11:09:37",
+          "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "https://midatlanticherbaria.org/portal/collections/individual/index.php?occid=30019575",
+          "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://rs.tdwg.org/ac/terms/providerManagedID": "urn:uuid:cb8e0b4c-4e63-451c-a792-30b6142b9261",
+          "http://rs.tdwg.org/ac/terms/thumbnailAccessURI": "https://media01.symbiota.org/media/seinet/mam/PH/PH00050/PH00050256_1666736883_tn.jpg",
+          "http://ns.adobe.com/xap/1.0/rights/WebStatement": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://rs.tdwg.org/ac/terms/accessURI": "https://ans-images.ansp.org/botany/Spermatophyte/Fullsize/00050/PH00050256.jpg",
+          "http://rs.tdwg.org/ac/terms/subtype": "Photograph",
+          "http://rs.tdwg.org/ac/terms/goodQualityAccessURI": "https://media01.symbiota.org/media/seinet/mam/PH/PH00050/PH00050256_1666736883_web.jpg",
+          "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "CC BY-NC (Attribution-NonCommercial)",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ],
+      "http://rs.gbif.org/terms/1.0/Identifier": [
+        {
+          "http://purl.org/dc/terms/identifier": "905234",
+          "http://purl.org/dc/terms/title": "PH",
+          "https://symbiota.org/terms/identifier/initialTimestamp": "2023-01-19 10:56:48"
+        }
+      ],
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "Bois.",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Achillea damascena var. major",
+          "http://purl.org/dc/terms/modified": "2023-01-19 10:58:24",
+          "http://portal.idigbio.org/terms/recordID": "e6e8012f-df91-4ad7-a329-8690e82b6ff8",
+          "http://rs.tdwg.org/dwc/terms/identifiedBy": "E. Boissier",
+          "http://rs.tdwg.org/dwc/terms/dateIdentified": "s.d.",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "original label"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "Bois.",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Achillea damascena",
+          "http://purl.org/dc/terms/modified": "2023-01-19 10:57:53",
+          "http://portal.idigbio.org/terms/recordID": "05099449-7dbd-4363-8db7-7471395c659f",
+          "http://rs.tdwg.org/dwc/terms/identifiedBy": "unknown",
+          "http://rs.tdwg.org/dwc/terms/dateIdentified": "s.d.",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Old ANSP Label"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "L.",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Achillea falcata",
+          "http://purl.org/dc/terms/modified": "2022-08-02 10:21:54",
+          "http://portal.idigbio.org/terms/recordID": "43f53ece-287c-4ab3-9cf1-d326fa1a46e4",
+          "http://rs.tdwg.org/dwc/terms/identifiedBy": "unknown",
+          "http://rs.tdwg.org/dwc/terms/dateIdentified": "s.d.",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Old ANSP Label"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "Boiss.",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Achillea falcata var. breviradiata",
+          "http://purl.org/dc/terms/modified": "2023-07-16 07:07:11",
+          "http://portal.idigbio.org/terms/recordID": "d999c823-02cb-41e4-a1f9-133f7014ab38",
+          "http://rs.tdwg.org/dwc/terms/identifiedBy": "unknown",
+          "http://rs.tdwg.org/dwc/terms/identificationReferences": "in Flor. Orient.",
+          "http://rs.tdwg.org/dwc/terms/dateIdentified": "s.d.",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "annotation on original label"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "M2653",
+          "name": "Achillea falcata var. breviradiata Boiss.",
+          "rank": "VARIETY",
+          "code": "BOTANICAL",
+          "authorship": "Boiss.",
+          "genericName": "Achillea",
+          "specificEpithet": "falcata",
+          "infraspecificEpithet": "breviradiata",
+          "formattedName": "<i>Achillea</i> <i>falcata</i> var. <i>breviradiata</i> Boiss."
+        },
+        "acceptedUsage": {
+          "key": "64GTB",
+          "name": "Achillea falcata L.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "genericName": "Achillea",
+          "specificEpithet": "falcata",
+          "formattedName": "<i>Achillea</i> <i>falcata</i> L."
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "ST",
+            "name": "Asterales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "622TP",
+            "name": "Asteraceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "J6T",
+            "name": "Asteroideae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "KTYH4",
+            "name": "Anthemideae",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "KVJ8L",
+            "name": "Matricariinae",
+            "rank": "SUBTRIBE"
+          },
+          {
+            "key": "MRG",
+            "name": "Achillea",
+            "rank": "GENUS"
+          },
+          {
+            "key": "64GTB",
+            "name": "Achillea falcata",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "6077463",
+          "name": "Achillea falcata var. breviradiata Boiss., 1875",
+          "rank": "VARIETY",
+          "code": "BOTANICAL",
+          "authorship": "Boiss., 1875",
+          "genericName": "Achillea",
+          "specificEpithet": "falcata",
+          "infraspecificEpithet": "breviradiata",
+          "formattedName": "<i>Achillea</i> <i>falcata</i> var. <i>breviradiata</i> Boiss., 1875"
+        },
+        "acceptedUsage": {
+          "key": "3120254",
+          "name": "Achillea falcata L.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "genericName": "Achillea",
+          "specificEpithet": "falcata",
+          "formattedName": "<i>Achillea</i> <i>falcata</i> L."
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "414",
+            "name": "Asterales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "3065",
+            "name": "Asteraceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3119995",
+            "name": "Achillea",
+            "rank": "GENUS"
+          },
+          {
+            "key": "3120254",
+            "name": "Achillea falcata",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 6077463,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 414,
+    "familyKey": 3065,
+    "genusKey": 3119995,
+    "speciesKey": 3120254,
+    "acceptedTaxonKey": 3120254,
+    "scientificName": "Achillea falcata var. breviradiata Boiss., 1875",
+    "scientificNameAuthorship": "Boiss., 1875",
+    "acceptedScientificName": "Achillea falcata L.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Asterales",
+    "family": "Asteraceae",
+    "genus": "Achillea",
+    "species": "Achillea falcata",
+    "genericName": "Achillea",
+    "specificEpithet": "falcata",
+    "infraspecificEpithet": "breviradiata",
+    "taxonRank": "VARIETY",
+    "taxonomicStatus": "SYNONYM",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.5,
+    "decimalLongitude": 36.3,
+    "coordinateUncertaintyInMeters": 32645.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "georeferencedBy": "crs344",
+    "year": 1846,
+    "month": 6,
+    "eventDate": "1846-06",
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_ID_NOT_FOUND",
+      "IDENTIFIED_DATE_INVALID",
+      "SUSPECTED_TYPE",
+      "INSTITUTION_MATCH_FUZZY"
+    ],
+    "modified": "2022-07-27T17:11:19.000+00:00",
+    "lastInterpreted": "2026-11-17T18:54:19.872+00:00",
+    "references": "https://midatlanticherbaria.org/portal/collections/individual/index.php?occid=30019575",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "30019575"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "rightsHolder": "Academy of Natural Sciences of Drexel University (ANSP-ANSP)",
+        "identifier": "https://ans-images.ansp.org/botany/Spermatophyte/Fullsize/00050/PH00050256.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "ad7d1a18-2ef8-4b2c-a302-5888fe9a2e1a",
+    "collectionKey": "90115245-07c2-48de-ac99-085376557c41",
+    "isInCluster": false,
+    "otherCatalogNumbers": "PH: 905234",
+    "recordedBy": "E. Boissier",
+    "identifiedBy": "unknown",
+    "preparations": "Herbarium Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "identificationReferences": "in Flor. Orient.",
+    "identifier": "30019575",
+    "recordNumber": "s.n.",
+    "http://unknown.org/crawl_attempt": "279",
+    "http://unknown.org/recordID": "03548d03-4387-45ad-9aa5-b58d8d5fb19e",
+    "locality": "Damascus",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "language": "en",
+    "collectionCode": "PH",
+    "gbifID": "4929916467",
+    "occurrenceID": "03548d03-4387-45ad-9aa5-b58d8d5fb19e",
+    "taxonID": "603449",
+    "taxonRemarks": "A. falc",
+    "catalogNumber": "PH00050256",
+    "disposition": "Type Collection",
+    "institutionCode": "ANSP",
+    "rights": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "identificationRemarks": "annotation on original label",
+    "verbatimTaxonRank": "var.",
+    "collectionID": "019a3280-a69f-4312-bb30-8556e270f1a5",
+    "georeferenceSources": "GeoLocate"
+  }
+}

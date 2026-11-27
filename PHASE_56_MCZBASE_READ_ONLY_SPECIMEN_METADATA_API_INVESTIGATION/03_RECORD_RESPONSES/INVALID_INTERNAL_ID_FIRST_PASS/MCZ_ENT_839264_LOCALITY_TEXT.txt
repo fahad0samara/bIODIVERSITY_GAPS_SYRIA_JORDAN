@@ -1,0 +1,32 @@
+Continent:
+North America
+Country:
+United States
+State/Province:
+Alaska
+dwc:highergeographyID:
+http://vocab.getty.edu/tgn/7006450
+Specimens with same Higher Geography
+Specimens from the same Locality
+Specimens from the same Collecting Event
+Specific Locality:
+Seward Peninsula, Lava Lake, quad 18
+Verbatim Locality:
+Alaska, Seward Peninsula / Lava Lake, Quad. #18
+Georeference:
+65.5000000°, -164.00000°
+(Error radius: Unknown)
+By: [no agent data] on 2009-06-20 (Source: unknown)
+Datum:
+unknown
+Coordinates Entered As:
+deg. min. sec.
+(65° 30′ 0″ N  164° 0′ 0″ W)
+Collecting Source:
+wild caught
+Collected On:
+1948-07-11
+Verbatim Date:
+July 11, 1948
+Collector:
+W. B. Quay

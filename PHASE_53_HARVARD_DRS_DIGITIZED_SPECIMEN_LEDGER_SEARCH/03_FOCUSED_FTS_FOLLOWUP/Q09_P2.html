@@ -1,0 +1,363 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Bahrat 1953' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 11 - 20 of 124765</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Bahrat%201953&page=1'>1</a></li>
+      <li class='active'><a href='#'>2</a></li>
+      <li><a href='/fts/search?query=Bahrat%201953&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Bahrat%201953&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahrat%201953&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahrat%201953&page=12477'>12477</a></li>
+      <li class='next'><a href='/fts/search?query=Bahrat%201953&page=3'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 11 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:33894111?n=752' target='_blank'>LATIN AMERICA CHRONOLOGICAL LISTING. page 740. 752</a></h3>
+        <!-- Score 4.8705573081970215 -->
+        <div class='result_context' style='clear:both'>
+<b>1953</b> RAMIREZ* CARLOS M. ART IGAS • MONTIVEDO,. <b>1953</b>. 
+<b>1953</b> RAMIREZ, DIEGO D. CARTA AL EMPERACOR DE DIEGO RAMIREZ. MEXICO, <b>1953</b>. 
+<b>1953</b> RAMOS, RCBERTO. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 12 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34660506?n=1032' target='_blank'>Chronological Listing of the B Class. page 1020. 1032</a></h3>
+        <!-- Score 4.865598201751709 -->
+        <div class='result_context' style='clear:both'>WIEN, <b>1953</b>. B 6475.54 
+<b>1953</b> KRCNIKCERER BG BOEDER. KOEBENHAVN, <b>1953</b>. 8 449.53 
+<b>1953</b> KURTH, H. HANDBUCF CER PRESSE CER HEIMATVERTRIEBENEN. KITZINGEN , <b>1953</b>. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 13 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34687968?n=629' target='_blank'>CHRONOLOGICAL LISTING. page 613. 629</a></h3>
+        <!-- Score 4.862546443939209 -->
+        <div class='result_context' style='clear:both'>Paris, <b>1953</b>. 
+Parrot, Louis. Oeil de fumee. Niort, <b>1953</b>. 
+<b>1953</b> - cont. 
+38514.59.7 Pathelin. Maistre Pierre Pathelin. Geneve, <b>1953</b>. 
+38514.59.20 Pathelin. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 14 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34692519?n=599' target='_blank'>CHRONOLOGICAL LISTING. page 585. 599</a></h3>
+        <!-- Score 4.86208438873291 -->
+        <div class='result_context' style='clear:both'>Aaron, <b>1953</b>. 
+Pulver, Max. Erinnerungen. Ziirich, <b>1953</b>. 
+Radecki, S. von. Wie ich glaube. Kdln, <b>1953</b>. 
+Randak, Ernst. Tonales Prisma. Wien, <b>1953</b>. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 15 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34669040?n=851' target='_blank'>1900 – 1967. page 839. 851</a></h3>
+        <!-- Score 4.861908912658691 -->
+        <div class='result_context' style='clear:both'>
+<b>1953</b> Thursby, V.V. Interstate cooperation. Washington, <b>1953</b>. US 1522-13 
+<b>1953</b> Timmons, B-N. Portrait of an American. Ist ed- N-Y-, <b>1953</b>. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 16 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34686602?n=533' target='_blank'>CHRONOLOGICAL LISTING. page 523. 533</a></h3>
+        <!-- Score 4.860069274902344 -->
+        <div class='result_context' style='clear:both'>
+Currey, Stella Martin. One woman's year. London, <b>1953</b>. 
+Cushamn, Dan. Stay away, Joe. N.Y., <b>1953</b>. 
+Dale, Celia. The wooden O. London, <b>1953</b>. 
+Danby, J.F. S.T. Coleridge. Shorne, <b>1953</b>. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 17 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34686602?n=535' target='_blank'>CHRONOLOGICAL LISTING. page 525. 535</a></h3>
+        <!-- Score 4.859614849090576 -->
+        <div class='result_context' style='clear:both'>Seattle, <b>1953</b>. 
+Petty, Ann (Lane). The narrows. Boston, <b>1953</b>. 
+Phelan, James. The underworld. London, <b>1953</b>. 
+Phelps, Gilbert. The dry stone. London, <b>1953</b>. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 18 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34686602?n=532' target='_blank'>CHRONOLOGICAL LISTING. page 522. 532</a></h3>
+        <!-- Score 4.857154846191406 -->
+        <div class='result_context' style='clear:both'>Publish and be damned! London, <b>1953</b>. 
+<b>1953</b> - cont. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 19 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34684359?n=676' target='_blank'>CHRONOLOGICAL LISTING. page 662. 676</a></h3>
+        <!-- Score 4.8515801429748535 -->
+        <div class='result_context' style='clear:both'>Paris, <b>1953</b>. 
+Leroy, A.L. David Hume. 1. ed. Paris, <b>1953</b>. 
+Letterature Moderne. Benedetto Croce. Milano, <b>1953</b>. 
+Lewis, G. Rene Descartes. Paris, <b>1953</b>. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 20 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34731409?n=310' target='_blank'>Chronological Listing. 195-. page 300. 310</a></h3>
+        <!-- Score 4.848509788513184 -->
+        <div class='result_context' style='clear:both'>N.Y., <b>1953</b>. 
+Slav 4338.2.1 1 15A Slonim, M.L. Tri liubvi Dostoevskogo. N.Y., <b>1953</b>. 
+Slav 8494.175.10 Slovensko Primorje in Istra. Beograd, <b>1953</b>. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Bahrat%201953&page=1'>1</a></li>
+      <li class='active'><a href='#'>2</a></li>
+      <li><a href='/fts/search?query=Bahrat%201953&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Bahrat%201953&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahrat%201953&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahrat%201953&page=12477'>12477</a></li>
+      <li class='next'><a href='/fts/search?query=Bahrat%201953&page=3'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

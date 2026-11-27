@@ -1,0 +1,38 @@
+{
+  "anchors": [
+    {
+      "catalog_number": "843623",
+      "text": "Specimens with same Higher Geography",
+      "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==Asia: Syria",
+      "title": "See other specimens with this Higher Geography"
+    },
+    {
+      "catalog_number": "843623",
+      "text": "Specimens from the same Locality",
+      "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Bahr+Ataibe%20(1193178)&searchId1=1193178",
+      "title": "See other specimens with this Locality"
+    },
+    {
+      "catalog_number": "843623",
+      "text": "Specimens from the same Collecting Event",
+      "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Bahr+Ataibe%201700-01-01 / 2013-12-31%20(1590239)&searchId1=1590239",
+      "title": "See other specimens from this collecting event"
+    },
+    {
+      "catalog_number": "843623",
+      "text": "Jeremy Kisala",
+      "href": "/agents/Agent.cfm?agent_id=112230",
+      "title": ""
+    },
+    {
+      "catalog_number": "843623",
+      "text": "Keith Christianson",
+      "href": "/agents/Agent.cfm?agent_id=24172",
+      "title": ""
+    }
+  ],
+  "regex_ids": [
+    "112230",
+    "24172"
+  ]
+}

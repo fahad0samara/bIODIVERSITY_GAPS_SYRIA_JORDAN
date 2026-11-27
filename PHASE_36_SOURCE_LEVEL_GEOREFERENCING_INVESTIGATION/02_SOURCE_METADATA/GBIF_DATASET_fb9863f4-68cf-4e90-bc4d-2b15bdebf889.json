@@ -1,0 +1,137 @@
+{
+  "url": "https://api.gbif.org/v1/dataset/fb9863f4-68cf-4e90-bc4d-2b15bdebf889",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:49.841699+00:00",
+  "data": {
+    "key": "fb9863f4-68cf-4e90-bc4d-2b15bdebf889",
+    "installationKey": "f9638210-5569-4af5-87a9-8a43a6d68793",
+    "publishingOrganizationKey": "9661d20d-86b6-4485-8948-f3c86b022fa7",
+    "doi": "10.15468/9jutqw",
+    "external": false,
+    "numConstituents": 0,
+    "type": "OCCURRENCE",
+    "title": "Entomologische Sammlung (ETHZ-ENT) of Eidgenössische Technische Hochschule Zürich",
+    "description": "<p>Entomological collection of the Swiss Federal Institute of Technology in Zurich. With 2 million specimens mostly from Switzerland and Europe; the collection is the fourth largest entomological collection in Switzerland.</p>",
+    "language": "eng",
+    "citation": {
+      "text": "Entomologische Sammlung der ETH Zürich (2026). Entomologische Sammlung (ETHZ-ENT) of Eidgenössische Technische Hochschule Zürich. Swiss Natural History Collections - SwissNatColl. Occurrence dataset https://doi.org/10.15468/9jutqw accessed via GBIF.org on 2026-11-26.",
+      "citationProvidedBySource": false
+    },
+    "contactsCitation": [
+      {
+        "key": 6911439,
+        "abbreviatedName": "Entomologische Sammlung der ETH Zürich",
+        "lastName": "Entomologische Sammlung der ETH Zürich",
+        "roles": [
+          "ORIGINATOR"
+        ],
+        "userId": []
+      }
+    ],
+    "lockedForAutoUpdate": false,
+    "createdBy": "dagi",
+    "modifiedBy": "crawler.gbif.org",
+    "created": "2025-09-02T13:56:17.256+00:00",
+    "modified": "2026-02-13T10:12:04.384+00:00",
+    "contacts": [
+      {
+        "key": 6911439,
+        "type": "ORIGINATOR",
+        "primary": true,
+        "userId": [],
+        "lastName": "Entomologische Sammlung der ETH Zürich",
+        "position": [
+          "Technical Support"
+        ],
+        "email": [],
+        "phone": [],
+        "homepage": [],
+        "organization": "Eidgenössische Technische Hochschule Zürich",
+        "address": [],
+        "country": "CH",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-02-13T10:12:03.592+00:00",
+        "modified": "2026-02-13T10:12:03.592+00:00"
+      },
+      {
+        "key": 6911440,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": true,
+        "userId": [],
+        "firstName": "Michael",
+        "lastName": "Greeff",
+        "position": [
+          "Curator of Entomology"
+        ],
+        "email": [
+          "michael.greeff@usys.ethz.ch"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "Eidgenössische Technische Hochschule Zürich",
+        "address": [
+          "Weinbergstrasse 56/58"
+        ],
+        "city": "Zürich",
+        "country": "CH",
+        "postalCode": "CH-8092",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-02-13T10:12:03.595+00:00",
+        "modified": "2026-02-13T10:12:03.595+00:00"
+      }
+    ],
+    "endpoints": [
+      {
+        "key": 1242668,
+        "type": "DWC_ARCHIVE",
+        "url": "https://dagi.gbif.ch/attachments/fat_032RCyZkcjJiGU83EiGGJa/download",
+        "createdBy": "dagi",
+        "modifiedBy": "dagi",
+        "created": "2026-02-13T10:10:40.920+00:00",
+        "modified": "2026-02-13T10:10:40.920+00:00",
+        "machineTags": []
+      }
+    ],
+    "machineTags": [
+      {
+        "key": 33724422,
+        "namespace": "crawler.gbif.org",
+        "name": "crawl_attempt",
+        "value": "63",
+        "createdBy": "crawler.gbif.org",
+        "created": "2026-11-26T10:55:36.303+00:00"
+      }
+    ],
+    "tags": [],
+    "identifiers": [],
+    "comments": [],
+    "bibliographicCitations": [],
+    "curatorialUnits": [],
+    "taxonomicCoverages": [],
+    "geographicCoverages": [],
+    "temporalCoverages": [],
+    "keywordCollections": [],
+    "countryCoverage": [],
+    "collections": [],
+    "dataDescriptions": [],
+    "dataLanguage": "eng",
+    "pubDate": "2026-02-13T00:00:00.000+00:00",
+    "maintenanceUpdateFrequency": "UNKOWN",
+    "maintenanceDescription": "n/a",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "dwca": {
+      "coreType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+      "extensions": [
+        "http://rs.tdwg.org/dwc/terms/MeasurementOrFact",
+        "http://rs.tdwg.org/dwc/terms/Event",
+        "http://rs.tdwg.org/dwc/terms/MaterialSample"
+      ],
+      "modified": "2026-11-26T10:55:58.071+00:00"
+    },
+    "approximateCounts": {
+      "occurrenceCount": 430129
+    }
+  }
+}

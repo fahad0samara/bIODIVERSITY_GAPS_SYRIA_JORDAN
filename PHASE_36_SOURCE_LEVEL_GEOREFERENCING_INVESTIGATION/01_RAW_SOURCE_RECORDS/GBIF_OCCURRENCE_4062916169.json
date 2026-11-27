@@ -1,0 +1,318 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/4062916169",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:42.717489+00:00",
+  "data": {
+    "key": 4062916169,
+    "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+    "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "datasetCategory": [
+      "CitizenScience"
+    ],
+    "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+    "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "publishingCountry": "US",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-19T00:42:59.795+00:00",
+    "lastParsed": "2026-11-19T21:08:43.481+00:00",
+    "crawlId": 615,
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/260434338/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/260434338",
+          "http://purl.org/dc/terms/rightsHolder": "Humam Ghanim",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "260434338",
+          "http://purl.org/dc/terms/creator": "Humam Ghanim",
+          "http://purl.org/dc/terms/created": "2022-11-25T15:55:11-08:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "4M4FV",
+          "name": "Potamon potamios (Olivier, 1804)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Olivier, 1804)",
+          "genericName": "Potamon",
+          "specificEpithet": "potamios",
+          "formattedName": "<i>Potamon</i> <i>potamios</i> (Olivier, 1804)"
+        },
+        "acceptedUsage": {
+          "key": "4M4FV",
+          "name": "Potamon potamios (Olivier, 1804)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Olivier, 1804)",
+          "genericName": "Potamon",
+          "specificEpithet": "potamios",
+          "formattedName": "<i>Potamon</i> <i>potamios</i> (Olivier, 1804)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "KZX8B",
+            "name": "Crustacea",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "MC",
+            "name": "Malacostraca",
+            "rank": "CLASS"
+          },
+          {
+            "key": "33N",
+            "name": "Decapoda",
+            "rank": "ORDER"
+          },
+          {
+            "key": "7NFJ8",
+            "name": "Pleocyemata",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "B8WMW",
+            "name": "Brachyura",
+            "rank": "INFRAORDER"
+          },
+          {
+            "key": "B94FL",
+            "name": "Eubrachyura",
+            "rank": "SECTION_ZOOLOGY"
+          },
+          {
+            "key": "8PS7R",
+            "name": "Heterotremata",
+            "rank": "SUBSECTION_ZOOLOGY"
+          },
+          {
+            "key": "7NFQX",
+            "name": "Potamoidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "7NKM5",
+            "name": "Potamidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "847JH",
+            "name": "Potaminae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "7PTXN",
+            "name": "Potamon",
+            "rank": "GENUS"
+          },
+          {
+            "key": "4M4FV",
+            "name": "Potamon potamios",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NT",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2225546",
+          "name": "Potamon potamios (Olivier, 1804)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Olivier, 1804)",
+          "genericName": "Potamon",
+          "specificEpithet": "potamios",
+          "formattedName": "<i>Potamon</i> <i>potamios</i> (Olivier, 1804)"
+        },
+        "acceptedUsage": {
+          "key": "2225546",
+          "name": "Potamon potamios (Olivier, 1804)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Olivier, 1804)",
+          "genericName": "Potamon",
+          "specificEpithet": "potamios",
+          "formattedName": "<i>Potamon</i> <i>potamios</i> (Olivier, 1804)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "229",
+            "name": "Malacostraca",
+            "rank": "CLASS"
+          },
+          {
+            "key": "637",
+            "name": "Decapoda",
+            "rank": "ORDER"
+          },
+          {
+            "key": "8674",
+            "name": "Potamidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "8620880",
+            "name": "Potamon",
+            "rank": "GENUS"
+          },
+          {
+            "key": "2225546",
+            "name": "Potamon potamios",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NT",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 2225546,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 229,
+    "orderKey": 637,
+    "familyKey": 8674,
+    "genusKey": 8620880,
+    "speciesKey": 2225546,
+    "acceptedTaxonKey": 2225546,
+    "scientificName": "Potamon potamios (Olivier, 1804)",
+    "scientificNameAuthorship": "(Olivier, 1804)",
+    "acceptedScientificName": "Potamon potamios (Olivier, 1804)",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Decapoda",
+    "family": "Potamidae",
+    "genus": "Potamon",
+    "species": "Potamon potamios",
+    "genericName": "Potamon",
+    "specificEpithet": "potamios",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NT",
+    "dateIdentified": "2023-03-12T22:52:35",
+    "decimalLatitude": 35.788754,
+    "decimalLongitude": 35.872129,
+    "coordinateUncertaintyInMeters": 28649.0,
+    "continent": "ASIA",
+    "stateProvince": "Lattakia",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.11_1",
+        "name": "Lattakia"
+      },
+      "level2": {
+        "gid": "SYR.11.3_1",
+        "name": "Latakia"
+      }
+    },
+    "year": 2022,
+    "month": 11,
+    "day": 25,
+    "eventDate": "2022-11-25T15:55",
+    "startDayOfYear": 329,
+    "endDayOfYear": 329,
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_ID_NOT_FOUND"
+    ],
+    "modified": "2026-06-18T18:49:22.000+00:00",
+    "lastInterpreted": "2026-11-19T21:08:43.481+00:00",
+    "references": "https://www.inaturalist.org/observations/150980424",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "150980424"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/260434338",
+        "created": "2022-11-25T23:55:11.000+00:00",
+        "creator": "Humam Ghanim",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Humam Ghanim",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/260434338/original.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetName": "iNaturalist research-grade observations",
+    "recordedBy": "Humam Ghanim",
+    "identifiedBy": "Humam Ghanim",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Malacostraca",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "rightsHolder": "Humam Ghanim",
+    "identifier": "150980424",
+    "informationWithheld": "Coordinate uncertainty increased to 28649m to protect threatened taxon",
+    "http://unknown.org/nick": "humam-ghanim",
+    "verbatimEventDate": "2022/11/25 3:55 PM",
+    "http://unknown.org/crawl_attempt": "616",
+    "http://unknown.org/status": "not_reviewed",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Observations",
+    "gbifID": "4062916169",
+    "occurrenceID": "https://www.inaturalist.org/observations/150980424",
+    "taxonID": "110239",
+    "http://unknown.org/captive_cultivated": "wild",
+    "catalogNumber": "150980424",
+    "institutionCode": "iNaturalist",
+    "eventTime": "15:55:00+03:00",
+    "identificationID": "340883372"
+  }
+}

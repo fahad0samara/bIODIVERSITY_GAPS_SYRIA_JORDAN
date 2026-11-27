@@ -1,0 +1,41 @@
+[
+  {
+    "scenario": "equal_weight_exploratory",
+    "weights": {
+      "environmental_gap": 1,
+      "source_concentration": 1,
+      "temporal_metadata_gap": 1,
+      "coordinate_metadata_gap": 1,
+      "accessibility_constraint": 1
+    },
+    "n_cells": 2289,
+    "top_decile_cells": 229,
+    "warning": "Exploratory sensitivity diagnostic only; not a validated field priority list."
+  },
+  {
+    "scenario": "environment_gap_emphasis",
+    "weights": {
+      "environmental_gap": 3,
+      "source_concentration": 1,
+      "temporal_metadata_gap": 1,
+      "coordinate_metadata_gap": 1,
+      "accessibility_constraint": 1
+    },
+    "n_cells": 2289,
+    "top_decile_cells": 229,
+    "warning": "Exploratory sensitivity diagnostic only; not a validated field priority list."
+  },
+  {
+    "scenario": "metadata_gap_emphasis",
+    "weights": {
+      "environmental_gap": 1,
+      "source_concentration": 1,
+      "temporal_metadata_gap": 2,
+      "coordinate_metadata_gap": 2,
+      "accessibility_constraint": 1
+    },
+    "n_cells": 2289,
+    "top_decile_cells": 229,
+    "warning": "Exploratory sensitivity diagnostic only; not a validated field priority list."
+  }
+]

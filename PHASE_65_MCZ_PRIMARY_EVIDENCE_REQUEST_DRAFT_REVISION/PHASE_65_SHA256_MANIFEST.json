@@ -1,0 +1,37 @@
+{
+  "phase": 65,
+  "files": [
+    {
+      "path": "01_DRAFT\\MCZ_ENTOMOLOGY_ARCHIVAL_ENQUIRY_REVISED_DRAFT.md",
+      "sha256": "b4dd0bb4df811c47cfe60d6c988d2a3ca724f52a33958ee7438e783575adabe7",
+      "bytes": 5309
+    },
+    {
+      "path": "02_SCOPE_AND_TARGETS\\PHASE65_REQUEST_SCOPE.json",
+      "sha256": "c141c254000f94ed84a2c66c3825d66528d7fffc0b3a571aeb7d7661e88480a6",
+      "bytes": 1324
+    },
+    {
+      "path": "02_SCOPE_AND_TARGETS\\PHASE65_TARGET_REGISTER.csv",
+      "sha256": "cbc0502c239dca2b141b36eeee05a5fdf93169edfbcd85cc16d52bd4156a78c6",
+      "bytes": 1072
+    },
+    {
+      "path": "03_REPORTS\\PHASE65_INPUT_HASH_AUDIT.json",
+      "sha256": "cd7b43571320687f4e990c3ea2b9d9b8d19a84e0da120e7caa616f5f2ac4ac9d",
+      "bytes": 1872
+    },
+    {
+      "path": "03_REPORTS\\PHASE_65_REPORT.md",
+      "sha256": "26790d7ee212f42fe29a962a1a905c73e1f1c1332e272f2fbbd897e68e3fc5cb",
+      "bytes": 1624
+    },
+    {
+      "path": "03_REPORTS\\PHASE_65_SUMMARY.json",
+      "sha256": "9c5e1b22df4c1fe7f1b38fce272dfe62c248c15fd3887be43453685bbe18d920",
+      "bytes": 532
+    }
+  ],
+  "failure_count": 0,
+  "created_utc": "2026-11-26T16:48:30.616293+00:00"
+}

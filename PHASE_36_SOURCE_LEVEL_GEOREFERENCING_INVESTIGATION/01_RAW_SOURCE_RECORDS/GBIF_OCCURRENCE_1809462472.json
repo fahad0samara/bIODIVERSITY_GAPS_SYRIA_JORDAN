@@ -1,0 +1,245 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/1809462472",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:55.015169+00:00",
+  "data": {
+    "key": 1809462472,
+    "datasetKey": "1bec5de3-758c-4ed2-ab13-1597601ad07a",
+    "publishingOrgKey": "a8144f37-5ff7-4137-9400-94b5b2ea4ec4",
+    "networkKeys": [
+      "17abcf75-2f1e-46dd-bf75-a5b21dd02655",
+      "379a0de5-f377-4661-9a30-33dd844e7b9a"
+    ],
+    "installationKey": "c4e83f8a-f24c-4573-a197-f085ca242917",
+    "hostingOrganizationKey": "64795dcb-ad74-41b3-95e5-cc52ba754776",
+    "publishingCountry": "NO",
+    "protocol": "EML",
+    "lastCrawled": "2026-11-25T12:03:20.916+00:00",
+    "lastParsed": "2026-11-25T12:08:12.684+00:00",
+    "crawlId": 2376,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "individualCount": 1,
+    "occurrenceStatus": "DETECTED",
+    "sex": "Indeterminate",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "M8VTY",
+          "name": "Acromalachius Evers, 1985",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Evers, 1985",
+          "formattedName": "<i>Acromalachius</i> Evers, 1985"
+        },
+        "acceptedUsage": {
+          "key": "M8VTY",
+          "name": "Acromalachius Evers, 1985",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Evers, 1985",
+          "formattedName": "<i>Acromalachius</i> Evers, 1985"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "C2L",
+            "name": "Coleoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "DDHNW",
+            "name": "Polyphaga",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "KZYT4",
+            "name": "Cucujiformia",
+            "rank": "SERIES_ZOOLOGY"
+          },
+          {
+            "key": "KV5BM",
+            "name": "Cleroidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "KVJMP",
+            "name": "Melyridae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "M8VTY",
+            "name": "Acromalachius",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "4713719",
+          "name": "Acromalachius Evers, 1985",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Evers, 1985",
+          "formattedName": "<i>Acromalachius</i> Evers, 1985"
+        },
+        "acceptedUsage": {
+          "key": "4713719",
+          "name": "Acromalachius Evers, 1985",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Evers, 1985",
+          "formattedName": "<i>Acromalachius</i> Evers, 1985"
+        },
+        "taxonomicStatus": "PROVISIONALLY_ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1470",
+            "name": "Coleoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "7838",
+            "name": "Melyridae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "4713719",
+            "name": "Acromalachius",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      }
+    },
+    "taxonKey": 4713719,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 1470,
+    "familyKey": 7838,
+    "genusKey": 4713719,
+    "acceptedTaxonKey": 4713719,
+    "scientificName": "Acromalachius Evers, 1985",
+    "scientificNameAuthorship": "Evers, 1985",
+    "acceptedScientificName": "Acromalachius Evers, 1985",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Coleoptera",
+    "family": "Melyridae",
+    "genus": "Acromalachius",
+    "taxonRank": "GENUS",
+    "taxonomicStatus": "PROVISIONALLY_ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.5097,
+    "decimalLongitude": 36.3092,
+    "coordinateUncertaintyInMeters": 100000.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "issues": [
+      "COUNTRY_DERIVED_FROM_COORDINATES",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_MATCH_HIGHERRANK",
+      "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT",
+      "INSTITUTION_MATCH_FUZZY",
+      "INSTITUTION_COLLECTION_MISMATCH"
+    ],
+    "modified": "2025-01-31T00:00:00.000+00:00",
+    "lastInterpreted": "2026-11-25T12:08:12.684+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "urn:uuid:862298B3-F7F3-49B8-89FC-D94ACD47385E"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "aa1e5367-c95e-493f-88cc-a34ccfbf4b36",
+    "isInCluster": false,
+    "datasetName": "Utenlandsk samling (Coleoptera)",
+    "recordedBy": "Bjarne Lysholm",
+    "identifiedBy": "Anon",
+    "preparations": "Pinned",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "urn:uuid:862298B3-F7F3-49B8-89FC-D94ACD47385E",
+    "catalogNumber": "DRY-131574",
+    "http://unknown.org/crawl_attempt": "2376",
+    "institutionCode": "NTNU-VM",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "TI",
+    "materialSampleID": "862298b3-f7f3-49b8-89fc-d94acd47385e",
+    "gbifID": "1809462472",
+    "occurrenceID": "urn:uuid:862298B3-F7F3-49B8-89FC-D94ACD47385E"
+  }
+}

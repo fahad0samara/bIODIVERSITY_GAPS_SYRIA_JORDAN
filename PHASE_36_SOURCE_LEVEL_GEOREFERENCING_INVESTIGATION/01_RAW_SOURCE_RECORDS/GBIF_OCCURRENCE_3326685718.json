@@ -1,0 +1,303 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/3326685718",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:23.477342+00:00",
+  "data": {
+    "key": 3326685718,
+    "datasetKey": "f534f8bf-b84c-4412-bfee-536c000528c6",
+    "publishingOrgKey": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "installationKey": "2a3f6a56-7591-4f05-8c4c-a1bb77aa4ea6",
+    "hostingOrganizationKey": "6c4a0bb0-2a4d-11d8-aa2d-b8a03c50a862",
+    "publishingCountry": "ES",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-29T09:29:58.028+00:00",
+    "lastParsed": "2026-11-05T15:43:06.017+00:00",
+    "crawlId": 119,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "rubella",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Hoffm.) A.Massal.",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Bacidia rubella (Hoffm.) A.Massal.",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "1",
+          "http://rs.tdwg.org/dwc/terms/genus": "Bacidia",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "43172E66-E3C7-45F8-8412-CABEE68B5817",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Stored under name"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "rubella",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Hoffm.) A.Massal.",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Bacidia rubella (Hoffm.) A.Massal.",
+          "http://rs.tdwg.org/dwc/terms/genus": "Bacidia",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "5AF67F3E-8DA6-455D-AABE-BAFCCAD9FB8E",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Original label"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "rubella",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Hoffm.) A.Massal.",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Bacidia rubella (Hoffm.) A.Massal.",
+          "http://rs.tdwg.org/dwc/terms/identifiedBy": "E. Llop",
+          "http://rs.tdwg.org/dwc/terms/genus": "Bacidia",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "5BF20E01-0F78-4277-BDA2-45E248D584BE",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+          "http://rs.tdwg.org/dwc/terms/dateIdentified": "1998/07",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Last label. Date Identified: 07-1998"
+        }
+      ],
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpg",
+          "http://purl.org/dc/terms/identifier": "http://www.ibb.csic.es/herbari/JPEG/Werner/BC977483.jpg",
+          "http://purl.org/dc/terms/title": "Bacidia rubella (Hoffm.) A.Massal. - BC977483",
+          "http://purl.org/dc/terms/rightsHolder": "© Institut Botànic de Barcelona (IBB, CSIC-Ajuntament de Barcelona)",
+          "http://purl.org/dc/terms/creator": "Diana Muñiz",
+          "http://purl.org/dc/terms/created": "25/05/2020",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "5VYCW",
+          "name": "Bacidia rubella (Hoffm.) A. Massal.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Hoffm.) A. Massal.",
+          "genericName": "Bacidia",
+          "specificEpithet": "rubella",
+          "formattedName": "<i>Bacidia</i> <i>rubella</i> (Hoffm.) A. Massal."
+        },
+        "acceptedUsage": {
+          "key": "5VYCW",
+          "name": "Bacidia rubella (Hoffm.) A. Massal.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Hoffm.) A. Massal.",
+          "genericName": "Bacidia",
+          "specificEpithet": "rubella",
+          "formattedName": "<i>Bacidia</i> <i>rubella</i> (Hoffm.) A. Massal."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "F",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "SM",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "DM",
+            "name": "Lecanoromycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "3FC",
+            "name": "Lecanorales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "FJB",
+            "name": "Ramalinaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "373Q",
+            "name": "Bacidia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "5VYCW",
+            "name": "Bacidia rubella",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2608278",
+          "name": "Bacidia rubella (Hoffm.) A.Massal.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Hoffm.) A.Massal.",
+          "genericName": "Bacidia",
+          "specificEpithet": "rubella",
+          "formattedName": "<i>Bacidia</i> <i>rubella</i> (Hoffm.) A.Massal."
+        },
+        "acceptedUsage": {
+          "key": "2608278",
+          "name": "Bacidia rubella (Hoffm.) A.Massal.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Hoffm.) A.Massal.",
+          "genericName": "Bacidia",
+          "specificEpithet": "rubella",
+          "formattedName": "<i>Bacidia</i> <i>rubella</i> (Hoffm.) A.Massal."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "5",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "95",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "180",
+            "name": "Lecanoromycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1048",
+            "name": "Lecanorales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "4812",
+            "name": "Ramalinaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2592635",
+            "name": "Bacidia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "2608278",
+            "name": "Bacidia rubella",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 2608278,
+    "kingdomKey": 5,
+    "phylumKey": 95,
+    "classKey": 180,
+    "orderKey": 1048,
+    "familyKey": 4812,
+    "genusKey": 2592635,
+    "speciesKey": 2608278,
+    "acceptedTaxonKey": 2608278,
+    "scientificName": "Bacidia rubella (Hoffm.) A.Massal.",
+    "scientificNameAuthorship": "(Hoffm.) A.Massal.",
+    "acceptedScientificName": "Bacidia rubella (Hoffm.) A.Massal.",
+    "kingdom": "Fungi",
+    "phylum": "Ascomycota",
+    "order": "Lecanorales",
+    "family": "Ramalinaceae",
+    "genus": "Bacidia",
+    "species": "Bacidia rubella",
+    "genericName": "Bacidia",
+    "specificEpithet": "rubella",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.8423,
+    "decimalLongitude": 35.9865,
+    "coordinateUncertaintyInMeters": 8000.0,
+    "elevation": 1250.0,
+    "elevationAccuracy": 50.0,
+    "continent": "ASIA",
+    "stateProvince": "Al lādhiqīyah",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.11_1",
+        "name": "Lattakia"
+      },
+      "level2": {
+        "gid": "SYR.11.3_1",
+        "name": "Latakia"
+      }
+    },
+    "year": 1938,
+    "month": 9,
+    "day": 5,
+    "eventDate": "1938-09-05",
+    "startDayOfYear": 248,
+    "endDayOfYear": 248,
+    "issues": [
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "INSTITUTION_MATCH_NONE"
+    ],
+    "modified": "2020-05-25T13:48:43.000+00:00",
+    "lastInterpreted": "2026-11-05T15:43:06.017+00:00",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "652AE4BC-28B9-4610-9DA6-8584C97FAF89"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpg",
+        "title": "Bacidia rubella (Hoffm.) A.Massal. - BC977483",
+        "created": "2020-05-25T00:00:00.000+00:00",
+        "creator": "Diana Muñiz",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "© Institut Botànic de Barcelona (IBB, CSIC-Ajuntament de Barcelona)",
+        "identifier": "http://www.ibb.csic.es/herbari/JPEG/Werner/BC977483.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetID": "doi:10.15470/gufuyr",
+    "datasetName": "Institut Botanic de Barcelona (IBB-CSIC-ICUB), BC-Lichen-Werner",
+    "recordedBy": "R.G. Werner",
+    "preparations": "Herbarium specimen",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Lecanoromycetes",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "652AE4BC-28B9-4610-9DA6-8584C97FAF89",
+    "habitat": "Sur Acer sp.",
+    "institutionID": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "verbatimEventDate": "05/09/1938",
+    "http://unknown.org/crawl_attempt": "148",
+    "locality": "Alaouites, Monts Ansariéh, Cedretum près de Slenfé, vessant Est",
+    "collectionCode": "BC-Lichen-Werner",
+    "gbifID": "3326685718",
+    "occurrenceID": "652AE4BC-28B9-4610-9DA6-8584C97FAF89",
+    "type": "Collection",
+    "catalogNumber": "BC-Lichen-Werner-977483",
+    "institutionCode": "BC",
+    "fieldNotes": "Lichenes libano-syriaci",
+    "identificationRemarks": "Stored under name"
+  }
+}

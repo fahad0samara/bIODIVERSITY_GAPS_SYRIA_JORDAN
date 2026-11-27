@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="b0a3a5c6-0885-4f87-a931-3d629233ad37"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.11646/zootaxa.4612.1.2</alternateIdentifier>
+        <alternateIdentifier>26666</alternateIdentifier>
+        <alternateIdentifier>b0a3a5c6-0885-4f87-a931-3d629233ad37</alternateIdentifier>
+        <alternateIdentifier>10.15468/vwzykw</alternateIdentifier>
+        <alternateIdentifier>FE1913E9-E308-4807-A706-1D0F7A7C674B</alternateIdentifier>
+        <alternateIdentifier>8269FFC76D72FFAC7F61FFEEFFF28210</alternateIdentifier>
+        <title>Review of the Oxynoemacheilus tigris group with the description of two new species from the Euphrates drainage (Teleostei: Nemacheilidae)</title>
+        <creator>
+            <individualName>
+                <givenName>Jörg</givenName>
+                <surName>Freyhof</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Cüneyt</givenName>
+                <surName>Kaya</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Davut</givenName>
+                <surName>Turan</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Matthias</givenName>
+                <surName>Geiger</surName>
+            </individualName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>plazi</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Magnolia Press</organizationName>
+            <address>
+                <deliveryPoint>St. Lukes 1346</deliveryPoint>
+                <city>Auckland</city>
+                <country>NEW_ZEALAND</country>
+            </address>
+            <electronicMailAddress>magnolia@mapress.com</electronicMailAddress>
+            <onlineUrl>https://www.mapress.com/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2019-05-28
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Freyhof, Jörg, Kaya, Cüneyt, Turan, Davut, Geiger, Matthias (2019): Review of the Oxynoemacheilus tigris group with the description of two new species from the Euphrates drainage (Teleostei: Nemacheilidae). Zootaxa 4612 (1): 29-57, DOI: 10.11646/zootaxa.4612.1.2</para><para>Abstract</para><para>The Oxynoemacheilus tigris species group is reviewed, resulting in the recognition of six species, of which two are described herein as new. Oxynoemacheilus tigris is known from the endorheic Qweik River and the Merziman River, which is a tributary of the western Euphrates. Oxynoemacheilus ercisianus is endemic to the endorheic Lake Van basin and O. hazarensis is endemic to Lake Hazar basin in the upper Tigris drainage. Oxynoemacheilus kaynaki is widespread in the Euphrates drainage. The two undescribed species occur in the Euphrates drainage. Oxynoemacheilus arsaniasus, new species, from the Murat River and the upper Karasu (Muş) River drainage, is distinguished from other species of the O. tigris group by having a bold, black, irregularly-shaped bar at the caudal-fin base, an incomplete lateral line and a scaleless body. Oxynoemacheilus muefiti, new species, from the upper Murat River drainage and a tributary to the Atatürk reservoir, is most similar to O. ercisianus, from which it is distinguished by a more slender body and a shallower dorsal adipose crest. According to our molecular data, the Qweik population of O. tigris is suspected to be introgressed by O. namiri from the Orontes drainage. Oxynoemacheilus erdali is identified as a synonym of O. bergianus as we were unable to find differences between the two species.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Middle East</keyword>
+            <keyword>Taxonomy</keyword>
+            <keyword>Freshwater fish</keyword>
+            <keyword>Cytochrome oxidase I</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/8269FFC76D72FFAC7F61FFEEFFF28210</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/8269FFC76D72FFAC7F61FFEEFFF28210.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:48Z</dateStamp>
+                <citation>Freyhof J, Kaya C, Turan D, Geiger M, plazi (2019). Review of the Oxynoemacheilus tigris group with the description of two new species from the Euphrates drainage (Teleostei: Nemacheilidae). Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.11646/zootaxa.4612.1.2 accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

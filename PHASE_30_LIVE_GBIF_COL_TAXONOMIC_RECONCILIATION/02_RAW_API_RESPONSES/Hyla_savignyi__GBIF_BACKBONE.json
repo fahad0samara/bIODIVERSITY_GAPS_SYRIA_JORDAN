@@ -1,0 +1,164 @@
+{
+  "name": "Hyla savignyi",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Hyla+savignyi&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:37:50.994536+00:00",
+  "response": {
+    "usage": {
+      "key": "2427599",
+      "name": "Hyla savignyi Audouin, 1827",
+      "canonicalName": "Hyla savignyi",
+      "authorship": "Audouin, 1827",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Hyla",
+      "specificEpithet": "savignyi",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Hyla</i> <i>savignyi</i> Audouin, 1827"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "44",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "131",
+        "name": "Amphibia",
+        "rank": "CLASS"
+      },
+      {
+        "key": "952",
+        "name": "Anura",
+        "rank": "ORDER"
+      },
+      {
+        "key": "6735",
+        "name": "Hylidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "2423589",
+        "name": "Hyla",
+        "rank": "GENUS"
+      },
+      {
+        "key": "2427599",
+        "name": "Hyla savignyi",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; nextMatch=5",
+      "timeTaken": 7,
+      "alternatives": [
+        {
+          "usage": {
+            "key": "11108512",
+            "name": "Hyla salvini Boulenger, 1882",
+            "canonicalName": "Hyla salvini",
+            "authorship": "Boulenger, 1882",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Hyla",
+            "specificEpithet": "salvini",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Hyla</i> <i>salvini</i> Boulenger, 1882"
+          },
+          "acceptedUsage": {
+            "key": "2428681",
+            "name": "Smilisca sordida (Peters, 1863)",
+            "canonicalName": "Smilisca sordida",
+            "authorship": "(Peters, 1863)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Smilisca",
+            "specificEpithet": "sordida",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Smilisca</i> <i>sordida</i> (Peters, 1863)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "131",
+              "name": "Amphibia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "952",
+              "name": "Anura",
+              "rank": "ORDER"
+            },
+            {
+              "key": "6735",
+              "name": "Hylidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2428679",
+              "name": "Smilisca",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2428681",
+              "name": "Smilisca sordida",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 9,
+            "note": "Similarity: name=5; authorship=0; classification=-2; rank=6; status=0; score=9",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true
+        }
+      ],
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 7,
+        "nameParse": 0,
+        "luceneMatch": 6
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "LEAST_CONCERN",
+        "statusCode": "LC",
+        "sourceId": "78928690"
+      }
+    ],
+    "synonym": false
+  }
+}

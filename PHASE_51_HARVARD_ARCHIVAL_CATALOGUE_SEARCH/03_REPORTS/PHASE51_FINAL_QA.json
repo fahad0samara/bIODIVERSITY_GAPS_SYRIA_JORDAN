@@ -1,0 +1,14 @@
+{
+  "phase": 51,
+  "status": "PARTIAL_EXTERNAL_CATALOGUE_ACCESS",
+  "queries_attempted": 5,
+  "http_202_responses": 5,
+  "html_search_results_retrieved": 0,
+  "record_level_archival_matches": 0,
+  "repository_identified": true,
+  "archive_scope_verified_from_public_indexed_description": true,
+  "direct_hollis_content_access": "HOLLIS requests returned HTTP 202 with empty response bodies; no record-level search results could be inspected.",
+  "no_contact_sent": true,
+  "no_specimen_or_spatial_changes": true,
+  "previous_phases_modified": false
+}

@@ -1,0 +1,100 @@
+{
+  "target": {
+    "target_catalog_numbers": [
+      "843621",
+      "843622",
+      "843623",
+      "843624",
+      "843625",
+      "843626"
+    ],
+    "locality": "Bahr Ataibe 135-c",
+    "collector_verbatim": "Christiansen leg.",
+    "date": "not established",
+    "coordinate_precision": "462,859 m uncertainty (legacy point), not a verified locality"
+  },
+  "context_entities": [
+    {
+      "id": "P54-01",
+      "event": "Bahr Ataibe environs; 7–10 Apr 1952",
+      "taxon": "Coranus aegyptius",
+      "repository": "AUB/NMPC",
+      "relation": "different taxon and specimen; locality context only"
+    },
+    {
+      "id": "P54-02",
+      "event": "Bahr Ataibe; 7–10 Apr 1953; 235-c",
+      "taxon": "Patapius spinosus",
+      "n": "18 males, 27 females",
+      "relation": "distinct published series"
+    },
+    {
+      "id": "PUB55-01",
+      "event": "Bahr Atibe east of Damascus; 10 July 1953",
+      "taxon": "Cyphoderus assimilis",
+      "relation": "author-associated publication, no target specimen linkage"
+    },
+    {
+      "id": "MCZ_543980",
+      "event": "Bahr Ataibe 235-b",
+      "taxon": "Tetramorium caespitum",
+      "relation": "distinct specimen with image evidence"
+    },
+    {
+      "id": "MCZ_843668",
+      "event": "Behr Ataibe IV.(7-10)53; 235-f",
+      "taxon": "Monomorium (record from phase56 context)",
+      "relation": "separate catalog event/record; no crosswalk"
+    },
+    {
+      "id": "MCZ_843621-626",
+      "event": "Bahr Ataibe 135-c",
+      "taxon": "Monomorium genus-level",
+      "relation": "target set, date unresolved"
+    }
+  ],
+  "input_audit": [
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_54_BAHR_ATAIBE_HISTORICAL_TOPONYM_AND_LOCALITY_RESOLUTION\\04_EVIDENCE_REGISTERS\\PHASE54_EVIDENCE_REGISTER.csv",
+      "exists": true,
+      "bytes": 3985,
+      "sha256": "18803e7387513322506db9b21a0bcf19aee65fdd361fe84c92e7656245c28619"
+    },
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_54_BAHR_ATAIBE_HISTORICAL_TOPONYM_AND_LOCALITY_RESOLUTION\\04_EVIDENCE_REGISTERS\\PHASE54_TOPONYM_CROSSWALK.csv",
+      "exists": true,
+      "bytes": 1468,
+      "sha256": "97835ec09b00907e3b71aff813af2adf76703a76c8370d4a9c745bef5feae557"
+    },
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_55_CHRISTIANSEN_PUBLICATION_AND_COLLECTION_SERIES_CROSSWALK\\04_CROSSWALKS\\PHASE55_TARGET_LINKAGE_ASSESSMENT.csv",
+      "exists": true,
+      "bytes": 1222,
+      "sha256": "ffac3f9bf2166a549590478731cbebe817f0dddf93b8972bc0c59e9a2d18b9ee"
+    },
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_55_CHRISTIANSEN_PUBLICATION_AND_COLLECTION_SERIES_CROSSWALK\\04_CROSSWALKS\\PHASE55_PUBLICATION_AND_EVENT_REGISTER.csv",
+      "exists": true,
+      "bytes": 2988,
+      "sha256": "57bbeb1cba46811611fdecae8f15c0ffd7c88de607c07635d8a8366ba1b0c04a"
+    },
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_57_COLLECTOR_IDENTITY_AND_HISTORICAL_FIELD_SERIES_RECONCILIATION\\03_EVIDENCE_REGISTER\\PHASE57_IDENTITY_EVIDENCE_REGISTER.json",
+      "exists": true,
+      "bytes": 1259,
+      "sha256": "2eab3cc61ec621d8a5ef93ec3277b3cb1749ad5742c19864b93ea4f701624f14"
+    },
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_58_MCZ_COLLECTION_EVENT_EXPANSION\\01_ANALYSIS\\regional_context_candidates.json",
+      "exists": true,
+      "bytes": 48967,
+      "sha256": "e047fadb864dc33c19e8aa011f1a39f39aa461d74b0d3251c56435c630aba3e1"
+    },
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_58_MCZ_COLLECTION_EVENT_EXPANSION\\01_ANALYSIS\\agent_records_extracted.json",
+      "exists": true,
+      "bytes": 48967,
+      "sha256": "e047fadb864dc33c19e8aa011f1a39f39aa461d74b0d3251c56435c630aba3e1"
+    }
+  ]
+}

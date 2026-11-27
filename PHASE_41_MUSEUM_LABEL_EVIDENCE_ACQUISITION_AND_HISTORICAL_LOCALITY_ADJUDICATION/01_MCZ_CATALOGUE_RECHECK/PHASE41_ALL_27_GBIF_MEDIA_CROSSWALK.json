@@ -1,0 +1,541 @@
+[
+  {
+    "catalogNumber": "543984",
+    "gbifID": "1065317768",
+    "verbatimLocality": "Bahr Ataibe; Syria",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Ent:543984",
+    "recordedBy": "Kenneth A. Christiansen",
+    "eventDate": null,
+    "media_count": 1,
+    "media": [
+      {
+        "title": "MCZ:Ent:543984 Tetramorium caespitum",
+        "description": "MCZ-ENT00543984",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/256595/full/max/0/default.jpg",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "format": "image/jpeg",
+        "image_http_status": 200,
+        "content_type": "image/jpeg",
+        "local_file": "MCZ_543984_1.jpg",
+        "bytes": 6677994,
+        "sha256": "7d1a8363a0a4fd6c56e1d3570e779743ce084e84128d8934c2a9163a769579f8"
+      }
+    ]
+  },
+  {
+    "catalogNumber": "543840",
+    "gbifID": "1065317791",
+    "verbatimLocality": "Damaskus Syr.",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Ent:543840",
+    "recordedBy": "W. Wittmer",
+    "eventDate": "1935-04-14",
+    "media_count": 1,
+    "media": [
+      {
+        "title": "MCZ:Ent:543840 Tetramorium caespitum",
+        "description": "MCZ-ENT00543840",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/256424/full/max/0/default.jpg",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "format": "image/jpeg",
+        "image_http_status": 200,
+        "content_type": "image/jpeg",
+        "local_file": "MCZ_543840_1.jpg",
+        "bytes": 6554622,
+        "sha256": "8a3f985112d8d4a938cd6bcc2e5ef63668932ec8dc8bde7ba1a5dcd8a186eed0"
+      }
+    ]
+  },
+  {
+    "catalogNumber": "543985",
+    "gbifID": "1065317798",
+    "verbatimLocality": "Bahr Ataibe; Syria",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Ent:543985",
+    "recordedBy": "Kenneth A. Christiansen",
+    "eventDate": null,
+    "media_count": 1,
+    "media": [
+      {
+        "title": "MCZ:Ent:543985 Tetramorium caespitum",
+        "description": "MCZ-ENT00543985",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/256639/full/max/0/default.jpg",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "format": "image/jpeg",
+        "image_http_status": 200,
+        "content_type": "image/jpeg",
+        "local_file": "MCZ_543985_1.jpg",
+        "bytes": 6701286,
+        "sha256": "dc935f23a8643e2e5a1cddb2d1b2e8cf5b0990e5fe7fd7902363e65204df38ef"
+      }
+    ]
+  },
+  {
+    "catalogNumber": "543983",
+    "gbifID": "1065317877",
+    "verbatimLocality": "Bahr Ataibe; Syria",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Ent:543983",
+    "recordedBy": "Kenneth A. Christiansen",
+    "eventDate": null,
+    "media_count": 1,
+    "media": [
+      {
+        "title": "MCZ:Ent:543983 Tetramorium caespitum",
+        "description": "MCZ-ENT00543983",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/256610/full/max/0/default.jpg",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "format": "image/jpeg",
+        "image_http_status": 200,
+        "content_type": "image/jpeg",
+        "local_file": "MCZ_543983_1.jpg",
+        "bytes": 6670515,
+        "sha256": "7ccce76745e39065ce4a32668989ecf65e5b70943a48d780e04ccd38cd35a51d"
+      }
+    ]
+  },
+  {
+    "catalogNumber": "543981",
+    "gbifID": "1065317886",
+    "verbatimLocality": "Bahr Ataibe; Syria",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Ent:543981",
+    "recordedBy": "Kenneth A. Christiansen",
+    "eventDate": null,
+    "media_count": 1,
+    "media": [
+      {
+        "title": "MCZ:Ent:543981 Tetramorium caespitum",
+        "description": "MCZ-ENT00543981",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/256609/full/max/0/default.jpg",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "format": "image/jpeg",
+        "image_http_status": 200,
+        "content_type": "image/jpeg",
+        "local_file": "MCZ_543981_1.jpg",
+        "bytes": 6696667,
+        "sha256": "cb0144ed7dc870ed4053c7a4fab5147329d62257745336c273e3ff65942c189a"
+      }
+    ]
+  },
+  {
+    "catalogNumber": "543977",
+    "gbifID": "1065317919",
+    "verbatimLocality": "Bahr Ataibe; Syria",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Ent:543977",
+    "recordedBy": "Kenneth A. Christiansen",
+    "eventDate": null,
+    "media_count": 1,
+    "media": [
+      {
+        "title": "MCZ:Ent:543977 Tetramorium caespitum",
+        "description": "MCZ-ENT00543977",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/256634/full/max/0/default.jpg",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "format": "image/jpeg",
+        "image_http_status": 200,
+        "content_type": "image/jpeg",
+        "local_file": "MCZ_543977_1.jpg",
+        "bytes": 6610773,
+        "sha256": "088b75461d8d7f0e7c24ce93d2f5cd6f4146e0a4a57522e04e14113d4107e5fe"
+      }
+    ]
+  },
+  {
+    "catalogNumber": "543978",
+    "gbifID": "1065317921",
+    "verbatimLocality": "Bahr Ataibe; Syria",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Ent:543978",
+    "recordedBy": "Kenneth A. Christiansen",
+    "eventDate": null,
+    "media_count": 1,
+    "media": [
+      {
+        "title": "MCZ:Ent:543978 Tetramorium caespitum",
+        "description": "MCZ-ENT00543978",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/256623/full/max/0/default.jpg",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "format": "image/jpeg",
+        "image_http_status": 200,
+        "content_type": "image/jpeg",
+        "local_file": "MCZ_543978_1.jpg",
+        "bytes": 6711732,
+        "sha256": "c07a4b05cb3d212faf122532fd3bf498f2de3431c54cc53e28c5fdcf33196df7"
+      }
+    ]
+  },
+  {
+    "catalogNumber": "543979",
+    "gbifID": "1065317957",
+    "verbatimLocality": "Bahr Ataibe; Syria",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Ent:543979",
+    "recordedBy": "Kenneth A. Christiansen",
+    "eventDate": null,
+    "media_count": 1,
+    "media": [
+      {
+        "title": "MCZ:Ent:543979 Tetramorium caespitum",
+        "description": "MCZ-ENT00543979",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/256631/full/max/0/default.jpg",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "format": "image/jpeg",
+        "image_http_status": 200,
+        "content_type": "image/jpeg",
+        "local_file": "MCZ_543979_1.jpg",
+        "bytes": 6724753,
+        "sha256": "3376dc97170db1d73b64b39fa94a04141a331b853e8ced9fe6acb5454f00fe6a"
+      }
+    ]
+  },
+  {
+    "catalogNumber": "543986",
+    "gbifID": "1065317958",
+    "verbatimLocality": "Bahr Ataibe; Syria",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Ent:543986",
+    "recordedBy": "Kenneth A. Christiansen",
+    "eventDate": null,
+    "media_count": 1,
+    "media": [
+      {
+        "title": "MCZ:Ent:543986 Tetramorium caespitum",
+        "description": "MCZ-ENT00543986",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/256643/full/max/0/default.jpg",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "format": "image/jpeg",
+        "image_http_status": 200,
+        "content_type": "image/jpeg",
+        "local_file": "MCZ_543986_1.jpg",
+        "bytes": 6732505,
+        "sha256": "fe6ac2d0c3363c188e30d3941ce53339bf4b8b69554e0cdfe58c735b67de3656"
+      }
+    ]
+  },
+  {
+    "catalogNumber": "543987",
+    "gbifID": "1065318013",
+    "verbatimLocality": "Bahr Ataibe; Syria",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Ent:543987",
+    "recordedBy": "Kenneth A. Christiansen",
+    "eventDate": null,
+    "media_count": 1,
+    "media": [
+      {
+        "title": "MCZ:Ent:543987 Tetramorium caespitum",
+        "description": "MCZ-ENT00543987",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/256646/full/max/0/default.jpg",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "format": "image/jpeg",
+        "image_http_status": 200,
+        "content_type": "image/jpeg",
+        "local_file": "MCZ_543987_1.jpg",
+        "bytes": 6713660,
+        "sha256": "d6a5ec83a0f118300ec88a8df238136cfe0113bbbe3f03de49f4dfe1304bdc2b"
+      }
+    ]
+  },
+  {
+    "catalogNumber": "543980",
+    "gbifID": "1065318026",
+    "verbatimLocality": "Bahr Ataibe; Syria",
+    "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+    "catalogNumber": "543982",
+    "gbifID": "1065318031",
+    "verbatimLocality": "Bahr Ataibe; Syria",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Ent:543982",
+    "recordedBy": "Kenneth A. Christiansen",
+    "eventDate": null,
+    "media_count": 1,
+    "media": [
+      {
+        "title": "MCZ:Ent:543982 Tetramorium caespitum",
+        "description": "MCZ-ENT00543982",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/256641/full/max/0/default.jpg",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "format": "image/jpeg",
+        "image_http_status": 200,
+        "content_type": "image/jpeg",
+        "local_file": "MCZ_543982_1.jpg",
+        "bytes": 6704245,
+        "sha256": "f00c10aa068511686f6ed6c8bdad7441061745321751505b85a8bad78b47d810"
+      }
+    ]
+  },
+  {
+    "catalogNumber": "30876",
+    "gbifID": "1436115618",
+    "verbatimLocality": "Berzé, Antiliban",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Ent:30876",
+    "recordedBy": "M. Gadeau de Kerville",
+    "eventDate": null,
+    "media_count": 5,
+    "media": [
+      {
+        "title": "MCZ:Ent:30876 Aphaenogaster kervillei habitus dorsal",
+        "description": "habitus dorsal",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/1310924/full/max/0/default.jpg",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "format": "image/jpeg",
+        "image_http_status": 200,
+        "content_type": "image/jpeg",
+        "local_file": "MCZ_30876_1.jpg",
+        "bytes": 141634,
+        "sha256": "bbf5c8f51035bb8ca2c6dcb30cff937b620c0665e219050fe7226aff004a4975"
+      },
+      {
+        "title": "MCZ:Ent:30876 Aphaenogaster kervillei habitus lateral view 2",
+        "description": "habitus lateral view 2",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/1310925/full/max/0/default.jpg",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "format": "image/jpeg",
+        "image_http_status": 200,
+        "content_type": "image/jpeg",
+        "local_file": "MCZ_30876_2.jpg",
+        "bytes": 105552,
+        "sha256": "6fa4e72360ac221b6e06993c66fd8f76b410d4c872743d52a05d3722e5e424eb"
+      },
+      {
+        "title": "MCZ:Ent:30876 Aphaenogaster kervillei habitus lateral view 3",
+        "description": "habitus lateral view 3",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/1310926/full/max/0/default.jpg",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "format": "image/jpeg",
+        "image_http_status": 200,
+        "content_type": "image/jpeg",
+        "local_file": "MCZ_30876_3.jpg",
+        "bytes": 104310,
+        "sha256": "258969fb2bc8175c5f6769e6978e0e155961d90f6b2490da4837e742071a3662"
+      },
+      {
+        "title": "MCZ:Ent:30876 Aphaenogaster kervillei head frontal",
+        "description": "head frontal",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/1310927/full/max/0/default.jpg",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "format": "image/jpeg",
+        "image_http_status": 200,
+        "content_type": "image/jpeg",
+        "local_file": "MCZ_30876_4.jpg",
+        "bytes": 121150,
+        "sha256": "6ae40e67d4def2d9a77af81a36082558de36c48e8be17cb0b28e7e329ef2c697"
+      },
+      {
+        "title": "MCZ:Ent:30876 Aphaenogaster kervillei labels",
+        "description": "labels",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/1310928/full/max/0/default.jpg",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "format": "image/jpeg",
+        "image_http_status": 200,
+        "content_type": "image/jpeg",
+        "local_file": "MCZ_30876_5.jpg",
+        "bytes": 242960,
+        "sha256": "432ea9e1d6184c0c31d338049e4b3c6fac6406ecc5eb5b32911f06bfad9840ae"
+      }
+    ]
+  },
+  {
+    "catalogNumber": "A-6812",
+    "gbifID": "476555234",
+    "verbatimLocality": "Damascus",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Herp:A-6812",
+    "recordedBy": null,
+    "eventDate": null,
+    "media_count": 0,
+    "media": []
+  },
+  {
+    "catalogNumber": "A-6813",
+    "gbifID": "476555235",
+    "verbatimLocality": "Damascus",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Herp:A-6813",
+    "recordedBy": null,
+    "eventDate": null,
+    "media_count": 0,
+    "media": []
+  },
+  {
+    "catalogNumber": "6475",
+    "gbifID": "476848335",
+    "verbatimLocality": "Damascus, Syria",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Mamm:6475",
+    "recordedBy": "Henry Augustus Ward",
+    "eventDate": "1882-03-29",
+    "media_count": 0,
+    "media": []
+  },
+  {
+    "catalogNumber": "171075",
+    "gbifID": "476909126",
+    "verbatimLocality": "Syria, Damascus",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Mala:171075",
+    "recordedBy": "Paul Pallary",
+    "eventDate": null,
+    "media_count": 0,
+    "media": []
+  },
+  {
+    "catalogNumber": "144756",
+    "gbifID": "477086458",
+    "verbatimLocality": "Syria, Damascus",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Mala:144756",
+    "recordedBy": "Emil Kornis",
+    "eventDate": null,
+    "media_count": 0,
+    "media": []
+  },
+  {
+    "catalogNumber": "843621",
+    "gbifID": "6181874806",
+    "verbatimLocality": "Bahr Ataibe 135-c; Christiansen leg. Syria",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Ent:843621",
+    "recordedBy": "Keith Christianson",
+    "eventDate": null,
+    "media_count": 0,
+    "media": []
+  },
+  {
+    "catalogNumber": "843624",
+    "gbifID": "6181874812",
+    "verbatimLocality": "Bahr Ataibe 135-c; Christiansen leg. Syria",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Ent:843624",
+    "recordedBy": "Keith Christianson",
+    "eventDate": null,
+    "media_count": 0,
+    "media": []
+  },
+  {
+    "catalogNumber": "843626",
+    "gbifID": "6181874823",
+    "verbatimLocality": "Bahr Ataibe 135-c; Christiansen leg. Syria",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Ent:843626",
+    "recordedBy": "Keith Christianson",
+    "eventDate": null,
+    "media_count": 0,
+    "media": []
+  },
+  {
+    "catalogNumber": "843625",
+    "gbifID": "6181874828",
+    "verbatimLocality": "Bahr Ataibe 135-c; Christiansen leg. Syria",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Ent:843625",
+    "recordedBy": "Keith Christianson",
+    "eventDate": null,
+    "media_count": 0,
+    "media": []
+  },
+  {
+    "catalogNumber": "843622",
+    "gbifID": "6181874865",
+    "verbatimLocality": "Bahr Ataibe 135-c; Christiansen leg. Syria",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Ent:843622",
+    "recordedBy": "Keith Christianson",
+    "eventDate": null,
+    "media_count": 0,
+    "media": []
+  },
+  {
+    "catalogNumber": "843623",
+    "gbifID": "6181874871",
+    "verbatimLocality": "Bahr Ataibe 135-c; Christiansen leg. Syria",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Ent:843623",
+    "recordedBy": "Keith Christianson",
+    "eventDate": null,
+    "media_count": 0,
+    "media": []
+  },
+  {
+    "catalogNumber": "25609",
+    "gbifID": "863118734",
+    "verbatimLocality": "Lac du Damas [= Lake at Damascas or Lake Damascas]",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Ich:25609",
+    "recordedBy": null,
+    "eventDate": "1877-04-07",
+    "media_count": 0,
+    "media": []
+  },
+  {
+    "catalogNumber": "25539",
+    "gbifID": "863123654",
+    "verbatimLocality": "Lac du Damas [=Damascus]",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Ich:25539",
+    "recordedBy": "Louis C. E. Lortet",
+    "eventDate": "1880",
+    "media_count": 2,
+    "media": [
+      {
+        "title": "MCZ:Ich:25539 Rhodeus syriacus labels",
+        "description": "photograph  labels",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/3865557/full/max/0/default.jpg",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "format": "image/jpeg",
+        "image_http_status": 200,
+        "content_type": "image/jpeg",
+        "local_file": "MCZ_25539_1.jpg",
+        "bytes": 375032,
+        "sha256": "9fd4470fcce8ba28859fb5d8c3cc428737d0367b07d5ca1a5ee0b22545943761"
+      },
+      {
+        "title": "MCZ:Ich:25539 Rhodeus syriacus",
+        "description": "Cat Num: 25539",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/7293/full/max/0/default.jpg",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "format": "image/jpeg",
+        "image_http_status": 200,
+        "content_type": "image/jpeg",
+        "local_file": "MCZ_25539_2.jpg",
+        "bytes": 87845,
+        "sha256": "526d9dc11c4e0bcd3650591ff8c22e8e9abf9af2f3e4aaf4d209bf4911019cad"
+      }
+    ]
+  },
+  {
+    "catalogNumber": "25520",
+    "gbifID": "863123735",
+    "verbatimLocality": "Lac du Damas [=Damascus]",
+    "gbif_api_status": 200,
+    "occurrenceID": "MCZ:Ich:25520",
+    "recordedBy": null,
+    "eventDate": "1882",
+    "media_count": 0,
+    "media": []
+  }
+]

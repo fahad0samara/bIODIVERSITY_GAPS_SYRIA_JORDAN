@@ -1,0 +1,25 @@
+{
+  "entries": [
+    {
+      "path": "00_CONTROL\\run_phase27.py",
+      "sha256": "a80654a7e95cec30577d5b7345fe42dc932135566eb4132e5490cb04dd04b642",
+      "bytes": 4558
+    },
+    {
+      "path": "01_NAME_DIAGNOSTICS\\PHASE27_UNRESOLVED_NAME_DIAGNOSTICS.csv",
+      "sha256": "d3bffe684e1b9635ef765e560eece7f8af36b7ad020750c3c02e34ef152fd786",
+      "bytes": 7771
+    },
+    {
+      "path": "03_REPORTS\\PHASE27_SUMMARY.json",
+      "sha256": "f6b80079e6ec6ae7d66805787b55c25f0c62babf4467677c77d8c3c02f241ec7",
+      "bytes": 594
+    },
+    {
+      "path": "03_REPORTS\\PHASE_27_REPORT.md",
+      "sha256": "ea5585326c50264ac107c34664ba162735d676d7fbd940e096911b46f413e0dd",
+      "bytes": 691
+    }
+  ],
+  "count": 4
+}

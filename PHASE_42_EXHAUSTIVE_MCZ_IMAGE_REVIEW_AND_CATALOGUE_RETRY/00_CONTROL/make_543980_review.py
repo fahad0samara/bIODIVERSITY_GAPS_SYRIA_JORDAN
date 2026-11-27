@@ -1,0 +1,5 @@
+from PIL import Image
+from pathlib import Path
+p=Path(r"C:\Users\fahad\Documents\BIODIVERSITY_GAPS_SYRIA_JORDAN\PHASE_42_EXHAUSTIVE_MCZ_IMAGE_REVIEW_AND_CATALOGUE_RETRY")/"02_CATALOGUE_RETRY"/"MCZ_543980_1.jpg"
+im=Image.open(p); print(im.size)
+im.thumbnail((900,1200)); im.save(Path(r"C:\Users\fahad\Documents\BIODIVERSITY_GAPS_SYRIA_JORDAN\PHASE_42_EXHAUSTIVE_MCZ_IMAGE_REVIEW_AND_CATALOGUE_RETRY")/"02_CATALOGUE_RETRY"/"MCZ_543980_REVIEW.jpg",quality=95)

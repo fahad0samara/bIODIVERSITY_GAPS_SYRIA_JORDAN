@@ -1,0 +1,342 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/4127414618",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:31.342080+00:00",
+  "data": {
+    "key": 4127414618,
+    "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+    "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "datasetCategory": [
+      "CitizenScience"
+    ],
+    "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+    "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "publishingCountry": "US",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-19T00:42:59.795+00:00",
+    "lastParsed": "2026-11-19T20:11:18.887+00:00",
+    "crawlId": 615,
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/284530151/original.jpeg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/284530151",
+          "http://purl.org/dc/terms/rightsHolder": "Ali Ali",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "284530151",
+          "http://purl.org/dc/terms/creator": "Ali Ali",
+          "http://purl.org/dc/terms/created": "2023-05-29T14:59:42Z",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/284530372/original.jpeg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/284530372",
+          "http://purl.org/dc/terms/rightsHolder": "Ali Ali",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "284530372",
+          "http://purl.org/dc/terms/creator": "Ali Ali",
+          "http://purl.org/dc/terms/created": "2023-05-29T14:59:42Z",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "5YJ6V",
+          "name": "Chromovalgus peyroni (Mulsant, 1852)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Mulsant, 1852)",
+          "genericName": "Chromovalgus",
+          "specificEpithet": "peyroni",
+          "formattedName": "<i>Chromovalgus</i> <i>peyroni</i> (Mulsant, 1852)"
+        },
+        "acceptedUsage": {
+          "key": "5YJ6V",
+          "name": "Chromovalgus peyroni (Mulsant, 1852)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Mulsant, 1852)",
+          "genericName": "Chromovalgus",
+          "specificEpithet": "peyroni",
+          "formattedName": "<i>Chromovalgus</i> <i>peyroni</i> (Mulsant, 1852)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "C2L",
+            "name": "Coleoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "DDHNW",
+            "name": "Polyphaga",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "L2PGK",
+            "name": "Staphyliniformia",
+            "rank": "SERIES_ZOOLOGY"
+          },
+          {
+            "key": "KVT23",
+            "name": "Scarabaeoidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "6278C",
+            "name": "Scarabaeidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "8RYQB",
+            "name": "Cetoniinae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "628GN",
+            "name": "Valgini",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "8TXQL",
+            "name": "Valgina",
+            "rank": "SUBTRIBE"
+          },
+          {
+            "key": "3PCD",
+            "name": "Chromovalgus",
+            "rank": "GENUS"
+          },
+          {
+            "key": "5YJ6V",
+            "name": "Chromovalgus peyroni",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "VU",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "1078755",
+          "name": "Chromovalgus peyroni (Mulsant, 1852)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Mulsant, 1852)",
+          "genericName": "Chromovalgus",
+          "specificEpithet": "peyroni",
+          "formattedName": "<i>Chromovalgus</i> <i>peyroni</i> (Mulsant, 1852)"
+        },
+        "acceptedUsage": {
+          "key": "1078755",
+          "name": "Chromovalgus peyroni (Mulsant, 1852)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Mulsant, 1852)",
+          "genericName": "Chromovalgus",
+          "specificEpithet": "peyroni",
+          "formattedName": "<i>Chromovalgus</i> <i>peyroni</i> (Mulsant, 1852)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1470",
+            "name": "Coleoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "5840",
+            "name": "Scarabaeidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "1078754",
+            "name": "Chromovalgus",
+            "rank": "GENUS"
+          },
+          {
+            "key": "1078755",
+            "name": "Chromovalgus peyroni",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "VU",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 1078755,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 1470,
+    "familyKey": 5840,
+    "genusKey": 1078754,
+    "speciesKey": 1078755,
+    "acceptedTaxonKey": 1078755,
+    "scientificName": "Chromovalgus peyroni (Mulsant, 1852)",
+    "scientificNameAuthorship": "(Mulsant, 1852)",
+    "acceptedScientificName": "Chromovalgus peyroni (Mulsant, 1852)",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Coleoptera",
+    "family": "Scarabaeidae",
+    "genus": "Chromovalgus",
+    "species": "Chromovalgus peyroni",
+    "genericName": "Chromovalgus",
+    "specificEpithet": "peyroni",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "VU",
+    "dateIdentified": "2023-05-29T17:51:41",
+    "decimalLatitude": 34.905617,
+    "decimalLongitude": 36.154787,
+    "coordinateUncertaintyInMeters": 28762.0,
+    "continent": "ASIA",
+    "stateProvince": "Tartus",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.14_1",
+        "name": "Tartus"
+      },
+      "level2": {
+        "gid": "SYR.14.3_1",
+        "name": "Duraykish"
+      }
+    },
+    "year": 2023,
+    "month": 5,
+    "day": 29,
+    "eventDate": "2023-05-29T17:59:42",
+    "startDayOfYear": 149,
+    "endDayOfYear": 149,
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_ID_NOT_FOUND"
+    ],
+    "modified": "2023-05-29T18:31:02.000+00:00",
+    "lastInterpreted": "2026-11-19T20:11:18.887+00:00",
+    "references": "https://www.inaturalist.org/observations/164446769",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "164446769"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/284530151",
+        "created": "2023-05-29T14:59:42.000+00:00",
+        "creator": "Ali Ali",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ali Ali",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/284530151/original.jpeg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/284530372",
+        "created": "2023-05-29T14:59:42.000+00:00",
+        "creator": "Ali Ali",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ali Ali",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/284530372/original.jpeg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetName": "iNaturalist research-grade observations",
+    "recordedBy": "Ali Ali",
+    "identifiedBy": "fornax313",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "rightsHolder": "Ali Ali",
+    "identifier": "164446769",
+    "informationWithheld": "Coordinate uncertainty increased to 28762m to protect threatened taxon",
+    "http://unknown.org/nick": "ali__ali",
+    "verbatimEventDate": "2023-05-29 17:59:42",
+    "http://unknown.org/crawl_attempt": "616",
+    "http://unknown.org/status": "not_reviewed",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Observations",
+    "verbatimLocality": "Syria",
+    "gbifID": "4127414618",
+    "occurrenceID": "https://www.inaturalist.org/observations/164446769",
+    "taxonID": "878360",
+    "http://unknown.org/captive_cultivated": "wild",
+    "catalogNumber": "164446769",
+    "institutionCode": "iNaturalist",
+    "eventTime": "17:59:42+03:00",
+    "identificationID": "368768911"
+  }
+}

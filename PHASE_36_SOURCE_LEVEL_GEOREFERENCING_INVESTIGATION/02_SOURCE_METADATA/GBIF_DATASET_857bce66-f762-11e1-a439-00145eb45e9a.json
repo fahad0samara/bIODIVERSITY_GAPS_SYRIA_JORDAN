@@ -1,0 +1,195 @@
+{
+  "url": "https://api.gbif.org/v1/dataset/857bce66-f762-11e1-a439-00145eb45e9a",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:42.749573+00:00",
+  "data": {
+    "key": "857bce66-f762-11e1-a439-00145eb45e9a",
+    "installationKey": "75c5d4ef-378e-4f25-984a-f32510926d7c",
+    "publishingOrganizationKey": "2d6e0e40-2aee-11d8-aa2d-b8a03c50a862",
+    "doi": "10.15468/ynjblx",
+    "external": false,
+    "numConstituents": 0,
+    "type": "OCCURRENCE",
+    "title": "ZOBODAT (Zoological Botanical Database)",
+    "description": "<p>ZOBODAT (Zooligical-Botanical Database, formerly ZOODAT) is a digital, biogeographical database including analysis, documentation and communication facilities. Founded in 1972 by Univ.-Prof. Dr. Ernst Rudolf Reichl</p><p>ZOBODAT is available online at:</p><p>www.zobodat.at</p>",
+    "language": "eng",
+    "citation": {
+      "text": "Biologiezentrum Linz Oberoesterreich (2024). ZOBODAT (Zoological Botanical Database). Occurrence dataset https://doi.org/10.15468/ynjblx accessed via GBIF.org on 2026-11-26.",
+      "citationProvidedBySource": false
+    },
+    "contactsCitation": [],
+    "lockedForAutoUpdate": false,
+    "createdBy": "registry-migration.gbif.org",
+    "modifiedBy": "crawler.gbif.org",
+    "created": "2007-03-12T23:00:00.000+00:00",
+    "modified": "2024-12-21T16:52:07.491+00:00",
+    "contacts": [
+      {
+        "key": 5936134,
+        "type": "ORIGINATOR",
+        "primary": true,
+        "userId": [],
+        "position": [],
+        "email": [],
+        "phone": [],
+        "homepage": [],
+        "organization": "Oberösterreichische Landeskultur GmbH/Biologiezentrum",
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2024-12-21T16:52:07.473+00:00",
+        "modified": "2024-12-21T16:52:07.473+00:00"
+      },
+      {
+        "key": 5936135,
+        "type": "METADATA_AUTHOR",
+        "primary": true,
+        "userId": [],
+        "position": [],
+        "email": [
+          "michael.malicky@ooelkg.at"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "Michael Malicky",
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2024-12-21T16:52:07.478+00:00",
+        "modified": "2024-12-21T16:52:07.478+00:00"
+      },
+      {
+        "key": 5936136,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": true,
+        "userId": [],
+        "lastName": "Michael Malicky",
+        "position": [],
+        "email": [
+          "michael.malicky@ooelkg.at"
+        ],
+        "phone": [],
+        "homepage": [],
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2024-12-21T16:52:07.480+00:00",
+        "modified": "2024-12-21T16:52:07.480+00:00"
+      }
+    ],
+    "endpoints": [
+      {
+        "key": 961559,
+        "type": "DWC_ARCHIVE",
+        "url": "https://www.zobodat.at/gbif/zobodat/DwCA.zip",
+        "createdBy": "mgrosjean",
+        "modifiedBy": "mgrosjean",
+        "created": "2024-01-23T13:13:32.480+00:00",
+        "modified": "2024-01-23T13:13:32.480+00:00",
+        "machineTags": []
+      }
+    ],
+    "machineTags": [
+      {
+        "key": 33718949,
+        "namespace": "crawler.gbif.org",
+        "name": "crawl_attempt",
+        "value": "377",
+        "createdBy": "crawler.gbif.org",
+        "created": "2026-11-26T06:51:06.084+00:00"
+      },
+      {
+        "key": 33659442,
+        "namespace": "default-term.gbif.org",
+        "name": "institutionID",
+        "value": "https://scientific-collections.gbif.org/institution/b6d73ad2-2b45-45b0-9a72-6bc7f6251038",
+        "createdBy": "mgrosjean",
+        "created": "2026-11-19T15:55:13.251+00:00"
+      },
+      {
+        "key": 6564,
+        "namespace": "metasync.gbif.org",
+        "name": "datasetTitle",
+        "value": "Biologiezentrum Linz",
+        "createdBy": "metasync-migration",
+        "created": "2013-10-24T09:05:37.959+00:00"
+      },
+      {
+        "key": 33129668,
+        "namespace": "pipelines.gbif.org",
+        "name": "allowCoordinatesFlipping",
+        "value": "true",
+        "createdBy": "MattBlissett",
+        "created": "2026-10-08T14:15:31.438+00:00"
+      }
+    ],
+    "tags": [],
+    "identifiers": [
+      {
+        "key": 7381,
+        "type": "GBIF_PORTAL",
+        "identifier": "1104",
+        "createdBy": "registry-migration.gbif.org",
+        "created": "2012-09-05T14:03:51.000+00:00",
+        "primary": false
+      }
+    ],
+    "comments": [
+      {
+        "key": 35545,
+        "content": "2023-01-23 [MG] Endpoint and installation updated at the request of the contact. Old endpoint is: https://www.zobodat.at/gbif/zobodat/ABCD_2.06.zip",
+        "createdBy": "mgrosjean",
+        "modifiedBy": "mgrosjean",
+        "created": "2024-01-23T13:13:06.388+00:00",
+        "modified": "2024-01-23T13:13:06.388+00:00"
+      },
+      {
+        "key": 33059,
+        "content": "In the presence of the registered \"orphans\" endpoint, ingestion picks up on that one instead of the new BioCASe/ABCD archive. Removing endpoint:\nhttps://orphans.gbif.org/AT/857bce66-f762-11e1-a439-00145eb45e9a.zip (DWC_ARCHIVE)",
+        "createdBy": "andrea",
+        "modifiedBy": "andrea",
+        "created": "2022-08-09T09:23:44.102+00:00",
+        "modified": "2022-08-09T09:23:44.102+00:00"
+      },
+      {
+        "key": 33057,
+        "content": "ABCD Archive endpoint added after communication from Martin Goetzl, 22.7.22, via helpdesk. There is no functional installation endpoint for this dataset at that point, the existing registered endpoint is to local storage (\"orphaned dataset\").",
+        "createdBy": "andrea",
+        "modifiedBy": "andrea",
+        "created": "2022-08-09T09:16:49.141+00:00",
+        "modified": "2022-08-09T09:16:49.141+00:00"
+      },
+      {
+        "key": 5814,
+        "content": "Import script set license to CC0_1_0",
+        "createdBy": "License Import script",
+        "modifiedBy": "License Import script",
+        "created": "2016-08-18T12:36:25.225+00:00",
+        "modified": "2016-08-18T12:36:25.225+00:00"
+      }
+    ],
+    "bibliographicCitations": [],
+    "curatorialUnits": [],
+    "taxonomicCoverages": [],
+    "geographicCoverages": [],
+    "temporalCoverages": [],
+    "keywordCollections": [],
+    "countryCoverage": [],
+    "collections": [],
+    "dataDescriptions": [],
+    "pubDate": "2024-01-01T00:00:00.000+00:00",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "dwca": {
+      "coreType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+      "extensions": [
+        "http://rs.gbif.org/terms/1.0/Multimedia",
+        "http://rs.tdwg.org/dwc/terms/MeasurementOrFact",
+        "http://rs.tdwg.org/dwc/terms/Event"
+      ],
+      "modified": "2026-10-31T20:57:50.127+00:00"
+    },
+    "approximateCounts": {
+      "occurrenceCount": 6241098
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "phase": 39,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "checks": {
+    "upstream_hashes_valid": true,
+    "27_mcz_records_reconciled": true,
+    "403_scoped_to_17_explicit_checks": true,
+    "other_10_not_assumed": true,
+    "17_rbns_catalogue_matches": true,
+    "rbins_coordinates_not_invented": true,
+    "100_ntnu_archive_records_and_uncertainty": true,
+    "57_sites_reviewed": true,
+    "four_unreturned_ids_preserved": true,
+    "no_spatial_or_priority_changes": true,
+    "no_field_approvals": true,
+    "output_hashes_valid": true
+  },
+  "counts": {
+    "upstream_manifests": 10,
+    "upstream_files": 736,
+    "upstream_hash_failures": 0,
+    "output_files": 12,
+    "output_hash_failures": 0,
+    "mcz": 27,
+    "rbins": 17,
+    "ntnu": 100,
+    "sites": 57,
+    "unreturned": 4
+  },
+  "output_hash_failures": []
+}

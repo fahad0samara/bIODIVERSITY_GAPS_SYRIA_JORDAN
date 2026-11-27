@@ -1,0 +1,10 @@
+candidate_id,pa_layer_geometry,protected_area_name,designation,iucn_category,status,status_year,iso3,site_id,polygon_intersection,approx_distance_km,screening_note
+SY-P13-039,polygon,Yarmouk River (Shuleh),Special Conservation Area,Not Reported,Proposed,2009,JOR,478385,False,0.734,Spatial screening only; not a legal boundary or access determination.
+SY-P13-039,polygon,Irus Bizzot Nov,Nature Reserve,Not Assigned,Designated,2007,ISR,555651573,False,3.26,Spatial screening only; not a legal boundary or access determination.
+SY-P13-039,polygon,Ahu-Hispiya,Nature Reserve,Not Assigned,Designated,2009,ISR,555651600,False,2.159,Spatial screening only; not a legal boundary or access determination.
+SY-P13-039,polygon,Nahal Mezar,Nature Reserve,Not Assigned,Designated,2019,ISR,555783480,False,3.153,Spatial screening only; not a legal boundary or access determination.
+SY-P13-031,point,Muzaireeb lake,Protected Area,Not Reported,Proposed,0,SYR,15125,False,3.054,Spatial screening only; not a legal boundary or access determination.
+SY-P13-056,polygon,Soueyse,Protected forest,IV,Designated,1996,LBN,555790835,False,4.321,Spatial screening only; not a legal boundary or access determination.
+SY-P13-046,point,Sabkhat al Jabboul,Protected Area,Not Reported,Designated,1972,SYR,15127,False,2.175,Spatial screening only; not a legal boundary or access determination.
+SY-P13-046,point,Sabkhat al-Jabbul Nature Reserve,Wetland of International Importance (Ramsar Site),Not Reported,Designated,1998,SYR,166753,False,2.21,Spatial screening only; not a legal boundary or access determination.
+SY-P13-010,point,Khatounia lake,Protected Area,Not Reported,Proposed,0,SYR,15124,False,0.0,Spatial screening only; not a legal boundary or access determination.

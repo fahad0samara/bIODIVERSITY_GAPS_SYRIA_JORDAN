@@ -1,0 +1,469 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='K Christiansen Syria' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 11 - 20 of 1459381</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=1'>1</a></li>
+      <li class='active'><a href='#'>2</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=3'>3</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=4'>4</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=145939'>145939</a></li>
+      <li class='next'><a href='/fts/search?query=K%20Christiansen%20Syria&page=3'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 11 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14323845?n=228' target='_blank'>Harvard University. Museum of Comparative Zoology. Bulletin of the Museum of Comparative Zoology at Harvard College. v.122 (1959-1960).  228</a></h3>
+        <!-- Score 7.917220115661621 -->
+        <div class='result_context' style='clear:both'>198 BULLETIN : MUSEUM OF COMPARATIVE ZOOLOGY 
+
+It seems likely that A. santschii, from Senegal, belongs with 
+the denticulatum group, although the description is too sketchy 
+to make this certain. 
+
+Dr. Kenneth <b>Christiansen</b> has given me some interesting small 
+yellowish males with light brown heads, which he took in July 
+and August, 1952 and 1953, in NW Tripoli Province, Lebanon, 
+at 1100 m. altitude, and beloAv the Turkish border, Latakia, 
+<b>Syria</b>, at 800 m. ; presumably both collections were made at 
+light. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 12 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:RAD.SCHL:103297119?n=43' target='_blank'>Records of the Radcliffe College Department of Physical Education, 1901-1973. Swimming team final report, 1970-1971. RG XV, folder 5.11. Schlesinger Library, Radcliffe Institute, Harvard University, Cambridge, Mass.  43</a></h3>
+        <!-- Score 7.898210525512695 -->
+        <div class='result_context' style='clear:both'>G0 = March 2/, 1972
+
+No
+& Class Dormitory Instruction |Other Total
+
+Intra
+
+ 
+
+mural
+
+ 
+
+ALTMAN, NANCY LOWELL HOUSE
+ANDERSON, JULIE \~ WINTHROP H-41
+
+ CERVELLA, CONNIE — |} HOLMES HALL
+
+~ <b>CHRISTIANSEN</b>, CARLYN \/ WHITMAN
+COLBY, CAROL V ) | CURRIER
+CORMAN, LINDY ~ JORDAN <b>K</b>
+COSTIN, ROANN \~ ae COMSTOCK
+FLETCHER, KATHY CO: CAPT. DUNSTER C-32
+HEDIN, ANDY w~ JORDAN J
+HODGDON, GINNY WOLBACH
+
+_ HORNS, DOTTIE \“ QUINCY A-32
+LENNIAAN, LAURA : CABOT
+SINNOTT, JEAN 17. | | Beiecs
+@vrce, sanpy ve LOWELL D411
+McDANIEL, MARTY \~ | comstock
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 13 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14272112?n=94' target='_blank'>Harvard University. Museum of Comparative Zoology. Bulletin of the Museum of Comparative Zoology at Harvard College. v.113 (1955).  94</a></h3>
+        <!-- Score 7.888596057891846 -->
+        <div class='result_context' style='clear:both'>Near East records are also 
+included here for convenience. 
+
+TURKEY: Istanbul (<b>K</b>. <b>Christiansen</b> leg.; MCZ) ; Ankara 
+(turcicus Santschi syntypes) ; Kars (C. Kosswig leg. and Coll., 
+MCZ). LEBANON: mountain above the Kammouha Plain, 3 
+series at 1500 meters and 3 at 1800 meters (<b>Christiansen</b> leg.; 
+MCZ). </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 14 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.GEN:29995352?n=93' target='_blank'>VOL. 9, No. 5 (MAY, 1921). CLASSIFIED LIST OF MEMBERS American Chamber of Commerce for the Levant. page XI. 93</a></h3>
+        <!-- Score 7.870227336883545 -->
+        <div class='result_context' style='clear:both'>Draperies 
+Audi, 8., & Co., Importers Beirut, <b>Syria</b>. 
+Drugs and Pharmaceutical Products 
+Audi, 8., & Co., Importers ". • ■ Beirut, <b>Syria</b>. 
+fiUUIj U-» *JC VjU>» 111J IJUi in J • • • • •- . ■ ---—— ' ~V 
+Chammah, Siahou Y Aleppo. » 
+Chammah, biahou <b>K</b> meppo, » 
+Curtis & Brown Mfg. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 15 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.GEN:29995349?n=93' target='_blank'>VOL. 9, No. 4 (APRIL, 1921). CLASSIFIED LIST OF MEMBERS American Chamber of Commerce for the Levant. page XI. 93</a></h3>
+        <!-- Score 7.86447811126709 -->
+        <div class='result_context' style='clear:both'>J., Rue Cabristan, Pera Constantinople. 
+I ■ 
+Dental Supplies 
+Cabbabeh, <b>K</b>. & S., Importers Aleppo, <b>Syria</b>. 
+Faraggi, Maurice, Importer, 295 Grand' Rue de Pera. Constantinople. 
+Spyrides, ('oust., Importer Alliens, Greece. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 16 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:16042847?n=380' target='_blank'>Naturhistorisch-medizinischen Verein  Heidelberg. Verhandlungen des Naturhistorisch-medizinischen Vereins zu Heidelberg. n.F.:6.Bd. (1898-1901).  380</a></h3>
+        <!-- Score 7.859708309173584 -->
+        <div class='result_context' style='clear:both'><b>Christiansen</b> 
+untersuchte Pulver von Glas, Chlornatrium, Bleinitrat und Brorakalium 
+in einem Gemisch von Benzol (Brech. <b>K</b>. 1,5) und Schwefelkohlenstoff 
+(Br. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 17 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:15741844?n=229' target='_blank'>Brigham Young University. The Great Basin naturalist. 41. (1981).  229</a></h3>
+        <!-- Score 7.850033760070801 -->
+        <div class='result_context' style='clear:both'>Onychiurus similis Folsom, <b>K</b>. <b>Christiansen</b> 
+det., troglophile. 
+
+Pole Creek Cave. The species is wide- 
+spread across the United States, with only 
+
+
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 18 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:10261558?n=483' target='_blank'>LC shelflist. G7420 Middle East - G7521 Arabia. Map Collection, Harvard University.  483</a></h3>
+        <!-- Score 7.836540699005127 -->
+        <div class='result_context' style='clear:both'>﻿MAP-LC
+
+G	Geoprojects (U*<b>K</b>«) Ltd.
+
+7460	Map of the Syrian Arab Republic / •••
+
+1988	[1989]	(Card 2)
+
+•G4	Includes Index, col* ill», inset, and
+
+text»
+
+Indexed maps of Damascus and Aleppo,
+map of Palmyra, text, "Business guide,"
+and col» ill» on verso»
+
+1» <b>Syria</b>—Maps» 2» Damascus (<b>Syria</b>)
+—Maps» 3» Aleppo (<b>Syria</b>)—Maps» 4»
+Tadmur (<b>Syria</b>)—Maps» 1» Geoprojects
+(Firm) II» Oxford University Press»
+III» Title IV» Title: Geoprojects
+<b>Syria</b>»
+
+21 NOV 94 CSSH	HWTlsl 91-682131</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 19 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.GEN:29995352?n=90' target='_blank'>VOL. 9, No. 5 (MAY, 1921). CLASSIFIED LIST OF MEMBERS American Chamber of Commerce for the Levant. page VIII. 90</a></h3>
+        <!-- Score 7.830214500427246 -->
+        <div class='result_context' style='clear:both'>
+Copper 
+Chammah, Siahou Y., Imp. 
+Aleppo, <b>Syria</b>. 
+Saloniki, Greece. 
+Aleppo, <b>Syria</b>. 
+Saloniki, Greece. 
+Alntab, <b>Syria</b>. 
+New York. 
+Beirut, <b>Syria</b>. 
+Juda & Salmona, Importers 
+Marcopoli, Joseph, Importers 
+Navaro, Isaac J., Importer 
+Obegi, Charles, & Co., Importers 
+Phelps, Dodge Co., Exporters, 99 John Str </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 20 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.GEN:29995327?n=94' target='_blank'>VOL. 8, No. 7 (JULY, 1920). CLASSIFIED LIST OF MEMBERS. page X. 94</a></h3>
+        <!-- Score 7.81563663482666 -->
+        <div class='result_context' style='clear:both'>Constantinoole. 
+Constantinople. 
+Teheran, Persia. 
+Alexandretta, <b>Syria</b>. 
+Yanina, Greece. 
+New York 
+Aleppo, <b>Syria</b>. 
+Mersina, Turkey. 
+Beirut, <b>Syria</b>. 
+Bagdad, Turkey. 
+Aleppo, <b>Syria</b>. 
+Salonika, Grecee. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=1'>1</a></li>
+      <li class='active'><a href='#'>2</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=3'>3</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=4'>4</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=145939'>145939</a></li>
+      <li class='next'><a href='/fts/search?query=K%20Christiansen%20Syria&page=3'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

@@ -1,0 +1,7 @@
+covariate,n_cells,spearman_record_count_rho,spearman_record_count_p,spearman_log1p_rho,spearman_log1p_p,comparison,n_present,n_zero,median_present,median_zero,mann_whitney_u,mann_whitney_p
+osm_road_density_km_per_100km2,2289.0,0.6002627265209428,3.678149197571408e-224,0.6002627265209428,3.678149197571408e-224,,,,,,,
+worldpop_2020_mean_density_people_km2,2260.0,0.6173282259597073,1.507894515395692e-237,0.6173282259597073,1.507894515395692e-237,,,,,,,
+dominant_dataset_share_pct,2289.0,0.7175165722238049,0.0,0.7175165722238049,0.0,,,,,,,
+unique_dataset_keys,2289.0,0.9762676699658188,0.0,0.9762676699658188,0.0,,,,,,,
+osm_road_density_km_per_100km2,,,,,,record_present_vs_zero_record_cells,1237.0,1052.0,104.7354921219748,15.911917204889006,1012337.0,9.597220370833015e-117
+worldpop_2020_mean_density_people_km2,,,,,,record_present_vs_zero_record_cells,1231.0,1029.0,80.14835512145491,7.364895522594452,991572.0,6.073084930123936e-119

@@ -1,0 +1,80 @@
+{
+  "phase": 56,
+  "title": "MCZbase Read-Only Specimen Metadata, Collecting-Event and Collector-Identity Investigation",
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "execution_date": "2026-11-26",
+  "target_135c_records": 6,
+  "target_event_id": 1590239,
+  "target_event_specimen_count": 6,
+  "target_locality_id": 1193178,
+  "target_structured_collector_agent": {
+    "agent_id": 24172,
+    "name": "Keith Christianson"
+  },
+  "target_verbatim_collector": "Christiansen",
+  "collector_identity_resolution": "UNRESOLVED; MCZbase keeps Keith Christianson (24172) and Kenneth A. Christiansen (53750) as separate agent records with no alias crosswalk.",
+  "target_verbatim_date": "No verbatim date data",
+  "target_database_date_interval": "1700-01-01 to 2013-12-31; generic database interval, not a collection date",
+  "target_verbatim_field_number": "No structured field-number value; 135-c is embedded in verbatim locality.",
+  "target_media_counts": {
+    "shows": 0,
+    "ledger": 0,
+    "documents": 0
+  },
+  "target_georeference": {
+    "latitude": 35.0,
+    "longitude": 38.0,
+    "uncertainty_m": 462859,
+    "method": "GEOLocate",
+    "no_georeference_reason": "UNABLE TO BE LOCATED",
+    "interpretation": "Not suitable for point-level locality assignment or candidate-site linkage."
+  },
+  "agent_24172_formicidae_records": 18,
+  "agent_53750_formicidae_records": 82,
+  "separate_235b_groups": [
+    {
+      "taxon": "Monomorium venustum",
+      "records": 3,
+      "event_id": 1586849,
+      "locality_id": 1335107,
+      "agent_id": 24172
+    },
+    {
+      "taxon": "Tetramorium caespitum",
+      "records": 11,
+      "event_id": 1289275,
+      "locality_id": 1193178,
+      "agent_id": 53750,
+      "image_verified_record": "MCZ Ent 543980"
+    }
+  ],
+  "235f_context": {
+    "record": "MCZ Ent 843668",
+    "event_id": 1591419,
+    "locality_id": 1336981,
+    "date": "1953-04-07 to 1953-04-10",
+    "agent_id": 24172
+  },
+  "235c_literature_context": {
+    "source": "Hoberlandt 1983, p.103",
+    "taxon": "Patapius spinosus",
+    "count": "18 males + 27 females",
+    "date": "1953-04-07 to 1953-04-10",
+    "relation_to_235f": "Strong date/locality/initials match; separate taxon and no specimen-level bridge."
+  },
+  "upstream_manifest_files_audited": 292,
+  "upstream_manifest_failures": 0,
+  "phase56_media_records_audited": 19,
+  "first_pass_internal_id_error": "Detected and quarantined. Initial numeric fallback confused catalogue numbers with internal collection_object_id values; first-pass responses were preserved in INVALID_INTERNAL_ID_FIRST_PASS and excluded. Corrected calls use autocomplete result field id.",
+  "external_contact_sent": false,
+  "changes": {
+    "coordinates": false,
+    "taxonomic_identifications": false,
+    "candidate_site_links": false,
+    "priority_ranking": false,
+    "field_authorisation": false,
+    "previous_phases_modified": false
+  },
+  "phase56_manifest_entries_expected": 314,
+  "phase56_manifest_failures_expected": 0
+}

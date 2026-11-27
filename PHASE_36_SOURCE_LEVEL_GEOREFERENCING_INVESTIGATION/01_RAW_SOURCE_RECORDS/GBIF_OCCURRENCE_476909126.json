@@ -1,0 +1,286 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/476909126",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:27.123487+00:00",
+  "data": {
+    "key": 476909126,
+    "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+    "publishingOrgKey": "b4640710-8e03-11d8-b956-b8a03c50a862",
+    "networkKeys": [
+      "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+      "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+    ],
+    "installationKey": "b0f5183c-5ed0-47f4-b75f-65e0c1036cb5",
+    "hostingOrganizationKey": "b4640710-8e03-11d8-b956-b8a03c50a862",
+    "publishingCountry": "US",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-31T18:54:24.430+00:00",
+    "lastParsed": "2026-11-05T14:14:52.159+00:00",
+    "crawlId": 745,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Chondrula flocieni",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "type ID",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "717929"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "Bgt.",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Chondrula flocieni",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "Type Publication",
+          "http://rs.tdwg.org/dwc/terms/identifiedBy": "Bgt.",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "74339132018297839[type status needs research]",
+          "http://rs.tdwg.org/dwc/terms/identificationReferences": "Pallary, P. 1929. Premiére addition a la faune malacologie de la Syrie. Bulletin de L'Institut D'Egypte 12:1–43.",
+          "http://rs.tdwg.org/dwc/terms/dateIdentified": "1929",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "[type status needs research]",
+          "http://rs.tdwg.org/dwc/terms/phylum": "Mollusca"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "individualCount": 2,
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "VC3F8",
+          "name": "Chondrula florieni Pallary, 1929",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Pallary, 1929",
+          "genericName": "Chondrula",
+          "specificEpithet": "florieni",
+          "formattedName": "<i>Chondrula</i> <i>florieni</i> Pallary, 1929"
+        },
+        "acceptedUsage": {
+          "key": "VC3F8",
+          "name": "Chondrula florieni Pallary, 1929",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Pallary, 1929",
+          "genericName": "Chondrula",
+          "specificEpithet": "florieni",
+          "formattedName": "<i>Chondrula</i> <i>florieni</i> Pallary, 1929"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "M2L",
+            "name": "Mollusca",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "7NF3Y",
+            "name": "Gastropoda",
+            "rank": "CLASS"
+          },
+          {
+            "key": "7NVXJ",
+            "name": "Heterobranchia",
+            "rank": "SUBCLASS"
+          },
+          {
+            "key": "CFV7Q",
+            "name": "Euthyneura",
+            "rank": "INFRACLASS"
+          },
+          {
+            "key": "7VBDS",
+            "name": "Tectipleura",
+            "rank": "SUBTERCLASS"
+          },
+          {
+            "key": "7NVXY",
+            "name": "Eupulmonata",
+            "rank": "SUPERORDER"
+          },
+          {
+            "key": "7NW2G",
+            "name": "Pupilloidei",
+            "rank": "INFRAORDER"
+          },
+          {
+            "key": "7NYDJ",
+            "name": "Chondrulini",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "7NZCN",
+            "name": "Chondrula",
+            "rank": "GENUS"
+          },
+          {
+            "key": "VC3F8",
+            "name": "Chondrula florieni",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_FUZZY"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2297509",
+          "name": "Chondrula H.Beck, 1837",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "H.Beck, 1837",
+          "formattedName": "<i>Chondrula</i> H.Beck, 1837"
+        },
+        "acceptedUsage": {
+          "key": "2297509",
+          "name": "Chondrula H.Beck, 1837",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "H.Beck, 1837",
+          "formattedName": "<i>Chondrula</i> H.Beck, 1837"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "52",
+            "name": "Mollusca",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "225",
+            "name": "Gastropoda",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1456",
+            "name": "Stylommatophora",
+            "rank": "ORDER"
+          },
+          {
+            "key": "2297508",
+            "name": "Enidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2297509",
+            "name": "Chondrula",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      }
+    },
+    "taxonKey": 2297509,
+    "kingdomKey": 1,
+    "phylumKey": 52,
+    "classKey": 225,
+    "orderKey": 1456,
+    "familyKey": 2297508,
+    "genusKey": 2297509,
+    "acceptedTaxonKey": 2297509,
+    "scientificName": "Chondrula H.Beck, 1837",
+    "scientificNameAuthorship": "H.Beck, 1837",
+    "acceptedScientificName": "Chondrula H.Beck, 1837",
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "order": "Stylommatophora",
+    "family": "Enidae",
+    "genus": "Chondrula",
+    "taxonRank": "GENUS",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.51253,
+    "decimalLongitude": 36.27802,
+    "coordinatePrecision": 1e-05,
+    "coordinateUncertaintyInMeters": 9004.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "higherGeography": "Asia: Syria",
+    "georeferencedBy": "Jeremy Kisala",
+    "issues": [
+      "TAXON_MATCH_FUZZY",
+      "INSTITUTION_MATCH_FUZZY",
+      "COLLECTION_MATCH_FUZZY"
+    ],
+    "modified": "2024-12-20T16:14:13.000+00:00",
+    "lastInterpreted": "2026-11-05T14:14:52.159+00:00",
+    "references": "http://mczbase.mcz.harvard.edu/guid/MCZ:Mala:171075",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "MCZ:Mala:171075"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "1cfca87c-083e-4d67-8e60-cb7d311f6058",
+    "collectionKey": "66df5945-b2fd-4136-8566-1d085c3213fe",
+    "isInCluster": false,
+    "otherCatalogNumbers": "malacology accession number=1390",
+    "recordedBy": "Paul Pallary",
+    "preparations": "shell (dry)",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Gastropoda",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "rightsHolder": "President and Fellows of Harvard College",
+    "identifier": "MCZ:Mala:171075",
+    "institutionID": "b4640710-8e03-11d8-b956-b8a03c50a862",
+    "nomenclaturalCode": "ICZN",
+    "verbatimEventDate": "[no verbatim date data]",
+    "http://unknown.org/crawl_attempt": "746",
+    "georeferenceProtocol": "GEOLocate",
+    "georeferenceVerificationStatus": "verified by MCZ collection",
+    "locality": "Damascus",
+    "verbatimCoordinateSystem": "decimal degrees",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Mala",
+    "verbatimLocality": "Syria, Damascus",
+    "gbifID": "476909126",
+    "occurrenceID": "MCZ:Mala:171075",
+    "catalogNumber": "171075",
+    "disposition": "in collection",
+    "institutionCode": "MCZ",
+    "ownerInstitutionCode": "Museum of Comparative Zoology, Harvard University",
+    "identificationRemarks": "Entered from ledger.",
+    "higherClassification": "Animalia Mollusca Gastropoda Heterobranchia Stylommatophora Orthurethra Enoidea Enidae Chondrula flocieni",
+    "georeferenceSources": "GEOLocate"
+  }
+}

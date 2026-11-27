@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="a047bcd9-ab65-4e3f-b07a-c830c7af1072"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.11646/zootaxa.4535.1.1</alternateIdentifier>
+        <alternateIdentifier>27727</alternateIdentifier>
+        <alternateIdentifier>a047bcd9-ab65-4e3f-b07a-c830c7af1072</alternateIdentifier>
+        <alternateIdentifier>10.15468/x8gdrc</alternateIdentifier>
+        <alternateIdentifier>ABE9DB1F-7378-4571-90C4-A3FDB66527F3</alternateIdentifier>
+        <alternateIdentifier>FF8275601F38FFF1711CFFFCFFABFF93</alternateIdentifier>
+        <title>Review of the genus Cobitis in the Middle East, with the description of eight new species (Teleostei: Cobitidae)</title>
+        <creator>
+            <individualName>
+                <givenName>Jörg</givenName>
+                <surName>Freyhof</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Esra</givenName>
+                <surName>Bayçelebi</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Matthias</givenName>
+                <surName>Geiger</surName>
+            </individualName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>plazi</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Magnolia Press</organizationName>
+            <address>
+                <deliveryPoint>St. Lukes 1346</deliveryPoint>
+                <city>Auckland</city>
+                <country>NEW_ZEALAND</country>
+            </address>
+            <electronicMailAddress>magnolia@mapress.com</electronicMailAddress>
+            <onlineUrl>https://www.mapress.com/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2018-12-21
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Freyhof, Jörg, Bayçelebi, Esra, Geiger, Matthias (2018): Review of the genus Cobitis in the Middle East, with the description of eight new species (Teleostei: Cobitidae). Zootaxa 4535 (1): 1-75, DOI: 10.11646/zootaxa.4535.1.1</para><para>Abstract</para><para>The diversity of Cobitis in the Middle East is reviewed, resulting in the recognition of 30 species, of which eight are described herein as new. Two species, C. amphilekta and C. kellei, seem to be extinct. Hypotheses on species-level diversity derived from distance and Poisson tree process analyses of DNA barcode data are tested against morphometric and morphological characters including colour patterns. For species pairs separated by small K2P distances in COI sequence data we follow a practitioner-oriented diagnostic species concept, in which we recognise species only if differentiated morphologically (including by colour pattern). For all 30 species we provide diagnoses and identification keys. Cobitis afifeae, new species, from the Büyük Menderes River drainage in the Aegean Sea basin, is distinguished by having two laminae circularis in the male, a row of blotches below Z4, a small, roundish or comma-shaped black spot at the upper caudal-fin base, and elevated mental lobes. Cobitis aliyeae, new species, from the lower Seyhan and Ceyhan River drainages, is distinguished by having two laminae circularis in the male, the blotches in Z2 and Z4 anterior to the dorsal-fin origin usually well separated from each other, and the pigmentation in Z1 well distinguished from the pigmentation in Z2. Cobiti s anabelae, new species, from the lower Orontes River drainage, is distinguished by having two laminae circularis in the male, the pigmentation in Z2 formed by small, brown spots, always much smaller than blotches in Z3, much smaller than the pupil diameter, Z2 and Z3 well separated, and no pigmentation below Z4. Cobitis erkakanae, new species, from the Gölbasi Lakes, adjacent to the Ceyhan River drainage, is distinguished by having two laminae circularis in the male, no blotches below Z4, the blotches in Z2 and Z4 being horizontally elongated and often fused with adjacent ones, and the caudal fin with 4–6 wide, regularly-shaped, brown bands. Cobitis emrei, new species, from the Lake Sapanca basin is di- stinguished by having one lamina circularis in the male, a large black spot at the upper caudal-fin base, and Z3 fully covered by very small spots forming a sand-like pattern. Cobitis joergbohleni, new species, from the Sultan marshes in Central Anatolia is distinguished by having two laminae circularis in the male, and the flank colour pattern being completely disorganised, not following the Gambetta zones. Cobitis pirii, new species, from the endorheic Lake Eğirdir basin and the Mediterranean Aksu and Köprü Rivers, is distinguished by having two laminae circularis in the male, a simple external part of the suborbital spine and two distinct rows of small blotches in Z4, one along the lateral midline and one distinctly below. Cobitis troasensis, new species, from the Tuzla River drainage, is distinguished by having one lamina circularis in the male and 25–36 small, comma-shaped brown blotches in Z4. A lectotype is designated for Cobitis battalgilae. As First Revisers, priority is given to Cobitis fahireae over C. kurui. Cobitis damlae and C. kurui are treated as synonyms of C. fahireae. Cobitis strumicae and C. taenia are recorded for the first time from Anatolia and C. saniae is newly documented from the Black Sea basin in Georgia. The Poisson tree process analysis of COI data proposed 31 groups, most of which could be distinguished by morphological characters. Cobitis troasensis is described based on morphological data alone.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Middle East</keyword>
+            <keyword>Taxonomy</keyword>
+            <keyword>Freshwater fish</keyword>
+            <keyword>Cytochrome oxidase I</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/FF8275601F38FFF1711CFFFCFFABFF93</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/FF8275601F38FFF1711CFFFCFFABFF93.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:19Z</dateStamp>
+                <citation>Freyhof J, Bayçelebi E, Geiger M, plazi (2018). Review of the genus Cobitis in the Middle East, with the description of eight new species (Teleostei: Cobitidae). Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.11646/zootaxa.4535.1.1 accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

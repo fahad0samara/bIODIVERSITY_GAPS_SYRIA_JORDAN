@@ -1,0 +1,54 @@
+{
+  "phase": 53,
+  "title": "Harvard DRS Digitized Specimen Ledger Search",
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "execution_date": "2026-11-26",
+  "target_specimens": [
+    "MCZ Ent 843621",
+    "MCZ Ent 843622",
+    "MCZ Ent 843623",
+    "MCZ Ent 843624",
+    "MCZ Ent 843625",
+    "MCZ Ent 843626"
+  ],
+  "public_endpoint_probes": 11,
+  "public_fts_focused_pages": 33,
+  "public_fts_focused_queries": 11,
+  "public_fts_focused_hits_in_returned_pages": 323,
+  "catalogue_and_locality_queries": 13,
+  "catalogue_and_locality_hits_in_returned_pages": 76,
+  "exact_catalogue_queries": {
+    "843621": "1 unrelated OCR hit",
+    "843622": "0 hits",
+    "843623": "1 unrelated OCR hit",
+    "843624": "1 unrelated OCR hit",
+    "843625": "5 unrelated OCR hits",
+    "843626": "5 unrelated OCR hits",
+    "543980": "3 unrelated OCR hits"
+  },
+  "key_discoveries": [
+    "Harvard FTS is publicly reachable and searches indexed full text for Harvard Library Viewer content.",
+    "An MCZ-held 1975 mammal review mentions Ataibe among scattered Syrian localities for Hemiechinus auritus; locality context only.",
+    "An MCZ Bulletin indexed passage (vol.122, p.228) identifies Dr. Kenneth Christiansen as collecting in NW Tripoli Province and Latakia, Syria, in July/August 1952 and 1953 at 800 m.",
+    "BHL identifies Kenneth Allen Christiansen (1924-) and his regional Collembola work based on over 100 localities in Lebanon and Western Syria."
+  ],
+  "unresolved": [
+    "No original label, ledger page, specimen-specific source image, exact collection date, or precise locality for MCZ Ent 843621-843626 was recovered.",
+    "No evidence directly links the six 135-c Monomorium records to separate 235-b MCZ Ent 543980 or Hoberlandt's 235-c Patapius spinosus series.",
+    "Harvard DRS viewer and HOLLIS search interfaces returned HTTP 202 with zero-byte bodies; legacy DRS2 searchMetadata route returned 404.",
+    "Exact catalogue-number hits in FTS were OCR false positives, not specimen evidence."
+  ],
+  "initial_diagnostic_run": "First focused FTS run stopped after 14 of 16 planned queries due to Windows cp1252 console encoding of a macron; corrected 11-query/33-page follow-up completed and saved JSON, CSV and HTML evidence.",
+  "no_changes": {
+    "specimen_taxonomy": true,
+    "locality_adjudication": true,
+    "coordinates": true,
+    "candidate_site_links": true,
+    "priority_ranking": true,
+    "field_authorization": true,
+    "external_contact_sent": false
+  },
+  "upstream_manifest_files_expected": 84,
+  "upstream_manifest_files_audited": 84,
+  "upstream_manifest_failures": 0
+}

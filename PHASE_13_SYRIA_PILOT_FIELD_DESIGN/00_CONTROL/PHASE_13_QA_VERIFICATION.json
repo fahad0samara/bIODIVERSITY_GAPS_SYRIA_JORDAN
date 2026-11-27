@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "hexagons": 2289,
+  "primary_candidates": 30,
+  "reserve_candidates": 27,
+  "strata": 23,
+  "unique_primary_cells": 30,
+  "upstream_integrity_before": {
+    "09_SOURCE_AND_SPATIAL_EFFECTS": {
+      "files": 12,
+      "verified": 12,
+      "all_match": true
+    },
+    "10_ENVIRONMENTAL_REPRESENTATION_GAPS": {
+      "files": 15,
+      "verified": 15,
+      "all_match": true
+    },
+    "11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE": {
+      "files": 15,
+      "verified": 15,
+      "all_match": true
+    }
+  },
+  "upstream_integrity_after": {
+    "09_SOURCE_AND_SPATIAL_EFFECTS": {
+      "files": 12,
+      "verified": 12,
+      "all_match": true
+    },
+    "10_ENVIRONMENTAL_REPRESENTATION_GAPS": {
+      "files": 15,
+      "verified": 15,
+      "all_match": true
+    },
+    "11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE": {
+      "files": 15,
+      "verified": 15,
+      "all_match": true
+    }
+  },
+  "checks": {
+    "exactly_30_primary": true,
+    "all_strata_represented": true,
+    "upstream_manifests_intact": true
+  }
+}

@@ -1,0 +1,35 @@
+Continent:
+Central America
+Country:
+Honduras
+State/Province:
+Yoro
+Specimens with same Higher Geography
+Specimens from the same Locality
+Specimens from the same Collecting Event
+Specific Locality:
+Subirana
+Verbatim Locality:
+Honduras:  Subirana / Dept. of Yoro, Honduras:  2800 FT. / see special locality file
+Elevation:
+2800 ft
+Locality Remarks:
+See special locality file.
+Georeference:
+15.2000000°, -87.450000°
+(Error radius: 3036m)
+By:
+John Mewherter
+on 2021-03-19 (Source: GEOLocate)
+Datum:
+WGS84
+Coordinates Entered As:
+decimal degrees
+Collecting Source:
+wild caught
+Began Date / Ended Date:
+1933-01-01 / 1933-12-31
+Verbatim Date:
+11//1933
+Collector:
+Raymond E. Stadelman

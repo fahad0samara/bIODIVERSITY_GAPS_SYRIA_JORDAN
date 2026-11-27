@@ -1,0 +1,87 @@
+{
+  "phase": 51,
+  "algorithm": "SHA-256",
+  "file_count": 16,
+  "files": [
+    {
+      "path": "00_CONTROL\\finalize_phase51.py",
+      "size_bytes": 5835,
+      "sha256": "ddc7aa1fc190fe91e510f93af2fa44123ba29d6cd3f24e4fed50841af87f81bf"
+    },
+    {
+      "path": "00_CONTROL\\search_hollis_archives.py",
+      "size_bytes": 2233,
+      "sha256": "5a197bdea8b46e22396cafd2b3af6ed1b7f2133c1a80a930bed8ed30ba919a25"
+    },
+    {
+      "path": "01_HOLLIS_SEARCH\\christiansen.html",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "01_HOLLIS_SEARCH\\christiansen.txt",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "01_HOLLIS_SEARCH\\entomology.html",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "01_HOLLIS_SEARCH\\entomology.txt",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "01_HOLLIS_SEARCH\\field_notes.html",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "01_HOLLIS_SEARCH\\field_notes.txt",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "01_HOLLIS_SEARCH\\repository.html",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "01_HOLLIS_SEARCH\\repository.txt",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "01_HOLLIS_SEARCH\\specimen_ledger.html",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "01_HOLLIS_SEARCH\\specimen_ledger.txt",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "02_LIBRARY_COLLECTIONS\\PHASE51_REPOSITORY_PROFILE.json",
+      "size_bytes": 1037,
+      "sha256": "3594725c280fc4356a21cb03e6ae07af978f5f8a5406c420eb88ce0cc40e41da"
+    },
+    {
+      "path": "03_REPORTS\\PHASE51_FINAL_QA.json",
+      "size_bytes": 563,
+      "sha256": "28ba9e54029db803a204a9fb7920f7715fae9aa54a18c9f728f02ae105a829ca"
+    },
+    {
+      "path": "03_REPORTS\\PHASE51_HOLLIS_SEARCH_RESULTS.json",
+      "size_bytes": 2159,
+      "sha256": "0b9f8ee09546a9486f2c1f03fbf5db7512f33d2075045309af75fdadd3a3d8cc"
+    },
+    {
+      "path": "03_REPORTS\\PHASE_51_REPORT.md",
+      "size_bytes": 2888,
+      "sha256": "3c73f508dd583ba03027b054abbb27c74b4d656f05d0edcd3be74f4d7017f4df"
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/6353564404",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:50.959300+00:00",
+  "data": {
+    "key": 6353564404,
+    "datasetKey": "5ec402f8-fc72-41e0-bc29-8451d920db3c",
+    "publishingOrgKey": "be281c7f-7c79-4152-886d-306804ad4d8c",
+    "installationKey": "17a83780-3060-4851-9d6f-029d5fcb81c9",
+    "hostingOrganizationKey": "fbca90e3-8aed-48b1-84e3-369afbd000ce",
+    "publishingCountry": "IE",
+    "protocol": "EML",
+    "lastCrawled": "2026-11-25T20:44:38.411+00:00",
+    "lastParsed": "2026-11-25T20:46:33.673+00:00",
+    "crawlId": 120,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Legousia pentagonia Thell.",
+          "http://rs.tdwg.org/dwc/terms/family": "Campanulaceae",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "current",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "3A91844A-E7FA-4C5F-924A-A7ABCFF71BA4"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "3SXFG",
+          "name": "Legousia pentagonia (L.) Thell.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) Thell.",
+          "genericName": "Legousia",
+          "specificEpithet": "pentagonia",
+          "formattedName": "<i>Legousia</i> <i>pentagonia</i> (L.) Thell."
+        },
+        "acceptedUsage": {
+          "key": "8YDRF",
+          "name": "Legousia speculum-veneris subsp. pentagonia (L.) Wahlsteen",
+          "rank": "SUBSPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) Wahlsteen",
+          "genericName": "Legousia",
+          "specificEpithet": "speculum-veneris",
+          "infraspecificEpithet": "pentagonia",
+          "formattedName": "<i>Legousia</i> <i>speculum-veneris</i> subsp. <i>pentagonia</i> (L.) Wahlsteen"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "ST",
+            "name": "Asterales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "LZZSM",
+            "name": "Campanulaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "V5BF3",
+            "name": "Campanuloideae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "V5NY9",
+            "name": "Campanuleae",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "8VYRS",
+            "name": "Legousia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "3SXFN",
+            "name": "Legousia speculum-veneris",
+            "rank": "SPECIES"
+          },
+          {
+            "key": "8YDRF",
+            "name": "Legousia speculum-veneris pentagonia",
+            "rank": "SUBSPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "SCIENTIFIC_NAME_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "3158779",
+          "name": "Legousia pentagonia (L.) Thell.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) Thell.",
+          "genericName": "Legousia",
+          "specificEpithet": "pentagonia",
+          "formattedName": "<i>Legousia</i> <i>pentagonia</i> (L.) Thell."
+        },
+        "acceptedUsage": {
+          "key": "3158779",
+          "name": "Legousia pentagonia (L.) Thell.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) Thell.",
+          "genericName": "Legousia",
+          "specificEpithet": "pentagonia",
+          "formattedName": "<i>Legousia</i> <i>pentagonia</i> (L.) Thell."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "414",
+            "name": "Asterales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "8801",
+            "name": "Campanulaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3158769",
+            "name": "Legousia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "3158779",
+            "name": "Legousia pentagonia",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "SCIENTIFIC_NAME_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 3158779,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 414,
+    "familyKey": 8801,
+    "genusKey": 3158769,
+    "speciesKey": 3158779,
+    "acceptedTaxonKey": 3158779,
+    "scientificName": "Legousia pentagonia (L.) Thell.",
+    "scientificNameAuthorship": "(L.) Thell.",
+    "acceptedScientificName": "Legousia pentagonia (L.) Thell.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Asterales",
+    "family": "Campanulaceae",
+    "genus": "Legousia",
+    "species": "Legousia pentagonia",
+    "genericName": "Legousia",
+    "specificEpithet": "pentagonia",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.51307,
+    "decimalLongitude": 36.30958,
+    "coordinateUncertaintyInMeters": 23160.0,
+    "continent": "ASIA",
+    "stateProvince": "Damascus Governorate",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "higherGeography": "Asia|Middle East|Syria",
+    "year": 1855,
+    "month": 6,
+    "day": 2,
+    "eventDate": "1855-06-02",
+    "startDayOfYear": 153,
+    "endDayOfYear": 153,
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "SCIENTIFIC_NAME_ID_NOT_FOUND"
+    ],
+    "modified": "2026-10-31T13:28:13.000+00:00",
+    "lastInterpreted": "2026-11-25T20:46:33.673+00:00",
+    "references": "https://data.tcdherbarium.org/TCD0131925",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "7BFAA990-88A8-407F-8F67-696A90175763"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "identifier": "https://iiif.tcdherbarium.org/TCD0131925.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "fe0e0214-7806-44f6-b9da-c2d3212dcf71",
+    "collectionKey": "6c9e21de-37d9-4f86-b326-e237637cf936",
+    "isInCluster": true,
+    "recordedBy": "Kotschy, C.G.T.",
+    "preparations": "Herbarium Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [
+      {
+        "type": "WIKIDATA",
+        "value": "http://www.wikidata.org/entity/Q113299"
+      }
+    ],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "associatedOccurrences": "on the same sheet: https://data.tcdherbarium.org/TCD0131926 | on the same sheet: https://data.tcdherbarium.org/TCD0131927",
+    "identifier": "7BFAA990-88A8-407F-8F67-696A90175763",
+    "recordNumber": "12",
+    "eventID": "939E7197-74F7-4BA1-8666-E3F1871A65A2",
+    "acceptedNameUsage": "Legousia pentagonia Thell.",
+    "institutionID": "https://scientific-collections.gbif.org/institution/fe0e0214-7806-44f6-b9da-c2d3212dcf71",
+    "scientificNameID": "https://list.worldfloraonline.org/wfo-0000814821",
+    "nomenclaturalCode": "ICN",
+    "verbatimEventDate": "02 June 1855",
+    "http://unknown.org/crawl_attempt": "120",
+    "georeferenceProtocol": "Georeferenced from the locality description",
+    "locality": "Damascus",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "gbifID": "6353564404",
+    "occurrenceID": "7BFAA990-88A8-407F-8F67-696A90175763",
+    "type": "PhysicalObject",
+    "catalogNumber": "TCD0131925",
+    "locationRemarks": "In jugis saxis et argilla tectis copiose. alt. 6000 ped. (In the continuous rocks and clay roofs abundantly. Altitude 6000 feet.)",
+    "institutionCode": "TCD",
+    "locationID": "C30B808D-AF4E-458A-A08E-E6507519663F",
+    "namePublishedIn": "Vierteljahrsschr. Naturf. Ges. Zürich 46: 465 (1908)",
+    "ownerInstitutionCode": "TCD",
+    "collectionID": "https://scientific-collections.gbif.org/collection/6c9e21de-37d9-4f86-b326-e237637cf936",
+    "identificationID": "3A91844A-E7FA-4C5F-924A-A7ABCFF71BA4"
+  }
+}

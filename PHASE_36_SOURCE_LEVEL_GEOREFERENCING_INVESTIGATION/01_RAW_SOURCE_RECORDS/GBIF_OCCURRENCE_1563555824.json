@@ -1,0 +1,258 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/1563555824",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:50.649907+00:00",
+  "data": {
+    "key": 1563555824,
+    "datasetKey": "33795d9d-3f94-4b0e-a2f6-d3a03cfce7aa",
+    "publishingOrgKey": "a3c228d0-3110-11db-abb8-b8a03c50a862",
+    "installationKey": "c4e83f8a-f24c-4573-a197-f085ca242917",
+    "hostingOrganizationKey": "64795dcb-ad74-41b3-95e5-cc52ba754776",
+    "publishingCountry": "ZZ",
+    "protocol": "EML",
+    "lastCrawled": "2026-11-25T20:11:40.065+00:00",
+    "lastParsed": "2026-11-25T20:15:52.854+00:00",
+    "crawlId": 432,
+    "extensions": {
+      "http://purl.org/germplasm/germplasmTerm#GermplasmAccession": [
+        {
+          "http://purl.org/germplasm/germplasmTerm#collectingInstituteID": "ITAl001|SYR0004|GBR0003",
+          "http://purl.org/germplasm/germplasmTerm#biologicalStatus": "999|cultivated",
+          "http://purl.org/germplasm/germplasmTerm#germplasmID": "urn:uuid:78ee83dc-0f82-4ed8-9f13-9e66e41bc400"
+        }
+      ]
+    },
+    "basisOfRecord": "LIVING_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "4YC6L",
+          "name": "Sorghum bicolor (L.) Moench",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) Moench",
+          "genericName": "Sorghum",
+          "specificEpithet": "bicolor",
+          "formattedName": "<i>Sorghum</i> <i>bicolor</i> (L.) Moench"
+        },
+        "acceptedUsage": {
+          "key": "4YC6L",
+          "name": "Sorghum bicolor (L.) Moench",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) Moench",
+          "genericName": "Sorghum",
+          "specificEpithet": "bicolor",
+          "formattedName": "<i>Sorghum</i> <i>bicolor</i> (L.) Moench"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2L",
+            "name": "Liliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "627VM",
+            "name": "Poales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "627FW",
+            "name": "Poaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "8W3NG",
+            "name": "Sorghum",
+            "rank": "GENUS"
+          },
+          {
+            "key": "4YC6L",
+            "name": "Sorghum bicolor",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2705181",
+          "name": "Sorghum bicolor (L.) Moench",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) Moench",
+          "genericName": "Sorghum",
+          "specificEpithet": "bicolor",
+          "formattedName": "<i>Sorghum</i> <i>bicolor</i> (L.) Moench"
+        },
+        "acceptedUsage": {
+          "key": "2705181",
+          "name": "Sorghum bicolor (L.) Moench",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) Moench",
+          "genericName": "Sorghum",
+          "specificEpithet": "bicolor",
+          "formattedName": "<i>Sorghum</i> <i>bicolor</i> (L.) Moench"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "196",
+            "name": "Liliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1369",
+            "name": "Poales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "3073",
+            "name": "Poaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2705180",
+            "name": "Sorghum",
+            "rank": "GENUS"
+          },
+          {
+            "key": "2705181",
+            "name": "Sorghum bicolor",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 2705181,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 196,
+    "orderKey": 1369,
+    "familyKey": 3073,
+    "genusKey": 2705180,
+    "speciesKey": 2705181,
+    "acceptedTaxonKey": 2705181,
+    "scientificName": "Sorghum bicolor (L.) Moench",
+    "scientificNameAuthorship": "(L.) Moench",
+    "acceptedScientificName": "Sorghum bicolor (L.) Moench",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Poales",
+    "family": "Poaceae",
+    "genus": "Sorghum",
+    "species": "Sorghum bicolor",
+    "genericName": "Sorghum",
+    "specificEpithet": "bicolor",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.515064,
+    "decimalLongitude": 36.291618,
+    "coordinateUncertaintyInMeters": 9664.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "higherGeography": "Southwest Asia",
+    "year": 1985,
+    "month": 7,
+    "eventDate": "1985-07",
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "RECORDED_DATE_INVALID",
+      "INSTITUTION_MATCH_NONE"
+    ],
+    "lastInterpreted": "2026-11-25T20:15:52.854+00:00",
+    "references": "http://bioversity.github.io/geosite/index.html?NEW_ID_SAMPLE=4617",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "organismQuantity": 1.0,
+    "organismQuantityType": "samples",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "urn:uuid:78ee83dc-0f82-4ed8-9f13-9e66e41bc400"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetName": "Collecting Mission for Horticultural Crops in Syria",
+    "recordedBy": "ITAl001|SYR0004|GBR0003",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Liliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "identifier": "urn:uuid:78ee83dc-0f82-4ed8-9f13-9e66e41bc400",
+    "eventID": "CN334A1",
+    "verbatimEventDate": "1985/07",
+    "http://unknown.org/crawl_attempt": "432",
+    "locality": "Damascus",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "fieldNumber": "CN334A1",
+    "eventRemarks": "Partial passport data from GRIN DB, GBR0006 (EURISCO) and Collecting Form",
+    "gbifID": "1563555824",
+    "occurrenceID": "urn:uuid:78ee83dc-0f82-4ed8-9f13-9e66e41bc400",
+    "type": "Event",
+    "higherGeographyID": "SWA",
+    "catalogNumber": "4617",
+    "institutionCode": "ITAl001|SYR0004|GBR0003",
+    "parentEventID": "CN334",
+    "georeferenceSources": "BioGeomancer"
+  }
+}

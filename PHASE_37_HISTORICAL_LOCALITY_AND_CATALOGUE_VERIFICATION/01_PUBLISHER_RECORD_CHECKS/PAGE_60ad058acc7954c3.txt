@@ -1,0 +1,6 @@
+URL: http://mczbase.mcz.harvard.edu/guid/MCZ:Ent:543987
+FINAL: https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:543987
+HTTP: 403
+TITLE: MCZbase
+
+ MCZbase Loading specimen record… Please enable JavaScript to view MCZbase specimen records. 

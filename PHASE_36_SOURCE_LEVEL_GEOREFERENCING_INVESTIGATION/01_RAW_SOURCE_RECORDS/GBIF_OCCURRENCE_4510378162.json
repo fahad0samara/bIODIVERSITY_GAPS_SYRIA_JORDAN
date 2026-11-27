@@ -1,0 +1,478 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/4510378162",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:42.770806+00:00",
+  "data": {
+    "key": 4510378162,
+    "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+    "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "datasetCategory": [
+      "CitizenScience"
+    ],
+    "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+    "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "publishingCountry": "GB",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-19T00:42:59.795+00:00",
+    "lastParsed": "2026-11-19T21:11:47.052+00:00",
+    "crawlId": 615,
+    "projectId": "https://www.inaturalist.org/projects/nectaring-plants-of-lepidoptera-in-the-middle-east|https://www.inaturalist.org/projects/io-database",
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/440005819/original.jpeg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/440005819",
+          "http://purl.org/dc/terms/rightsHolder": "Ziad Aleissa",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "440005819",
+          "http://purl.org/dc/terms/creator": "Ziad Aleissa",
+          "http://purl.org/dc/terms/created": "2023-10-13T11:10:46Z",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/440005836/original.jpeg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/440005836",
+          "http://purl.org/dc/terms/rightsHolder": "Ziad Aleissa",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "440005836",
+          "http://purl.org/dc/terms/creator": "Ziad Aleissa",
+          "http://purl.org/dc/terms/created": "2023-10-13T11:10:46Z",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/345177827/original.jpeg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/345177827",
+          "http://purl.org/dc/terms/rightsHolder": "Ziad Aleissa",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "345177827",
+          "http://purl.org/dc/terms/creator": "Ziad Aleissa",
+          "http://purl.org/dc/terms/created": "2023-10-15T10:41:33-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/345177833/original.jpeg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/345177833",
+          "http://purl.org/dc/terms/rightsHolder": "Ziad Aleissa",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "345177833",
+          "http://purl.org/dc/terms/creator": "Ziad Aleissa",
+          "http://purl.org/dc/terms/created": "2023-10-13T11:10:46Z",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/440005858/original.jpeg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/440005858",
+          "http://purl.org/dc/terms/rightsHolder": "Ziad Aleissa",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "440005858",
+          "http://purl.org/dc/terms/creator": "Ziad Aleissa",
+          "http://purl.org/dc/terms/created": "2024-09-13T13:31:32-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/440005885/original.jpeg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/440005885",
+          "http://purl.org/dc/terms/rightsHolder": "Ziad Aleissa",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "440005885",
+          "http://purl.org/dc/terms/creator": "Ziad Aleissa",
+          "http://purl.org/dc/terms/created": "2024-09-22T23:46:08-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/440005920/original.jpeg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/440005920",
+          "http://purl.org/dc/terms/rightsHolder": "Ziad Aleissa",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "440005920",
+          "http://purl.org/dc/terms/creator": "Ziad Aleissa",
+          "http://purl.org/dc/terms/created": "2024-09-19T12:11:53-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/345177853/original.jpeg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/345177853",
+          "http://purl.org/dc/terms/rightsHolder": "Ziad Aleissa",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "345177853",
+          "http://purl.org/dc/terms/creator": "Ziad Aleissa",
+          "http://purl.org/dc/terms/created": "2023-10-18T13:01:50-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/440005948/original.jpeg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/440005948",
+          "http://purl.org/dc/terms/rightsHolder": "Ziad Aleissa",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "440005948",
+          "http://purl.org/dc/terms/creator": "Ziad Aleissa",
+          "http://purl.org/dc/terms/created": "2024-09-22T23:45:12-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "6TLXW",
+          "name": "Papilio demoleus Linnaeus, 1758",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Linnaeus, 1758",
+          "genericName": "Papilio",
+          "specificEpithet": "demoleus",
+          "formattedName": "<i>Papilio</i> <i>demoleus</i> Linnaeus, 1758"
+        },
+        "acceptedUsage": {
+          "key": "6TLXW",
+          "name": "Papilio demoleus Linnaeus, 1758",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Linnaeus, 1758",
+          "genericName": "Papilio",
+          "specificEpithet": "demoleus",
+          "formattedName": "<i>Papilio</i> <i>demoleus</i> Linnaeus, 1758"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "B6L67",
+            "name": "Lepidoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "5G9",
+            "name": "Papilionoidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "DX5",
+            "name": "Papilionidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "6DFM",
+            "name": "Papilio",
+            "rank": "GENUS"
+          },
+          {
+            "key": "6TLXW",
+            "name": "Papilio demoleus",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "1938069",
+          "name": "Papilio demoleus Linnaeus, 1758",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Linnaeus, 1758",
+          "genericName": "Papilio",
+          "specificEpithet": "demoleus",
+          "formattedName": "<i>Papilio</i> <i>demoleus</i> Linnaeus, 1758"
+        },
+        "acceptedUsage": {
+          "key": "1938069",
+          "name": "Papilio demoleus Linnaeus, 1758",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Linnaeus, 1758",
+          "genericName": "Papilio",
+          "specificEpithet": "demoleus",
+          "formattedName": "<i>Papilio</i> <i>demoleus</i> Linnaeus, 1758"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "797",
+            "name": "Lepidoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "9417",
+            "name": "Papilionidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "10175914",
+            "name": "Papilio",
+            "rank": "GENUS"
+          },
+          {
+            "key": "1938069",
+            "name": "Papilio demoleus",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 1938069,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 797,
+    "familyKey": 9417,
+    "genusKey": 10175914,
+    "speciesKey": 1938069,
+    "acceptedTaxonKey": 1938069,
+    "scientificName": "Papilio demoleus Linnaeus, 1758",
+    "scientificNameAuthorship": "Linnaeus, 1758",
+    "acceptedScientificName": "Papilio demoleus Linnaeus, 1758",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Lepidoptera",
+    "family": "Papilionidae",
+    "genus": "Papilio",
+    "species": "Papilio demoleus",
+    "genericName": "Papilio",
+    "specificEpithet": "demoleus",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "2024-01-08T14:22:57",
+    "decimalLatitude": 36.195546,
+    "decimalLongitude": 37.118299,
+    "coordinateUncertaintyInMeters": 39290.0,
+    "continent": "ASIA",
+    "stateProvince": "Aleppo",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.2_1",
+        "name": "Aleppo"
+      },
+      "level2": {
+        "gid": "SYR.2.6_1",
+        "name": "Jabal Sam'an"
+      }
+    },
+    "year": 2023,
+    "month": 10,
+    "day": 13,
+    "eventDate": "2023-10-13T14:10:46",
+    "startDayOfYear": 286,
+    "endDayOfYear": 286,
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_ID_NOT_FOUND"
+    ],
+    "modified": "2025-12-03T16:36:58.000+00:00",
+    "lastInterpreted": "2026-11-19T21:11:47.052+00:00",
+    "references": "https://www.inaturalist.org/observations/196108651",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "196108651"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/440005819",
+        "created": "2023-10-13T11:10:46.000+00:00",
+        "creator": "Ziad Aleissa",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ziad Aleissa",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/440005819/original.jpeg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/440005836",
+        "created": "2023-10-13T11:10:46.000+00:00",
+        "creator": "Ziad Aleissa",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ziad Aleissa",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/440005836/original.jpeg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/345177827",
+        "created": "2023-10-15T17:41:33.000+00:00",
+        "creator": "Ziad Aleissa",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ziad Aleissa",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/345177827/original.jpeg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/345177833",
+        "created": "2023-10-13T11:10:46.000+00:00",
+        "creator": "Ziad Aleissa",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ziad Aleissa",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/345177833/original.jpeg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/440005858",
+        "created": "2024-09-13T20:31:32.000+00:00",
+        "creator": "Ziad Aleissa",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ziad Aleissa",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/440005858/original.jpeg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/440005885",
+        "created": "2024-09-23T06:46:08.000+00:00",
+        "creator": "Ziad Aleissa",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ziad Aleissa",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/440005885/original.jpeg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/440005920",
+        "created": "2024-09-19T19:11:53.000+00:00",
+        "creator": "Ziad Aleissa",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ziad Aleissa",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/440005920/original.jpeg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/345177853",
+        "created": "2023-10-18T20:01:50.000+00:00",
+        "creator": "Ziad Aleissa",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ziad Aleissa",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/345177853/original.jpeg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/440005948",
+        "created": "2024-09-23T06:45:12.000+00:00",
+        "creator": "Ziad Aleissa",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ziad Aleissa",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/440005948/original.jpeg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetName": "iNaturalist research-grade observations",
+    "recordedBy": "Ziad Aleissa",
+    "identifiedBy": "stomlins701",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "rightsHolder": "Ziad Aleissa",
+    "identifier": "196108651",
+    "http://unknown.org/nick": "ziad89issa",
+    "verbatimEventDate": "2023-10-13 14:10:46",
+    "http://unknown.org/crawl_attempt": "616",
+    "http://unknown.org/status": "not_reviewed",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Observations",
+    "verbatimLocality": "Aleppo, SY",
+    "gbifID": "4510378162",
+    "occurrenceID": "https://www.inaturalist.org/observations/196108651",
+    "taxonID": "51583",
+    "http://unknown.org/captive_cultivated": "wild",
+    "catalogNumber": "196108651",
+    "institutionCode": "iNaturalist",
+    "eventTime": "14:10:46+03:00",
+    "identificationID": "441538227"
+  }
+}

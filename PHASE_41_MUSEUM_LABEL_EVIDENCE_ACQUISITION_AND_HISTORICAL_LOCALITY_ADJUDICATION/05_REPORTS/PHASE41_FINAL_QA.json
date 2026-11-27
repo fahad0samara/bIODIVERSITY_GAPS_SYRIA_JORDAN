@@ -1,0 +1,30 @@
+{
+  "phase": "41",
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "crosswalk_rows": 27,
+  "expected_crosswalk_rows": 27,
+  "gbif_api_success": 26,
+  "gbif_api_errors": 1,
+  "records_with_media": 13,
+  "media_items": 18,
+  "downloaded_images": 18,
+  "visually_reviewed_images": 2,
+  "direct_label_evidence_records": [
+    "MCZ:Ich:25539",
+    "MCZ:Ent:30876"
+  ],
+  "bahr_ataibe_135c_resolved": false,
+  "coordinate_changes": 0,
+  "candidate_reassignments": 0,
+  "priority_changes": 0,
+  "field_approvals": 0,
+  "manifest_hash_failures": 0,
+  "limitations": [
+    "Only two label-named images were visually inspected; remaining downloaded media content is not adjudicated.",
+    "No media returned for MCZ Ent 843621–843626.",
+    "One occurrence API request failed for catalogue 543980.",
+    "No coordinates or candidate-site assignments derived from labels."
+  ],
+  "manifest_file_count": 30,
+  "manifest_verified": true
+}

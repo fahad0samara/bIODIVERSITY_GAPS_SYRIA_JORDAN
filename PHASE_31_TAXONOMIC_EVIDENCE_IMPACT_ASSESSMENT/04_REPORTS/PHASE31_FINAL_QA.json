@@ -1,0 +1,70 @@
+{
+  "phase": 31,
+  "qa_completed_utc": "2026-11-26T10:47:29.963211+00:00",
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "checks": {
+    "source_rows_30": true,
+    "unique_taxa_29": true,
+    "existing_site_links_32": true,
+    "candidate_sites_57": true,
+    "cross_country_rows_12": true,
+    "jordan_source_to_syrian_candidate_rows_4": true,
+    "all_candidate_site_ids_unchanged": true,
+    "no_nonexact_matches_added_as_site_links": true,
+    "upstream_manifests_10": true,
+    "upstream_hashes_clean": true
+  },
+  "upstream_manifest_entries_verified": 163,
+  "upstream_audits": [
+    {
+      "phase": 20,
+      "entries": 11,
+      "failures": []
+    },
+    {
+      "phase": 21,
+      "entries": 12,
+      "failures": []
+    },
+    {
+      "phase": 22,
+      "entries": 21,
+      "failures": []
+    },
+    {
+      "phase": 24,
+      "entries": 23,
+      "failures": []
+    },
+    {
+      "phase": 25,
+      "entries": 4,
+      "failures": []
+    },
+    {
+      "phase": 26,
+      "entries": 5,
+      "failures": []
+    },
+    {
+      "phase": 27,
+      "entries": 4,
+      "failures": []
+    },
+    {
+      "phase": 28,
+      "entries": 5,
+      "failures": []
+    },
+    {
+      "phase": 29,
+      "entries": 7,
+      "failures": []
+    },
+    {
+      "phase": 30,
+      "entries": 71,
+      "failures": []
+    }
+  ]
+}

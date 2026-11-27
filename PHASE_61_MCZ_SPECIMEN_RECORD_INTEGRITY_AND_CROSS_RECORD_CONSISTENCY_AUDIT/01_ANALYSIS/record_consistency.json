@@ -1,0 +1,144 @@
+{
+  "target_record_count": 6,
+  "catalog_numbers": [
+    "843621",
+    "843622",
+    "843623",
+    "843624",
+    "843625",
+    "843626"
+  ],
+  "gbif_ids": [
+    "6181874806",
+    "6181874865",
+    "6181874871",
+    "6181874812",
+    "6181874828",
+    "6181874823"
+  ],
+  "mcz_object_ids": [
+    "5930562",
+    "5930564",
+    "5930566",
+    "5930568",
+    "5930572",
+    "5930570"
+  ],
+  "unique_value_counts": {
+    "locality_id": 1,
+    "collecting_event_id": 1,
+    "event_specimen_count": 1,
+    "collector_agent_id": 1,
+    "structured_collector": 1,
+    "verbatim_collectors": 1,
+    "specific_locality": 1,
+    "verbatim_locality": 1,
+    "verbatim_date": 1,
+    "event_date_interval": 1,
+    "verbatim_field_numbers": 1,
+    "coordinate": 1,
+    "coordinate_uncertainty_m": 1,
+    "georeference_method": 1,
+    "no_georeference_reason": 1,
+    "shows": 1,
+    "ledger": 1,
+    "documents": 1,
+    "locality_response_status": 1,
+    "media_response_status": 1,
+    "interpretation": 1
+  },
+  "field_uniformity": {
+    "locality_id": true,
+    "collecting_event_id": true,
+    "event_specimen_count": true,
+    "collector_agent_id": true,
+    "structured_collector": true,
+    "verbatim_collectors": true,
+    "specific_locality": true,
+    "verbatim_locality": true,
+    "verbatim_date": true,
+    "event_date_interval": true,
+    "verbatim_field_numbers": true,
+    "coordinate": true,
+    "coordinate_uncertainty_m": true,
+    "georeference_method": true,
+    "no_georeference_reason": true,
+    "shows": true,
+    "ledger": true,
+    "documents": true,
+    "locality_response_status": true,
+    "media_response_status": true,
+    "interpretation": true
+  },
+  "media_counts_by_catalog": {
+    "843621": [
+      {
+        "shows": 0,
+        "ledger": 0,
+        "documents": 0
+      }
+    ],
+    "843622": [
+      {
+        "shows": 0,
+        "ledger": 0,
+        "documents": 0
+      }
+    ],
+    "843623": [
+      {
+        "shows": 0,
+        "ledger": 0,
+        "documents": 0
+      }
+    ],
+    "843624": [
+      {
+        "shows": 0,
+        "ledger": 0,
+        "documents": 0
+      }
+    ],
+    "843625": [
+      {
+        "shows": 0,
+        "ledger": 0,
+        "documents": 0
+      }
+    ],
+    "843626": [
+      {
+        "shows": 0,
+        "ledger": 0,
+        "documents": 0
+      }
+    ]
+  },
+  "summary_header_text_by_catalog": {
+    "843621": "MCZ Entomology 843621 Monomorium Date Collected: [date unknown] prior to 2013-12-31 Asia: Syria | Bahr Ataibe occurrenceID: https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843621",
+    "843622": "MCZ Entomology 843622 Monomorium Date Collected: [date unknown] prior to 2013-12-31 Asia: Syria | Bahr Ataibe occurrenceID: https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843622",
+    "843623": "MCZ Entomology 843623 Monomorium Date Collected: [date unknown] prior to 2013-12-31 Asia: Syria | Bahr Ataibe occurrenceID: https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843623",
+    "843624": "MCZ Entomology 843624 Monomorium Date Collected: [date unknown] prior to 2013-12-31 Asia: Syria | Bahr Ataibe occurrenceID: https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843624",
+    "843625": "MCZ Entomology 843625 Monomorium Date Collected: [date unknown] prior to 2013-12-31 Asia: Syria | Bahr Ataibe occurrenceID: https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843625",
+    "843626": "MCZ Entomology 843626 Monomorium Date Collected: [date unknown] prior to 2013-12-31 Asia: Syria | Bahr Ataibe occurrenceID: https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843626"
+  },
+  "event_register_matching": [
+    {
+      "event_id": "1590239",
+      "series_or_context": "135-c target Monomorium",
+      "catalogued_records": "MCZ Ent 843621-843626",
+      "specimen_count": "6",
+      "locality_id": "1193178",
+      "collector_agent_id": "24172",
+      "verbatim_date": "[no verbatim date data]",
+      "began_date": "1700-01-01",
+      "ended_date": "2013-12-31",
+      "verbatim_locality": "Bahr Ataibe 135-c; Christiansen leg. Syria",
+      "specific_locality": "Bahr Ataibe",
+      "locality_remarks": "Bahrat-el-Atēbe near Dimashk is sugggested as a possible interpretation",
+      "no_georeference_reason": "UNABLE TO BE LOCATED",
+      "coordinate_uncertainty_m": "462859"
+    }
+  ],
+  "assessment": "records appear internally uniform in the supplied register; identical values may be shared event-level metadata rather than independent specimen observations"
+}

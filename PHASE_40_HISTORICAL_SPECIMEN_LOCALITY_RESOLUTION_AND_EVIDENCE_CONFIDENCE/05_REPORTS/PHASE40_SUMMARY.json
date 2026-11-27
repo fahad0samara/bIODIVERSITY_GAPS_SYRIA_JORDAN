@@ -1,0 +1,69 @@
+{
+  "phase": 40,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "records_total": 148,
+  "mcz_records": 27,
+  "ntnu_records": 100,
+  "rbins_records": 17,
+  "unreturned_ids": 4,
+  "evidence_class_counts": [
+    {
+      "institution": "MCZ",
+      "class": "HISTORICAL_TOPONYM_BAHR_ATAIBE",
+      "spatial_suitability": "CONTEXT_ONLY_NO_CANDIDATE_SITE_USE",
+      "records": 17
+    },
+    {
+      "institution": "MCZ",
+      "class": "DAMASCUS_AREA_GEOLocate_LOW_SCORE",
+      "spatial_suitability": "CONTEXT_ONLY_PENDING_SOURCE_LABEL",
+      "records": 2
+    },
+    {
+      "institution": "MCZ",
+      "class": "DAMASCUS_OR_LAC_DU_DAMAS_LOCALITY",
+      "spatial_suitability": "HISTORICAL_CONTEXT_ONLY_NOT_PRECISE_OCCURRENCE",
+      "records": 8
+    },
+    {
+      "institution": "NTNU",
+      "class": "PUBLISHER_ARCHIVE_COORDINATE_OR_MGRS_TEXT",
+      "spatial_suitability": "NOT_SUITABLE_FOR_CANDIDATE_OCCUPANCY_OR_SITE_ASSIGNMENT",
+      "records": 100
+    },
+    {
+      "institution": "RBINS",
+      "class": "PUBLISHER_COUNTRY_LEVEL_OR_TEXT_ONLY",
+      "spatial_suitability": "NO_CANDIDATE_SITE_SPATIAL_USE",
+      "records": 17
+    },
+    {
+      "institution": "UNRETURNED_GBIF",
+      "class": "NO_RETURNED_RECORD",
+      "spatial_suitability": "NO_SPATIAL_USE",
+      "records": 4
+    }
+  ],
+  "mcz_direct_403_tested": 17,
+  "mcz_not_tested_in_phase37_sample": 10,
+  "ntnu_100km_uncertainty_records": 100,
+  "rbins_no_publisher_coordinates": 17,
+  "candidate_sites_reviewed": 57,
+  "candidate_reassignments": 0,
+  "coordinate_changes": 0,
+  "priority_changes": 0,
+  "field_approvals": 0,
+  "upstream_manifests": 11,
+  "upstream_declared_files": 748,
+  "upstream_verified_files": 748,
+  "upstream_failures": 0,
+  "method": "Separate dimensions; no composite numeric confidence score. Specimen identity, locality evidence, spatial precision, direct access, and candidate-site suitability are not conflated.",
+  "limitations": [
+    "MCZ specimen labels were not directly inspected; GBIF metadata is not equivalent to original label verification.",
+    "Kment & Jindra (2005) NMPC specimen is a separate specimen and contextual lead only.",
+    "NTNU publisher archive coordinate matches retain 100000 m uncertainty.",
+    "RBINS reviewed publisher specimen payloads contain no coordinates; legacy GBIF point links are not publisher locations.",
+    "Four GBIF API-unreturned identifiers remain unresolved and do not indicate species absence.",
+    "No coordinates, site assignments, candidate priorities, or field permissions were changed."
+  ]
+}

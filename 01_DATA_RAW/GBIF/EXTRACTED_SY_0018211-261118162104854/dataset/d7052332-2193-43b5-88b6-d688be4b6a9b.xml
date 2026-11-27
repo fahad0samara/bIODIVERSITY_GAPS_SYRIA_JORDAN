@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="d7052332-2193-43b5-88b6-d688be4b6a9b"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/4y6ftp</alternateIdentifier>
+        <alternateIdentifier>313963</alternateIdentifier>
+        <alternateIdentifier>1675C2EE374B5FE6AA58AC82C220FC4D</alternateIdentifier>
+        <title>Integrative revision of the Palaearctic owlfly genus Deleproctophylla Lefèbvre (Neuroptera, Myrmeleontidae, Ascalaphinae)</title>
+        <creator>
+            <individualName>
+                <givenName>Davide</givenName>
+                <surName>Badano</surName>
+            </individualName>
+            <userId directory="https://orcid.org/">0000-0001-9715-3107</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Yuchen</givenName>
+                <surName>Zheng</surName>
+            </individualName>
+            <userId directory="https://orcid.org/">0000-0003-2397-2008</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ulrike</givenName>
+                <surName>Aspöck</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Horst</givenName>
+                <surName>Aspöck</surName>
+            </individualName>
+            <userId directory="https://orcid.org/">0000-0001-9407-3566</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Roland</givenName>
+                <surName>Dobosz</surName>
+            </individualName>
+            <userId directory="https://orcid.org/">0000-0003-4441-5147</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Rebecca</givenName>
+                <surName>Funari</surName>
+            </individualName>
+            <userId directory="https://orcid.org/">0009-0005-2648-0297</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Roberto Antonio</givenName>
+                <surName>Pantaleoni</surName>
+            </individualName>
+            <userId directory="https://orcid.org/">0000-0003-0118-7244</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Levente</givenName>
+                <surName>Ábrahám</surName>
+            </individualName>
+            <userId directory="https://orcid.org/">0000-0002-8007-7117</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Xingyue</givenName>
+                <surName>Liu</surName>
+            </individualName>
+            <userId directory="https://orcid.org/">0000-0002-9168-0659</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>pensoft</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Pensoft Publishers</organizationName>
+            <address>
+                <deliveryPoint>Prof. Georgi Zlatarski Street 12</deliveryPoint>
+                <city>Sofia</city>
+                <postalCode>1700</postalCode>
+                <country>BULGARIA</country>
+            </address>
+            <electronicMailAddress>info@pensoft.net</electronicMailAddress>
+            <onlineUrl>https://www.pensoft.net</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2026-01-27
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Badano, Davide, Zheng, Yuchen, Aspöck, Ulrike, Aspöck, Horst, Dobosz, Roland, Funari, Rebecca, Pantaleoni, Roberto Antonio, Ábrahám, Levente, Liu, Xingyue (2026): Integrative revision of the Palaearctic owlfly genus Deleproctophylla Lefèbvre (Neuroptera, Myrmeleontidae, Ascalaphinae). ZooKeys 1267: 197-254, DOI: 10.3897/zookeys.1267.173792</para><para>Abstract</para><para>The ascalaphid genus Deleproctophylla Lefèbvre is a characteristic element of insects from dry, warm grasslands across the Palaearctic, currently comprising five described species distributed in northern Africa, southern Europe, and western Asia. As with other colorful owlfly genera, species of Deleproctophylla have traditionally been differentiated based on wing pattern, a trait prone to high variability and misidentification. The genus currently includes five species: D. australis (Fabricius), D. variegata (Klug), D. dusmeti (Navás), D. gelini Navás, and D. bleusei Kimmins; however, the taxonomic identity of some populations, particularly from Anatolia, has remained uncertain. Even western European species have been affected by taxonomic confusion, as exemplified by D. bleusei, whose presence in southern Spain was only recently detected. A comprehensive revision of all species in the genus demonstrated that the shape of the male ectoproct is the most reliable diagnostic character for species identification. This study also led to the discovery of two new species, D. dandizenor Badano, Zheng, U. Aspöck &amp; Dobosz, sp. nov. from Afghanistan and Pakistan, and D. tengri Zheng, Badano, H. Aspöck &amp; Liu, sp. nov. from Turkmenistan, Kyrgyzstan, and China, significantly expanding the known range of the genus. Morphological findings were further supported by species delimitation analyses of COI sequences, which helped identify specimens with atypical pigmentation patterns and confirmed the validity of both European species and the newly described D. tengri sp. nov.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>new species</keyword>
+            <keyword>Mediterranean</keyword>
+            <keyword>species delimitation</keyword>
+            <keyword>Ascalaphinae</keyword>
+            <keyword>larva</keyword>
+            <keyword>barcoding</keyword>
+            <keyword>taxonomy</keyword>
+            <keyword>Central Asia</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/1675C2EE374B5FE6AA58AC82C220FC4D</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/1675C2EE374B5FE6AA58AC82C220FC4D.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:55Z</dateStamp>
+                <citation>Badano D, Zheng Y, Aspöck U, Aspöck H, Dobosz R, Funari R, Pantaleoni R A, Ábrahám L, Liu X, pensoft (2026). Integrative revision of the Palaearctic owlfly genus Deleproctophylla Lefèbvre (Neuroptera, Myrmeleontidae, Ascalaphinae). ZooKeys. Checklist dataset https://doi.org/10.15468/4y6ftp accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

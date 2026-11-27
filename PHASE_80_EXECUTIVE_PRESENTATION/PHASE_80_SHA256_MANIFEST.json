@@ -1,0 +1,31 @@
+{
+  "phase": "80",
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_80_EXECUTIVE_PRESENTATION\\01_PRESENTATION\\SYRIA_JORDAN_BIODIVERSITY_EXECUTIVE_BRIEFING_AR.pptx",
+      "bytes": 8322800,
+      "sha256": "1a520216c4322636f6f17cb983466f3f54d578adf3e56577e5e79e21536f4476"
+    },
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_80_EXECUTIVE_PRESENTATION\\03_QA_AND_MANIFEST\\PHASE_80_QA.json",
+      "bytes": 4345,
+      "sha256": "bf82601e85a85fd9ea88c23aca05a2e547aaebb9a68e221e38374c40d4674bec"
+    },
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_80_EXECUTIVE_PRESENTATION\\03_QA_AND_MANIFEST\\build_phase80_presentation.py",
+      "bytes": 16179,
+      "sha256": "23b1262aefd5639160cb22a9e3eaa51705a868a8b463f5341f1d7eae29f91dfa"
+    },
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_80_EXECUTIVE_PRESENTATION\\README.md",
+      "bytes": 1390,
+      "sha256": "0be1fab6e0c7df32d2b6294a231bff17267085d8d9ddead23ce01ad431d362fa"
+    },
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_80_EXECUTIVE_PRESENTATION\\03_QA_AND_MANIFEST\\verify_phase80_independently.py",
+      "bytes": 1934,
+      "sha256": "56e9fe5bc0f0b89579303244666dce997b53b90d6ed3da1b15c40d9ba6327054"
+    }
+  ]
+}

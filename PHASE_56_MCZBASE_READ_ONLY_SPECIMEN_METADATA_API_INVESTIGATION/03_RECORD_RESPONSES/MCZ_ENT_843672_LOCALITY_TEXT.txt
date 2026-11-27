@@ -1,0 +1,23 @@
+Continent:
+Asia
+Country:
+Lebanon
+dwc:highergeographyID:
+http://vocab.getty.edu/tgn/1000126
+Specimens with same Higher Geography
+Specimens from the same Locality
+Specimens from the same Collecting Event
+Specific Locality:
+Antelias River
+Verbatim Locality:
+Antilias Stream xi. 9. #223; Lebanon --- K. Christiansen leg. 1952
+Collecting Source:
+wild caught
+Collected On:
+1952-11-09
+Verbatim Date:
+xi. 9.1952
+Verbatim Collectors:
+K. Christiansen
+Collector:
+Keith Christianson

@@ -1,0 +1,248 @@
+{
+  "phase": 55,
+  "algorithm": "SHA-256",
+  "file_count": 48,
+  "files": [
+    {
+      "path": "00_CONTROL\\acquire_mcz_bulletin_113.py",
+      "size_bytes": 1763,
+      "sha256": "1df91640e99f2d5109d80723f3a6ae8af64e07a8ccddb4ef6459da7a0b0b6ef6"
+    },
+    {
+      "path": "00_CONTROL\\acquire_psyche_6364_volume.py",
+      "size_bytes": 1922,
+      "sha256": "1a74daa76dcfa655ae5fcaece913f3a0dc0df9a8a311dcd8d2c80523b1c3dd2d"
+    },
+    {
+      "path": "00_CONTROL\\audit_mcz_lasius_terms.py",
+      "size_bytes": 953,
+      "sha256": "a1c6bf837dd1ee4266c73b70e5f65d2846e16c9eddb28efa68f2cb1b89c5d9b0"
+    },
+    {
+      "path": "00_CONTROL\\correct_phase55_qa_and_manifest.py",
+      "size_bytes": 2911,
+      "sha256": "2f3a3d11c880f998724c90339e3d1379ebd1e9fc9ff98dedddb23c5dfef1f687"
+    },
+    {
+      "path": "00_CONTROL\\extract_bahr_atibe_context.py",
+      "size_bytes": 566,
+      "sha256": "c613e5fdc904efdadb708cc693714e1a55add8a2c970aa20ca0af06a9d24d50f"
+    },
+    {
+      "path": "00_CONTROL\\extract_mcz_ant_collection_contexts.py",
+      "size_bytes": 871,
+      "sha256": "7be5de75b2c85e22a72892f7fdd99ec49299ed66b4b64dbf0ab92fe85dcbacc6"
+    },
+    {
+      "path": "00_CONTROL\\finalize_phase55.py",
+      "size_bytes": 18777,
+      "sha256": "a5248f75c02216a75c9c7fd418718f4eb8fdd8534cb595a74c2e9398e918126a"
+    },
+    {
+      "path": "00_CONTROL\\PHASE55_MCZ_BULLETIN113_ACQUISITION.json",
+      "size_bytes": 8204,
+      "sha256": "2479736c5431bb1dec90f3fbeafef3c22b4139ec828720f8203213efbc230ed2"
+    },
+    {
+      "path": "00_CONTROL\\PHASE55_PSYche_VOLUME_ACQUISITION.json",
+      "size_bytes": 35917,
+      "sha256": "db2489dabd044d998d4825a3d7cdd1d2a8116d50f21108490ff2917fa0302158"
+    },
+    {
+      "path": "00_CONTROL\\PHASE55_PUBLICATION_ACQUISITION.json",
+      "size_bytes": 1380,
+      "sha256": "8bcf413ef69647c321e059a7a030defd53ea8ef9f764501ce97dd73b1df8511b"
+    },
+    {
+      "path": "00_CONTROL\\PHASE55_UPSTREAM_MANIFEST_AUDIT.csv",
+      "size_bytes": 23969,
+      "sha256": "a3e8d19d0ab28ff54509036d104ff38acbc28bf50ea7824e03c258c4d4010530"
+    },
+    {
+      "path": "00_CONTROL\\run_phase55_research.py",
+      "size_bytes": 6218,
+      "sha256": "d921aae5f3295dcb3705a4790d2f14a9e76f7730d8190902732acd9c362b0880"
+    },
+    {
+      "path": "00_CONTROL\\search_all_christiansen_papers.py",
+      "size_bytes": 1331,
+      "sha256": "c8c05800b41a8f0b517c6103f3c1fbe246691726b99e55bfdbac2a3835258aef"
+    },
+    {
+      "path": "00_CONTROL\\targeted_fts_phase55.py",
+      "size_bytes": 1728,
+      "sha256": "f932f71c0dc0796f309e8de025b8f6ea41f664c291ba5e9e01a0e1e5f2cf5f01"
+    },
+    {
+      "path": "01_PRIMARY_PUBLICATIONS\\MCZ_BULLETIN_113_1955_FULL_VOLUME.pdf",
+      "size_bytes": 31679252,
+      "sha256": "ba4856eeb694bb54a9e202b66a70b5994be0bea2892e417c89a7a13e7bc85d21"
+    },
+    {
+      "path": "01_PRIMARY_PUBLICATIONS\\PSYCHE_63_64_1956_1957_FULL_VOLUME.pdf",
+      "size_bytes": 26281621,
+      "sha256": "8413dc3934bd5471cf31f639b35575772e16a374579c6b457aa99274b74120c8"
+    },
+    {
+      "path": "02_TEXT_EXTRACTION\\MCZ_BULLETIN_113_1955_FULL_TEXT.txt",
+      "size_bytes": 1136958,
+      "sha256": "e9adc70c0f45dc01071c3291a3889f874d7fdffbde2becc64f8a0f7561767bcf"
+    },
+    {
+      "path": "02_TEXT_EXTRACTION\\PSYCHE_63_64_1956_1957_FULL_TEXT.txt",
+      "size_bytes": 599528,
+      "sha256": "ae2926f2a913dd070d10f1f8fb96bdf6a1fcc34eb11cd07b72027062ea20f5ca"
+    },
+    {
+      "path": "03_FTS_SEARCH\\PHASE55_FTS_HITS.csv",
+      "size_bytes": 61731,
+      "sha256": "06e5b943b9051fcf4753044fb1fb6dbdd8a42f6b462ff1b5fabc461708d7e358"
+    },
+    {
+      "path": "03_FTS_SEARCH\\PHASE55_FTS_RESULTS.json",
+      "size_bytes": 68625,
+      "sha256": "1d7dca4b8ca624e6fae87a310720be2e1ac3d3ad666fe99f29563dfa5ec137e8"
+    },
+    {
+      "path": "03_FTS_SEARCH\\PHASE55_FTS_TARGETED_FOLLOWUP.csv",
+      "size_bytes": 26203,
+      "sha256": "2a4c1c3363716d007920818d463449bf6a16f0f21d106cd421dae18af31cfbaa"
+    },
+    {
+      "path": "03_FTS_SEARCH\\PHASE55_FTS_TARGETED_FOLLOWUP.json",
+      "size_bytes": 28641,
+      "sha256": "f39596ffa6c23f893917ceddd371c7970967c93b20a005249d05ae7fafff7cf9"
+    },
+    {
+      "path": "03_FTS_SEARCH\\Q01.html",
+      "size_bytes": 14132,
+      "sha256": "ce2cddc791d3ffda75e640a065e4e73df4d3a34958460f0094c902d893ebf388"
+    },
+    {
+      "path": "03_FTS_SEARCH\\Q02.html",
+      "size_bytes": 16215,
+      "sha256": "8fc7d9fdad5582115c30bd7f6f1174d032bc75163912d5e7c9505b1fde20b385"
+    },
+    {
+      "path": "03_FTS_SEARCH\\Q03.html",
+      "size_bytes": 14143,
+      "sha256": "dac0177d8d4a39252da2fab3e949aeeed42e30448fe0a8d374be48a947c4ffd7"
+    },
+    {
+      "path": "03_FTS_SEARCH\\Q04.html",
+      "size_bytes": 14165,
+      "sha256": "3e1ab2de23ffc632297e4fe3a36e14f66dcd61430f01784ca0d6a3f40b7f98c7"
+    },
+    {
+      "path": "03_FTS_SEARCH\\Q05.html",
+      "size_bytes": 14375,
+      "sha256": "0dc014527b84fd9530dfd54b4dde5c47cb323cb6613bc9bbaf9b762df6b6fd1c"
+    },
+    {
+      "path": "03_FTS_SEARCH\\Q06.html",
+      "size_bytes": 15467,
+      "sha256": "b14361ec6a01a5663ff10efcc119125e4d6718a7fbfda589a14c24a1e456be5d"
+    },
+    {
+      "path": "03_FTS_SEARCH\\Q07.html",
+      "size_bytes": 14501,
+      "sha256": "125762f0e3246a291fcc4444770a673d067b9ff0d29945bb004b8880ba731e56"
+    },
+    {
+      "path": "03_FTS_SEARCH\\Q08.html",
+      "size_bytes": 28613,
+      "sha256": "41848bf50fa9efc00f79cb3f9ce2612d1ac2d23c7ba41191e3f30578dd8b569f"
+    },
+    {
+      "path": "03_FTS_SEARCH\\Q09.html",
+      "size_bytes": 14240,
+      "sha256": "9e131bbe8e9a7d4f37bc58cd2167fcf4d11b8006945236fe56f14babf42edad9"
+    },
+    {
+      "path": "03_FTS_SEARCH\\Q10.html",
+      "size_bytes": 15076,
+      "sha256": "54c38972c01e1cd9fd9f2432c5fec9c102e6bf207e3501c2c15f204a19fdc3c5"
+    },
+    {
+      "path": "03_FTS_SEARCH\\Q11.html",
+      "size_bytes": 14650,
+      "sha256": "94060464b683f87a63853454c20bcef6eee4b0535b9efd9c520378e1cf0183df"
+    },
+    {
+      "path": "03_FTS_SEARCH\\Q12.html",
+      "size_bytes": 15742,
+      "sha256": "ebc670d665454f722481ec95317cfc3ed71f45a7fc8bea5a204f95769b99925b"
+    },
+    {
+      "path": "03_FTS_SEARCH\\Q13.html",
+      "size_bytes": 14949,
+      "sha256": "c644a7dd4f408948516b53c20d643d9f1582b79c16fec766e55b2ba2351e31b1"
+    },
+    {
+      "path": "03_FTS_SEARCH\\Q14.html",
+      "size_bytes": 14669,
+      "sha256": "3ad27d2b1ff1b70b2820f7f62aab128064405a7fa1573a2c6b313d5be15d14f3"
+    },
+    {
+      "path": "03_FTS_SEARCH\\Q15.html",
+      "size_bytes": 14565,
+      "sha256": "86d60cbbb61c3298657a47a3853ab036616be1d39c8dd2c1cf049d9c61f0e262"
+    },
+    {
+      "path": "04_CROSSWALKS\\PHASE55_ALL_PAPER_TERM_AUDIT.json",
+      "size_bytes": 9369,
+      "sha256": "91b36947962c749b86445d2551545ea239c53461b85fecff9eb5e5be2c79091f"
+    },
+    {
+      "path": "04_CROSSWALKS\\PHASE55_BAHR_ATIBE_CONTEXT.txt",
+      "size_bytes": 7313,
+      "sha256": "5762fa4f3f3314afff9eb5a5c550c2e057507b96024d95274ff954c98d8edb5f"
+    },
+    {
+      "path": "04_CROSSWALKS\\PHASE55_DECISION_REGISTER.csv",
+      "size_bytes": 1360,
+      "sha256": "157d29ef8f833fe758348f1c56ed735e2537842209cb87bb0ec8531946f36dd7"
+    },
+    {
+      "path": "04_CROSSWALKS\\PHASE55_LASIUS_MONOGRAPH_TERM_AUDIT.json",
+      "size_bytes": 37609,
+      "sha256": "64e173fbabdd1a701b54e57ec8d72e551cf2a1a3eb45b8d611899ec371278a54"
+    },
+    {
+      "path": "04_CROSSWALKS\\PHASE55_MCZ_ANT_LEVANT_COLLECTION_CONTEXTS.json",
+      "size_bytes": 54610,
+      "sha256": "f4980d7079a51018f7a63f5b12b724dd9aad00abbeab745813d42e0e498e8b2f"
+    },
+    {
+      "path": "04_CROSSWALKS\\PHASE55_PUBLICATION_AND_EVENT_REGISTER.csv",
+      "size_bytes": 2988,
+      "sha256": "57bbeb1cba46811611fdecae8f15c0ffd7c88de607c07635d8a8366ba1b0c04a"
+    },
+    {
+      "path": "04_CROSSWALKS\\PHASE55_PUBLICATION_TEXT_MATCHES.csv",
+      "size_bytes": 110283,
+      "sha256": "2bcfed2a0a18134d5724731ba59be24355ec391c2a765158c6ee30661a2275a0"
+    },
+    {
+      "path": "04_CROSSWALKS\\PHASE55_TARGET_LINKAGE_ASSESSMENT.csv",
+      "size_bytes": 1222,
+      "sha256": "ffac3f9bf2166a549590478731cbebe817f0dddf93b8972bc0c59e9a2d18b9ee"
+    },
+    {
+      "path": "05_REPORTS\\PHASE55_FINAL_QA.json",
+      "size_bytes": 1284,
+      "sha256": "5c392fbfc9a544721511798c683a5db04e8f339f3e7c08f9b2b0b6394fdb1526"
+    },
+    {
+      "path": "05_REPORTS\\PHASE55_SUMMARY.json",
+      "size_bytes": 1889,
+      "sha256": "bde7c5f630387158197681bc931a0d58bf5f290f355eeedfad6daf33757ff810"
+    },
+    {
+      "path": "05_REPORTS\\PHASE_55_REPORT.md",
+      "size_bytes": 6405,
+      "sha256": "91d91557577b1ddd4e6163e84507e497019f4244725ac236e4b560c852f65de1"
+    }
+  ],
+  "manifest_self_hash_excluded": true
+}

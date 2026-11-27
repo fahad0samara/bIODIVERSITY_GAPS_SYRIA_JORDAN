@@ -1,0 +1,27 @@
+{
+  "phase": 63,
+  "files": {
+    "00_CONTROL\\run_phase63.py": {
+      "sha256": "fe6520004c8b931e2dd5d77d859f22a538e6a633dbd833c7ad7ad8bcb16d01a6",
+      "bytes": 6469
+    },
+    "01_ANALYSIS\\corroboration_file_register.csv": {
+      "sha256": "0b3a8c439c5a1dde8fa6f6cdf15401e94b798fb8a1f1777a5492e5e748948a16",
+      "bytes": 132183
+    },
+    "01_ANALYSIS\\target_evidence_context_hits.json": {
+      "sha256": "ba74a78ec13232bfd3783ea9d567e263352c7ef75d65df96ead3c9e3bddd9519",
+      "bytes": 3035472
+    },
+    "02_REPORTS\\PHASE_63_REPORT.md": {
+      "sha256": "0c0ab4588a6b04f5afa29cc4938f414a309a70f46f2906f2890a488eb416cc62",
+      "bytes": 1782
+    },
+    "02_REPORTS\\PHASE_63_SUMMARY.json": {
+      "sha256": "156c6fdd904c3494238b0e24af5982e08b224b59875ae10ee559b6d15decde8c",
+      "bytes": 75904
+    }
+  },
+  "file_count": 5,
+  "failures": 0
+}

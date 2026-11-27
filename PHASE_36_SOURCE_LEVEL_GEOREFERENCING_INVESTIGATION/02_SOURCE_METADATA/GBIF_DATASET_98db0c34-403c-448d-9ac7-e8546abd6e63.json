@@ -1,0 +1,337 @@
+{
+  "url": "https://api.gbif.org/v1/dataset/98db0c34-403c-448d-9ac7-e8546abd6e63",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:44.212386+00:00",
+  "data": {
+    "key": "98db0c34-403c-448d-9ac7-e8546abd6e63",
+    "installationKey": "712ce2e3-1409-45c1-9bd4-904991c8aa19",
+    "publishingOrganizationKey": "e88c96a3-5884-4e51-a580-e417ca4c9eed",
+    "doi": "10.15468/w6ubjx",
+    "version": "1.10",
+    "external": false,
+    "numConstituents": 0,
+    "type": "OCCURRENCE",
+    "title": "RBINS Mollusc collection",
+    "description": "<p>Within the RBINS collection of Belgian Recent Invertebrates, most of the approximately 1 million specimens are molluscs. A large proportion of this material comes from former RBINS director Gustave Gilson, who was one of the first Belgian oceanographers. He systematically sampled the North Sea between 1898 and 1939. Of course, his colleagues also brought material back from expeditions to Belgian waters and on land, as they still do today. The collections are classified systematically and include both dry and wet specimens.\nIn the philosophy of the RBINS, reference collections were (and are) built from all corners of the world. Thus we have specimens that scientists collected during many foreign expeditions. The “dry” specimens (shells) in these international collections are housed in 3000 wooden drawers, while the “wet” specimens (whole specimens retaining their internal organs) are contained in 10,000 glass jars. These collections are also classified systematically. \nOther large collections that were purchased by the institute or that were donated are kept separately. The most famous of these is the Philippe Dautzenberg collection, comprising 40,000 species (7000 of which are fossilised): 4.5 million specimens, in 300,000 lots, classified in 2000 (mostly open top) drawers. There is also the associated library of 8000 publications. This RBINS dataset includes an eminent part of that Dautzenberg shell collection.</p>",
+    "language": "eng",
+    "citation": {
+      "text": "Royal Belgian Institute of Natural Sciences: RBINS Mollusc collection https://doi.org/10.15468/w6ubjx accessed via GBIF.org on 2026-11-26.",
+      "citationProvidedBySource": true
+    },
+    "contactsCitation": [],
+    "lockedForAutoUpdate": false,
+    "createdBy": "e88c96a3-5884-4e51-a580-e417ca4c9eed",
+    "modifiedBy": "crawler.gbif.org",
+    "created": "2021-01-25T14:03:48.852+00:00",
+    "modified": "2025-03-13T14:37:52.805+00:00",
+    "contacts": [
+      {
+        "key": 6011916,
+        "type": "ORIGINATOR",
+        "primary": true,
+        "userId": [
+          "https://orcid.org/0000-0002-1653-3018"
+        ],
+        "firstName": "Yves",
+        "lastName": "Samyn",
+        "position": [
+          "Curator"
+        ],
+        "email": [],
+        "phone": [],
+        "homepage": [],
+        "organization": "Royal Belgian Institute for Natural Sciences  -  Department of Scientific Heritage Service",
+        "address": [
+          "Vautierstraat 29"
+        ],
+        "city": "Brussels",
+        "country": "BE",
+        "postalCode": "1000",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2025-03-13T14:37:52.786+00:00",
+        "modified": "2025-03-13T14:37:52.786+00:00"
+      },
+      {
+        "key": 6011917,
+        "type": "METADATA_AUTHOR",
+        "primary": true,
+        "userId": [
+          "http://orcid.org/0000-0002-9269-6548"
+        ],
+        "firstName": "Thomas",
+        "lastName": "Vandenberghe",
+        "position": [
+          "Data manager"
+        ],
+        "email": [
+          "tvandenberghe@naturalsciences.be"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "Royal Belgian Institute for Natural Sciences",
+        "address": [
+          "Vautierstraat 29"
+        ],
+        "city": "Brussels",
+        "country": "BE",
+        "postalCode": "1000",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2025-03-13T14:37:52.788+00:00",
+        "modified": "2025-03-13T14:37:52.788+00:00"
+      },
+      {
+        "key": 6011918,
+        "type": "METADATA_AUTHOR",
+        "primary": false,
+        "userId": [
+          "https://orcid.org/0000-0003-3029-0451"
+        ],
+        "firstName": "Stijn",
+        "lastName": "Cooleman",
+        "position": [
+          "Biodiversity Data Officer"
+        ],
+        "email": [
+          "s.cooleman@biodiversity.be"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "Belgian Biodiversity Platform",
+        "address": [],
+        "country": "BE",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2025-03-13T14:37:52.789+00:00",
+        "modified": "2025-03-13T14:37:52.789+00:00"
+      },
+      {
+        "key": 6011919,
+        "type": "METADATA_AUTHOR",
+        "primary": false,
+        "userId": [
+          "https://orcid.org/0000-0002-0626-538X"
+        ],
+        "firstName": "Franck",
+        "lastName": "Theeten",
+        "position": [
+          "Database manager"
+        ],
+        "email": [
+          "franck.theeten@africamuseum.be"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "Royal Museum for Central Africa",
+        "address": [],
+        "country": "BE",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2025-03-13T14:37:52.790+00:00",
+        "modified": "2025-03-13T14:37:52.790+00:00"
+      },
+      {
+        "key": 6011920,
+        "type": "CONTENT_PROVIDER",
+        "primary": false,
+        "userId": [
+          "http://orcid.org/0000-0002-4048-7728"
+        ],
+        "firstName": "Patrick",
+        "lastName": "Semal",
+        "position": [
+          "Head of Section Scientific Heritage"
+        ],
+        "email": [
+          "psemal@naturalsciences.be"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "Royal Belgian Institute for Natural Sciences",
+        "address": [
+          "Vautierstraat 29"
+        ],
+        "city": "Brussels",
+        "country": "BE",
+        "postalCode": "1000",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2025-03-13T14:37:52.791+00:00",
+        "modified": "2025-03-13T14:37:52.791+00:00"
+      },
+      {
+        "key": 6011921,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": true,
+        "userId": [],
+        "position": [],
+        "email": [
+          "info@bedic.be"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "Biodiversity and Ecological Data and Information Centre - Royal Belgian Institute for Natural Sciences",
+        "address": [
+          "Vautierstraat 29"
+        ],
+        "city": "Brussels",
+        "country": "BE",
+        "postalCode": "1000",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2025-03-13T14:37:52.792+00:00",
+        "modified": "2025-03-13T14:37:52.792+00:00"
+      }
+    ],
+    "endpoints": [
+      {
+        "key": 1088181,
+        "type": "DWC_ARCHIVE",
+        "url": "https://ipt.naturalsciences.be/archive.do?r=be_rbins_invertebrates_mollusca",
+        "createdBy": "e88c96a3-5884-4e51-a580-e417ca4c9eed",
+        "modifiedBy": "e88c96a3-5884-4e51-a580-e417ca4c9eed",
+        "created": "2025-03-13T14:36:39.519+00:00",
+        "modified": "2025-03-13T14:36:39.519+00:00",
+        "machineTags": []
+      },
+      {
+        "key": 1088180,
+        "type": "EML",
+        "url": "https://ipt.naturalsciences.be/eml.do?r=be_rbins_invertebrates_mollusca",
+        "createdBy": "e88c96a3-5884-4e51-a580-e417ca4c9eed",
+        "modifiedBy": "e88c96a3-5884-4e51-a580-e417ca4c9eed",
+        "created": "2025-03-13T14:36:39.449+00:00",
+        "modified": "2025-03-13T14:36:39.449+00:00",
+        "machineTags": []
+      }
+    ],
+    "machineTags": [
+      {
+        "key": 33695141,
+        "namespace": "crawler.gbif.org",
+        "name": "crawl_attempt",
+        "value": "282",
+        "createdBy": "crawler.gbif.org",
+        "created": "2026-11-25T13:29:30.030+00:00"
+      },
+      {
+        "key": 33130470,
+        "namespace": "pipelines.gbif.org",
+        "name": "allowCoordinatesFlipping",
+        "value": "true",
+        "createdBy": "MattBlissett",
+        "created": "2026-10-08T14:18:22.596+00:00"
+      }
+    ],
+    "tags": [],
+    "identifiers": [
+      {
+        "key": 344823,
+        "type": "URL",
+        "identifier": "https://ipt.naturalsciences.be/resource?r=be_rbins_invertebrates_mollusca",
+        "createdBy": "crawler.gbif.org",
+        "created": "2023-07-13T16:23:52.778+00:00",
+        "primary": false
+      },
+      {
+        "key": 344822,
+        "type": "UUID",
+        "identifier": "98db0c34-403c-448d-9ac7-e8546abd6e63",
+        "createdBy": "crawler.gbif.org",
+        "created": "2023-07-13T16:23:52.776+00:00",
+        "primary": false
+      },
+      {
+        "key": 252093,
+        "type": "URL",
+        "identifier": "http://ipt.naturalsciences.be/ipt/resource?r=be_rbins_invertebrates_mollusca",
+        "createdBy": "crawler.gbif.org",
+        "created": "2021-01-25T14:04:55.293+00:00",
+        "primary": false
+      }
+    ],
+    "comments": [],
+    "bibliographicCitations": [],
+    "curatorialUnits": [],
+    "taxonomicCoverages": [
+      {
+        "coverages": [
+          {
+            "scientificName": "Mollusca",
+            "rank": {
+              "verbatim": "phylum",
+              "interpreted": "PHYLUM"
+            }
+          }
+        ]
+      }
+    ],
+    "geographicCoverages": [
+      {
+        "description": "Afghanistan, Africa, Albania, Algeria, Andorra, Angola, Anguilla, Antigua and Barbuda, Argentina, Armenia, Aruba, Australia, Austria, Azerbaijan, Bahamas, Bahrain, Bangladesh, Barbados, Belgium, Belize, Benin, Bermuda, Bolivia, Bosnia and Herzegovina, Brazil, Brunei, Bulgaria, Burundi, Cabo Verde, Cambodia, Cameroon, Canada, Cayman Islands, Central African Republic, Chad, Chile, China, Cocos (Keeling) Islands, Colombia, Comoros, Congo, Cook Islands, Costa Rica, Croatia, Cuba, Cyprus, Czechia, Dalmatia, Denmark, Djibouti, Dominican Republic, DR Congo, Ecuador, Egypt, El Salvador, Equatorial Guinea, Eritrea, Estonia, Ethiopia, Falkland Islands (Malvinas), Faroe Islands, Fiji, Finland, France, French Guiana, French Polynesia, Gabon, Gambia, Georgia, Germany, Ghana, Greece, Greenland, Grenada, Guadeloupe, Guam, Guatemala, Guernsey, Guinea, Guinea-Bissau, Guyana, Haiti, Honduras, Hong Kong, SAR China, Hungary, Iceland, India, Indonesia, Iran, Ireland, Isle of Man, Israel, Italy, Ivory Coast, Jamaica, Japan, Jersey, Jordan, Kazakhstan, Kenya, Kiribati, Kosovo, Kuwait, Kyrgyzstan, Laos, Latvia, Lebanon, Liberia, Libya, Luxembourg, Macedonia, Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Islands, Martinique, Mauritania, Mauritius, Mayotte, Melanesia, Mexico, Micronesia, Federated States of, Moldova, Monaco, Montenegro, Morocco, Mozambique, Myanmar, Namibia, Nepal, Netherlands, Netherlands Antilles, New Caledonia, New Zealand, Nicaragua, Niger, Nigeria, North Korea, Norway, Oman, Pakistan, Palau, Palestinian Territory, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Pitcairn, Poland, Polynesia, Portugal, Qatar, Réunion, Romania, Russia, Rwanda, Saint Helena, Saint Lucia, Saint Pierre and Miquelon, Samoa, São Tomé and Príncipe, Saudi Arabia, Senegal, Serbia, Seychelles, Singapore, Slovakia, Slovenia, Solomon Islands, Somalia, South Africa, South Georgia and South Sandwich Islands, South Korea, Spain, Sri Lanka, St Kitts and Nevis, St Vincent and Grenadines, Sudan, Suriname, Svalbard and Jan Mayen Islands, Sweden, Switzerland, Syria, Taiwan, Tanzania, Thailand, Timor-Leste, Togo, Tonga, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Turks and Caicos Islands, Uganda, Ukraine, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vanuatu, Venezuela, Vietnam, Wallis and Futuna Islands, Western Sahara, Yemen, Zambia, Zimbabwe",
+        "boundingBox": {
+          "minLatitude": -78.159,
+          "maxLatitude": 85.0,
+          "minLongitude": -178.476,
+          "maxLongitude": 178.917,
+          "globalCoverage": false
+        }
+      }
+    ],
+    "temporalCoverages": [
+      {
+        "@type": "verbatim",
+        "period": "Since 1763",
+        "type": "FORMATION_PERIOD"
+      }
+    ],
+    "keywordCollections": [
+      {
+        "thesaurus": "N/A",
+        "keywords": [
+          "DaRWIN",
+          "Natural history collection",
+          "RBINS",
+          "Mollusca"
+        ]
+      },
+      {
+        "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml",
+        "keywords": [
+          "Occurrence"
+        ]
+      },
+      {
+        "thesaurus": "GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml",
+        "keywords": [
+          "Specimen"
+        ]
+      },
+      {
+        "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml",
+        "keywords": [
+          "Occurrence"
+        ]
+      }
+    ],
+    "countryCoverage": [],
+    "collections": [],
+    "dataDescriptions": [],
+    "dataLanguage": "eng",
+    "pubDate": "2025-03-13T00:00:00.000+00:00",
+    "maintenanceUpdateFrequency": "CONTINUALLY",
+    "maintenanceDescription": "",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "dwca": {
+      "coreType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+      "extensions": [
+        "http://rs.iobis.org/obis/terms/ExtendedMeasurementOrFact"
+      ],
+      "modified": "2025-07-02T10:53:38.218+00:00"
+    },
+    "approximateCounts": {
+      "occurrenceCount": 184479
+    }
+  }
+}

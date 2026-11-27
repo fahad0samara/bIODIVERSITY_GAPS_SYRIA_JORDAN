@@ -1,0 +1,85 @@
+{
+  "phase": 49,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "target_count": 6,
+  "autocomplete_successes": 6,
+  "all_media_queries_successful": 6,
+  "image_queries_successful": 6,
+  "all_media_results_total": 0,
+  "image_results_total": 0,
+  "all_six_have_zero_linked_media": true,
+  "record_checks": [
+    {
+      "catalog_number": "843621",
+      "guid": "MCZ:Ent:843621",
+      "collection_object_id": "5930562",
+      "autocomplete_http": 200,
+      "all_media_http": 200,
+      "all_media_count": 0,
+      "image_http": 200,
+      "image_count": 0
+    },
+    {
+      "catalog_number": "843622",
+      "guid": "MCZ:Ent:843622",
+      "collection_object_id": "5930564",
+      "autocomplete_http": 200,
+      "all_media_http": 200,
+      "all_media_count": 0,
+      "image_http": 200,
+      "image_count": 0
+    },
+    {
+      "catalog_number": "843623",
+      "guid": "MCZ:Ent:843623",
+      "collection_object_id": "5930566",
+      "autocomplete_http": 200,
+      "all_media_http": 200,
+      "all_media_count": 0,
+      "image_http": 200,
+      "image_count": 0
+    },
+    {
+      "catalog_number": "843624",
+      "guid": "MCZ:Ent:843624",
+      "collection_object_id": "5930568",
+      "autocomplete_http": 200,
+      "all_media_http": 200,
+      "all_media_count": 0,
+      "image_http": 200,
+      "image_count": 0
+    },
+    {
+      "catalog_number": "843625",
+      "guid": "MCZ:Ent:843625",
+      "collection_object_id": "5930572",
+      "autocomplete_http": 200,
+      "all_media_http": 200,
+      "all_media_count": 0,
+      "image_http": 200,
+      "image_count": 0
+    },
+    {
+      "catalog_number": "843626",
+      "guid": "MCZ:Ent:843626",
+      "collection_object_id": "5930570",
+      "autocomplete_http": 200,
+      "all_media_http": 200,
+      "all_media_count": 0,
+      "image_http": 200,
+      "image_count": 0
+    }
+  ],
+  "phase47_upstream_manifest": {
+    "manifest_available": true,
+    "entries": 52,
+    "verified": 52,
+    "failures": []
+  },
+  "interpretation": "MCZbase autocomplete resolved all six exact catalogue numbers to unique internal collection_object_id values. The native media service returned HTTP 200 with an empty JSON array for unrestricted and image-only queries for every specimen. This shows that MCZbase currently exposes no media associations for these six records through this service. It does not prove physical labels or unlinked/unpublished scans do not exist.",
+  "no_coordinates_changed": true,
+  "no_candidate_site_assignments_changed": true,
+  "no_priority_changes": true,
+  "no_field_authorization_changes": true,
+  "previous_phases_modified": false
+}

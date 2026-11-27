@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="7b468209-8d5c-477b-b118-cdf04dde9912"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/vf3ko1</alternateIdentifier>
+        <alternateIdentifier>http://ipt.sanbi.org.za/iptsanbi/resource?r=iziko</alternateIdentifier>
+        <alternateIdentifier>http://197.189.235.147:8080/iptsanbi/resource?r=iziko</alternateIdentifier>
+        <alternateIdentifier>7b468209-8d5c-477b-b118-cdf04dde9912</alternateIdentifier>
+        <alternateIdentifier>11952</alternateIdentifier>
+        <title>IZIKO South Africa Museum Collection (1800-2013)</title>
+        <creator>
+            <individualName>
+                <givenName>Dr. Simon</givenName>
+                <surName>van Noort</surName>
+            </individualName>
+            <organizationName>IZIKO</organizationName>
+            <positionName>Specialist Scientist</positionName>
+            <address>
+                <deliveryPoint>Natural History Division, Iziko South African Museum, PO Box 61, Cape Town</deliveryPoint>
+                <city>Cape Town</city>
+                <administrativeArea>Western Cape</administrativeArea>
+                <postalCode>8000</postalCode>
+                <country>SOUTH_AFRICA</country>
+            </address>
+            <phone>021 481 3865</phone>
+            <electronicMailAddress>svannoort@iziko.org.za</electronicMailAddress>
+            <onlineUrl>http://www.iziko.org.za</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Fhatani</givenName>
+                <surName>Ranwashe</surName>
+            </individualName>
+            <organizationName>SANBI</organizationName>
+            <positionName>Data Technician</positionName>
+            <address>
+                <deliveryPoint>Private Bag X7, Kirstenbosch</deliveryPoint>
+                <city>Claremont</city>
+                <administrativeArea>Western Cape</administrativeArea>
+                <postalCode>7735</postalCode>
+                <country>SOUTH_AFRICA</country>
+            </address>
+            <phone>021 799 8738</phone>
+            <electronicMailAddress>f.ramwashe@sanbi.org.za</electronicMailAddress>
+            <onlineUrl>http://www.sanbi.org/</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Dr. Simon</givenName>
+                <surName>van Noort</surName>
+            </individualName>
+            <organizationName>IZIKO</organizationName>
+            <address>
+                <deliveryPoint>Natural History Division, Iziko South African Museum, PO Box 61, Cape Town</deliveryPoint>
+                <city>Cape Town</city>
+                <administrativeArea>Western Cape</administrativeArea>
+                <postalCode>8000</postalCode>
+                <country>SOUTH_AFRICA</country>
+            </address>
+            <phone>021 481 3865</phone>
+            <electronicMailAddress>svannoort@iziko.org.za</electronicMailAddress>
+            <role>USER</role>
+        </associatedParty>
+        <pubDate>
+                2020-07-28
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            IZIKO museum collections dating from 1800 - 2013.
+
+For sensitive information, contact resource provider.
+        </abstract>
+        <keywordSet>
+            <keyword>Insects</keyword>
+            <keyword>Hymenoptera</keyword>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">http://ipt.sanbi.org.za/iptsanbi/archive.do?r=iziko</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>All of South Africa and includes global records</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1800-01-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2013-08-30
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Insects, Hymenoptera</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Arthropoda</taxonRankValue>
+                    <commonName>Insects</commonName>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Dr. Simon</givenName>
+                <surName>van Noort</surName>
+            </individualName>
+            <organizationName>IZIKO</organizationName>
+            <positionName>Specialist Scientist</positionName>
+            <address>
+                <deliveryPoint>Natural History Division, Iziko South African Museum, PO Box 61, Cape Town</deliveryPoint>
+                <city>Cape Town</city>
+                <administrativeArea>Western Cape</administrativeArea>
+                <postalCode>8000</postalCode>
+                <country>SOUTH_AFRICA</country>
+            </address>
+            <phone>021 481 3865</phone>
+            <electronicMailAddress>svannoort@iziko.org.za</electronicMailAddress>
+            <onlineUrl>http://www.iziko.org.za</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:05Z</dateStamp>
+                <citation>van Noort D S, Ranwashe F (2020). IZIKO South Africa Museum Collection (1800-2013). Version 1.4. South African National Biodiversity Institute. Occurrence dataset https://doi.org/10.15468/vf3ko1 accessed via GBIF.org on 2026-11-26.</citation>
+                <resourceLogoUrl>http://197.189.235.147:8080/iptsanbi/logo.do?r=iziko</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

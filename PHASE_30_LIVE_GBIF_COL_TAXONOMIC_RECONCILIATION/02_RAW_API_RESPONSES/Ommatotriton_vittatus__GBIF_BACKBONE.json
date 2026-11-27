@@ -1,0 +1,82 @@
+{
+  "name": "Ommatotriton vittatus",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Ommatotriton+vittatus&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:38:16.321794+00:00",
+  "response": {
+    "usage": {
+      "key": "2431811",
+      "name": "Ommatotriton vittatus (Gray, 1835)",
+      "canonicalName": "Ommatotriton vittatus",
+      "authorship": "(Gray, 1835)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Ommatotriton",
+      "specificEpithet": "vittatus",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Ommatotriton</i> <i>vittatus</i> (Gray, 1835)"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "44",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "131",
+        "name": "Amphibia",
+        "rank": "CLASS"
+      },
+      {
+        "key": "953",
+        "name": "Caudata",
+        "rank": "ORDER"
+      },
+      {
+        "key": "6750",
+        "name": "Salamandridae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "2431810",
+        "name": "Ommatotriton",
+        "rank": "GENUS"
+      },
+      {
+        "key": "2431811",
+        "name": "Ommatotriton vittatus",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; singleMatch=5",
+      "timeTaken": 8,
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 8,
+        "nameParse": 1,
+        "luceneMatch": 7
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "LEAST_CONCERN",
+        "statusCode": "LC",
+        "sourceId": "59480"
+      }
+    ],
+    "synonym": false
+  }
+}

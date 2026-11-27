@@ -1,0 +1,25 @@
+{
+  "sentinel2_catalog": "Microsoft Planetary Computer STAC / sentinel-2-l2a",
+  "date_window_utc": "2025-11-26 through 2026-11-26",
+  "cloud_filter_scene_level_pct_lt": 60,
+  "catalogue_items_returned": 100,
+  "scene_footprints_intersecting_site_context": 45,
+  "unique_best_previews_downloaded": 19,
+  "sites_with_scene_footprint": 51,
+  "preview_failures": 0,
+  "protected_area_source": "UNEP-WCMC/IUCN WDPCA FeatureServer, latest published service",
+  "protected_area_features_retrieved": 120,
+  "protected_area_service_query_extent_wgs84": [
+    35.60759034900011,
+    32.22015852180468,
+    42.49935938194932,
+    37.43656239081264
+  ],
+  "protected_area_caveat": "No result is not legal clearance; source coverage, reporting and positional accuracy may be incomplete. Point records are proximity indicators, not polygon boundaries.",
+  "license_caveat": "WDPCA materials are subject to UNEP-WCMC terms; non-commercial use only without prior written permission for commercial use; redistribution prohibited.",
+  "phase15_manifest": {
+    "files": 11,
+    "failures": [],
+    "all_pass": true
+  }
+}

@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="412a0be2-8f44-4975-a147-b0d7e8778971"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.82144/ed66a1f1</alternateIdentifier>
+        <alternateIdentifier>10.15468/fr4uyf</alternateIdentifier>
+        <alternateIdentifier>https://ipt.env.duke.edu/resource?r=zd_1964_1deg</alternateIdentifier>
+        <alternateIdentifier>412a0be2-8f44-4975-a147-b0d7e8778971</alternateIdentifier>
+        <alternateIdentifier>https://obis.org/dataset/a9e4f771-6674-42c7-a5bc-05a26b8aee32</alternateIdentifier>
+        <alternateIdentifier>https://seamap.env.duke.edu/dataset/1964</alternateIdentifier>
+        <alternateIdentifier>https://www.gbif.org/dataset/412a0be2-8f44-4975-a147-b0d7e8778971</alternateIdentifier>
+        <alternateIdentifier>http://ipt.env.duke.edu/resource?r=zd_1964_1deg</alternateIdentifier>
+        <shortName>zd_1964</shortName>
+        <title>Israel Sea Turtle Tracking Project 2008: Loggerhead &amp; Green Turtles (aggregated per 1-degree cell)</title>
+        <creator>
+            <individualName>
+                <givenName>Israel</givenName>
+                <surName>Center</surName>
+            </individualName>
+            <organizationName>Isreal&apos;s Sea Turtle Monitoring Program</organizationName>
+            <positionName>Primary contact</positionName>
+            <electronicMailAddress>yaniv@npa.org.il</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <surName>Satellite Tracking and Analysis Tool</surName>
+            </individualName>
+            <organizationName>seaturtle.org</organizationName>
+            <electronicMailAddress>mcoyne@seaturtle.org</electronicMailAddress>
+            <onlineUrl>http://www.seaturtle.org/tracking/</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>OBIS-SEAMAP</surName>
+            </individualName>
+            <organizationName>Marine Geospatial Ecology Lab, Duke University</organizationName>
+            <address>
+                <deliveryPoint>A328 LSRC building</deliveryPoint>
+                <city>Durham</city>
+                <administrativeArea>NC</administrativeArea>
+                <postalCode>27708</postalCode>
+                <country>UNITED_STATES</country>
+            </address>
+            <electronicMailAddress>seamap-contact@duke.edu</electronicMailAddress>
+            <onlineUrl>https://seamap.env.duke.edu</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <surName>OBIS-SEAMAP</surName>
+            </individualName>
+            <organizationName>Marine Geospatial Ecology Lab, Duke University</organizationName>
+            <address>
+                <deliveryPoint>A328 LSRC building</deliveryPoint>
+                <city>Durham</city>
+                <administrativeArea>NC</administrativeArea>
+                <postalCode>27708</postalCode>
+                <country>UNITED_STATES</country>
+            </address>
+            <electronicMailAddress>seamap-contact@duke.edu</electronicMailAddress>
+            <onlineUrl>https://seamap.env.duke.edu</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Israel</givenName>
+                <surName>Center</surName>
+            </individualName>
+            <organizationName>Isreal&apos;s Sea Turtle Monitoring Program</organizationName>
+            <positionName>Primary contact</positionName>
+            <electronicMailAddress>yaniv@npa.org.il</electronicMailAddress>
+            <role>OWNER</role>
+        </associatedParty>
+        <pubDate>
+                2025-10-08
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>Original provider:
+Yaniv Levy
+
+Dataset credits:
+Data provider: Marine Turtle Research Group; Originating data center: Satellite Tracking and Analysis Tool (STAT); Project sponsor or sponsor description: Yaniv Levy
+
+Abstract:
+Israel National Nature and Parks Authority (INNPA) conducts  a management plan for sea turtles since the 1980s. During more than 30 years, rangers are surveying the Mediterranean coasts, tracking, protecting and relocating loggerhead and green turtles&amp;#39; nests into hatcheries in coastal nature reserves. The hatcheries are protected and during the hatching season, the hatchlings are released by the help of rangers and volunteers. &lt;br&gt;More than 100,000 hatchlings were released so far. &lt;br&gt;In 1999 INNPA established a sea turtle rescue center and every year dozens of wounded turtles are rehabilitated and more than 60% are released back to the wild. The turtles suffer from various injuries that result from fishing activity, pollution, plastic debris etc. One part of the rescue center’s work is raising a breeding stock of green sea turtles. Their offspring will be released to the sea from the hatcheries.   &lt;br&gt;An additional activity of the INNPA is sampling stranded sea turtle carcasses in order to collect different data, such as genetic information, population size and distribution.&lt;br&gt;&lt;br&gt;All of the above information is included in our website.
+ This dataset is a summarized representation of the telemetry locations aggregated per species per 1-degree cell.
+</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Marine Biology</keyword>
+            <keyword>Tagged animal</keyword>
+            <keyword>Telemetry</keyword>
+            <keywordThesaurus>N/A</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <additionalInfo>
+            <para>marine, harvested by iOBIS. Visit STAT&apos;s project page for additional information at http://www.seaturtle.org/tracking/index.shtml?project_id=303</para>
+        </additionalInfo>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://seamap.env.duke.edu/dataset/1964</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.env.duke.edu/archive.do?r=zd_1964_1deg</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Oceans</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-50.489</westBoundingCoordinate>
+                    <eastBoundingCoordinate>87.911</eastBoundingCoordinate>
+                    <northBoundingCoordinate>47.066</northBoundingCoordinate>
+                    <southBoundingCoordinate>21.817</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2008-07-20
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2012-07-02
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Scientific names are based on the Integrated Taxonomic Information System (ITIS).</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Caretta caretta</taxonRankValue>
+                    <commonName>Loggerhead sea turtle</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Chelonia mydas</taxonRankValue>
+                    <commonName>Green sea turtle</commonName>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para/></purpose>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Israel</givenName>
+                <surName>Center</surName>
+            </individualName>
+            <organizationName>Isreal&apos;s Sea Turtle Monitoring Program</organizationName>
+            <positionName>Primary contact</positionName>
+            <electronicMailAddress>yaniv@npa.org.il</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>NA</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>NA</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>NA</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+            <project >
+                <title>Israel Sea Turtle Tracking Project 2008: Loggerhead &amp; Green Turtles</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Israel</givenName>
+                    <surName>Center</surName>
+                    </individualName>
+                    <role>OWNER</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para>NA</para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:35Z</dateStamp>
+                <citation identifier="https://doi.org/10.82144/ed66a1f1">Center I. 2025. Israel Sea Turtle Tracking Project 2008: Loggerhead &amp; Green Turtles. 1.0.0. Dataset published in OBIS-SEAMAP and originated from Satellite Tracking and Analysis Tool (STAT; http://www.seaturtle.org/tracking/index.shtml?project_id=303). https://doi.org/10.82144/ed66a1f1. accessed via GBIF.org on 2025-12-16. accessed via GBIF.org on 2026-11-26.</citation>
+                <bibliography>
+                <citation identifier="https://www.int-res.com/abstracts/meps/v301/meps301001">Coyne, M. S., and B. J. Godley. 2005. Satellite Tracking and Analysis Tool (STAT): an integrated system for archiving, analyzing and mapping animal tracking data. Marine Ecology Progress Series: Vol. 301: 1-7.</citation>
+                </bibliography>
+                <physical>
+                    <objectName>OBIS-SEAMAP Dataset Page</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>Interactive map</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://seamap.env.duke.edu/dataset/1964</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <physical>
+                    <objectName>FGDC Metadata</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>XML</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://seamap.env.duke.edu/dataset/1964/fgdc</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <physical>
+                    <objectName>EML Metadata</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>XML</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://seamap.env.duke.edu/dataset/1964/eml</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <physical>
+                    <objectName>STAT Project Page</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>Original web site</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">http://www.seaturtle.org/tracking/index.shtml?project_id=303</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <collection>
+                    <parentCollectionIdentifier>OBIS-SEAMAP</parentCollectionIdentifier>
+                    <collectionIdentifier>zd_1964_1deg</collectionIdentifier>
+                    <collectionName>zd_1964_1deg</collectionName>
+                </collection>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

@@ -1,0 +1,216 @@
+{
+  "created_utc": "2026-11-26T06:30:50.864028+00:00",
+  "tests": [
+    {
+      "outcome": "record_count",
+      "covariate": "wc_10_pct",
+      "n_cells": 2288,
+      "spearman_rho": 0.6257237347554644,
+      "nominal_p": 6.469825269220812e-249
+    },
+    {
+      "outcome": "record_count",
+      "covariate": "wc_20_pct",
+      "n_cells": 2288,
+      "spearman_rho": 0.5672166594909146,
+      "nominal_p": 5.7269010302740045e-195
+    },
+    {
+      "outcome": "record_count",
+      "covariate": "wc_30_pct",
+      "n_cells": 2288,
+      "spearman_rho": 0.357990032941459,
+      "nominal_p": 3.874708211523276e-70
+    },
+    {
+      "outcome": "record_count",
+      "covariate": "wc_40_pct",
+      "n_cells": 2288,
+      "spearman_rho": 0.370178037981774,
+      "nominal_p": 3.1247546957975425e-75
+    },
+    {
+      "outcome": "record_count",
+      "covariate": "wc_50_pct",
+      "n_cells": 2288,
+      "spearman_rho": 0.656552072571504,
+      "nominal_p": 2.7878158703271654e-282
+    },
+    {
+      "outcome": "record_count",
+      "covariate": "wc_60_pct",
+      "n_cells": 2288,
+      "spearman_rho": -0.5229649035353162,
+      "nominal_p": 7.960842421576984e-161
+    },
+    {
+      "outcome": "record_count",
+      "covariate": "wc_80_pct",
+      "n_cells": 2288,
+      "spearman_rho": 0.40675359380635684,
+      "nominal_p": 6.808014581020106e-92
+    },
+    {
+      "outcome": "record_count",
+      "covariate": "elevation_mean_m",
+      "n_cells": 2288,
+      "spearman_rho": 0.04372490786575511,
+      "nominal_p": 0.0364964627281782
+    },
+    {
+      "outcome": "record_count",
+      "covariate": "elevation_std_m",
+      "n_cells": 2288,
+      "spearman_rho": 0.41125941230868934,
+      "nominal_p": 4.276102006406607e-94
+    },
+    {
+      "outcome": "record_count",
+      "covariate": "slope_mean_deg",
+      "n_cells": 2287,
+      "spearman_rho": 0.4039749322480812,
+      "nominal_p": 1.6327093977434093e-90
+    },
+    {
+      "outcome": "observation_records",
+      "covariate": "wc_10_pct",
+      "n_cells": 2288,
+      "spearman_rho": 0.5219850817478795,
+      "nominal_p": 3.988882008096131e-160
+    },
+    {
+      "outcome": "observation_records",
+      "covariate": "wc_20_pct",
+      "n_cells": 2288,
+      "spearman_rho": 0.5563814951396536,
+      "nominal_p": 3.9559302743922756e-186
+    },
+    {
+      "outcome": "observation_records",
+      "covariate": "wc_30_pct",
+      "n_cells": 2288,
+      "spearman_rho": 0.3196041084887629,
+      "nominal_p": 1.697441243628244e-55
+    },
+    {
+      "outcome": "observation_records",
+      "covariate": "wc_40_pct",
+      "n_cells": 2288,
+      "spearman_rho": 0.17616432187580036,
+      "nominal_p": 2.096169418446825e-17
+    },
+    {
+      "outcome": "observation_records",
+      "covariate": "wc_50_pct",
+      "n_cells": 2288,
+      "spearman_rho": 0.5062626349711574,
+      "nominal_p": 3.3408366236333405e-149
+    },
+    {
+      "outcome": "observation_records",
+      "covariate": "wc_60_pct",
+      "n_cells": 2288,
+      "spearman_rho": -0.37045123320770734,
+      "nominal_p": 2.3883363949896615e-75
+    },
+    {
+      "outcome": "observation_records",
+      "covariate": "wc_80_pct",
+      "n_cells": 2288,
+      "spearman_rho": 0.36112970290536306,
+      "nominal_p": 1.9828453882923935e-71
+    },
+    {
+      "outcome": "observation_records",
+      "covariate": "elevation_mean_m",
+      "n_cells": 2288,
+      "spearman_rho": 0.09026435490669459,
+      "nominal_p": 1.5316382405457195e-05
+    },
+    {
+      "outcome": "observation_records",
+      "covariate": "elevation_std_m",
+      "n_cells": 2288,
+      "spearman_rho": 0.38117798020153176,
+      "nominal_p": 5.071365441310408e-80
+    },
+    {
+      "outcome": "observation_records",
+      "covariate": "slope_mean_deg",
+      "n_cells": 2287,
+      "spearman_rho": 0.36950614792639336,
+      "nominal_p": 6.506799191585153e-75
+    },
+    {
+      "outcome": "specimen_material_records",
+      "covariate": "wc_10_pct",
+      "n_cells": 2288,
+      "spearman_rho": 0.5343355563725982,
+      "nominal_p": 4.0602645400635126e-169
+    },
+    {
+      "outcome": "specimen_material_records",
+      "covariate": "wc_20_pct",
+      "n_cells": 2288,
+      "spearman_rho": 0.4790034082797257,
+      "nominal_p": 1.4401836874533977e-131
+    },
+    {
+      "outcome": "specimen_material_records",
+      "covariate": "wc_30_pct",
+      "n_cells": 2288,
+      "spearman_rho": 0.2942240742916371,
+      "nominal_p": 6.378568882926065e-47
+    },
+    {
+      "outcome": "specimen_material_records",
+      "covariate": "wc_40_pct",
+      "n_cells": 2288,
+      "spearman_rho": 0.2772008665360102,
+      "nominal_p": 1.226655816708138e-41
+    },
+    {
+      "outcome": "specimen_material_records",
+      "covariate": "wc_50_pct",
+      "n_cells": 2288,
+      "spearman_rho": 0.5344935853911111,
+      "nominal_p": 3.0978661910259545e-169
+    },
+    {
+      "outcome": "specimen_material_records",
+      "covariate": "wc_60_pct",
+      "n_cells": 2288,
+      "spearman_rho": -0.4124403046607572,
+      "nominal_p": 1.1177152307994644e-94
+    },
+    {
+      "outcome": "specimen_material_records",
+      "covariate": "wc_80_pct",
+      "n_cells": 2288,
+      "spearman_rho": 0.3624788886871082,
+      "nominal_p": 5.470925724611777e-72
+    },
+    {
+      "outcome": "specimen_material_records",
+      "covariate": "elevation_mean_m",
+      "n_cells": 2288,
+      "spearman_rho": 0.014425502691515752,
+      "nominal_p": 0.4903989034753453
+    },
+    {
+      "outcome": "specimen_material_records",
+      "covariate": "elevation_std_m",
+      "n_cells": 2288,
+      "spearman_rho": 0.3377341419533344,
+      "nominal_p": 3.741162904035752e-62
+    },
+    {
+      "outcome": "specimen_material_records",
+      "covariate": "slope_mean_deg",
+      "n_cells": 2287,
+      "spearman_rho": 0.3344321785581739,
+      "nominal_p": 7.000454926859082e-61
+    }
+  ],
+  "warning": "Exploratory bivariate associations only. Spatial autocorrelation, source-specific sampling design, taxonomic composition, temporal mismatch and confounding remain unadjusted. Nominal p-values are not confirmatory."
+}

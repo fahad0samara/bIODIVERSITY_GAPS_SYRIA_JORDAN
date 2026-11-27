@@ -1,0 +1,419 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/6184989354",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:26.487319+00:00",
+  "data": {
+    "key": 6184989354,
+    "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+    "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "datasetCategory": [
+      "CitizenScience"
+    ],
+    "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+    "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "publishingCountry": "US",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-19T00:42:59.795+00:00",
+    "lastParsed": "2026-11-19T20:19:21.220+00:00",
+    "crawlId": 615,
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/625672526/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/625672526",
+          "http://purl.org/dc/terms/rightsHolder": "Ali Ali",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "625672526",
+          "http://purl.org/dc/terms/creator": "Ali Ali",
+          "http://purl.org/dc/terms/created": "2026-03-17T11:33:03-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/625672588/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/625672588",
+          "http://purl.org/dc/terms/rightsHolder": "Ali Ali",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "625672588",
+          "http://purl.org/dc/terms/creator": "Ali Ali",
+          "http://purl.org/dc/terms/created": "2026-03-17T11:32:00-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/625672671/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/625672671",
+          "http://purl.org/dc/terms/rightsHolder": "Ali Ali",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "625672671",
+          "http://purl.org/dc/terms/creator": "Ali Ali",
+          "http://purl.org/dc/terms/created": "2026-03-17T11:32:57-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/625672708/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/625672708",
+          "http://purl.org/dc/terms/rightsHolder": "Ali Ali",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "625672708",
+          "http://purl.org/dc/terms/creator": "Ali Ali",
+          "http://purl.org/dc/terms/created": "2026-03-17T11:31:56-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/625672863/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/625672863",
+          "http://purl.org/dc/terms/rightsHolder": "Ali Ali",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "625672863",
+          "http://purl.org/dc/terms/creator": "Ali Ali",
+          "http://purl.org/dc/terms/created": "2026-03-17T11:32:05-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/625672903/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/625672903",
+          "http://purl.org/dc/terms/rightsHolder": "Ali Ali",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "625672903",
+          "http://purl.org/dc/terms/creator": "Ali Ali",
+          "http://purl.org/dc/terms/created": "2026-03-17T11:31:44-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "6XGWS",
+          "name": "Salvia hierosolymitana Boiss.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Boiss.",
+          "genericName": "Salvia",
+          "specificEpithet": "hierosolymitana",
+          "formattedName": "<i>Salvia</i> <i>hierosolymitana</i> Boiss."
+        },
+        "acceptedUsage": {
+          "key": "6XGWS",
+          "name": "Salvia hierosolymitana Boiss.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Boiss.",
+          "genericName": "Salvia",
+          "specificEpithet": "hierosolymitana",
+          "formattedName": "<i>Salvia</i> <i>hierosolymitana</i> Boiss."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "3F4",
+            "name": "Lamiales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "PR82T",
+            "name": "Lamiaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "V5KN5",
+            "name": "Nepetoideae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "V5L69",
+            "name": "Mentheae",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "V5KT2",
+            "name": "Salviinae",
+            "rank": "SUBTRIBE"
+          },
+          {
+            "key": "8W39F",
+            "name": "Salvia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "6XGWS",
+            "name": "Salvia hierosolymitana",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "6412055",
+          "name": "Salvia hierosolymitana Boiss.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Boiss.",
+          "genericName": "Salvia",
+          "specificEpithet": "hierosolymitana",
+          "formattedName": "<i>Salvia</i> <i>hierosolymitana</i> Boiss."
+        },
+        "acceptedUsage": {
+          "key": "6412055",
+          "name": "Salvia hierosolymitana Boiss.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Boiss.",
+          "genericName": "Salvia",
+          "specificEpithet": "hierosolymitana",
+          "formattedName": "<i>Salvia</i> <i>hierosolymitana</i> Boiss."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "408",
+            "name": "Lamiales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "2497",
+            "name": "Lamiaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2926981",
+            "name": "Salvia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "6412055",
+            "name": "Salvia hierosolymitana",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 6412055,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 408,
+    "familyKey": 2497,
+    "genusKey": 2926981,
+    "speciesKey": 6412055,
+    "acceptedTaxonKey": 6412055,
+    "scientificName": "Salvia hierosolymitana Boiss.",
+    "scientificNameAuthorship": "Boiss.",
+    "acceptedScientificName": "Salvia hierosolymitana Boiss.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Lamiales",
+    "family": "Lamiaceae",
+    "genus": "Salvia",
+    "species": "Salvia hierosolymitana",
+    "genericName": "Salvia",
+    "specificEpithet": "hierosolymitana",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "2026-03-17T13:06:18",
+    "decimalLatitude": 34.766277,
+    "decimalLongitude": 36.12268,
+    "coordinateUncertaintyInMeters": 28790.0,
+    "continent": "ASIA",
+    "stateProvince": "Tartus",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.14_1",
+        "name": "Tartus"
+      },
+      "level2": {
+        "gid": "SYR.14.4_1",
+        "name": "Safita"
+      }
+    },
+    "year": 2026,
+    "month": 3,
+    "day": 17,
+    "eventDate": "2026-03-17T11:33:03",
+    "startDayOfYear": 76,
+    "endDayOfYear": 76,
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_ID_NOT_FOUND"
+    ],
+    "modified": "2026-03-20T20:01:06.000+00:00",
+    "lastInterpreted": "2026-11-19T20:19:21.220+00:00",
+    "references": "https://www.inaturalist.org/observations/343470725",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "343470725"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/625672526",
+        "created": "2026-03-17T18:33:03.000+00:00",
+        "creator": "Ali Ali",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ali Ali",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/625672526/original.jpg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/625672588",
+        "created": "2026-03-17T18:32:00.000+00:00",
+        "creator": "Ali Ali",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ali Ali",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/625672588/original.jpg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/625672671",
+        "created": "2026-03-17T18:32:57.000+00:00",
+        "creator": "Ali Ali",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ali Ali",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/625672671/original.jpg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/625672708",
+        "created": "2026-03-17T18:31:56.000+00:00",
+        "creator": "Ali Ali",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ali Ali",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/625672708/original.jpg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/625672863",
+        "created": "2026-03-17T18:32:05.000+00:00",
+        "creator": "Ali Ali",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ali Ali",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/625672863/original.jpg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/625672903",
+        "created": "2026-03-17T18:31:44.000+00:00",
+        "creator": "Ali Ali",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ali Ali",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/625672903/original.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetName": "iNaturalist research-grade observations",
+    "recordedBy": "Ali Ali",
+    "identifiedBy": "Ali Ali",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "rightsHolder": "Ali Ali",
+    "identifier": "343470725",
+    "informationWithheld": "Coordinate uncertainty increased to 28790m at the request of the observer",
+    "http://unknown.org/nick": "ali__ali",
+    "verbatimEventDate": "2026-03-17 11:33:03",
+    "http://unknown.org/crawl_attempt": "616",
+    "http://unknown.org/status": "not_reviewed",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Observations",
+    "verbatimLocality": "Syria",
+    "gbifID": "6184989354",
+    "occurrenceID": "https://www.inaturalist.org/observations/343470725",
+    "taxonID": "489788",
+    "http://unknown.org/captive_cultivated": "wild",
+    "catalogNumber": "343470725",
+    "institutionCode": "iNaturalist",
+    "eventTime": "11:33:03+03:00",
+    "identificationID": "775156096"
+  }
+}

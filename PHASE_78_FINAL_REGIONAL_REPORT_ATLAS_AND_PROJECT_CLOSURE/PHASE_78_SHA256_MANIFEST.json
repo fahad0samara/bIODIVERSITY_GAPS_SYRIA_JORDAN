@@ -1,0 +1,108 @@
+{
+  "phase": 78,
+  "created_utc": "2026-11-26T18:26:23.238781+00:00",
+  "files_count": 20,
+  "total_bytes": 33884592,
+  "files": [
+    {
+      "path": "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\00_CONTROL\\final_cleanup_and_manifest.py",
+      "bytes": 2830,
+      "sha256": "edf7d367ff7f0dc4ea987df9c08c9d977cda152782f885d9ae4e9be567eff0ec"
+    },
+    {
+      "path": "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\00_CONTROL\\final_integrity_audit.py",
+      "bytes": 8443,
+      "sha256": "2317615e8c438b9982069e29934a8bba7563cfdb6aee23a2d9f5043a4e666add"
+    },
+    {
+      "path": "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\00_CONTROL\\orchestrate_phase77_78.py",
+      "bytes": 2477,
+      "sha256": "c9c37bf0c8242d8bfbd91baea2633cdfd28bdfc6d82438986895a0aa14fd6d47"
+    },
+    {
+      "path": "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\00_CONTROL\\record_superseded_snapshot_integrity.py",
+      "bytes": 1793,
+      "sha256": "01b70e6aaf86a0a194aa0a5cd9d02e24aa27542addbc416af66a7a97954e88f8"
+    },
+    {
+      "path": "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\00_CONTROL\\refresh_mutable_log_manifests.py",
+      "bytes": 1436,
+      "sha256": "e1add600311f44091989ee72f1c2d8e0d900490412a33dd30ac844ff377dba37"
+    },
+    {
+      "path": "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\00_CONTROL\\run_phase78_final_package.py",
+      "bytes": 41947,
+      "sha256": "416f31a9790bd1338eef70318658039dd0a9adf77518552821dd7fdefe1ad0fb"
+    },
+    {
+      "path": "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\00_CONTROL\\verify_final_closure_readonly.py",
+      "bytes": 3068,
+      "sha256": "54c06ed8e4db3e150b8b521b6626c36e8f71a4ccd04fd42c5c8d2afab83555aa"
+    },
+    {
+      "path": "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\01_FINAL_REPORT\\FINAL_REGIONAL_SUMMARY.json",
+      "bytes": 1415,
+      "sha256": "f0ee7208f764bd038270a255f194784d60f22a0fa9057f56d3327f66ffb4cfd7"
+    },
+    {
+      "path": "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\01_FINAL_REPORT\\FINAL_SYRIA_JORDAN_COMPARATIVE_METRICS.csv",
+      "bytes": 1187,
+      "sha256": "099dd2350864219c52f417295a09d65f266f8d04b5c4e9e5ad7296248886b6c6"
+    },
+    {
+      "path": "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\01_FINAL_REPORT\\FINAL_TECHNICAL_REPORT_SYRIA_JORDAN.docx",
+      "bytes": 2398048,
+      "sha256": "6c7d36738b294941b4ba7a123c6814ab2e724984add267f5bb678966f8b8739b"
+    },
+    {
+      "path": "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\01_FINAL_REPORT\\FINAL_TECHNICAL_REPORT_SYRIA_JORDAN.md",
+      "bytes": 11652,
+      "sha256": "17cb2e38120445924b9ac9d651e4244d06ba76ebf9360435140faf863199d7a6"
+    },
+    {
+      "path": "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\01_FINAL_REPORT\\FINAL_TECHNICAL_REPORT_SYRIA_JORDAN.pdf",
+      "bytes": 2374297,
+      "sha256": "13e7cc94ac2aeb5d35cc8ac1bc8067a087a12e69fd77ab19482102a4c3eda445"
+    },
+    {
+      "path": "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\02_REGIONAL_ATLAS\\REGIONAL_ATLAS_FIGURE_REGISTER.csv",
+      "bytes": 12459,
+      "sha256": "f6b7128a765c93210b7569f8d6f349b4fa90d12f207e40b88697fa41c4315652"
+    },
+    {
+      "path": "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\02_REGIONAL_ATLAS\\SYRIA_JORDAN_REGIONAL_SCIENTIFIC_ATLAS.pdf",
+      "bytes": 29007071,
+      "sha256": "cbd7412933430759c204c1a09cecd47f1c45b134171be2a4f3f829b847bf2cd3"
+    },
+    {
+      "path": "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\03_PROJECT_CLOSURE\\FINAL_DELIVERABLES_INDEX.md",
+      "bytes": 2158,
+      "sha256": "7b5a5845fabb4fb4b89996659208367278b7f7f00506e1fff065b93b22da0322"
+    },
+    {
+      "path": "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\03_PROJECT_CLOSURE\\PROJECT_CLOSURE_STATUS.md",
+      "bytes": 2330,
+      "sha256": "a3542806d52501f359884cffc447aa6dd31831e36364d3cd39b5b1a27dc7bab5"
+    },
+    {
+      "path": "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\04_QA\\PHASE_77_78_EXECUTION_LOG.txt",
+      "bytes": 4630,
+      "sha256": "560f35ea0363eee6d399867e63e4fcecc89d5b9f30a1f1e7b95896aa17b424a9"
+    },
+    {
+      "path": "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\04_QA\\PHASE_78_INPUT_PROVENANCE.csv",
+      "bytes": 1269,
+      "sha256": "b7e76c8c462afefd52323f9cb73e2e33b5e9a11ccc324328e811fed5b3fdcf19"
+    },
+    {
+      "path": "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\04_QA\\PHASE_78_QA.json",
+      "bytes": 2028,
+      "sha256": "5fdd7114210c71d576256e698f66691dd87e5fc356854a863b6126983491ea11"
+    },
+    {
+      "path": "PHASE_78_FINAL_REGIONAL_REPORT_ATLAS_AND_PROJECT_CLOSURE\\04_QA\\PROJECT_FINAL_INTEGRITY_AUDIT.json",
+      "bytes": 4054,
+      "sha256": "b0e413776c8642c7a36ff73869413d1084b4e6bc70167329e1d23aaed2aa92c6"
+    }
+  ]
+}

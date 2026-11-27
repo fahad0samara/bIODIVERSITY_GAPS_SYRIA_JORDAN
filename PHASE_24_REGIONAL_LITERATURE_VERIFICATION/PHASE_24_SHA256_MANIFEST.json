@@ -1,0 +1,123 @@
+{
+  "phase": 24,
+  "algorithm": "SHA-256",
+  "manifest_self_excluded": true,
+  "file_count": 23,
+  "files": [
+    {
+      "path": "00_CONTROL/check_key_refs.py",
+      "sha256": "4741d4e087be19f859748a2ed045e81b85a92948426a073b9d9a4f4ed025f36f",
+      "size_bytes": 627
+    },
+    {
+      "path": "00_CONTROL/crossref_citation_search.py",
+      "sha256": "26de6e6c3d88fc3b588c64d4dd1328d91b6cec506cf6a4c1c60172749f61787c",
+      "size_bytes": 5358
+    },
+    {
+      "path": "00_CONTROL/download_verified_dibbeen.py",
+      "sha256": "cb5f40cfa663a9440c9ae7ed57d3885d0bb9b6f07eb18e73e0ece8de15f50cd2",
+      "size_bytes": 1073
+    },
+    {
+      "path": "00_CONTROL/finalize_phase24.py",
+      "sha256": "ce99b6280c025c9403d46c2b0c068c72203a7756c7fa5fa29589b8aff20f6d15",
+      "size_bytes": 43204
+    },
+    {
+      "path": "00_CONTROL/inspect_phase24_queue.py",
+      "sha256": "81ebb9f5f8722eb44b028ad0f77e021dd587cd4cee23a54dc0e918beb34e95e4",
+      "size_bytes": 837
+    },
+    {
+      "path": "00_CONTROL/match_supplemental_sources.py",
+      "sha256": "643045b120ae9bbb00908a3510fdca5c287e8040551f914169d9aa7e61f02d4c",
+      "size_bytes": 869
+    },
+    {
+      "path": "00_CONTROL/PHASE24_QA.json",
+      "sha256": "6d9c0a04651613490343892693952f7d39ba3680ade2550d181908b292b1173a",
+      "size_bytes": 678
+    },
+    {
+      "path": "00_CONTROL/run_phase24.py",
+      "sha256": "7dd290f1a2b6989bc4347f7ecee9da95eacd27a1f10c979b3916195a20ca6757",
+      "size_bytes": 16560
+    },
+    {
+      "path": "01_REFERENCE_TRIAGE/PHASE24_REFERENCE_VERIFICATION_REGISTER.csv",
+      "sha256": "89c2195de7778984d6dd85c9a2a75580a8985391df56573d4e83d0ba31ee01b1",
+      "size_bytes": 245500
+    },
+    {
+      "path": "02_FULLTEXT_DISCOVERY/PHASE24_CROSSREF_CITATION_SEARCH.csv",
+      "sha256": "829f4204f8c24b6775ef5d135c07d93ea3a82e623f8aef9c194506357e26e54d",
+      "size_bytes": 251255
+    },
+    {
+      "path": "02_FULLTEXT_DISCOVERY/PHASE24_CROSSREF_SEARCH_CACHE.jsonl",
+      "sha256": "d440d001a808a5110f91488b875bfc24bbf29aa083ffceb893a88cfedeaef404",
+      "size_bytes": 417688
+    },
+    {
+      "path": "02_FULLTEXT_DISCOVERY/PHASE24_OPEN_ACCESS_FULLTEXT_DISCOVERY.csv",
+      "sha256": "b2222744689bc132e0724afd8cf033c1cd25949c283e0ef994e346674a430e7f",
+      "size_bytes": 45024
+    },
+    {
+      "path": "02_FULLTEXT_DISCOVERY/PHASE24_OPENALEX_RAW_CACHE.jsonl",
+      "sha256": "fe251cb0ede8b6f7df2b889b6765bd1a27dd7c81776fae986c9d609149a2619c",
+      "size_bytes": 331865
+    },
+    {
+      "path": "02_FULLTEXT_DISCOVERY/VERIFIED_OA/DAMHOUREYEH_ET_AL_2009_DIBBEEN_JORDAN_CC_BY_4.0.pdf",
+      "sha256": "bd5464d648ce4241e365315d38bcd21fb14f9f65d76f8abbb93bae1423138dd0",
+      "size_bytes": 935393
+    },
+    {
+      "path": "02_FULLTEXT_DISCOVERY/VERIFIED_OA/DAMHOUREYEH_ET_AL_2009_DIBBEEN_JORDAN_EXTRACTED_TEXT.txt",
+      "sha256": "caaedf10b83b303c436a1c61e94dba6e5e3dc48aee17b36f0a30e9300d1c4944",
+      "size_bytes": 27486
+    },
+    {
+      "path": "03_EVIDENCE_ASSESSMENT/PHASE24_MANUALLY_VERIFIED_SOURCES.csv",
+      "sha256": "bcb0351cc0faddfe2c86b6363961bfe7acbcb2cf5d450eb9a8f9be50764f94ae",
+      "size_bytes": 11493
+    },
+    {
+      "path": "03_EVIDENCE_ASSESSMENT/PHASE24_REGIONAL_EVIDENCE_ASSESSMENT.csv",
+      "sha256": "89c2195de7778984d6dd85c9a2a75580a8985391df56573d4e83d0ba31ee01b1",
+      "size_bytes": 245500
+    },
+    {
+      "path": "03_EVIDENCE_ASSESSMENT/PHASE24_SOURCE_EVIDENCE_CLAIMS.csv",
+      "sha256": "b390fadb764f6463e972fca56131110208197c3016faa5a02e81030443316a5f",
+      "size_bytes": 5012
+    },
+    {
+      "path": "04_TAXON_LINKAGE/PHASE24_EXPLICIT_TAXON_NAME_CROSSWALK.csv",
+      "sha256": "4f2f554d287cd56e1d1090d321d29236043b0970b241389c701b06dbf7850148",
+      "size_bytes": 3976
+    },
+    {
+      "path": "04_TAXON_LINKAGE/PHASE24_TAXON_REGIONAL_REFERENCE_EVIDENCE.csv",
+      "sha256": "93ca325661f18c9fac7669240a1881d01078f486a8f09c52d1c02516b0118b70",
+      "size_bytes": 6451946
+    },
+    {
+      "path": "05_REPORTS/PHASE24_SOURCE_REGISTER.csv",
+      "sha256": "7f905b688f845c1af727cd263049ff5f4fd0809d921803c909a16b338bbcc384",
+      "size_bytes": 1317
+    },
+    {
+      "path": "05_REPORTS/PHASE24_SUMMARY.json",
+      "sha256": "7226f0a03cc01a8cb15a8c380f8a7297f982f677cfc3b2c39f6ce6799f947aab",
+      "size_bytes": 2600
+    },
+    {
+      "path": "05_REPORTS/PHASE_24_REPORT.md",
+      "sha256": "b52ce88a9ebc2e9801255d085e1866ace23ea16c3f4b226e8fc9e023dceeaec9",
+      "size_bytes": 5090
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "term": "843621",
+    "status": 200,
+    "url": "https://mczbase.mcz.harvard.edu/specimens/component/search.cfc?term=843621&method=getCatalogedItemAutocompleteMeta",
+    "content_type": "text/html;charset=UTF-8",
+    "json": [
+      {
+        "meta": "MCZ:Ent:843621 (Monomorium Bahr Ataibe)",
+        "id": 5930562,
+        "value": "MCZ:Ent:843621"
+      }
+    ]
+  },
+  {
+    "term": "MCZ:Ent:843621",
+    "status": 200,
+    "url": "https://mczbase.mcz.harvard.edu/specimens/component/search.cfc?term=MCZ%3AEnt%3A843621&method=getCatalogedItemAutocompleteMeta",
+    "content_type": "text/html;charset=UTF-8",
+    "json": [
+      {
+        "meta": "MCZ:Ent:843621 (Monomorium Bahr Ataibe)",
+        "id": 5930562,
+        "value": "MCZ:Ent:843621"
+      }
+    ]
+  }
+]

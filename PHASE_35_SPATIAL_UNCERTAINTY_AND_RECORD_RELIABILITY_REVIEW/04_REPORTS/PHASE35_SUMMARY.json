@@ -1,0 +1,74 @@
+{
+  "phase": 35,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "created_utc": "2026-11-26T11:28:04.395339+00:00",
+  "phase34_records_reviewed": 8491,
+  "unique_gbif_ids": 8491,
+  "candidate_sites_reviewed": 57,
+  "upstream_manifest_audit": [
+    {
+      "phase": 13,
+      "entries": 11,
+      "verified": 11,
+      "failures": []
+    },
+    {
+      "phase": 20,
+      "entries": 11,
+      "verified": 11,
+      "failures": []
+    },
+    {
+      "phase": 32,
+      "entries": 9,
+      "verified": 9,
+      "failures": []
+    },
+    {
+      "phase": 33,
+      "entries": 11,
+      "verified": 11,
+      "failures": []
+    },
+    {
+      "phase": 34,
+      "entries": 101,
+      "verified": 101,
+      "failures": []
+    }
+  ],
+  "spatial_reliability_class_counts": {
+    "SPATIAL_UNCERTAINTY_NOT_REPORTED": 7285,
+    "UNCERTAINTY_REACHES_ONE_CANDIDATE_ONLY": 810,
+    "SPATIAL_AMBIGUITY_MULTIPLE_CANDIDATES": 343,
+    "SPATIAL_UNCERTAINTY_GT_100KM": 53
+  },
+  "record_quality_flag_counts": {
+    "COORDINATE_ROUNDED": 2647,
+    "DATUM_ASSUMED_WGS84": 6743,
+    "BASIS_OF_RECORD_INVALID": 1511,
+    "TAXON_MATCH_REVIEW": 412,
+    "TAXONOMIC_STATUS_SYNONYM": 1472,
+    "YEAR_MISSING": 3186,
+    "SCIENTIFIC_NAME_MISSING": 46,
+    "POINT_POLYGON_NOT_EXACT": 0
+  },
+  "coordinate_decimal_places_distribution": {
+    "1": 853,
+    "2": 561,
+    "3": 148,
+    "4": 1163,
+    "5": 2241,
+    "6": 3525
+  },
+  "special_spatial_review_records": 396,
+  "multi_candidate_uncertainty_records": 343,
+  "gt_100km_uncertainty_records": 53,
+  "missing_uncertainty_records": 7285,
+  "unreturned_gbif_ids": 4,
+  "sites_with_zero_returned_records": 19,
+  "sites_with_any_spatial_review_flags": 18,
+  "repeated_coordinate_clusters": 603,
+  "interpretation": "No composite reliability score, no site ranking change. Spatial buffer intersections are review flags, not occurrence transfers. Missing uncertainty is unknown, not zero. Identical coordinates may reflect generalized records, not necessarily erroneous points.",
+  "authorisation": "No site approval or field permission inferred."
+}

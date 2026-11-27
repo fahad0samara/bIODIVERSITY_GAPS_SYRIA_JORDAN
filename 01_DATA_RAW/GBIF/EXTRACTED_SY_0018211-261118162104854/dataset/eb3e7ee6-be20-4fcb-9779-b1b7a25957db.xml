@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="eb3e7ee6-be20-4fcb-9779-b1b7a25957db"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/2z8tvu</alternateIdentifier>
+        <alternateIdentifier>https://ipt.gbif.pl/resource?r=imbio-umcs-mycological-collection</alternateIdentifier>
+        <alternateIdentifier>eb3e7ee6-be20-4fcb-9779-b1b7a25957db</alternateIdentifier>
+        <alternateIdentifier>http://ipt.gbif.pl:8080/resource?r=imbio-umcs-mycological-collection</alternateIdentifier>
+        <title>UMCS Mycological collection</title>
+        <creator>
+            <individualName>
+                <givenName>Wiesław</givenName>
+                <surName>Mułenko</surName>
+            </individualName>
+            <organizationName>Institute of Biological Sciences, UMCS</organizationName>
+            <positionName>full professor</positionName>
+            <address>
+                <deliveryPoint>19 Akademicka Street</deliveryPoint>
+                <city>Lublin</city>
+                <administrativeArea>Lubelskie</administrativeArea>
+                <postalCode>20-033</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>wieslaw.mulenko@mail.umcs.pl</electronicMailAddress>
+            <onlineUrl>https://bazawiedzy.umcs.pl/info/author/UMCS47bbfd4fb3ce4056b069ac754daa8b37/Person%2Bprofile%2B%25E2%2580%2593%2BWies%25C5%2582aw%2BJ%25C3%25B3zef%2BMu%25C5%2582enko%2B%25E2%2580%2593%2BMaria%2BCurie-Sklodowska%2BUniversity?r=author</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Magda</givenName>
+                <surName>Mamczarz</surName>
+            </individualName>
+            <organizationName>Institute of Biological Sciences, UMCS</organizationName>
+            <positionName>technician</positionName>
+            <address>
+                <deliveryPoint>19 Akademicka Street</deliveryPoint>
+                <city>Lublin</city>
+                <administrativeArea>Lubelskie</administrativeArea>
+                <postalCode>20-033</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>magda.mamczarz@mail.umcs.pl</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Karolina</givenName>
+                <surName>Tymoszuk</surName>
+            </individualName>
+            <organizationName>Institute of Biological Sciences, UMCS</organizationName>
+            <positionName>assistant</positionName>
+            <address>
+                <deliveryPoint>19 Akademicka Street</deliveryPoint>
+                <city>Lublin</city>
+                <administrativeArea>Lubelskie</administrativeArea>
+                <postalCode>20-033</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>karolina.tymoszuk@mail.umcs.pl</electronicMailAddress>
+            <onlineUrl>https://www.umcs.pl/pl/addres-book-employee,13203,en.html</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-1945-7567</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Olha</givenName>
+                <surName>Budnyk</surName>
+            </individualName>
+            <address>
+                <country>POLAND</country>
+            </address>
+            <userId directory="https://orcid.org/">0000-0001-9594-1679</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Wiesław</givenName>
+                <surName>Mułenko</surName>
+            </individualName>
+            <organizationName>Institute of Biological Sciences, UMCS</organizationName>
+            <positionName>full professor</positionName>
+            <address>
+                <deliveryPoint>19 Akademicka Street</deliveryPoint>
+                <city>Lublin</city>
+                <administrativeArea>Lubelskie</administrativeArea>
+                <postalCode>20-033</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>wieslaw.mulenko@mail.umcs.pl</electronicMailAddress>
+            <onlineUrl>https://bazawiedzy.umcs.pl/info/author/UMCS47bbfd4fb3ce4056b069ac754daa8b37/Person%2Bprofile%2B%25E2%2580%2593%2BWies%25C5%2582aw%2BJ%25C3%25B3zef%2BMu%25C5%2582enko%2B%25E2%2580%2593%2BMaria%2BCurie-Sklodowska%2BUniversity?r=author</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0003-4940-2580</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Monika</givenName>
+                <surName>Kozłowska</surName>
+            </individualName>
+            <organizationName>Institute of Biological Sciences, UMCS</organizationName>
+            <positionName>assistant professor</positionName>
+            <address>
+                <deliveryPoint>19 Akademicka Street</deliveryPoint>
+                <city>Lublin</city>
+                <administrativeArea>Lubelskie</administrativeArea>
+                <postalCode>20-033</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>monika.kozlowska@mail.umcs.pl</electronicMailAddress>
+            <onlineUrl>https://bazawiedzy.umcs.pl/info/author/UMCS715dd6f711f64100979d4fd9b8b55bca/Person%2Bprofile%2B%25E2%2580%2593%2BMonika%2BKoz%25C5%2582owska%2B%25E2%2580%2593%2BMaria%2BCurie-Sklodowska%2BUniversity?r=author</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-8385-5172</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Piotr</givenName>
+                <surName>Tykarski</surName>
+            </individualName>
+            <organizationName>Faculty of Biology, University of Warsaw</organizationName>
+            <positionName>assistant professor</positionName>
+            <address>
+                <deliveryPoint>Żwirki i Wigury 101</deliveryPoint>
+                <city>Warszawa</city>
+                <administrativeArea>Mazowieckie</administrativeArea>
+                <postalCode>02-089</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>p.tykarski@uw.edu.pl</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-3259-8273</userId>
+            <role>EDITOR</role>
+        </associatedParty>
+        <pubDate>
+                2025-05-07
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>The mycological collection of the Institute of Biological Sciences at UMCS is an important part of the Institute of Botanical Science herbarium. It is registered in the Index Herbariorum under the acronym LBL (http://sweetgum.nybg.org/science/ih/). Scientific collections have been collected since the establishment of the University in 1945. The collection consists of approximately 187,000 specimens. The mycological collection includes true fungi (approx. 40,000 specimens), lichens (lichen-forming fungi, ~145,000) and fungus-like organisms (~2,000). Fungal specimens come mainly from Poland, to a lesser extent from abroad (Slovakia, Czech Republic, Ukraine, Great Britain, South Korea). However, lichen specimens (except Poland) come from almost all over Europe, but also from all continents in the world (from both Americas, Asia, Africa, Australia). Among fungi, but especially among lichens, there are many nomenclature types on the basis of which species new to science have been described. The current database of fungi and lichens contains 53,988 records (13,681 and 40,307 respectively). Therefore, a significant part remains to be digitized, over 2/3 of the entire collection.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Fungi</keyword>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>KSIB</keyword>
+            <keyword>Polish Biodiversity Information Network</keyword>
+            <keyword>Digital Poland: IMBIO Project</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.gbif.pl/archive.do?r=imbio-umcs-mycological-collection</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>worldwide</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>,</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Fungi</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Monika</givenName>
+                <surName>Kozłowska</surName>
+            </individualName>
+            <organizationName>Institute of Biological Sciences, UMCS</organizationName>
+            <positionName>assistant professor</positionName>
+            <address>
+                <deliveryPoint>19 Akademicka Street</deliveryPoint>
+                <city>Lublin</city>
+                <administrativeArea>Lubelskie</administrativeArea>
+                <postalCode>20-033</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>monika.kozlowska@mail.umcs.pl</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-8385-5172</userId>
+        </contact>
+
+            <project id="IMBIO">
+                <title>Integration and Mobilization of Data about Biotic Diversity of Eukaryota in Resources of Polish Scientific Institutions (IMBIO)</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Piotr</givenName>
+                    <surName>Tykarski</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0003-3259-8273</userId>
+                    <role>ORIGINATOR</role>
+                </personnel>
+                <abstract>
+                    <para>The dataset resulted from the digitization project IMBIO, supported by the Operational Programme Digital Poland in 2020-2023. The IMBIO project is the most extensive Polish enterprise of natural data digitization, with respect to its range, complexity and volume of the processed content. There is 18 participant institutions with the University of Warsaw as a leader. The project delivered 9.5 million of occurrence records, c.a. 2 million of which are based on specimens deposited in collections, and the remaining data derived from other types of scientific sources: card files, legacy materials and bibliography, publicly unavailable older databases. Integration of these resources has made them accessible and searchable. The access platform is the new version of the Biodiversity Map portal (BioMap, https://portal.biomap.pl), while externally the resources are published via the Global Biodiversity Information Facility (GBIF).</para>
+                </abstract>
+                <funding>
+                    <para>Project ID: POPC.02.03.01-00-0081/19. The funding source: the Operational Programme Digital Poland 2014-2020, category: 2.3.1 Digital access to public sector information from administrative sources and scientific resources (type II: Digital access to scientific resources).</para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:06Z</dateStamp>
+                <citation>Mułenko W, Mamczarz M, Tymoszuk K, Budnyk O, Kozłowska M (2025). UMCS Mycological collection. Version 1.8. Maria Curie-Skłodowska University in Lublin. Occurrence dataset https://doi.org/10.15468/2z8tvu accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

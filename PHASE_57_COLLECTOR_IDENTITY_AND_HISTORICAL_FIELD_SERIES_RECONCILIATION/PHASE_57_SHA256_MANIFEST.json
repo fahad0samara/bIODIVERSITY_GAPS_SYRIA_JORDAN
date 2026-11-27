@@ -1,0 +1,82 @@
+{
+  "phase": 57,
+  "algorithm": "SHA-256",
+  "file_count": 15,
+  "files": [
+    {
+      "path": "00_CONTROL\\run_phase57.py",
+      "size_bytes": 8942,
+      "sha256": "079a727ecf878c6d9a30e637707af0502deba5ca87726034aa26e0ce782d70e6"
+    },
+    {
+      "path": "01_ENDPOINT_PROBES\\DRS_API_search.json",
+      "size_bytes": 497,
+      "sha256": "3cfa5e7c159c14f0ca5d24b65b628d3234387250c7c65e242a1dc94e2156b8f8"
+    },
+    {
+      "path": "01_ENDPOINT_PROBES\\DRS_API_v1.json",
+      "size_bytes": 499,
+      "sha256": "1c2bd49fedc2594e6d09dc0daf736a7fa4652c342c5a8db96e5e1839b93efae8"
+    },
+    {
+      "path": "01_ENDPOINT_PROBES\\DRS_portal.json",
+      "size_bytes": 434,
+      "sha256": "95ed925177ce7c19c4ad8cb84f2b18e1c076521d4c63dfaed58d28bb1518970f"
+    },
+    {
+      "path": "01_ENDPOINT_PROBES\\DRS_search.json",
+      "size_bytes": 447,
+      "sha256": "da39ddb766f1f8aa3c7ed534a4e6facf8c9e531d8313a3ee770c20a346d801c8"
+    },
+    {
+      "path": "01_ENDPOINT_PROBES\\Harvard_API.json",
+      "size_bytes": 1064,
+      "sha256": "205358c38adc0f0829b166a1a0ed4632f2d7c554edbdc19949422dcd1652f219"
+    },
+    {
+      "path": "01_ENDPOINT_PROBES\\HOLLIS_repo.json",
+      "size_bytes": 197,
+      "sha256": "992a02d947165bcc1565145ab5b8969286fd30d03cb70e9f968c29993fd7965f"
+    },
+    {
+      "path": "01_ENDPOINT_PROBES\\HOLLIS_search.json",
+      "size_bytes": 204,
+      "sha256": "0ff854f9e15c86271aa0e359086ccd089413724b5887fd7988d58b25aa99e93f"
+    },
+    {
+      "path": "01_ENDPOINT_PROBES\\MCZ_agent_Keith.json",
+      "size_bytes": 1287,
+      "sha256": "85348efb13017729c11559eac5010516ebcdb584467c93c563e8367372bd8f10"
+    },
+    {
+      "path": "01_ENDPOINT_PROBES\\MCZ_agent_Kenneth.json",
+      "size_bytes": 1289,
+      "sha256": "d7d6938d185c1be237cb8c0cbf59b9fc52ac93ba4fec04fa2c1631f4cdfd288e"
+    },
+    {
+      "path": "02_SEARCH_RESULTS\\search_probe.json",
+      "size_bytes": 11532,
+      "sha256": "24f01e13b1a5c4216713a237a2b49e6c613257db1508d54dbed781ee171b37e3"
+    },
+    {
+      "path": "03_EVIDENCE_REGISTER\\PHASE57_IDENTITY_EVIDENCE_REGISTER.json",
+      "size_bytes": 1259,
+      "sha256": "2eab3cc61ec621d8a5ef93ec3277b3cb1749ad5742c19864b93ea4f701624f14"
+    },
+    {
+      "path": "03_EVIDENCE_REGISTER\\PHASE57_UPSTREAM_MANIFEST_AUDIT.json",
+      "size_bytes": 67673,
+      "sha256": "a48dfb2e5b0640f32d8253f61393dcc89c92ca11c47aaf04e0b63e947f9f8fbb"
+    },
+    {
+      "path": "04_REPORTS\\PHASE57_SUMMARY.json",
+      "size_bytes": 526,
+      "sha256": "2a785b48c1d2ea8112e17ce503dd3010d699ea6b95835b18033682673829f6fe"
+    },
+    {
+      "path": "04_REPORTS\\PHASE_57_REPORT.md",
+      "size_bytes": 2343,
+      "sha256": "9da9ab16ec841f4836e32fbaa9f4d91765439c3380ca73f70ae0eb37eed228e3"
+    }
+  ]
+}

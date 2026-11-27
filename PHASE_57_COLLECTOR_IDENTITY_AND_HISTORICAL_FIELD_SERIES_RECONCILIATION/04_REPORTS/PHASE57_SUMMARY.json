@@ -1,0 +1,20 @@
+{
+  "phase": 57,
+  "status": "PARTIAL_EXTERNAL_CATALOGUE_ACCESS_WITH_SCOPE_LIMITATIONS",
+  "date": "2026-11-26",
+  "query_count": 9,
+  "endpoint_probe_count": 9,
+  "search_attempt_count": 27,
+  "upstream_audit_rows": 570,
+  "upstream_failures": 0,
+  "external_contact_sent": false,
+  "identity_crosswalk_found": false,
+  "changes": {
+    "coordinates": false,
+    "taxonomy": false,
+    "candidate_links": false,
+    "priority": false,
+    "authorisation": false,
+    "previous_phases_modified": false
+  }
+}

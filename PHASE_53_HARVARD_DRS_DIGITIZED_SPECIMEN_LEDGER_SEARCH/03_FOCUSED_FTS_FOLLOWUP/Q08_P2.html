@@ -1,0 +1,396 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Bahrat 1952' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 11 - 20 of 128350</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Bahrat%201952&page=1'>1</a></li>
+      <li class='active'><a href='#'>2</a></li>
+      <li><a href='/fts/search?query=Bahrat%201952&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Bahrat%201952&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahrat%201952&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahrat%201952&page=12835'>12835</a></li>
+      <li class='next'><a href='/fts/search?query=Bahrat%201952&page=3'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 11 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34660506?n=1029' target='_blank'>Chronological Listing of the B Class. page 1017. 1029</a></h3>
+        <!-- Score 4.852401256561279 -->
+        <div class='result_context' style='clear:both'>MONTE-CARLO, <b>1952</b>. B 7308.20 
+<b>1952</b> BLUNT, M. SWEET RCMAN HAND. LONDON, <b>1952</b>. B 4159.52.5 
+<b>1952</b> BOHN, F.B. C.H.ECHN EN ZIJN OPVOLGERS. HAARLEM, <b>1952</b>. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 12 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34660506?n=1030' target='_blank'>Chronological Listing of the B Class. page 1018. 1030</a></h3>
+        <!-- Score 4.849668979644775 -->
+        <div class='result_context' style='clear:both'>
+<b>1952</b> LEWIS, JCSEPH. NEWSPAPER LIBRARIES. LONDON, <b>1952</b>. B 7722.85.5 
+<b>1952</b> LEYH, G. DIE BILCUNG CES BIBLIOTEEKARS. KOPENHAGEN, <b>1952</b>. 8 7709.52 
+<b>1952</b> LIBRARY CF CONGRESS. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 13 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:33892672?n=575' target='_blank'>CHRONOLOGICAL LISTING. page 561. 575</a></h3>
+        <!-- Score 4.847072124481201 -->
+        <div class='result_context' style='clear:both'>CCNOUEST BY TERROR. N.Y., <b>1952</b>. 
+<b>1952</b> SUCHKOV, A.K. GCSUDARSTVENNYE DOKHODY SSSR. MOSKVA, <b>1952</b>. 
+<b>1952</b> SUVAROV, S.G. LENINISCHE ERKENNTNISTHEOR lE. BERLIN, <b>1952</b>. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 14 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:26781994?n=83' target='_blank'>中共中国人民武装警察部队组织史资料总卷【1949.10～1993.12】.  83</a></h3>
+        <!-- Score 4.846247673034668 -->
+        <div class='result_context' style='clear:both'>王海山（1952.6—1952‘10)
+王再天（兼，<b>1952</b> • 6—1952.10)
+孟琦（1952.6—1952.10)
+谷献瑞（1952.6—1952.10)
+孟琦（兼，1952.6—1952.10)
+总队长
+政治委员
+副政治委员
+参谋长
+政治部主任
+内蒙古公安总队党委
+书 记
+副书记
+王再天	（1952.6—1952.10)
+孟琦	（1952.6—1952.10)
+王海山	(1952.6—1952.10)、
+委 员（书记、副书记均为委员，从略）	-
+谷献瑞	（1952.6—1952.10)
+黎宜民	（<b>1952</b> • 6—<b>1952</b> • 10,政治部副主任）
+宝音都仍（<b>1952</b> • 6—<b>1952</b> _ 10,干部处，副处长）
+罗旺扎布（<b>1952</b> • 6—<b>1952</b> • 10)
+(+ )绥远省公安总队
+<b>1952</b>年4月，经军委公安司令部、绥远省军区和绥远省公安厅批准，中国人民解放军公安
+部队绥远省总队正式成立。</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 15 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34672029?n=694' target='_blank'>Chronological Listing of the Educ Class. page 682. 694</a></h3>
+        <!-- Score 4.84039831161499 -->
+        <div class='result_context' style='clear:both'>EO. PARIS, <b>1952</b>. EDUC 2150*232 10 
+<b>1952</b> CLEWS, JOHN. STUDENTS UNITE. PARIS, <b>1952</b>. EDUC 85.20 
+<b>1952</b> CLOUD, R.W. EDUCATION IN CALIFORNIA. STANFORD, <b>1952</b>. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 16 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34686602?n=529' target='_blank'>CHRONOLOGICAL LISTING. page 519. 529</a></h3>
+        <!-- Score 4.83889627456665 -->
+        <div class='result_context' style='clear:both'>Boston, <b>1952</b>. 
+Lear, Edward. Journals. London, <b>1952</b>. 
+Leavis, F.R. The common pursuit. London, <b>1952</b>. 
+Lehmann, John. Edith Sitwell. London, <b>1952</b>. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 17 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34686602?n=530' target='_blank'>CHRONOLOGICAL LISTING. page 520. 530</a></h3>
+        <!-- Score 4.8374924659729 -->
+        <div class='result_context' style='clear:both'>London, <b>1952</b>. 
+Linford, Dee. Man without a star. N.Y., <b>1952</b>. 
+Linklater, Eric. Laxdale Hall. N.Y., <b>1952</b>. 
+Linklater, Eric. Poet's pub. London, <b>1952</b>. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 18 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HLS.LIBR:33896778?n=32' target='_blank'>Journal Officiel de l’Algérie. Première partie. 26ᵉ Année, Nos. 1-104. Alger, 1952.  32</a></h3>
+        <!-- Score 4.837136268615723 -->
+        <div class='result_context' style='clear:both'>NUMEROS du J.O.A.	PAGES		DATE DU J.O.A. .	NUMEROS du J.O.A.	PAGES
+1er janvier <b>1952</b> 		1	là 8		4 juillet <b>1952</b> 		54	761 & 764
+4 janvier <b>1952</b> 		2	9 à 16.		8 juillet <b>1952</b> 		55	765 k 776
+8 janvier <b>1952</b> 		3	17 à 24		11 juillet <b>1952</b> 		56	777 & 796
+11 janvier <b>1952</b> 		4	25 à 32		15 juillet <b>1952</b> 		57	797 k 812
+15 janvier <b>1952</b> 		5	33 à 40		18 juillet <b>1952</b> 		58	813 k 816
+18 janvier <b>1952</b> 		6	41 à 60		22 juillet <b>1952</b> 		59	817 á, 836
+22 janvier <b>1952</b> 		7	61 à 76		25 juillet <b>1952</b>	60	837 k 868
+25 janvier <b>1952</b> 		8	77 à 92		29 juillet <b>1952</b> 		61	869 k 884
+29 janvier <b>1952</b> 	•	9	93 à 100		le- août <b>1952</b> 		62 ’	885 k 908
+lor février <b>1952</b> 		10	101 à 108		5 août <b>1952</b> 		63	909 k 916
+5 février <b>1952</b> 		• 11	109 à 112		8 août <b>1952</b> 		64	917 k 932
+8 février <b>1952</b> 		12	113 à 124		12 août <b>1952</b> 	'		65	933 & 948
+12 février <b>1952</b> 		13	125 à 136		15 août <b>1952</b> 		66	949 k 956
+15 février <b>1952</b> 		14	137 à 168		19 août <b>1952</b> 		67	957 k 964
+19 février <b>1952</b> 		15	169 à 180		22 août <b>1952</b> 	».	68	965 k 972
+| 22 février <b>1952</b> 		16	181 à 188		26 août <b>1952</b> 		69	973 k 088
+I 26 février <b>1952</b> 		17	189 à 196		29 août <b>1952</b> 		70 .	989 k 1004
+! </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 19 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:33891329?n=741' target='_blank'>CHRONOLOGICAL LISTING. page 139. 741</a></h3>
+        <!-- Score 4.835010528564453 -->
+        <div class='result_context' style='clear:both'>
+AFR 8110.3.40 
+<b>1952</b> MEES, W.C. MARIA QUEVELLERIUS. ASSEN, <b>1952</b>. 
+<b>1952</b> MIEGE, JEAN L. MOROCCO. PARIS, <b>1952</b>. 
+<b>1952</b> MILLIN, S.G. RHCDES. NEW AND REV. EO. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 20 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34672940?n=185' target='_blank'>Chronological Listing. page 171. 185</a></h3>
+        <!-- Score 4.834304332733154 -->
+        <div class='result_context' style='clear:both'>Wien, <b>1952</b>. Lit 525.75 
+<b>1952</b> Hamilton, H. Majority, 1931-<b>1952</b>. London, <b>1952</b>. Lit 2115.120 A 
+<b>1952</b> Hamilton, H. Majority, 1931-<b>1952</b>. London, <b>1952</b>. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Bahrat%201952&page=1'>1</a></li>
+      <li class='active'><a href='#'>2</a></li>
+      <li><a href='/fts/search?query=Bahrat%201952&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Bahrat%201952&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahrat%201952&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahrat%201952&page=12835'>12835</a></li>
+      <li class='next'><a href='/fts/search?query=Bahrat%201952&page=3'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

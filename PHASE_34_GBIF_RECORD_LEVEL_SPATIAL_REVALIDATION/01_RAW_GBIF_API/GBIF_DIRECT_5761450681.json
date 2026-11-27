@@ -1,0 +1,278 @@
+{
+  "key": 5761450681,
+  "datasetKey": "fb9863f4-68cf-4e90-bc4d-2b15bdebf889",
+  "publishingOrgKey": "9661d20d-86b6-4485-8948-f3c86b022fa7",
+  "installationKey": "f9638210-5569-4af5-87a9-8a43a6d68793",
+  "hostingOrganizationKey": "23e067c0-a255-11da-beae-b8a03c50a862",
+  "publishingCountry": "CH",
+  "protocol": "DWC_ARCHIVE",
+  "lastCrawled": "2026-11-26T10:55:36.303+00:00",
+  "lastParsed": "2026-11-26T11:03:05.134+00:00",
+  "crawlId": 63,
+  "extensions": {
+    "http://rs.tdwg.org/dwc/terms/MeasurementOrFact": [
+      {
+        "http://rs.tdwg.org/dwc/terms/occurrenceID": "ETHZ-ENT0304019"
+      }
+    ]
+  },
+  "basisOfRecord": "PRESERVED_SPECIMEN",
+  "occurrenceStatus": "DETECTED",
+  "lifeStage": "Adult",
+  "classifications": {
+    "7ddf754f-d193-4cc9-b351-99906754a03b": {
+      "usage": {
+        "key": "LQLWV",
+        "name": "Aulonogyrus concinnus (Klug, 1834)",
+        "rank": "SPECIES",
+        "code": "ZOOLOGICAL",
+        "authorship": "(Klug, 1834)",
+        "genericName": "Aulonogyrus",
+        "specificEpithet": "concinnus",
+        "formattedName": "<i>Aulonogyrus</i> <i>concinnus</i> (Klug, 1834)"
+      },
+      "acceptedUsage": {
+        "key": "LQLWV",
+        "name": "Aulonogyrus concinnus (Klug, 1834)",
+        "rank": "SPECIES",
+        "code": "ZOOLOGICAL",
+        "authorship": "(Klug, 1834)",
+        "genericName": "Aulonogyrus",
+        "specificEpithet": "concinnus",
+        "formattedName": "<i>Aulonogyrus</i> <i>concinnus</i> (Klug, 1834)"
+      },
+      "taxonomicStatus": "ACCEPTED",
+      "classification": [
+        {
+          "key": "CS5HF",
+          "name": "Eukaryota",
+          "rank": "DOMAIN"
+        },
+        {
+          "key": "N",
+          "name": "Animalia",
+          "rank": "KINGDOM"
+        },
+        {
+          "key": "RT",
+          "name": "Arthropoda",
+          "rank": "PHYLUM"
+        },
+        {
+          "key": "L2655",
+          "name": "Hexapoda",
+          "rank": "SUBPHYLUM"
+        },
+        {
+          "key": "H6",
+          "name": "Insecta",
+          "rank": "CLASS"
+        },
+        {
+          "key": "C2L",
+          "name": "Coleoptera",
+          "rank": "ORDER"
+        },
+        {
+          "key": "DDH7R",
+          "name": "Adephaga",
+          "rank": "SUBORDER"
+        },
+        {
+          "key": "KV99J",
+          "name": "Gyrinidae",
+          "rank": "FAMILY"
+        },
+        {
+          "key": "DDHBJ",
+          "name": "Gyrininae",
+          "rank": "SUBFAMILY"
+        },
+        {
+          "key": "DDHBR",
+          "name": "Dineutini",
+          "rank": "TRIBE"
+        },
+        {
+          "key": "DDHBV",
+          "name": "Enhydrusina",
+          "rank": "SUBTRIBE"
+        },
+        {
+          "key": "DBJPX",
+          "name": "Aulonogyrus",
+          "rank": "GENUS"
+        },
+        {
+          "key": "LQLWV",
+          "name": "Aulonogyrus concinnus",
+          "rank": "SPECIES"
+        }
+      ],
+      "iucnRedListCategoryCode": "NE",
+      "issues": [
+        "TAXON_ID_NOT_FOUND"
+      ]
+    },
+    "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+      "usage": {
+        "key": "5753522",
+        "name": "Aulonogyrus concinnus (Klug, 1834)",
+        "rank": "SPECIES",
+        "code": "ZOOLOGICAL",
+        "authorship": "(Klug, 1834)",
+        "genericName": "Aulonogyrus",
+        "specificEpithet": "concinnus",
+        "formattedName": "<i>Aulonogyrus</i> <i>concinnus</i> (Klug, 1834)"
+      },
+      "acceptedUsage": {
+        "key": "5753522",
+        "name": "Aulonogyrus concinnus (Klug, 1834)",
+        "rank": "SPECIES",
+        "code": "ZOOLOGICAL",
+        "authorship": "(Klug, 1834)",
+        "genericName": "Aulonogyrus",
+        "specificEpithet": "concinnus",
+        "formattedName": "<i>Aulonogyrus</i> <i>concinnus</i> (Klug, 1834)"
+      },
+      "taxonomicStatus": "ACCEPTED",
+      "classification": [
+        {
+          "key": "1",
+          "name": "Animalia",
+          "rank": "KINGDOM"
+        },
+        {
+          "key": "54",
+          "name": "Arthropoda",
+          "rank": "PHYLUM"
+        },
+        {
+          "key": "216",
+          "name": "Insecta",
+          "rank": "CLASS"
+        },
+        {
+          "key": "1470",
+          "name": "Coleoptera",
+          "rank": "ORDER"
+        },
+        {
+          "key": "9646",
+          "name": "Gyrinidae",
+          "rank": "FAMILY"
+        },
+        {
+          "key": "5431028",
+          "name": "Aulonogyrus",
+          "rank": "GENUS"
+        },
+        {
+          "key": "5753522",
+          "name": "Aulonogyrus concinnus",
+          "rank": "SPECIES"
+        }
+      ],
+      "iucnRedListCategoryCode": "NE",
+      "issues": [
+        "TAXON_ID_NOT_FOUND"
+      ]
+    }
+  },
+  "taxonKey": 5753522,
+  "kingdomKey": 1,
+  "phylumKey": 54,
+  "classKey": 216,
+  "orderKey": 1470,
+  "familyKey": 9646,
+  "genusKey": 5431028,
+  "speciesKey": 5753522,
+  "acceptedTaxonKey": 5753522,
+  "scientificName": "Aulonogyrus concinnus (Klug, 1834)",
+  "scientificNameAuthorship": "(Klug, 1834)",
+  "acceptedScientificName": "Aulonogyrus concinnus (Klug, 1834)",
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "order": "Coleoptera",
+  "family": "Gyrinidae",
+  "genus": "Aulonogyrus",
+  "species": "Aulonogyrus concinnus",
+  "genericName": "Aulonogyrus",
+  "specificEpithet": "concinnus",
+  "taxonRank": "SPECIES",
+  "taxonomicStatus": "ACCEPTED",
+  "iucnRedListCategory": "NE",
+  "dateIdentified": "2024-01-01T00:00:00",
+  "decimalLatitude": 36.200836,
+  "decimalLongitude": 37.150296,
+  "coordinateUncertaintyInMeters": 8000.0,
+  "continent": "ASIA",
+  "stateProvince": "Aleppo Governorate",
+  "gadm": {
+    "level0": {
+      "gid": "SYR",
+      "name": "Syria"
+    },
+    "level1": {
+      "gid": "SYR.2_1",
+      "name": "Aleppo"
+    },
+    "level2": {
+      "gid": "SYR.2.6_1",
+      "name": "Jabal Sam'an"
+    }
+  },
+  "typeStatus": "NotAType",
+  "issues": [
+    "TAXON_ID_NOT_FOUND"
+  ],
+  "lastInterpreted": "2026-11-26T11:03:05.134+00:00",
+  "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+  "isSequenced": false,
+  "identifiers": [
+    {
+      "identifier": "ETHZ-ENT0304019"
+    }
+  ],
+  "media": [
+    {
+      "type": "StillImage",
+      "format": "image/jpeg",
+      "identifier": "https://nahima.ethz.ch/api/v1/eas/download/875234/784e5f2db1068d610579c56672e2287b94ff0359dcf2678c1325a0df78a44c33/original.jpg"
+    }
+  ],
+  "facts": [],
+  "relations": [],
+  "institutionKey": "adee7883-8290-4050-b643-8e2816f92e9a",
+  "collectionKey": "489ba4bd-178f-4f72-8873-46e31ede8268",
+  "isInCluster": false,
+  "datasetID": "fb9863f4-68cf-4e90-bc4d-2b15bdebf889",
+  "identifiedBy": "Tomas Lackner",
+  "preparations": "carded",
+  "dnaSequenceID": [],
+  "nucleotideSequence": [],
+  "geodeticDatum": "WGS84",
+  "class": "Insecta",
+  "countryCode": "SY",
+  "recordedByIDs": [],
+  "identifiedByIDs": [],
+  "gbifRegion": "ASIA",
+  "country": "Syrian Arab Republic",
+  "publishedByGbifRegion": "EUROPE",
+  "identifier": "ETHZ-ENT0304019",
+  "institutionID": "adee7883-8290-4050-b643-8e2816f92e9a",
+  "http://unknown.org/crawl_attempt": "63",
+  "locality": "Aleppo",
+  "associatedReferences": "https://www.nahima.ethz.ch/#/detail/187df504-61e6-4c22-82c2-7c6e393435e7",
+  "municipality": "Aleppo",
+  "collectionCode": "ETHZ-ENT",
+  "verbatimLocality": "Syrien : Aleppo",
+  "gbifID": "5761450681",
+  "occurrenceID": "ETHZ-ENT0304019",
+  "taxonID": "5753522",
+  "verbatimIdentification": "Aulonogyrus concinnus (Klug, 1834)",
+  "verbatimLabel": "Aulonogyrus; concinnus; Kl.; expert ID; Not a Type",
+  "catalogNumber": "ETHZ-ENT0304019",
+  "institutionCode": "ETHZ",
+  "collectionID": "489ba4bd-178f-4f72-8873-46e31ede8268"
+}

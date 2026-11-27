@@ -1,0 +1,296 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/5761378270",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:51.786279+00:00",
+  "data": {
+    "key": 5761378270,
+    "datasetKey": "fb9863f4-68cf-4e90-bc4d-2b15bdebf889",
+    "publishingOrgKey": "9661d20d-86b6-4485-8948-f3c86b022fa7",
+    "installationKey": "f9638210-5569-4af5-87a9-8a43a6d68793",
+    "hostingOrganizationKey": "23e067c0-a255-11da-beae-b8a03c50a862",
+    "publishingCountry": "CH",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-26T10:55:36.303+00:00",
+    "lastParsed": "2026-11-26T11:03:15.162+00:00",
+    "crawlId": 63,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/MeasurementOrFact": [
+        {
+          "http://rs.tdwg.org/dwc/terms/occurrenceID": "ETHZ-ENT0259699"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "sex": "Female",
+    "lifeStage": "Adult",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "8SQ9C",
+          "name": "Osmia padri (Tkalcu, 1974)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Tkalcu, 1974)",
+          "genericName": "Osmia",
+          "specificEpithet": "padri",
+          "formattedName": "<i>Osmia</i> <i>padri</i> (Tkalcu, 1974)"
+        },
+        "acceptedUsage": {
+          "key": "8SQ9C",
+          "name": "Osmia padri (Tkalcu, 1974)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Tkalcu, 1974)",
+          "genericName": "Osmia",
+          "specificEpithet": "padri",
+          "formattedName": "<i>Osmia</i> <i>padri</i> (Tkalcu, 1974)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "HYM",
+            "name": "Hymenoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "KZPW7",
+            "name": "Apocrita",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "KZMNP",
+            "name": "Aculeata",
+            "rank": "INFRAORDER"
+          },
+          {
+            "key": "625GP",
+            "name": "Apoidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "CGP",
+            "name": "Megachilidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "JVK",
+            "name": "Megachilinae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "L3Z",
+            "name": "Osmiini",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "63GNP",
+            "name": "Osmia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "8SQ9C",
+            "name": "Osmia padri",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "11677676",
+          "name": "Osmia padri (Tkalcu, 1974)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Tkalcu, 1974)",
+          "genericName": "Osmia",
+          "specificEpithet": "padri",
+          "formattedName": "<i>Osmia</i> <i>padri</i> (Tkalcu, 1974)"
+        },
+        "acceptedUsage": {
+          "key": "11677676",
+          "name": "Osmia padri (Tkalcu, 1974)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Tkalcu, 1974)",
+          "genericName": "Osmia",
+          "specificEpithet": "padri",
+          "formattedName": "<i>Osmia</i> <i>padri</i> (Tkalcu, 1974)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1457",
+            "name": "Hymenoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "7911",
+            "name": "Megachilidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "1337664",
+            "name": "Osmia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "11677676",
+            "name": "Osmia padri",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 11677676,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 1457,
+    "familyKey": 7911,
+    "genusKey": 1337664,
+    "speciesKey": 11677676,
+    "acceptedTaxonKey": 11677676,
+    "scientificName": "Osmia padri (Tkalcu, 1974)",
+    "scientificNameAuthorship": "(Tkalcu, 1974)",
+    "acceptedScientificName": "Osmia padri (Tkalcu, 1974)",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Hymenoptera",
+    "family": "Megachilidae",
+    "genus": "Osmia",
+    "species": "Osmia padri",
+    "genericName": "Osmia",
+    "specificEpithet": "padri",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.506708,
+    "decimalLongitude": 36.300151,
+    "coordinateUncertaintyInMeters": 10000.0,
+    "continent": "ASIA",
+    "stateProvince": "Damascus Governorate",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "year": 1996,
+    "month": 5,
+    "day": 22,
+    "eventDate": "1996-05-22",
+    "startDayOfYear": 143,
+    "endDayOfYear": 143,
+    "typeStatus": "NotAType",
+    "issues": [
+      "TAXON_ID_NOT_FOUND"
+    ],
+    "lastInterpreted": "2026-11-26T11:03:15.162+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "ETHZ-ENT0259699"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "identifier": "https://nahima.ethz.ch/api/v1/eas/download/683132/dc781319daf745c9befe6f647eb675bb05949f854435407e12024dc8c8061bd6/original.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "adee7883-8290-4050-b643-8e2816f92e9a",
+    "collectionKey": "489ba4bd-178f-4f72-8873-46e31ede8268",
+    "isInCluster": true,
+    "datasetID": "fb9863f4-68cf-4e90-bc4d-2b15bdebf889",
+    "recordedBy": "Halada, Michal",
+    "identifiedBy": "Andreas Müller",
+    "preparations": "pinned",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "ETHZ-ENT0259699",
+    "institutionID": "adee7883-8290-4050-b643-8e2816f92e9a",
+    "verbatimEventDate": "22.5.96",
+    "http://unknown.org/crawl_attempt": "63",
+    "locality": "Damascus",
+    "associatedReferences": "https://www.nahima.ethz.ch/#/detail/832f14dd-d9dd-4bd5-b046-13acf34a3c76",
+    "municipality": "Al-Qanawat Municipality",
+    "collectionCode": "ETHZ-ENT",
+    "verbatimLocality": "SYRIA west : DAMASCUS",
+    "gbifID": "5761378270",
+    "occurrenceID": "ETHZ-ENT0259699",
+    "taxonID": "11677676",
+    "verbatimIdentification": "Osmia padri (Tkalců, 1974)",
+    "verbatimLabel": "Hoplosmia; padri; (Tkalcu 1974); expert ID; A. Müller; 2007; Not a Type",
+    "catalogNumber": "ETHZ-ENT0259699",
+    "institutionCode": "ETHZ",
+    "collectionID": "489ba4bd-178f-4f72-8873-46e31ede8268"
+  }
+}

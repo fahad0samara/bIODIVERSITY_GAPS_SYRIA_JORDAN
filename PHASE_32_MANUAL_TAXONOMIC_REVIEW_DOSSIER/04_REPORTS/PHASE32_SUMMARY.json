@@ -1,0 +1,42 @@
+{
+  "phase": 32,
+  "completed_utc": "2026-11-26T10:48:55.129458+00:00",
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "taxa_reviewed": 8,
+  "source_rows_reviewed": 8,
+  "upstream_manifests_verified": 11,
+  "upstream_entries_verified": 175,
+  "upstream_manifest_failures": 0,
+  "author_decisions_pending": 8,
+  "site_link_changes_authorized": 0,
+  "specimens_reidentified": 0,
+  "taxon_issue_classes": {
+    "CHECKLIST CONCEPT CONFLICT / SYNONYM STATUS": 1,
+    "DOCUMENTED GENERIC COMBINATION / SYNONYM": 1,
+    "GENERIC COMBINATION / SYNONYM": 1,
+    "GENERIC PLACEMENT / CHECKLIST STATUS CONFLICT": 1,
+    "GRAMMATICAL AGREEMENT / HISTORICAL COMBINATION": 1,
+    "ORTHOGRAPHIC / SPELLING VARIANT": 1,
+    "SPECIES VS SUBSPECIES CONCEPT CONFLICT": 1,
+    "SYNONYM / GENERIC COMBINATION": 1
+  },
+  "country_scope_counts": {
+    "JORDAN": 2,
+    "SYRIA": 6
+  },
+  "critical_findings": [
+    "P. bedriagae remains a taxon-concept conflict between checklists/literature; no automatic synonym promotion.",
+    "L. stellio vs Stellagama stellio is a generic-placement conflict; preserve original source usage.",
+    "T. pallidus has species/subspecies disagreement and COL XR supplied genus-level result only.",
+    "C. scaber to C. scabrum is supported as grammatical agreement in neuter genus Cyrtopodion, but does not identify a specimen.",
+    "Jordan source claims linked to Syrian candidate GBIF records remain geographically separate evidence streams."
+  ],
+  "safeguards": [
+    "No upstream file modified",
+    "No raw source scientific name overwritten",
+    "No occurrence or site linkage changed",
+    "No specimen re-identification claimed",
+    "All author decisions remain pending",
+    "No current occupancy or abundance inference"
+  ]
+}

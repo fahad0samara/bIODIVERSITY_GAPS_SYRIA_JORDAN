@@ -1,0 +1,108 @@
+{
+  "occurrence_records_requested": 396,
+  "occurrence_http_200": 396,
+  "occurrence_not_200": 0,
+  "dataset_keys": 25,
+  "dataset_metadata_http_200": 25,
+  "dataset_eml_http_200": 25,
+  "dataset_eml_total": 25,
+  "source_traceability_class_counts": {
+    "SOURCE_LOCALITY_OR_CATALOGUE_TRACEABLE": 303,
+    "EXPLICIT_GEOREFERENCE_PROVENANCE_PRESENT": 93
+  },
+  "source_fields_coverage": {
+    "occurrenceID": 394,
+    "catalogNumber": 381,
+    "recordNumber": 78,
+    "institutionCode": 391,
+    "institutionID": 168,
+    "collectionCode": 368,
+    "collectionID": 103,
+    "locality": 178,
+    "verbatimLocality": 198,
+    "georeferencedBy": 34,
+    "georeferencedDate": 12,
+    "georeferenceProtocol": 84,
+    "georeferenceSources": 42,
+    "georeferenceVerificationStatus": 27,
+    "georeferenceRemarks": 9,
+    "references": 152,
+    "associatedReferences": 3,
+    "recordedBy": 329
+  },
+  "upstream_manifest_audit": [
+    {
+      "phase": 13,
+      "entries": 11,
+      "verified": 11,
+      "failures": []
+    },
+    {
+      "phase": 20,
+      "entries": 11,
+      "verified": 11,
+      "failures": []
+    },
+    {
+      "phase": 32,
+      "entries": 9,
+      "verified": 9,
+      "failures": []
+    },
+    {
+      "phase": 33,
+      "entries": 11,
+      "verified": 11,
+      "failures": []
+    },
+    {
+      "phase": 34,
+      "entries": 101,
+      "verified": 101,
+      "failures": []
+    },
+    {
+      "phase": 35,
+      "entries": 13,
+      "verified": 13,
+      "failures": []
+    }
+  ],
+  "scope_note": "GBIF public API fields and dataset metadata were re-retrieved. No external collection database or publisher source was modified. API availability of locality fields is not proof that locality is accurate. No coordinates are corrected or reassigned.",
+  "source_pattern_screen": {
+    "records": 396,
+    "records_at_35_38": 141,
+    "records_uncertainty_ge_999999": 34,
+    "records_with_locality": 178,
+    "records_with_verbatim_locality": 198,
+    "records_with_any_textual_locality": 274,
+    "records_with_explicit_georeference_sources": 42,
+    "records_with_explicit_georeference_protocol": 84,
+    "records_with_georeferenced_by": 34,
+    "records_with_catalogue_number": 381,
+    "records_with_occurrence_id": 394,
+    "records_with_references": 152,
+    "coordinate_uncertainty_value_distribution": {
+      "100000.0": 100,
+      "8000.0": 47,
+      "10000.0": 37,
+      "28762.0": 37,
+      "999999.0": 34,
+      "462859.0": 17,
+      "25000.0": 13,
+      "28790.0": 12,
+      "23160.0": 12,
+      "40259.0": 7,
+      "5000.0": 4,
+      "15412.0": 4,
+      "28734.0": 3,
+      "9004.0": 3,
+      "28620.0": 3,
+      "7089.0": 3,
+      "60000.0": 2,
+      "28649.0": 2,
+      "6066.0": 2,
+      "28706.0": 2
+    }
+  }
+}

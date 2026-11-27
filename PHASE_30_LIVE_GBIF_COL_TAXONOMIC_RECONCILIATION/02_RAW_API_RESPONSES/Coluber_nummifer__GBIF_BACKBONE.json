@@ -1,0 +1,88 @@
+{
+  "name": "Coluber nummifer",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Coluber+nummifer&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:38:07.616929+00:00",
+  "response": {
+    "usage": {
+      "key": "2459017",
+      "name": "Coluber nummifer Reuss, 1834",
+      "canonicalName": "Coluber nummifer",
+      "authorship": "Reuss, 1834",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "SYNONYM",
+      "genericName": "Coluber",
+      "specificEpithet": "nummifer",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Coluber</i> <i>nummifer</i> Reuss, 1834"
+    },
+    "acceptedUsage": {
+      "key": "2459015",
+      "name": "Hemorrhois nummifer (Reuss, 1834)",
+      "canonicalName": "Hemorrhois nummifer",
+      "authorship": "(Reuss, 1834)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "genericName": "Hemorrhois",
+      "specificEpithet": "nummifer",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Hemorrhois</i> <i>nummifer</i> (Reuss, 1834)"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "44",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "11592253",
+        "name": "Squamata",
+        "rank": "CLASS"
+      },
+      {
+        "key": "6172",
+        "name": "Colubridae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "2458996",
+        "name": "Hemorrhois",
+        "rank": "GENUS"
+      },
+      {
+        "key": "2459015",
+        "name": "Hemorrhois nummifer",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 98,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=0; score=114; singleMatch=5",
+      "timeTaken": 8,
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 8,
+        "nameParse": 1,
+        "luceneMatch": 7
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "NOT_EVALUATED",
+        "statusCode": "NE"
+      }
+    ],
+    "synonym": true
+  }
+}

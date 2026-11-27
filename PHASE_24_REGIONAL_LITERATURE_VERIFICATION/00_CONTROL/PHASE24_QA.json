@@ -1,0 +1,23 @@
+{
+  "phase": 24,
+  "status": "PASS",
+  "checks": {
+    "phase23_manifest_valid_before": true,
+    "phase23_manifest_valid_after": true,
+    "phase23_manifest_file_list_unchanged": true,
+    "reference_register_rows_equal_queue": true,
+    "manual_sources_have_unique_ids": true,
+    "evidence_claims_have_known_source_ids": true,
+    "taxon_crosswalk_rows_consistent": true,
+    "dibbeen_pdf_and_text_exist": true,
+    "dibbeen_pdf_hash_matches": true,
+    "mismatched_1872_pdf_not_retained": true
+  },
+  "failed_checks": [],
+  "counts": {
+    "queue_references": 285,
+    "manual_verified_sources": 15,
+    "source_claims": 15,
+    "taxon_links": 30
+  }
+}

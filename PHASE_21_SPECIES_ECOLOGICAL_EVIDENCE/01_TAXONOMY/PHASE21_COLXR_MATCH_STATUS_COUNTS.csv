@@ -1,0 +1,5 @@
+﻿colxr_match_status,unique_taxa,site_taxon_pairs,linked_records
+MATCHED,1992,3017,7337
+NO_MATCH,4,4,4
+REVIEW_MATCH,200,260,543
+SYNONYM_MATCH_REVIEW,66,115,611

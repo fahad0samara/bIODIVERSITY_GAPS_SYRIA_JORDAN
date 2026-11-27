@@ -1,0 +1,241 @@
+{
+  "url": "https://api.gbif.org/v1/dataset/9368f520-0e2d-11de-b8e6-b8a03c50a862",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:43.432411+00:00",
+  "data": {
+    "key": "9368f520-0e2d-11de-b8e6-b8a03c50a862",
+    "installationKey": "834a30a5-9170-415c-8411-ea85db9157fb",
+    "publishingOrganizationKey": "24c3dc90-822b-11d8-b7ed-b8a03c50a862",
+    "doi": "10.15468/uwiswv",
+    "external": false,
+    "numConstituents": 0,
+    "type": "OCCURRENCE",
+    "title": "Polish gene bank – passport data of plants accessions which are important in human life",
+    "description": "The database contains passport data of accessions of plant seeds which are important in human life. This data are useful for breeders, scientists who wish to use material for genetic purposes. This database covers accessions passport data since 1980 until present days. All accessions are available for users (according to standard Transfer Material Agreement).",
+    "language": "eng",
+    "citation": {
+      "text": "Zaczynski M (2017). Polish gene bank – passport data of plants accessions which are important in human life. Plant Breeding and Acclimatization Institute, National Research Institute (IHAR PIB). Occurrence dataset https://doi.org/10.15468/uwiswv accessed via GBIF.org on 2026-11-26.",
+      "citationProvidedBySource": false
+    },
+    "contactsCitation": [
+      {
+        "key": 821476,
+        "abbreviatedName": "Zaczynski M",
+        "firstName": "Marcin",
+        "lastName": "Zaczynski",
+        "roles": [
+          "METADATA_AUTHOR",
+          "ORIGINATOR"
+        ],
+        "userId": []
+      }
+    ],
+    "lockedForAutoUpdate": false,
+    "createdBy": "registry-migration.gbif.org",
+    "modifiedBy": "24c3dc90-822b-11d8-b7ed-b8a03c50a862",
+    "created": "2010-05-03T22:02:18.000+00:00",
+    "modified": "2022-12-14T22:57:35.283+00:00",
+    "contacts": [
+      {
+        "key": 821476,
+        "type": "ORIGINATOR",
+        "primary": true,
+        "userId": [],
+        "firstName": "Marcin",
+        "lastName": "Zaczynski",
+        "position": [],
+        "email": [
+          "m.zaczynski@ihar.edu.pl"
+        ],
+        "phone": [],
+        "homepage": [
+          "http://www.ihar.edu.pl/en/"
+        ],
+        "organization": "Plant Breeding and Acclimatization Institute (IHAR) - National Research Institute",
+        "address": [],
+        "country": "PL",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2017-12-14T16:19:12.756+00:00",
+        "modified": "2017-12-14T16:19:12.756+00:00"
+      },
+      {
+        "key": 821477,
+        "type": "METADATA_AUTHOR",
+        "primary": true,
+        "userId": [],
+        "firstName": "Marcin",
+        "lastName": "Zaczynski",
+        "position": [],
+        "email": [
+          "m.zaczynski@ihar.edu.pl"
+        ],
+        "phone": [],
+        "homepage": [
+          "http://www.ihar.edu.pl/en/"
+        ],
+        "organization": "Plant Breeding and Acclimatization Institute (IHAR) - National Research Institute",
+        "address": [],
+        "country": "PL",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2017-12-14T16:19:12.759+00:00",
+        "modified": "2017-12-14T16:19:12.759+00:00"
+      },
+      {
+        "key": 821478,
+        "type": "USER",
+        "primary": false,
+        "userId": [],
+        "firstName": "Marcin",
+        "lastName": "Zaczynski",
+        "position": [],
+        "email": [
+          "m.zaczynski@ihar.edu.pl"
+        ],
+        "phone": [],
+        "homepage": [],
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2017-12-14T16:19:12.763+00:00",
+        "modified": "2017-12-14T16:19:12.763+00:00"
+      },
+      {
+        "key": 821479,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": true,
+        "userId": [],
+        "firstName": "Marcin",
+        "lastName": "Zaczynski",
+        "position": [],
+        "email": [
+          "m.zaczynski@ihar.edu.pl"
+        ],
+        "phone": [],
+        "homepage": [
+          "http://www.ihar.edu.pl/en/"
+        ],
+        "organization": "Plant Breeding and Acclimatization Institute (IHAR) - National Research Institute",
+        "address": [],
+        "country": "PL",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "24c3dc90-822b-11d8-b7ed-b8a03c50a862",
+        "created": "2017-12-14T16:19:12.765+00:00",
+        "modified": "2022-12-14T22:57:35.336+00:00"
+      }
+    ],
+    "endpoints": [
+      {
+        "key": 809643,
+        "type": "DWC_ARCHIVE",
+        "url": "https://ipt.gbif.pl/archive.do?r=ihar_data_storage",
+        "createdBy": "24c3dc90-822b-11d8-b7ed-b8a03c50a862",
+        "modifiedBy": "24c3dc90-822b-11d8-b7ed-b8a03c50a862",
+        "created": "2022-12-14T22:57:35.462+00:00",
+        "modified": "2022-12-14T22:57:35.462+00:00",
+        "machineTags": []
+      },
+      {
+        "key": 809642,
+        "type": "EML",
+        "url": "https://ipt.gbif.pl/eml.do?r=ihar_data_storage",
+        "createdBy": "24c3dc90-822b-11d8-b7ed-b8a03c50a862",
+        "modifiedBy": "24c3dc90-822b-11d8-b7ed-b8a03c50a862",
+        "created": "2022-12-14T22:57:35.421+00:00",
+        "modified": "2022-12-14T22:57:35.421+00:00",
+        "machineTags": []
+      }
+    ],
+    "machineTags": [
+      {
+        "key": 33711854,
+        "namespace": "crawler.gbif.org",
+        "name": "crawl_attempt",
+        "value": "391",
+        "createdBy": "crawler.gbif.org",
+        "created": "2026-11-26T01:35:51.399+00:00"
+      },
+      {
+        "key": 33130338,
+        "namespace": "pipelines.gbif.org",
+        "name": "allowCoordinatesFlipping",
+        "value": "true",
+        "createdBy": "MattBlissett",
+        "created": "2026-10-08T14:17:50.830+00:00"
+      }
+    ],
+    "tags": [],
+    "identifiers": [
+      {
+        "key": 108655,
+        "type": "URL",
+        "identifier": "http://ipt.gbif.pl:8080/resource?r=ihar_data_storage",
+        "createdBy": "crawler.gbif.org",
+        "created": "2017-12-14T16:19:12.773+00:00",
+        "primary": false
+      },
+      {
+        "key": 108654,
+        "type": "UUID",
+        "identifier": "9368f520-0e2d-11de-b8e6-b8a03c50a862",
+        "createdBy": "crawler.gbif.org",
+        "created": "2017-12-14T16:19:12.771+00:00",
+        "primary": false
+      },
+      {
+        "key": 12314,
+        "type": "GBIF_PORTAL",
+        "identifier": "8332",
+        "createdBy": "registry-migration.gbif.org",
+        "created": "2012-09-05T14:04:22.000+00:00",
+        "primary": false
+      }
+    ],
+    "comments": [
+      {
+        "key": 12557,
+        "content": "Import script set license to CC_BY_NC_4_0",
+        "createdBy": "License Import script",
+        "modifiedBy": "License Import script",
+        "created": "2016-08-18T12:36:25.225+00:00",
+        "modified": "2016-08-18T12:36:25.225+00:00"
+      }
+    ],
+    "bibliographicCitations": [],
+    "curatorialUnits": [],
+    "taxonomicCoverages": [],
+    "geographicCoverages": [],
+    "temporalCoverages": [],
+    "keywordCollections": [
+      {
+        "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml",
+        "keywords": [
+          "Occurrence"
+        ]
+      },
+      {
+        "thesaurus": "GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml",
+        "keywords": [
+          "Specimen"
+        ]
+      }
+    ],
+    "countryCoverage": [],
+    "collections": [],
+    "dataDescriptions": [],
+    "dataLanguage": "eng",
+    "pubDate": "2017-12-14T00:00:00.000+00:00",
+    "maintenanceUpdateFrequency": "UNKOWN",
+    "maintenanceDescription": "",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "dwca": {
+      "coreType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+      "extensions": [],
+      "modified": "2026-11-26T01:35:52.933+00:00"
+    },
+    "approximateCounts": {
+      "occurrenceCount": 59828
+    }
+  }
+}

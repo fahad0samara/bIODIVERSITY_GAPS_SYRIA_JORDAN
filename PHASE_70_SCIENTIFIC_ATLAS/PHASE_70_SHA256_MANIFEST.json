@@ -1,0 +1,31 @@
+{
+  "phase": 70,
+  "algorithm": "SHA-256",
+  "entries": [
+    {
+      "path": "PHASE_70_SCIENTIFIC_ATLAS\\00_CONTROL\\build_phase70_atlas.py",
+      "size_bytes": 14382,
+      "sha256": "97ad53b41502508740d4286ed1947e38d40bc61406f59af4ee7dacd24de1bd98"
+    },
+    {
+      "path": "PHASE_70_SCIENTIFIC_ATLAS\\01_ATLAS\\SYRIA_SCIENTIFIC_MAP_ATLAS.pdf",
+      "size_bytes": 22587855,
+      "sha256": "5677317a0eba85f337ff285d454750f949e7726befe24df9ee4f140d3469e173"
+    },
+    {
+      "path": "PHASE_70_SCIENTIFIC_ATLAS\\02_FIGURE_REGISTER\\ATLAS_FIGURE_REGISTER.csv",
+      "size_bytes": 9370,
+      "sha256": "c6b4de753f8ded52d2b63f38d217f22e3f92180ad131d91a3cde322365419cfc"
+    },
+    {
+      "path": "PHASE_70_SCIENTIFIC_ATLAS\\03_REPORTS\\PHASE_70_QA.json",
+      "size_bytes": 361,
+      "sha256": "07dd3609420f130fbe1f395bafab3154d09c4e47a3eb272733f83998f4b67a66"
+    },
+    {
+      "path": "PHASE_70_SCIENTIFIC_ATLAS\\03_REPORTS\\PHASE_70_REPORT.md",
+      "size_bytes": 682,
+      "sha256": "3dac5baf833d0ddaf7b49e866c65144795d0759f2c8fdef56030136ab0354dfa"
+    }
+  ]
+}

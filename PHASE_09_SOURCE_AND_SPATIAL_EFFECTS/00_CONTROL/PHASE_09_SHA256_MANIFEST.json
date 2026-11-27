@@ -1,0 +1,68 @@
+{
+  "created_utc": "2026-11-26T06:37:56.636597+00:00",
+  "scope": "Phase 09 source composition, dataset leave-one-out sensitivity, spatial residual correction test (rejected), QA, report and map",
+  "files_count": 12,
+  "total_bytes": 4667169,
+  "files": [
+    {
+      "path": "PHASE_09_SOURCE_AND_SPATIAL_EFFECTS\\00_CONTROL\\build_phase09_manifest.py",
+      "bytes": 1138,
+      "sha256": "6f60a8b44f4681a2f01cdd225c9bccb2133c83d39c045dfdfd0851f4243c310f"
+    },
+    {
+      "path": "PHASE_09_SOURCE_AND_SPATIAL_EFFECTS\\00_CONTROL\\PHASE_09_QA_VERIFICATION.json",
+      "bytes": 1240,
+      "sha256": "ab051e024d76f7b4436f27a24adb5c8507b714f95567374a127539cf7c049bc0"
+    },
+    {
+      "path": "PHASE_09_SOURCE_AND_SPATIAL_EFFECTS\\00_CONTROL\\verify_phase09.py",
+      "bytes": 2354,
+      "sha256": "bcb962feb1ea7e512235f138126fe12f4b8e95ea656c568d5b762eb849b57eb8"
+    },
+    {
+      "path": "PHASE_09_SOURCE_AND_SPATIAL_EFFECTS\\01_SOURCE_COMPOSITION\\HEX_TOP4_DATASET_COMPOSITION.csv",
+      "bytes": 142099,
+      "sha256": "a063534da8600b398b5f07e29256cd1542f621ad668fd219cf2056d0e237cd07"
+    },
+    {
+      "path": "PHASE_09_SOURCE_AND_SPATIAL_EFFECTS\\01_SOURCE_COMPOSITION\\PHASE09_HEX_SOURCE_EFFECTS.csv",
+      "bytes": 930890,
+      "sha256": "76b27eea248d8df7bbeb69d2df1d7cbb590826ae9ca7df9c2a7cbd050a6e0a12"
+    },
+    {
+      "path": "PHASE_09_SOURCE_AND_SPATIAL_EFFECTS\\02_SPATIAL_EFFECTS\\build_phase09_outputs.py",
+      "bytes": 1613,
+      "sha256": "f26bce2f175b250e4d564084a71051f29ff68ac40ea3b098f78b1dc5170f4058"
+    },
+    {
+      "path": "PHASE_09_SOURCE_AND_SPATIAL_EFFECTS\\02_SPATIAL_EFFECTS\\run_phase09_source_spatial_sensitivity.py",
+      "bytes": 9732,
+      "sha256": "7b98037060cbc1fac508e9c967c602ffb21f54bbe62118b8ae62900e38323f8c"
+    },
+    {
+      "path": "PHASE_09_SOURCE_AND_SPATIAL_EFFECTS\\03_SENSITIVITY\\PHASE09_MODEL_SENSITIVITY_METRICS.csv",
+      "bytes": 2224,
+      "sha256": "f7a3672c4d0ca4946eb28977f7eee3559edccb651e67505eee08b03ec6823d77"
+    },
+    {
+      "path": "PHASE_09_SOURCE_AND_SPATIAL_EFFECTS\\03_SENSITIVITY\\PHASE09_OOF_PREDICTIONS.csv",
+      "bytes": 2583135,
+      "sha256": "c01b33978f9d5995fcda4c247e0e1cb7d56b99cff6ff6a5fd78def30566d9cbc"
+    },
+    {
+      "path": "PHASE_09_SOURCE_AND_SPATIAL_EFFECTS\\04_REPORTS\\PHASE09_SUMMARY.json",
+      "bytes": 7232,
+      "sha256": "0a1ab10356bcba9bcd0a2ff1b166e689657e3fcda6df3bb6a9f06546f9ba8530"
+    },
+    {
+      "path": "PHASE_09_SOURCE_AND_SPATIAL_EFFECTS\\PHASE_09_REPORT.md",
+      "bytes": 5910,
+      "sha256": "394c4a2181e9d53d352a9a14afd0e6bac5162c58108dc5ac20a7690a408def11"
+    },
+    {
+      "path": "04_MAPS\\SYRIA_TOP4_GBIF_DATASET_CONCENTRATION.png",
+      "bytes": 979602,
+      "sha256": "35f513cb360cdc711cd9220d2fc9356deaee03a94bd1fa9cb4aaac52a7e09f08"
+    }
+  ]
+}

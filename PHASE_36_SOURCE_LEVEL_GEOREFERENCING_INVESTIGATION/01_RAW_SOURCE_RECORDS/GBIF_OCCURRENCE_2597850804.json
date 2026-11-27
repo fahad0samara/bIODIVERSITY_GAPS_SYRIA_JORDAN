@@ -1,0 +1,299 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/2597850804",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:34.271351+00:00",
+  "data": {
+    "key": 2597850804,
+    "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+    "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "datasetCategory": [
+      "CitizenScience"
+    ],
+    "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+    "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "publishingCountry": "US",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-19T00:42:59.795+00:00",
+    "lastParsed": "2026-11-19T20:45:11.765+00:00",
+    "crawlId": 615,
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/52433181/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/52433181",
+          "http://purl.org/dc/terms/rightsHolder": "Paul G. Schrijvershof",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "52433181",
+          "http://purl.org/dc/terms/creator": "Paul G. Schrijvershof",
+          "http://purl.org/dc/terms/created": "2010-06-02T10:10:55-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "SXRP",
+          "name": "Ceriagrion georgifreyi Schmidt, 1953",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Schmidt, 1953",
+          "genericName": "Ceriagrion",
+          "specificEpithet": "georgifreyi",
+          "formattedName": "<i>Ceriagrion</i> <i>georgifreyi</i> Schmidt, 1953"
+        },
+        "acceptedUsage": {
+          "key": "SXRP",
+          "name": "Ceriagrion georgifreyi Schmidt, 1953",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Schmidt, 1953",
+          "genericName": "Ceriagrion",
+          "specificEpithet": "georgifreyi",
+          "formattedName": "<i>Ceriagrion</i> <i>georgifreyi</i> Schmidt, 1953"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "B6LCL",
+            "name": "Odonata",
+            "rank": "ORDER"
+          },
+          {
+            "key": "B6NHX",
+            "name": "Zygoptera",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "V58WK",
+            "name": "Coenagrionoidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "9WKK4",
+            "name": "Coenagrionidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "9WLV8",
+            "name": "Ceriagrion",
+            "rank": "GENUS"
+          },
+          {
+            "key": "SXRP",
+            "name": "Ceriagrion georgifreyi",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "EN",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "1423211",
+          "name": "Ceriagrion georgifreyi Schmidt, 1953",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Schmidt, 1953",
+          "genericName": "Ceriagrion",
+          "specificEpithet": "georgifreyi",
+          "formattedName": "<i>Ceriagrion</i> <i>georgifreyi</i> Schmidt, 1953"
+        },
+        "acceptedUsage": {
+          "key": "1423211",
+          "name": "Ceriagrion georgifreyi Schmidt, 1953",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Schmidt, 1953",
+          "genericName": "Ceriagrion",
+          "specificEpithet": "georgifreyi",
+          "formattedName": "<i>Ceriagrion</i> <i>georgifreyi</i> Schmidt, 1953"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "789",
+            "name": "Odonata",
+            "rank": "ORDER"
+          },
+          {
+            "key": "8577",
+            "name": "Coenagrionidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "7950738",
+            "name": "Ceriagrion",
+            "rank": "GENUS"
+          },
+          {
+            "key": "1423211",
+            "name": "Ceriagrion georgifreyi",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "EN",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 1423211,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 789,
+    "familyKey": 8577,
+    "genusKey": 7950738,
+    "speciesKey": 1423211,
+    "acceptedTaxonKey": 1423211,
+    "scientificName": "Ceriagrion georgifreyi Schmidt, 1953",
+    "scientificNameAuthorship": "Schmidt, 1953",
+    "acceptedScientificName": "Ceriagrion georgifreyi Schmidt, 1953",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Odonata",
+    "family": "Coenagrionidae",
+    "genus": "Ceriagrion",
+    "species": "Ceriagrion georgifreyi",
+    "genericName": "Ceriagrion",
+    "specificEpithet": "georgifreyi",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "EN",
+    "dateIdentified": "2019-09-25T19:01:47",
+    "decimalLatitude": 34.747946,
+    "decimalLongitude": 36.239017,
+    "coordinateUncertaintyInMeters": 28790.0,
+    "continent": "ASIA",
+    "stateProvince": "Hims",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.9_1",
+        "name": "Hims"
+      },
+      "level2": {
+        "gid": "SYR.9.6_1",
+        "name": "Talkalakh"
+      }
+    },
+    "year": 2010,
+    "month": 6,
+    "day": 2,
+    "eventDate": "2010-06-02T10:10",
+    "startDayOfYear": 153,
+    "endDayOfYear": 153,
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_ID_NOT_FOUND"
+    ],
+    "modified": "2020-04-10T15:39:44.000+00:00",
+    "lastInterpreted": "2026-11-19T20:45:11.765+00:00",
+    "references": "https://www.inaturalist.org/observations/33386939",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "33386939"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/52433181",
+        "created": "2010-06-02T17:10:55.000+00:00",
+        "creator": "Paul G. Schrijvershof",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "rightsHolder": "Paul G. Schrijvershof",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/52433181/original.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetName": "iNaturalist research-grade observations",
+    "recordedBy": "Paul G. Schrijvershof",
+    "identifiedBy": "Paul G. Schrijvershof",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "rightsHolder": "Paul G. Schrijvershof",
+    "identifier": "33386939",
+    "informationWithheld": "Coordinate uncertainty increased to 28790m to protect threatened taxon",
+    "http://unknown.org/nick": "paulschrijvershof",
+    "verbatimEventDate": "2010/06/02 10:10 AM CEST",
+    "http://unknown.org/crawl_attempt": "616",
+    "http://unknown.org/status": "not_reviewed",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Observations",
+    "verbatimLocality": "Syria",
+    "gbifID": "2597850804",
+    "occurrenceID": "https://www.inaturalist.org/observations/33386939",
+    "taxonID": "97062",
+    "http://unknown.org/captive_cultivated": "wild",
+    "catalogNumber": "33386939",
+    "institutionCode": "iNaturalist",
+    "eventTime": "10:10:00+02:00",
+    "identificationID": "72277869"
+  }
+}

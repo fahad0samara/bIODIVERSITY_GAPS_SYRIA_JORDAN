@@ -1,0 +1,27 @@
+{
+  "repository": "Ernst Mayr Library of the Museum of Comparative Zoology, Harvard University",
+  "catalogue": "HOLLIS for Archival Discovery",
+  "repository_page": "https://hollisarchives.lib.harvard.edu/repositories/mcz",
+  "library_page": "https://library.mcz.harvard.edu/specialcoll",
+  "contact_email": "mayrlib@oeb.harvard.edu",
+  "phone": "+1 617-495-2475",
+  "address": "26 Oxford Street, Cambridge, MA 02138, USA",
+  "holdings_scope": [
+    "MCZ departmental archives",
+    "curatorial correspondence",
+    "manuscripts",
+    "field notes",
+    "journals and diaries",
+    "specimen ledgers",
+    "photographs and glass slides",
+    "drawings and illustration proofs",
+    "scrapbooks and ephemera"
+  ],
+  "search_terms_attempted": [
+    "Christiansen",
+    "Entomology",
+    "field notes",
+    "specimen ledger"
+  ],
+  "interpretation": "The repository is institutionally relevant to historical source evidence, but no record-level match to Christiansen or Bahr Ataibe was retrieved in this phase."
+}

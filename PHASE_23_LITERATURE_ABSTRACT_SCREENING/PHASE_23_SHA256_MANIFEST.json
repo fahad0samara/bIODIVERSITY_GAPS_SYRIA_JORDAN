@@ -1,0 +1,58 @@
+{
+  "phase": 23,
+  "algorithm": "SHA-256",
+  "manifest_self_excluded": true,
+  "file_count": 10,
+  "files": [
+    {
+      "path": "00_CONTROL/PHASE23_QA.json",
+      "bytes": 507,
+      "sha256": "82b90a8aec9508c0e37900609b31457bc48675124c5d81c33ff9a58d7f06f219"
+    },
+    {
+      "path": "00_CONTROL/run_phase23.py",
+      "bytes": 13207,
+      "sha256": "9ff6358793ed9bb0949fe5488be8c8e2faab2c26a73033acaa0a3b3bb263906b"
+    },
+    {
+      "path": "01_WORK_METADATA/PHASE23_OPENALEX_METADATA_FETCH_LOG.csv",
+      "bytes": 8950,
+      "sha256": "6031593dd418cc73becfccd73d79d231bcecd6f716c750278c37eb3b651eea9f"
+    },
+    {
+      "path": "01_WORK_METADATA/PHASE23_UNIQUE_WORK_METADATA.csv",
+      "bytes": 43450,
+      "sha256": "9b77080be66c1e70243b2b54cb6514b47e051982aa3449250583bfe02363beb1"
+    },
+    {
+      "path": "02_ABSTRACT_SCREENING/PHASE23_ABSTRACT_SCREENING_RESULTS.csv",
+      "bytes": 81871,
+      "sha256": "919f7271b9cb0b23db75533236662893887213917b6ebd65c1dcb49d7160e574"
+    },
+    {
+      "path": "03_REGIONAL_EVIDENCE/PHASE23_REGIONAL_TAXON_MATCH_CANDIDATES.csv",
+      "bytes": 5173,
+      "sha256": "9c1a36869aeeb3d1d9fdf86e195f361c3feb64ef8fbbd9783027d342d4b8111e"
+    },
+    {
+      "path": "03_REGIONAL_EVIDENCE/PHASE23_TAXON_LEVEL_EVIDENCE_DISCOVERY_SUMMARY.csv",
+      "bytes": 1744,
+      "sha256": "c310fd3ea67f2c292bfa1a342cb0a649a290fbcb5573c4093e428cd601cb2211"
+    },
+    {
+      "path": "04_OPEN_ACCESS_QUEUE/PHASE23_OPEN_ACCESS_FULLTEXT_REVIEW_QUEUE.csv",
+      "bytes": 424,
+      "sha256": "7024821ec7b60b9f51f8026a431d654e930d3a9c90e4c9ed0f394ff2ebfd98ba"
+    },
+    {
+      "path": "05_REPORTS/PHASE23_SUMMARY.json",
+      "bytes": 1653,
+      "sha256": "90580fdc089090145fee19455b72c5fd62abc4308a880c2b9c990a032f4f168b"
+    },
+    {
+      "path": "05_REPORTS/PHASE_23_REPORT.md",
+      "bytes": 1767,
+      "sha256": "47469b7649098a25c377cc6f200c50db7e4bb20712ae0aa66a3a712c8d70a4c8"
+    }
+  ]
+}

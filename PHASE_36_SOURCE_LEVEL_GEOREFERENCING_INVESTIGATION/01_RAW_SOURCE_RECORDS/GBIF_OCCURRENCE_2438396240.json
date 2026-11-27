@@ -1,0 +1,293 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/2438396240",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:21.155174+00:00",
+  "data": {
+    "key": 2438396240,
+    "datasetKey": "4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+    "publishingOrgKey": "215fad6d-884d-4127-9635-fad209824cdf",
+    "networkKeys": [
+      "8e30b684-6a54-4aba-aa73-66201c2c736e"
+    ],
+    "installationKey": "19893c10-381e-4534-9bb8-6c37d03ad29e",
+    "hostingOrganizationKey": "3c5e4331-7f2f-4a8d-aa56-81ece7014fc8",
+    "publishingCountry": "AU",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-20T01:40:40.182+00:00",
+    "lastParsed": "2026-11-20T01:59:55.682+00:00",
+    "crawlId": 691,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "3XRCL",
+          "name": "Malva sylvestris L.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "genericName": "Malva",
+          "specificEpithet": "sylvestris",
+          "formattedName": "<i>Malva</i> <i>sylvestris</i> L."
+        },
+        "acceptedUsage": {
+          "key": "3XRCL",
+          "name": "Malva sylvestris L.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "genericName": "Malva",
+          "specificEpithet": "sylvestris",
+          "formattedName": "<i>Malva</i> <i>sylvestris</i> L."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "3HP",
+            "name": "Malvales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "CDB",
+            "name": "Malvaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "JV8",
+            "name": "Malvoideae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "KVJPL",
+            "name": "Malveae",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "KVZY4",
+            "name": "Malvinae",
+            "rank": "SUBTRIBE"
+          },
+          {
+            "key": "5KQB",
+            "name": "Malva",
+            "rank": "GENUS"
+          },
+          {
+            "key": "3XRCL",
+            "name": "Malva sylvestris",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "3152374",
+          "name": "Malva sylvestris L.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "genericName": "Malva",
+          "specificEpithet": "sylvestris",
+          "formattedName": "<i>Malva</i> <i>sylvestris</i> L."
+        },
+        "acceptedUsage": {
+          "key": "3152374",
+          "name": "Malva sylvestris L.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "genericName": "Malva",
+          "specificEpithet": "sylvestris",
+          "formattedName": "<i>Malva</i> <i>sylvestris</i> L."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "941",
+            "name": "Malvales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "6685",
+            "name": "Malvaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3152364",
+            "name": "Malva",
+            "rank": "GENUS"
+          },
+          {
+            "key": "3152374",
+            "name": "Malva sylvestris",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 3152374,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 941,
+    "familyKey": 6685,
+    "genusKey": 3152364,
+    "speciesKey": 3152374,
+    "acceptedTaxonKey": 3152374,
+    "scientificName": "Malva sylvestris L.",
+    "scientificNameAuthorship": "L.",
+    "acceptedScientificName": "Malva sylvestris L.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Malvales",
+    "family": "Malvaceae",
+    "genus": "Malva",
+    "species": "Malva sylvestris",
+    "genericName": "Malva",
+    "specificEpithet": "sylvestris",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "1953-05-27T00:00:00",
+    "decimalLatitude": 33.5,
+    "decimalLongitude": 36.25,
+    "coordinatePrecision": 0.0166666667,
+    "coordinateUncertaintyInMeters": 10000.0,
+    "continent": "ASIA",
+    "stateProvince": "Dimashq",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "year": 1856,
+    "month": 4,
+    "day": 21,
+    "eventDate": "1856-04-21",
+    "startDayOfYear": 112,
+    "endDayOfYear": 112,
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_CONCEPT_ID_NOT_FOUND"
+    ],
+    "modified": "2019-06-19T10:10:14.000+00:00",
+    "lastInterpreted": "2026-11-20T01:59:55.682+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "a52698bb-e60a-4435-9a3e-68fc18768819"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "collectionKey": "7777d910-553a-45ac-b0e5-635261c1e992",
+    "isInCluster": false,
+    "recordedBy": "Gaillardot, C.",
+    "identifiedBy": "Smith, R.V.",
+    "preparations": "Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "OCEANIA",
+    "rightsHolder": "Royal Botanic Gardens Board",
+    "eventID": "fd00502c-d09e-4237-8bc0-c97db148368a",
+    "habitat": "Boustan.",
+    "institutionID": "https://scientific-collections.gbif.org/institution/70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "gbifID": "2438396240",
+    "type": "PhysicalObject",
+    "catalogNumber": "MEL 2462904A",
+    "vernacularName": "Tall Mallow",
+    "institutionCode": "MEL",
+    "taxonConceptID": "https://id.biodiversity.org.au/node/apni/2910591",
+    "identificationRemarks": "Malva sylvestris L. I have carefully examined all these specimens and believe that they are all referable to M. sylvestris L.",
+    "reproductiveCondition": "flowers | fruit | buds",
+    "identifier": "a52698bb-e60a-4435-9a3e-68fc18768819",
+    "georeferencedDate": "2019-06-19T00:00",
+    "recordNumber": "1671",
+    "nomenclaturalCode": "ICN",
+    "http://unknown.org/crawl_attempt": "691",
+    "http://unknown.org/taxonRankID": "7000",
+    "georeferenceProtocol": "Google Earth",
+    "verbatimSRS": "epsg:4326",
+    "georeferenceRemarks": "[Boustan (or bustan) is a Persian agricultural garden. Other Gaillardot collections with Boustan el Nashé in the locality suggest that is a garden/farm close to Al Mazzeh (eg. MEL2456154A)].",
+    "locality": "Boustan el Nashé - ouest de Damas.",
+    "verbatimCoordinateSystem": "degrees decimal minutes",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "verbatimLocality": "Boustan el Nashé - ouest de Damas.",
+    "collectionCode": "MEL",
+    "occurrenceID": "a52698bb-e60a-4435-9a3e-68fc18768819",
+    "previousIdentifications": "Malva sylvestris L., Malva sylvestris L.",
+    "locationID": "82563295-e1f8-477c-ad44-e24a57e36ccc",
+    "http://unknown.org/species": "Malva sylvestris",
+    "higherClassification": "Eukarya | Plantae | Viridaeplantae | Streptophyta | Embryophyta | Tracheophyta | Spermatophytina | Angiospermae | Magnoliopsida | Malvales | Malvaceae | Malva",
+    "collectionID": "https://scientific-collections.gbif.org/collection/7777d910-553a-45ac-b0e5-635261c1e992",
+    "identificationID": "ddf48eb2-2a7d-4d6f-bf06-ee62bd9effab"
+  }
+}

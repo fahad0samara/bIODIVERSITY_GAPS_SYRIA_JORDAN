@@ -1,0 +1,32 @@
+{
+  "phase": 20,
+  "source_occurrence_rows": 78047,
+  "candidate_polygons": 57,
+  "linked_occurrence_polygon_pairs": 8495,
+  "unique_occurrence_ids_linked": 8495,
+  "unique_site_taxon_pairs": 3396,
+  "candidate_polygons_with_at_least_one_linked_record": 38,
+  "candidate_polygons_with_no_linked_records": 19,
+  "multi_candidate_boundary_occurrence_ids": 0,
+  "duplicate_pairs_removed": 0,
+  "taxon_metadata_review_flags": 1610,
+  "upstream_integrity": {
+    "phase13": {
+      "present": true,
+      "entries": 11,
+      "failures": 0
+    },
+    "phase18": {
+      "present": true,
+      "entries": 10,
+      "failures": 0
+    },
+    "phase19": {
+      "present": true,
+      "entries": 15,
+      "failures": 0
+    }
+  },
+  "interpretation": "A GBIF occurrence point intersects a candidate polygon; historical database evidence only, not confirmation of current occupancy, abundance, habitat use, or field detection.",
+  "iucn_caveat": "IUCN categories are unverified GBIF occurrence fields; NE means Not Evaluated and blank means not supplied."
+}

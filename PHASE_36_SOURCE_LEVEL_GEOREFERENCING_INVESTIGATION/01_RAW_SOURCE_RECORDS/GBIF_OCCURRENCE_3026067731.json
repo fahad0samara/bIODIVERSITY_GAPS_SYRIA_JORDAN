@@ -1,0 +1,280 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/3026067731",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:01.082673+00:00",
+  "data": {
+    "key": 3026067731,
+    "datasetKey": "8138eb72-f762-11e1-a439-00145eb45e9a",
+    "publishingOrgKey": "e88c96a3-5884-4e51-a580-e417ca4c9eed",
+    "networkKeys": [
+      "17abcf75-2f1e-46dd-bf75-a5b21dd02655",
+      "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+    ],
+    "installationKey": "712ce2e3-1409-45c1-9bd4-904991c8aa19",
+    "hostingOrganizationKey": "e88c96a3-5884-4e51-a580-e417ca4c9eed",
+    "publishingCountry": "BE",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-31T18:59:10.018+00:00",
+    "lastParsed": "2026-11-05T21:46:06.683+00:00",
+    "crawlId": 374,
+    "extensions": {
+      "http://rs.iobis.org/obis/terms/ExtendedMeasurementOrFact": [
+        {
+          "http://rs.tdwg.org/dwc/terms/measurementUnit": "Number of individuals in container",
+          "http://rs.tdwg.org/dwc/terms/measurementType": "count",
+          "http://rs.tdwg.org/dwc/terms/occurrenceID": "https://darwin.naturalsciences.be/uri/object/a7daa3cf-0a43-4975-b049-53e92e9acd37",
+          "http://rs.iobis.org/obis/terms/measurementTypeID": "vocab.nerc.ac.uk/collection/P01/current/OCOUNT01",
+          "http://rs.tdwg.org/dwc/terms/measurementValue": "5"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/measurementType": "lifestage",
+          "http://rs.tdwg.org/dwc/terms/occurrenceID": "https://darwin.naturalsciences.be/uri/object/a7daa3cf-0a43-4975-b049-53e92e9acd37",
+          "http://rs.iobis.org/obis/terms/measurementTypeID": "vocab.nerc.ac.uk/collection/P01/current/LSTAGE01",
+          "http://rs.tdwg.org/dwc/terms/measurementValue": "unknown",
+          "http://rs.iobis.org/obis/terms/measurementValueID": "http://vocab.nerc.ac.uk/collection/S11/current/S1152"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/measurementType": "sex",
+          "http://rs.tdwg.org/dwc/terms/occurrenceID": "https://darwin.naturalsciences.be/uri/object/a7daa3cf-0a43-4975-b049-53e92e9acd37",
+          "http://rs.iobis.org/obis/terms/measurementTypeID": "vocab.nerc.ac.uk/collection/P01/current/ENTSEX01",
+          "http://rs.tdwg.org/dwc/terms/measurementValue": "unknown",
+          "http://rs.iobis.org/obis/terms/measurementValueID": "http://vocab.nerc.ac.uk/collection/S10/current/S104"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "sex": "Indeterminate",
+    "lifeStage": "Unknown",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "6QWTG",
+          "name": "Melanopsis praemorsa (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Melanopsis",
+          "specificEpithet": "praemorsa",
+          "formattedName": "<i>Melanopsis</i> <i>praemorsa</i> (Linnaeus, 1758)"
+        },
+        "acceptedUsage": {
+          "key": "6QWTG",
+          "name": "Melanopsis praemorsa (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Melanopsis",
+          "specificEpithet": "praemorsa",
+          "formattedName": "<i>Melanopsis</i> <i>praemorsa</i> (Linnaeus, 1758)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "M2L",
+            "name": "Mollusca",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "7NF3Y",
+            "name": "Gastropoda",
+            "rank": "CLASS"
+          },
+          {
+            "key": "9WLSP",
+            "name": "Caenogastropoda",
+            "rank": "SUBCLASS"
+          },
+          {
+            "key": "7NFMF",
+            "name": "Cerithioidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "7NJQP",
+            "name": "Melanopsidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "7P8NG",
+            "name": "Melanopsis",
+            "rank": "GENUS"
+          },
+          {
+            "key": "6QWTG",
+            "name": "Melanopsis praemorsa",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "7372001",
+          "name": "Melanopsis praemorsa (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Melanopsis",
+          "specificEpithet": "praemorsa",
+          "formattedName": "<i>Melanopsis</i> <i>praemorsa</i> (Linnaeus, 1758)"
+        },
+        "acceptedUsage": {
+          "key": "7372001",
+          "name": "Melanopsis praemorsa (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Melanopsis",
+          "specificEpithet": "praemorsa",
+          "formattedName": "<i>Melanopsis</i> <i>praemorsa</i> (Linnaeus, 1758)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "52",
+            "name": "Mollusca",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "225",
+            "name": "Gastropoda",
+            "rank": "CLASS"
+          },
+          {
+            "key": "2733",
+            "name": "Melanopsidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3244753",
+            "name": "Melanopsis",
+            "rank": "GENUS"
+          },
+          {
+            "key": "7372001",
+            "name": "Melanopsis praemorsa",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 7372001,
+    "kingdomKey": 1,
+    "phylumKey": 52,
+    "classKey": 225,
+    "familyKey": 2733,
+    "genusKey": 3244753,
+    "speciesKey": 7372001,
+    "acceptedTaxonKey": 7372001,
+    "scientificName": "Melanopsis praemorsa (Linnaeus, 1758)",
+    "scientificNameAuthorship": "(Linnaeus, 1758)",
+    "acceptedScientificName": "Melanopsis praemorsa (Linnaeus, 1758)",
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "family": "Melanopsidae",
+    "genus": "Melanopsis",
+    "species": "Melanopsis praemorsa",
+    "genericName": "Melanopsis",
+    "specificEpithet": "praemorsa",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "1892-01-01T00:00:00",
+    "decimalLatitude": 35.0,
+    "decimalLongitude": 38.0,
+    "coordinateUncertaintyInMeters": 999999.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.8_1",
+        "name": "Hamah"
+      },
+      "level2": {
+        "gid": "SYR.8.5_1",
+        "name": "Salamiyah"
+      }
+    },
+    "distanceFromCentroidInMeters": 0.0,
+    "issues": [
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TYPE_STATUS_INVALID",
+      "INSTITUTION_MATCH_NONE"
+    ],
+    "lastInterpreted": "2026-11-05T21:46:06.683+00:00",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "organismQuantity": 5.0,
+    "organismQuantityType": "SpecimensInContainer",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "https://darwin.naturalsciences.be/uri/object/a7daa3cf-0a43-4975-b049-53e92e9acd37"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "isInCluster": true,
+    "datasetID": "be_rbins_darwin",
+    "datasetName": "Royal Belgian Institute of Natural Sciences Collection",
+    "otherCatalogNumbers": "urn:catalog:RBINS:IG:2738",
+    "identifiedBy": "Craven Alfred E.",
+    "preparations": "container type: plateau-caisse; preservation method: dry",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Gastropoda",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "rightsHolder": "Royal Belgian Institute of Natural Sciences",
+    "identifier": "https://darwin.naturalsciences.be/uri/object/a7daa3cf-0a43-4975-b049-53e92e9acd37",
+    "institutionID": "https://www.wikidata.org/wiki/Q222297",
+    "scientificNameID": "urn:lsid:marinespecies.org:taxname:1261876",
+    "nomenclaturalCode": "ICZN",
+    "http://unknown.org/crawl_attempt": "401",
+    "locality": "Syria",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "fieldNumber": "2738",
+    "language": "en",
+    "collectionCode": "urn:catalog:RBINS:INVERTEBRATES-MOLLUSCA-GENERAL COLLECTION",
+    "verbatimLocality": "Syria, Syrie",
+    "gbifID": "3026067731",
+    "occurrenceID": "https://darwin.naturalsciences.be/uri/object/a7daa3cf-0a43-4975-b049-53e92e9acd37",
+    "type": "PhysicalObject",
+    "taxonID": "https://www.gbif.org/species/5933597",
+    "catalogNumber": "HIST.236",
+    "disposition": "Present",
+    "institutionCode": "RBINS-Scientific Heritage",
+    "locationID": "http://www.geonames.org/163843",
+    "ownerInstitutionCode": "RBINS",
+    "collectionID": "http://collections.naturalsciences.be/109",
+    "parentNameUsage": "Melanopsis Férussac, 1807"
+  }
+}

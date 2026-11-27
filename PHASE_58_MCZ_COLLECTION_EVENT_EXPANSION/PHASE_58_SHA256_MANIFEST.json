@@ -1,0 +1,52 @@
+[
+  {
+    "relative_path": "00_CONTROL\\finalize_manifest.py",
+    "bytes": 695,
+    "sha256": "69ca793475d4779a344bbae5d5cdc64eb6ceb13bbea65d4a3fae698d6feb0db3"
+  },
+  {
+    "relative_path": "00_CONTROL\\inspect_candidates.py",
+    "bytes": 344,
+    "sha256": "533433ef4f5329434ca3c6ae0bc880b0d84b363f1758576d977cdb422e5f5180"
+  },
+  {
+    "relative_path": "00_CONTROL\\run_phase58.py",
+    "bytes": 5003,
+    "sha256": "9cf80c193bbff317d8dcad670a1f56ea44de22a00e0467a9e9db0a88e739e478"
+  },
+  {
+    "relative_path": "01_ANALYSIS\\agent_records_extracted.json",
+    "bytes": 48967,
+    "sha256": "e047fadb864dc33c19e8aa011f1a39f39aa461d74b0d3251c56435c630aba3e1"
+  },
+  {
+    "relative_path": "01_ANALYSIS\\candidate_register.csv",
+    "bytes": 20081,
+    "sha256": "691f11e26723fd44943601bd6090b188e2993895b254812259b417c40ad14def"
+  },
+  {
+    "relative_path": "01_ANALYSIS\\event_responses_index.json",
+    "bytes": 36251,
+    "sha256": "66e7d2fb1277d702acfdaa0166af4fab7b46fe00046c9a624c9374563f3e5a64"
+  },
+  {
+    "relative_path": "01_ANALYSIS\\input_source_audit.json",
+    "bytes": 572,
+    "sha256": "643d881f6a04cfb0c7333ae11e46a424c298a17ae2879f623897247a0b5c33bc"
+  },
+  {
+    "relative_path": "01_ANALYSIS\\regional_context_candidates.json",
+    "bytes": 48967,
+    "sha256": "e047fadb864dc33c19e8aa011f1a39f39aa461d74b0d3251c56435c630aba3e1"
+  },
+  {
+    "relative_path": "02_REPORTS\\PHASE_58_REPORT.md",
+    "bytes": 1406,
+    "sha256": "98a8e1fed0353871887f04559d56207671058b2f0a62bd53f05a76b2b1b83322"
+  },
+  {
+    "relative_path": "02_REPORTS\\PHASE_58_SUMMARY.json",
+    "bytes": 847,
+    "sha256": "a71ee5fda7f4df9f3ba82b62b923255fb962efb719d5cbc3816ada6c6138f0b6"
+  }
+]

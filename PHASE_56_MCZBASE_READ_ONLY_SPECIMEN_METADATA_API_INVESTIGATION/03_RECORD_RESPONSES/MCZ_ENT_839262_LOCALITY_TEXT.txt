@@ -1,0 +1,25 @@
+Continent:
+Asia
+Country:
+Syria
+Sovereign Nation:
+[unknown]
+Specimens with same Higher Geography
+Specimens from the same Locality
+Specimens from the same Collecting Event
+Specific Locality:
+Bahr attaibe
+Verbatim Locality:
+Bahr Attaibe 235-b; Christianson Leg. Syria
+Locality Remarks:
+Potentially a mistranslation. Could be Bahr el-Taib Bahr=sea Taib=good. No town names exist in my search.
+Collecting Source:
+wild caught
+Began Date / Ended Date:
+1700-01-01 / 2013-12-31
+Verbatim Date:
+[no verbatim date data]
+Verbatim Collectors:
+Christianson
+Collector:
+Keith Christianson

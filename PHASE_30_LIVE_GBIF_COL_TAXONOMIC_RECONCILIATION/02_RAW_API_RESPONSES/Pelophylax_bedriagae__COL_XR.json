@@ -1,0 +1,124 @@
+{
+  "name": "Pelophylax bedriagae",
+  "checklist": "COL_XR",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Pelophylax+bedriagae&checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:38:17.586937+00:00",
+  "response": {
+    "usage": {
+      "key": "76CJ2",
+      "name": "Pelophylax bedriagae (Camerano, 1882)",
+      "canonicalName": "Pelophylax bedriagae",
+      "authorship": "(Camerano, 1882)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "SYNONYM",
+      "genericName": "Pelophylax",
+      "specificEpithet": "bedriagae",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Pelophylax</i> <i>bedriagae</i> (Camerano, 1882)"
+    },
+    "acceptedUsage": {
+      "key": "76CHR",
+      "name": "Pelophylax ridibundus (Pallas, 1771)",
+      "canonicalName": "Pelophylax ridibundus",
+      "authorship": "(Pallas, 1771)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "genericName": "Pelophylax",
+      "specificEpithet": "ridibundus",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Pelophylax</i> <i>ridibundus</i> (Pallas, 1771)"
+    },
+    "classification": [
+      {
+        "key": "CS5HF",
+        "name": "Eukaryota",
+        "rank": "DOMAIN"
+      },
+      {
+        "key": "N",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "CH2",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "8V4V3",
+        "name": "Vertebrata",
+        "rank": "SUBPHYLUM"
+      },
+      {
+        "key": "8V4V5",
+        "name": "Gnathostomata",
+        "rank": "INFRAPHYLUM"
+      },
+      {
+        "key": "8VVWB",
+        "name": "Osteichthyes",
+        "rank": "PARVPHYLUM"
+      },
+      {
+        "key": "9CK8W",
+        "name": "Tetrapoda",
+        "rank": "MEGACLASS"
+      },
+      {
+        "key": "PH",
+        "name": "Amphibia",
+        "rank": "CLASS"
+      },
+      {
+        "key": "PW",
+        "name": "Anura",
+        "rank": "ORDER"
+      },
+      {
+        "key": "FJM",
+        "name": "Ranidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "6KDF",
+        "name": "Pelophylax",
+        "rank": "GENUS"
+      },
+      {
+        "key": "76CHR",
+        "name": "Pelophylax ridibundus",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 98,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=0; score=114; singleMatch=5",
+      "timeTaken": 5,
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 6,
+        "nameParse": 1,
+        "luceneMatch": 5
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "NOT_EVALUATED",
+        "statusCode": "NE"
+      }
+    ],
+    "environments": [
+      "FRESHWATER",
+      "TERRESTRIAL"
+    ],
+    "synonym": true,
+    "left": 2326308,
+    "right": 2326315
+  }
+}

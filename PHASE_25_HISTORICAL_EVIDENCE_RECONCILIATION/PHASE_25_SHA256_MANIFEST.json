@@ -1,0 +1,25 @@
+{
+  "entries": [
+    {
+      "path": "00_CONTROL\\inspect_match.py",
+      "sha256": "9e9a5c52bcf938689139bde1367f6e3f7b106eed7f5eb339687d0d4d229e44e6",
+      "bytes": 545
+    },
+    {
+      "path": "00_CONTROL\\run_phase25.py",
+      "sha256": "c7146db7b737d10192e20973eff07590806494ff1d7368bc9b8aaf2f5f3583ff",
+      "bytes": 5086
+    },
+    {
+      "path": "04_REPORTS\\PHASE25_SUMMARY.json",
+      "sha256": "592cdd453650d9bd87abb1cc7efe8575d8d234e95297fea0d1373d0a1a50fe78",
+      "bytes": 710
+    },
+    {
+      "path": "04_REPORTS\\PHASE_25_REPORT.md",
+      "sha256": "8afe1c6970ce31ffe6d1e0a38f1756721c7d8c12601b0f0b5483b84f643887f1",
+      "bytes": 1056
+    }
+  ],
+  "count": 4
+}

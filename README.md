@@ -1,19 +1,28 @@
-# Biodiversity Observation Coverage and Spatial Monitoring Gaps in Syria and Jordan
+# Biodiversity Observation Gaps — Syria & Jordan
 
-Regional desktop GIS biodiversity observation coverage and spatial monitoring-gap assessment for Syria and Jordan.
+A reproducible GIS research project examining the spatial and temporal distribution of biodiversity occurrence records and geographic monitoring gaps in Syria and Jordan.
 
-## Visual GIS Atlas (Phase 84)
+## Scientific scope
+This project studies where biodiversity has been recorded and where observation coverage is weak. Occurrence-record density is not equivalent to organism abundance, true species richness, or ecosystem condition.
 
-The Phase 84 visual atlas PDF, 38 associated map assets, and regional 10 km coverage GeoPackage are provided in [`Phase84_Visual_GIS_Atlas`](Phase84_Visual_GIS_Atlas/).
+## Current status
+**Phase 00 — Project foundation and data discovery.** No occurrence data have yet been downloaded, cleaned, analyzed, or mapped.
 
-**Report:** [English Visual GIS Atlas PDF](Phase84_Visual_GIS_Atlas/Report/SYRIA_JORDAN_BIODIVERSITY_VISUAL_GIS_ATLAS_EN.pdf)
+## Structure
+- 00_PROJECT_FOUNDATION — charter, data inventory, methodology and decisions
+- 01_DATA_RAW — immutable source downloads
+- 02_DATA_PROCESSED — documented derived datasets
+- 03_ANALYSIS — reproducible scripts and outputs
+- 04_MAPS — static scientific maps
+- 05_WEBGIS — future interactive map
+- 06_REPORTS — technical and scientific reporting
+- 99_AUDIT — manifests, logs, validation and phase reports
 
-### Key metrics
-- Syria analytical records: 78,047; grid cells: 2,289; represented cells: 1,237 (54.04%).
-- Jordan records retrieved: 193,490; inside-country records: 188,939; grid cells: 1,136; represented cells: 643 (56.60%).
-- Combined represented cells: 1,880.
-- Monitoring candidates: Syria 30 primary / 27 reserve; Jordan 30 primary / 23 reserve.
-
-### Interpretation and limitations
-GBIF occurrence records describe documented observation coverage, not true species abundance or complete species richness. Empty grid cells are observation gaps and should not be interpreted as proof of species absence. This work is desk-based and does not represent field validation or peer-reviewed publication.
-
+## Principles
+1. Preserve raw source data unchanged.
+2. Record GBIF download DOI, query, date, license and attribution.
+3. Validate coordinates, uncertainty, dates, taxonomy and country assignment.
+4. Quantify sampling bias before ecological interpretation.
+5. Separate observed records from modelled suitability or inferred gaps.
+6. Do not claim absence of a species from absence of records.
+7. Make every processing step reproducible.

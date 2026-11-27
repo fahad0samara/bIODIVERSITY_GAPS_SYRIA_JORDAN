@@ -1,0 +1,417 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='K Christiansen Syria' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 1 - 10 of 1459381</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=2'>2</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=3'>3</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=4'>4</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=145939'>145939</a></li>
+      <li class='next'><a href='/fts/search?query=K%20Christiansen%20Syria&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 1 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:17966444?n=27' target='_blank'>Harvard University. Museum of Comparative Zoology. Annual report of the director of the Museum of Comparative Zoology at Harvard College.. 1959/1960. (1961).  27</a></h3>
+        <!-- Score 10.629417419433594 -->
+        <div class='result_context' style='clear:both'>Car- 
+penter. Pp. 52-58. 1959. 
+
+The Collembola of Lebanon and western <b>Syria</b>. Part III : family 
+Isotomidae. By <b>K</b>. <b>Christiansen</b>. Pp. 59-80. 1959. 
+
+The Indo-Australian species of the ant genus Strumigenys Fr. 
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 2 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HLS.LIBR:30403762?n=651' target='_blank'>Bulletin Officiel du Congo Belge. 14ᵉ Année, nos. 1-12 . Bruxelles, 1921. Harvard Law School Library. p. 641. 651</a></h3>
+        <!-- Score 9.767112731933594 -->
+        <div class='result_context' style='clear:both'>-J.-J., contremaître des Ponts et Chaussées ; Lindell, <b>K</b>.-H., lieutenant; Vallo, G.-C.-E.-C.-E., capitaine-commandant ; Yerhaert, R.-L.-S., sous-lieutenant auxiliaire.
+Une raie :
+MM. Baptiste, L., maître-armurier; <b>Christiansen</b>, H., mécanicien de P0 classe; Crayhex, fl.</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 3 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:18591764?n=384' target='_blank'>Tijdschrift voor entomologie. 119.d. (1976).  384</a></h3>
+        <!-- Score 9.63082504272461 -->
+        <div class='result_context' style='clear:both'>Essai de biocénotique dynamique. — Pedobiologia 2 (1): 15 — 40. 
+
+Choudhuri, D. <b>K</b>., & S. Roy, 1972. An ecological study on Collembola of West Bengal (India). — Ree. 
+Zool. Survey India 66 (1/4): 81 — 101. 
+
+<b>Christiansen</b>, <b>K</b>., 1958. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 4 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:899975?n=346' target='_blank'>NAVNEREGISTER. page 340. 346</a></h3>
+        <!-- Score 8.830672264099121 -->
+        <div class='result_context' style='clear:both'>Christensen, R. V., 181. 
+Borehsenius, H., 26, 28, 34, 36, 70, 181. <b>Christiansen</b>, F. Melius, 280. 
+Borchsenius, J. W., 82, 181. <b>Christiansen</b>, 11. J., 154. 
+Borgersen, Axel, 165. <b>Christiansen</b>, Lars, 280. 
+Borrevik, B. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 5 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:HMS.COUNT:101320322?n=593' target='_blank'>Chester M. Pierce papers, 1950-2015 (inclusive). H MS c523. Polar Research Board (1-2 of 3), 1980-1986 Box 11, Folder 16-17. Harvard Medical Library, Francis A. Countway Library of Medicine, Harvard University, Boston, Mass.  593</a></h3>
+        <!-- Score 8.768940925598145 -->
+        <div class='result_context' style='clear:both'>Wilson, Joseph
+Wintrob, R.M.
+Wolber, Teresa
+
+Wotton, K.A.
+
+Young, T.K.
+
+Zachau-<b>Christiansen</b> B.
+
+271
+
+38, 83
+
+sie
+
+169
+
+182
+
+16
+
+90
+
+ELS
+
+ 
+
+ 
+
+ 
+
+ 
+ </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 6 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:15741844?n=230' target='_blank'>Brigham Young University. The Great Basin naturalist. 41. (1981).  230</a></h3>
+        <!-- Score 8.645829200744629 -->
+        <div class='result_context' style='clear:both'>210 
+
+
+
+Great Basin Naturalist 
+
+
+
+Vol. 41, No. 2 
+
+
+
+one cave record from Texas (<b>Christiansen</b> and 
+Bellinger 1980:437). 
+
+Onychiurus ramosus Folsom, <b>K</b>. <b>Christiansen</b> 
+det., troglophile. 
+
+Whiterocks Cave, on moist rat dung. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 7 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:38335503?n=124' target='_blank'>Collin  Jonas  1840-1905. Faunistiske og biologiske meddelelser om Danske fugle. (1895).  124</a></h3>
+        <!-- Score 8.620599746704102 -->
+        <div class='result_context' style='clear:both'>Okt. 1875 
+Voraa (Christiansens Sml. — Bg.). — 5. April 1881 fundet 
+d0d udfor Tolb0l Klit i Thy (<b>K</b>.). — 1 Vinteren 1882 
+havde Bruun et Expl. fra Skive til Udstopning (<b>K</b>.). — 
+6. Mai 1883 fanget af Fiskere paa Havet udfor L0nstrup ; 
+Expl. kom til Hj0rring Realskoles Sml. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 8 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:38335503?n=125' target='_blank'>Collin  Jonas  1840-1905. Faunistiske og biologiske meddelelser om Danske fugle. (1895).  125</a></h3>
+        <!-- Score 8.578540802001953 -->
+        <div class='result_context' style='clear:both'>Sept. 1893 fanget i Haa Bugt, opstillet i Gaard- 
+eier Peter Jensens Sml. i Fredtofte pr. Varde (<b>Christiansen</b>, 
+
+— Bg.). — 24. Sept. s. A. gl. Han, Harbo0re (Juuls 
+Sml. i Stokket ved Vordingborg, — Eg.). — 29. Sept. 
+s. A. fanget ved Esbjerg (<b>Christiansen</b>, — Eg.). — I Sept. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 9 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:38335503?n=43' target='_blank'>Collin  Jonas  1840-1905. Faunistiske og biologiske meddelelser om Danske fugle. (1895).  43</a></h3>
+        <!-- Score 8.242287635803223 -->
+        <div class='result_context' style='clear:both'>I 1881 skj0d han et Expl. der (op- 
+stillet i Kapt. Smiths Sml. i Aarhus), og Kapt. <b>K</b>. har 
+flere Gange bemaerket den sammesteds, hvor den i 1884 
+blev truffet endnu den 1. Juni (<b>K</b>.). — I Mai 1881 fik 
+Bruun et Expl. til Udstopning fra Kallundborg-Egnen</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 10 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:34256464?n=407' target='_blank'>Illustrierter Beobachter Seite 1378 &gt; DUM G» wl HZ ?ß , US z I i^ H ,U, V ; Der eindrucksvolle Vo... 407</a></h3>
+        <!-- Score 8.060012817382812 -->
+        <div class='result_context' style='clear:both'>Die eingesetzten Bilder zeigen KoipLfühier Hühnlein, KoipLfühier <b>Christiansen</b> und Neichsführer <b>K</b> Himmler. 
+Ku!n»Kmen- Lueenot^izcbel, </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=2'>2</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=3'>3</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=4'>4</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=145939'>145939</a></li>
+      <li class='next'><a href='/fts/search?query=K%20Christiansen%20Syria&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

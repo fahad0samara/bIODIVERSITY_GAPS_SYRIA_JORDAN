@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="a9c0892e-0991-4c73-826d-8629cd71d95a"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/26fmbn</alternateIdentifier>
+        <alternateIdentifier>a9c0892e-0991-4c73-826d-8629cd71d95a</alternateIdentifier>
+        <alternateIdentifier>http://ipt.gbif.fr/resource?r=cbgp_urticae_litt</alternateIdentifier>
+        <title>Tetranychus urticae literature occurrences in a predator-prey system: Phytoseiulus persimilis (Acari: Phytoseiidae) and Tetranychus urticae (Acari: Tetranychidae)</title>
+        <creator>
+            <individualName>
+                <givenName>Alain</givenName>
+                <surName>Migeon</surName>
+            </individualName>
+            <organizationName>INRA</organizationName>
+            <positionName>Researcher</positionName>
+            <address>
+                <deliveryPoint>CBGP, INRA, CIRAD, IRD, Montpellier SupAgro, Univ Montpellier</deliveryPoint>
+                <city>MONTFERRIER-sur-LEZ Cedex</city>
+                <postalCode>34988</postalCode>
+                <country>FRANCE</country>
+            </address>
+            <phone>+33499623367</phone>
+            <electronicMailAddress>alain.migeon@inra.fr</electronicMailAddress>
+            <onlineUrl>http://www1.montpellier.inra.fr/CBGP/spmweb/</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Marie-Stéphane</givenName>
+                <surName>Tixier</surName>
+            </individualName>
+            <organizationName>SupAgro Montpellier</organizationName>
+            <positionName>Professor</positionName>
+            <address>
+                <deliveryPoint>CBGP, INRA, CIRAD, IRD, Montpellier SupAgro, Univ Montpellier</deliveryPoint>
+                <city>MONTFERRIER-sur-LEZ Cedex</city>
+                <postalCode>34988</postalCode>
+                <country>FRANCE</country>
+            </address>
+            <phone>+33499623367</phone>
+            <electronicMailAddress>marie-stephane.tixier@supagro.fr</electronicMailAddress>
+            <onlineUrl>http://www1.montpellier.inra.fr/CBGP/spmweb/</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Maria</givenName>
+                <surName>Navajas</surName>
+            </individualName>
+            <organizationName>INRA</organizationName>
+            <positionName>Researcher</positionName>
+            <address>
+                <deliveryPoint>CBGP, INRA, CIRAD, IRD, Montpellier SupAgro, Univ Montpellier</deliveryPoint>
+                <city>MONTFERRIER-sur-LEZ Cedex</city>
+                <postalCode>34988</postalCode>
+                <country>FRANCE</country>
+            </address>
+            <phone>+33 (0) 4 99 62 33 34</phone>
+            <electronicMailAddress>maria.navajas@inra.fr</electronicMailAddress>
+            <onlineUrl>http://www1.montpellier.inra.fr/CBGP/spmweb/</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>D. Vassilios</givenName>
+                <surName>Litskas</surName>
+            </individualName>
+            <organizationName>Cyprus University of Technology</organizationName>
+            <positionName>Associate researcher</positionName>
+            <address>
+                <deliveryPoint>Cyprus University of Technology, Department of Agricultural Sciences, Biotechnology and Food Science, Arch. Kyprianos 30</deliveryPoint>
+                <city>Limassol</city>
+                <postalCode>3036</postalCode>
+                <country>CYPRUS</country>
+            </address>
+            <electronicMailAddress>vassilios.litskas@cut.ac.cy</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Menelaos C.</givenName>
+                <surName>Stavrinides</surName>
+            </individualName>
+            <organizationName>Cyprus University of Technology</organizationName>
+            <positionName>Researcher</positionName>
+            <address>
+                <deliveryPoint>Cyprus University of Technology, Department of Agricultural Sciences, Biotechnology and Food Science, Arch. Kyprianos 30</deliveryPoint>
+                <city>MONTFERRIER-sur-LEZ CedexLimassol</city>
+                <postalCode>349883036</postalCode>
+                <country>CYPRUS</country>
+            </address>
+            <phone>+ 357 25002186</phone>
+            <electronicMailAddress>m.stavrinides@cut.ac.cy</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Alain</givenName>
+                <surName>Migeon</surName>
+            </individualName>
+            <organizationName>INRA</organizationName>
+            <positionName>Researcher</positionName>
+            <address>
+                <deliveryPoint>CBGP, INRA, CIRAD, IRD, Montpellier SupAgro, Univ Montpellier</deliveryPoint>
+                <city>MONTFERRIER-sur-LEZ Cedex</city>
+                <postalCode>34988</postalCode>
+                <country>FRANCE</country>
+            </address>
+            <phone>+33499623367</phone>
+            <electronicMailAddress>alain.migeon@inra.fr</electronicMailAddress>
+            <onlineUrl>http://www1.montpellier.inra.fr/CBGP/spmweb/</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>GBIF</givenName>
+                <surName>France</surName>
+            </individualName>
+            <organizationName>GBIF France</organizationName>
+            <positionName>IT support</positionName>
+            <address>
+                <deliveryPoint>GBIF France - MNHN Géologie CP48, 43 rue Buffon</deliveryPoint>
+                <city>Paris</city>
+                <administrativeArea>Île-de-France</administrativeArea>
+                <postalCode>75005</postalCode>
+                <country>FRANCE</country>
+            </address>
+            <phone>140798065</phone>
+            <electronicMailAddress>connexion@gbif.fr</electronicMailAddress>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2019-08-09
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            The dataset gathers most of the literature records (1,037 localities in 96 countries from 246 references) of Tetranychus urticae (Koch) (Acari: Tetranychidae) for which locality data were available for geo-referencing. The dataset was used for the distribution modelling of the predator-prey system Phytoseiulus persimilis Athias-Henriot (Acari: Phytoseiidae) and Tetranychus urticae (Koch) (Acari: Tetranychidae) which represents the most studied and the most known system among the Acari.
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">http://ipt.gbif.fr/archive.do?r=cbgp_urticae_litt</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>World</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <taxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankValue>Animalia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankValue>Arthropoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankValue>Arachnida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankValue>Acari</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankValue>Trombidiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankValue>Tetranychidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankValue>Tetranychus urticae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Alain</givenName>
+                <surName>Migeon</surName>
+            </individualName>
+            <organizationName>INRA</organizationName>
+            <positionName>Researcher</positionName>
+            <address>
+                <deliveryPoint>CBGP, INRA, CIRAD, IRD, Montpellier SupAgro, Univ Montpellier</deliveryPoint>
+                <city>MONTFERRIER-sur-LEZ Cedex</city>
+                <postalCode>34988</postalCode>
+                <country>FRANCE</country>
+            </address>
+            <phone>+33499623367</phone>
+            <electronicMailAddress>alain.migeon@inra.fr</electronicMailAddress>
+            <onlineUrl>http://www1.montpellier.inra.fr/CBGP/spmweb/</onlineUrl>
+        </contact>
+
+            <project id="EC contract 618105">
+                <title>GENOMITE</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Alain</givenName>
+                    <surName>Migeon</surName>
+                    </individualName>
+                    <role>ADMINISTRATIVE_POINT_OF_CONTACT</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para>FACCE ERA-NET Plus - FACCE JPI , Cyprus Research Promotion Foundation of Cyprus (Grant: KOINA/ΠΚΠ/FACE/1013/10), French Agence Nationale de la Recherche (Grant ANR-14-JFAC-0006-01, Scientific conceal of Montpellier SupAgro, metaprogramme Adaptation of Agriculture and Forest to Climate Change launched by the French National Institute for Agricultural Research (INRA)</para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:36Z</dateStamp>
+                <citation>Migeon A, Tixier M, Navajas M, Litskas D V, Stavrinides M C (2019). Tetranychus urticae literature occurrences in a predator-prey system: Phytoseiulus persimilis (Acari: Phytoseiidae) and Tetranychus urticae (Acari: Tetranychidae). Version 1.4. CBGP (UMR INRAE, Cirad, IRD, Institut Agro | Montpellier). Occurrence dataset https://doi.org/10.15468/26fmbn accessed via GBIF.org on 2026-11-26.</citation>
+                <resourceLogoUrl>https://www6.montpellier.inra.fr/var/internet_montpellier_cbgp/storage/images/configuration-graphique/haut/cbgp/41081-13-fre-FR/CBGP_inra_logo.png</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

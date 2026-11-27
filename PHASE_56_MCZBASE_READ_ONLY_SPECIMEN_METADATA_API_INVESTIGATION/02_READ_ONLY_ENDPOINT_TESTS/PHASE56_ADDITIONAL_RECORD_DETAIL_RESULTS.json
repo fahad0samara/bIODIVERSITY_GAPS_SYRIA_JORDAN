@@ -1,0 +1,748 @@
+[
+  {
+    "catalog_number": "839262",
+    "autocomplete_status": 200,
+    "autocomplete_bytes": 100,
+    "autocomplete_raw": "[{\"meta\":\"MCZ:Ent:839262 (Monomorium venustum Bahr attaibe)\",\"id\":5901144,\"value\":\"MCZ:Ent:839262\"}]",
+    "autocomplete_parsed": [
+      {
+        "meta": "MCZ:Ent:839262 (Monomorium venustum Bahr attaibe)",
+        "id": 5901144,
+        "value": "MCZ:Ent:839262"
+      }
+    ],
+    "internal_id": "5901144",
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 15696,
+        "sha256": "1e909a8663b82105c0c3121a651eb1cb9b5f40e8ca5d7045fdbe367fe64e4c8f",
+        "file": "MCZ_ENT_839262_getLocalityHTML.html",
+        "text": "Continent:\nNorth America\nCountry:\nUnited States\nState/Province:\nAlaska\ndwc:highergeographyID:\nhttp://vocab.getty.edu/tgn/7006450\nSpecimens with same Higher Geography\nSpecimens from the same Locality\nSpecimens from the same Collecting Event\nSpecific Locality:\nSeward Peninsula, Lava Lake, quad 33, trap 13\nVerbatim Locality:\nAlaska, Seward Peninsula / Lava Lake, Quad. #33, trap 13\nGeoreference:\n65.5882440°, -163.90667°\n(Error radius: 2723m)\nBy:\nJohn Mewherter\non 2020-04-01 (Source: GEOLocate)\nDatum:\nWGS84\nCoordinates Entered As:\ndecimal degrees\nCollecting Source:\nwild caught\nCollected On:\n1948-08-06\nVerbatim Date:\nAug. 6, 1948\nCollector:\nW. B. Quay",
+        "anchors": [
+          {
+            "text": "",
+            "href": "https://www.getty.edu/vow/TGNFullDisplay?find=&place=&nation=&english=Y&subjectid=7006450"
+          },
+          {
+            "text": "Specimens with same Higher Geography",
+            "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==North America: United States: Alaska"
+          },
+          {
+            "text": "Specimens from the same Locality",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Seward+Peninsula%2C+Lava+Lake%2C+quad+33%2C+trap+13%20(130426)&searchId1=130426"
+          },
+          {
+            "text": "Specimens from the same Collecting Event",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Seward+Peninsula%2C+Lava+Lake%2C+quad+33%2C+trap+13%201948-08-06%20(142213)&searchId1=142213"
+          },
+          {
+            "text": "John Mewherter",
+            "href": "/agents/Agent.cfm?agent_id=95696"
+          },
+          {
+            "text": "W. B. Quay",
+            "href": "/agents/Agent.cfm?agent_id=18057"
+          }
+        ],
+        "ids": [
+          "18057",
+          "95696"
+        ]
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "sha256": "2324ec1a50b1bb997b6663ad5e9c1da184352fecd2f2262cce6aa98a43f0e52c",
+        "file": "MCZ_ENT_839262_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 1,
+            "documents": 0
+          }
+        ]
+      }
+    ],
+    "previous_incorrect_internal_id": "839262",
+    "internal_id_extraction": "autocomplete_parsed[0].id",
+    "first_pass_details_invalid": true
+  },
+  {
+    "catalog_number": "839263",
+    "autocomplete_status": 200,
+    "autocomplete_bytes": 100,
+    "autocomplete_raw": "[{\"meta\":\"MCZ:Ent:839263 (Monomorium venustum Bahr attaibe)\",\"id\":5901146,\"value\":\"MCZ:Ent:839263\"}]",
+    "autocomplete_parsed": [
+      {
+        "meta": "MCZ:Ent:839263 (Monomorium venustum Bahr attaibe)",
+        "id": 5901146,
+        "value": "MCZ:Ent:839263"
+      }
+    ],
+    "internal_id": "5901146",
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 191,
+        "sha256": "6c0850f94d9b72763ec6c1b6261d0711396146aa6f40d7d26beb6ab8aed4d305",
+        "file": "MCZ_ENT_839263_getLocalityHTML.html",
+        "text": "Error in _cffunccfthread_cfpublic2ecfc50121963613:\nInvalid data '' for CFSQLTYPE CF_SQL_DECIMAL.   See //specimens/component/public.cfc line 3069.",
+        "anchors": [],
+        "ids": []
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+        "file": "MCZ_ENT_839263_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 0,
+            "documents": 0
+          }
+        ]
+      }
+    ],
+    "previous_incorrect_internal_id": "839263",
+    "internal_id_extraction": "autocomplete_parsed[0].id",
+    "first_pass_details_invalid": true
+  },
+  {
+    "catalog_number": "839264",
+    "autocomplete_status": 200,
+    "autocomplete_bytes": 100,
+    "autocomplete_raw": "[{\"meta\":\"MCZ:Ent:839264 (Monomorium venustum Bahr attaibe)\",\"id\":5901148,\"value\":\"MCZ:Ent:839264\"}]",
+    "autocomplete_parsed": [
+      {
+        "meta": "MCZ:Ent:839264 (Monomorium venustum Bahr attaibe)",
+        "id": 5901148,
+        "value": "MCZ:Ent:839264"
+      }
+    ],
+    "internal_id": "5901148",
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 15745,
+        "sha256": "401b924e05ff7920a9403022b37d59a0e212af31cc107f11a443d942a57c9076",
+        "file": "MCZ_ENT_839264_getLocalityHTML.html",
+        "text": "Continent:\nNorth America\nCountry:\nUnited States\nState/Province:\nAlaska\ndwc:highergeographyID:\nhttp://vocab.getty.edu/tgn/7006450\nSpecimens with same Higher Geography\nSpecimens from the same Locality\nSpecimens from the same Collecting Event\nSpecific Locality:\nSeward Peninsula, Lava Lake, quad 18\nVerbatim Locality:\nAlaska, Seward Peninsula / Lava Lake, Quad. #18\nGeoreference:\n65.5000000°, -164.00000°\n(Error radius: Unknown)\nBy: [no agent data] on 2009-06-20 (Source: unknown)\nDatum:\nunknown\nCoordinates Entered As:\ndeg. min. sec.\n(65° 30′ 0″ N  164° 0′ 0″ W)\nCollecting Source:\nwild caught\nCollected On:\n1948-07-11\nVerbatim Date:\nJuly 11, 1948\nCollector:\nW. B. Quay",
+        "anchors": [
+          {
+            "text": "",
+            "href": "https://www.getty.edu/vow/TGNFullDisplay?find=&place=&nation=&english=Y&subjectid=7006450"
+          },
+          {
+            "text": "Specimens with same Higher Geography",
+            "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==North America: United States: Alaska"
+          },
+          {
+            "text": "Specimens from the same Locality",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Seward+Peninsula%2C+Lava+Lake%2C+quad+18%20(130080)&searchId1=130080"
+          },
+          {
+            "text": "Specimens from the same Collecting Event",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Seward+Peninsula%2C+Lava+Lake%2C+quad+18%201948-07-11%20(142214)&searchId1=142214"
+          },
+          {
+            "text": "W. B. Quay",
+            "href": "/agents/Agent.cfm?agent_id=18057"
+          }
+        ],
+        "ids": [
+          "18057"
+        ]
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "sha256": "2324ec1a50b1bb997b6663ad5e9c1da184352fecd2f2262cce6aa98a43f0e52c",
+        "file": "MCZ_ENT_839264_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 1,
+            "documents": 0
+          }
+        ]
+      }
+    ],
+    "previous_incorrect_internal_id": "839264",
+    "internal_id_extraction": "autocomplete_parsed[0].id",
+    "first_pass_details_invalid": true
+  },
+  {
+    "catalog_number": "843627",
+    "autocomplete_status": 200,
+    "autocomplete_bytes": 105,
+    "autocomplete_raw": "[{\"meta\":\"MCZ:Ent:843627 (Monomorium Near Mouth of Litani River)\",\"id\":5930524,\"value\":\"MCZ:Ent:843627\"}]",
+    "autocomplete_parsed": [
+      {
+        "meta": "MCZ:Ent:843627 (Monomorium Near Mouth of Litani River)",
+        "id": 5930524,
+        "value": "MCZ:Ent:843627"
+      }
+    ],
+    "internal_id": "5930524",
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 191,
+        "sha256": "6c0850f94d9b72763ec6c1b6261d0711396146aa6f40d7d26beb6ab8aed4d305",
+        "file": "MCZ_ENT_843627_getLocalityHTML.html",
+        "text": "Error in _cffunccfthread_cfpublic2ecfc50121963613:\nInvalid data '' for CFSQLTYPE CF_SQL_DECIMAL.   See //specimens/component/public.cfc line 3069.",
+        "anchors": [],
+        "ids": []
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+        "file": "MCZ_ENT_843627_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 0,
+            "documents": 0
+          }
+        ]
+      }
+    ],
+    "previous_incorrect_internal_id": "843627",
+    "internal_id_extraction": "autocomplete_parsed[0].id",
+    "first_pass_details_invalid": true
+  },
+  {
+    "catalog_number": "843628",
+    "autocomplete_status": 200,
+    "autocomplete_bytes": 105,
+    "autocomplete_raw": "[{\"meta\":\"MCZ:Ent:843628 (Monomorium Near Mouth of Litani River)\",\"id\":5930526,\"value\":\"MCZ:Ent:843628\"}]",
+    "autocomplete_parsed": [
+      {
+        "meta": "MCZ:Ent:843628 (Monomorium Near Mouth of Litani River)",
+        "id": 5930526,
+        "value": "MCZ:Ent:843628"
+      }
+    ],
+    "internal_id": "5930526",
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 15677,
+        "sha256": "10e0cf8ee8872b3a31440df94c5811fb74670791b8566f6ce68649a1bbda0f64",
+        "file": "MCZ_ENT_843628_getLocalityHTML.html",
+        "text": "Continent:\nNorth America\nCountry:\nMexico\nState/Province:\nChihuahua\ndwc:highergeographyID:\nhttp://vocab.getty.edu/tgn/7005581\nSpecimens with same Higher Geography\nSpecimens from the same Locality\nSpecimens from the same Collecting Event\nSpecific Locality:\nPachaco\nVerbatim Locality:\nMexico, Chihuahua, Pachaco\nGeoreference:\n30.0863990°, -108.34797°\n(Error radius: 3036m)\nBy:\nJeremy Kisala\non 2020-04-17 (Source: GEOLocate)\nDatum:\nWGS84\nCoordinates Entered As:\ndecimal degrees\nCollecting Source:\nwild caught\nCollected On:\n1905-07-27\nVerbatim Date:\n27 Jul 1905\nCollector:\nWilmot W. Brown, Jr.",
+        "anchors": [
+          {
+            "text": "",
+            "href": "https://www.getty.edu/vow/TGNFullDisplay?find=&place=&nation=&english=Y&subjectid=7005581"
+          },
+          {
+            "text": "Specimens with same Higher Geography",
+            "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==North America: Mexico: Chihuahua"
+          },
+          {
+            "text": "Specimens from the same Locality",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Pachaco%20(80426)&searchId1=80426"
+          },
+          {
+            "text": "Specimens from the same Collecting Event",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Pachaco%201905-07-27%20(125051)&searchId1=125051"
+          },
+          {
+            "text": "Jeremy Kisala",
+            "href": "/agents/Agent.cfm?agent_id=112230"
+          },
+          {
+            "text": "Wilmot W. Brown, Jr.",
+            "href": "/agents/Agent.cfm?agent_id=3290"
+          },
+          {
+            "text": "",
+            "href": "http://viaf.org/viaf/128158669995727202592"
+          }
+        ],
+        "ids": [
+          "112230",
+          "3290"
+        ]
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "sha256": "2324ec1a50b1bb997b6663ad5e9c1da184352fecd2f2262cce6aa98a43f0e52c",
+        "file": "MCZ_ENT_843628_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 1,
+            "documents": 0
+          }
+        ]
+      }
+    ],
+    "previous_incorrect_internal_id": "843628",
+    "internal_id_extraction": "autocomplete_parsed[0].id",
+    "first_pass_details_invalid": true
+  },
+  {
+    "catalog_number": "843629",
+    "autocomplete_status": 200,
+    "autocomplete_bytes": 105,
+    "autocomplete_raw": "[{\"meta\":\"MCZ:Ent:843629 (Monomorium Near Mouth of Litani River)\",\"id\":5930528,\"value\":\"MCZ:Ent:843629\"}]",
+    "autocomplete_parsed": [
+      {
+        "meta": "MCZ:Ent:843629 (Monomorium Near Mouth of Litani River)",
+        "id": 5930528,
+        "value": "MCZ:Ent:843629"
+      }
+    ],
+    "internal_id": "5930528",
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 191,
+        "sha256": "6c0850f94d9b72763ec6c1b6261d0711396146aa6f40d7d26beb6ab8aed4d305",
+        "file": "MCZ_ENT_843629_getLocalityHTML.html",
+        "text": "Error in _cffunccfthread_cfpublic2ecfc50121963613:\nInvalid data '' for CFSQLTYPE CF_SQL_DECIMAL.   See //specimens/component/public.cfc line 3069.",
+        "anchors": [],
+        "ids": []
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+        "file": "MCZ_ENT_843629_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 0,
+            "documents": 0
+          }
+        ]
+      }
+    ],
+    "previous_incorrect_internal_id": "843629",
+    "internal_id_extraction": "autocomplete_parsed[0].id",
+    "first_pass_details_invalid": true
+  },
+  {
+    "catalog_number": "843630",
+    "autocomplete_status": 200,
+    "autocomplete_bytes": 105,
+    "autocomplete_raw": "[{\"meta\":\"MCZ:Ent:843630 (Monomorium Near Mouth of Litani River)\",\"id\":5930530,\"value\":\"MCZ:Ent:843630\"}]",
+    "autocomplete_parsed": [
+      {
+        "meta": "MCZ:Ent:843630 (Monomorium Near Mouth of Litani River)",
+        "id": 5930530,
+        "value": "MCZ:Ent:843630"
+      }
+    ],
+    "internal_id": "5930530",
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 191,
+        "sha256": "6c0850f94d9b72763ec6c1b6261d0711396146aa6f40d7d26beb6ab8aed4d305",
+        "file": "MCZ_ENT_843630_getLocalityHTML.html",
+        "text": "Error in _cffunccfthread_cfpublic2ecfc50121963613:\nInvalid data '' for CFSQLTYPE CF_SQL_DECIMAL.   See //specimens/component/public.cfc line 3069.",
+        "anchors": [],
+        "ids": []
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+        "file": "MCZ_ENT_843630_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 0,
+            "documents": 0
+          }
+        ]
+      }
+    ],
+    "previous_incorrect_internal_id": "843630",
+    "internal_id_extraction": "autocomplete_parsed[0].id",
+    "first_pass_details_invalid": true
+  },
+  {
+    "catalog_number": "843631",
+    "autocomplete_status": 200,
+    "autocomplete_bytes": 105,
+    "autocomplete_raw": "[{\"meta\":\"MCZ:Ent:843631 (Monomorium Near Mouth of Litani River)\",\"id\":5930532,\"value\":\"MCZ:Ent:843631\"}]",
+    "autocomplete_parsed": [
+      {
+        "meta": "MCZ:Ent:843631 (Monomorium Near Mouth of Litani River)",
+        "id": 5930532,
+        "value": "MCZ:Ent:843631"
+      }
+    ],
+    "internal_id": "5930532",
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 15217,
+        "sha256": "535f1bb7b49ebb97bc021315b08d7ca193afc9c8ca252beba977141e31582d59",
+        "file": "MCZ_ENT_843631_getLocalityHTML.html",
+        "text": "Continent:\nNorth America\nCountry:\nMexico\nState/Province:\nDurango\nSpecimens with same Higher Geography\nSpecimens from the same Locality\nSpecimens from the same Collecting Event\nSpecific Locality:\nEl Salto, Durango\nVerbatim Locality:\nMex., El Salto Durango\nGeoreference:\n25.5661900°, -104.73408°\n(Error radius: 210m)\nBy:\nJohn Mewherter\non 2021-04-09 (Source: GEOLocate)\nDatum:\nWGS84\nCoordinates Entered As:\ndecimal degrees\nCollecting Source:\nwild caught\nCollected On:\n1898-07-13\nVerbatim Date:\nMigrated as 13-Jul-1898\nCollectors:\nNelson\n;\nN. J. Goldman",
+        "anchors": [
+          {
+            "text": "Specimens with same Higher Geography",
+            "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==North America: Mexico: Durango"
+          },
+          {
+            "text": "Specimens from the same Locality",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=El+Salto%2C+Durango%20(124619)&searchId1=124619"
+          },
+          {
+            "text": "Specimens from the same Collecting Event",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=El+Salto%2C+Durango%201898-07-13%20(143804)&searchId1=143804"
+          },
+          {
+            "text": "John Mewherter",
+            "href": "/agents/Agent.cfm?agent_id=95696"
+          },
+          {
+            "text": "Nelson",
+            "href": "/agents/Agent.cfm?agent_id=3502"
+          },
+          {
+            "text": "N. J. Goldman",
+            "href": "/agents/Agent.cfm?agent_id=3503"
+          }
+        ],
+        "ids": [
+          "3502",
+          "3503",
+          "95696"
+        ]
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "sha256": "2324ec1a50b1bb997b6663ad5e9c1da184352fecd2f2262cce6aa98a43f0e52c",
+        "file": "MCZ_ENT_843631_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 1,
+            "documents": 0
+          }
+        ]
+      }
+    ],
+    "previous_incorrect_internal_id": "843631",
+    "internal_id_extraction": "autocomplete_parsed[0].id",
+    "first_pass_details_invalid": true
+  },
+  {
+    "catalog_number": "843632",
+    "autocomplete_status": 200,
+    "autocomplete_bytes": 105,
+    "autocomplete_raw": "[{\"meta\":\"MCZ:Ent:843632 (Monomorium Near Mouth of Litani River)\",\"id\":5930534,\"value\":\"MCZ:Ent:843632\"}]",
+    "autocomplete_parsed": [
+      {
+        "meta": "MCZ:Ent:843632 (Monomorium Near Mouth of Litani River)",
+        "id": 5930534,
+        "value": "MCZ:Ent:843632"
+      }
+    ],
+    "internal_id": "5930534",
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 191,
+        "sha256": "6c0850f94d9b72763ec6c1b6261d0711396146aa6f40d7d26beb6ab8aed4d305",
+        "file": "MCZ_ENT_843632_getLocalityHTML.html",
+        "text": "Error in _cffunccfthread_cfpublic2ecfc50121963613:\nInvalid data '' for CFSQLTYPE CF_SQL_DECIMAL.   See //specimens/component/public.cfc line 3069.",
+        "anchors": [],
+        "ids": []
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+        "file": "MCZ_ENT_843632_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 0,
+            "documents": 0
+          }
+        ]
+      }
+    ],
+    "previous_incorrect_internal_id": "843632",
+    "internal_id_extraction": "autocomplete_parsed[0].id",
+    "first_pass_details_invalid": true
+  },
+  {
+    "catalog_number": "843668",
+    "autocomplete_status": 200,
+    "autocomplete_bytes": 108,
+    "autocomplete_raw": "[{\"meta\":\"MCZ:Ent:843668 (Monomorium Behr Ataibe [Bahr al-Ataybah])\",\"id\":5930536,\"value\":\"MCZ:Ent:843668\"}]",
+    "autocomplete_parsed": [
+      {
+        "meta": "MCZ:Ent:843668 (Monomorium Behr Ataibe [Bahr al-Ataybah])",
+        "id": 5930536,
+        "value": "MCZ:Ent:843668"
+      }
+    ],
+    "internal_id": "5930536",
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 15589,
+        "sha256": "e5511e00e3388fabd99322d7786ddbdb51a643c2a9b5c5202eda24982934e303",
+        "file": "MCZ_ENT_843668_getLocalityHTML.html",
+        "text": "Continent:\nCentral America\nCountry:\nHonduras\nState/Province:\nYoro\nSpecimens with same Higher Geography\nSpecimens from the same Locality\nSpecimens from the same Collecting Event\nSpecific Locality:\nSubirana\nVerbatim Locality:\nHonduras:  Subirana / Dept. of Yoro, Honduras:  2800 FT. / see special locality file\nElevation:\n2800 ft\nLocality Remarks:\nSee special locality file.\nGeoreference:\n15.2000000°, -87.450000°\n(Error radius: 3036m)\nBy:\nJohn Mewherter\non 2021-03-19 (Source: GEOLocate)\nDatum:\nWGS84\nCoordinates Entered As:\ndecimal degrees\nCollecting Source:\nwild caught\nBegan Date / Ended Date:\n1933-01-01 / 1933-12-31\nVerbatim Date:\n11//1933\nCollector:\nRaymond E. Stadelman",
+        "anchors": [
+          {
+            "text": "Specimens with same Higher Geography",
+            "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==Central America: Honduras: Yoro"
+          },
+          {
+            "text": "Specimens from the same Locality",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Subirana%20(77988)&searchId1=77988"
+          },
+          {
+            "text": "Specimens from the same Collecting Event",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Subirana%201933-01-01 / 1933-12-31%20(143817)&searchId1=143817"
+          },
+          {
+            "text": "John Mewherter",
+            "href": "/agents/Agent.cfm?agent_id=95696"
+          },
+          {
+            "text": "Raymond E. Stadelman",
+            "href": "/agents/Agent.cfm?agent_id=17130"
+          }
+        ],
+        "ids": [
+          "17130",
+          "95696"
+        ]
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "sha256": "2324ec1a50b1bb997b6663ad5e9c1da184352fecd2f2262cce6aa98a43f0e52c",
+        "file": "MCZ_ENT_843668_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 1,
+            "documents": 0
+          }
+        ]
+      }
+    ],
+    "previous_incorrect_internal_id": "843668",
+    "internal_id_extraction": "autocomplete_parsed[0].id",
+    "first_pass_details_invalid": true
+  },
+  {
+    "catalog_number": "843672",
+    "autocomplete_status": 200,
+    "autocomplete_bytes": 93,
+    "autocomplete_raw": "[{\"meta\":\"MCZ:Ent:843672 (Monomorium Antelias River)\",\"id\":5930538,\"value\":\"MCZ:Ent:843672\"}]",
+    "autocomplete_parsed": [
+      {
+        "meta": "MCZ:Ent:843672 (Monomorium Antelias River)",
+        "id": 5930538,
+        "value": "MCZ:Ent:843672"
+      }
+    ],
+    "internal_id": "5930538",
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 191,
+        "sha256": "6c0850f94d9b72763ec6c1b6261d0711396146aa6f40d7d26beb6ab8aed4d305",
+        "file": "MCZ_ENT_843672_getLocalityHTML.html",
+        "text": "Error in _cffunccfthread_cfpublic2ecfc50121963613:\nInvalid data '' for CFSQLTYPE CF_SQL_DECIMAL.   See //specimens/component/public.cfc line 3069.",
+        "anchors": [],
+        "ids": []
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+        "file": "MCZ_ENT_843672_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 0,
+            "documents": 0
+          }
+        ]
+      }
+    ],
+    "previous_incorrect_internal_id": "843672",
+    "internal_id_extraction": "autocomplete_parsed[0].id",
+    "first_pass_details_invalid": true
+  },
+  {
+    "catalog_number": "843673",
+    "autocomplete_status": 200,
+    "autocomplete_bytes": 105,
+    "autocomplete_raw": "[{\"meta\":\"MCZ:Ent:843673 (Monomorium American University Campus)\",\"id\":5930540,\"value\":\"MCZ:Ent:843673\"}]",
+    "autocomplete_parsed": [
+      {
+        "meta": "MCZ:Ent:843673 (Monomorium American University Campus)",
+        "id": 5930540,
+        "value": "MCZ:Ent:843673"
+      }
+    ],
+    "internal_id": "5930540",
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 15693,
+        "sha256": "b80def883e15aadffcf28c6f02aba43a771f971e44b5d5e580ac8db872d43f77",
+        "file": "MCZ_ENT_843673_getLocalityHTML.html",
+        "text": "Continent:\nNorth America\nCountry:\nMexico\nState/Province:\nChiapas\ndwc:highergeographyID:\nhttp://vocab.getty.edu/tgn/7005580\nSpecimens with same Higher Geography\nSpecimens from the same Locality\nSpecimens from the same Collecting Event\nSpecific Locality:\nLaguna Ocotal\nVerbatim Locality:\nMexico, Chiapas, Laguna Ocotal / c. 16 [degrees] 50\" N, 91 [degrees] 27\" W\nGeoreference:\n16.8333333°, -91.450000°\n(Error radius: Unknown)\nBy: [no agent data] on 2009-06-20 (Source: unknown)\nDatum:\nunknown\nCoordinates Entered As:\ndeg. min. sec.\n(16° 50′ 0″ N  91° 27′ 0″ W)\nCollecting Source:\nwild caught\nCollected On:\n1954-08-09\nVerbatim Date:\n9 Aug. 1954\nCollector:\nRaymond A. Paynter, Jr.",
+        "anchors": [
+          {
+            "text": "",
+            "href": "https://www.getty.edu/vow/TGNFullDisplay?find=&place=&nation=&english=Y&subjectid=7005580"
+          },
+          {
+            "text": "Specimens with same Higher Geography",
+            "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==North America: Mexico: Chiapas"
+          },
+          {
+            "text": "Specimens from the same Locality",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Laguna+Ocotal%20(130933)&searchId1=130933"
+          },
+          {
+            "text": "Specimens from the same Collecting Event",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Laguna+Ocotal%201954-08-09%20(143819)&searchId1=143819"
+          },
+          {
+            "text": "Raymond A. Paynter, Jr.",
+            "href": "/agents/Agent.cfm?agent_id=46907"
+          }
+        ],
+        "ids": [
+          "46907"
+        ]
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "sha256": "2324ec1a50b1bb997b6663ad5e9c1da184352fecd2f2262cce6aa98a43f0e52c",
+        "file": "MCZ_ENT_843673_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 1,
+            "documents": 0
+          }
+        ]
+      }
+    ],
+    "previous_incorrect_internal_id": "843673",
+    "internal_id_extraction": "autocomplete_parsed[0].id",
+    "first_pass_details_invalid": true
+  },
+  {
+    "catalog_number": "543980",
+    "autocomplete_status": 200,
+    "autocomplete_bytes": 101,
+    "autocomplete_raw": "[{\"meta\":\"MCZ:Ent:543980 (Tetramorium caespitum Bahr Ataibe)\",\"id\":4126813,\"value\":\"MCZ:Ent:543980\"}]",
+    "autocomplete_parsed": [
+      {
+        "meta": "MCZ:Ent:543980 (Tetramorium caespitum Bahr Ataibe)",
+        "id": 4126813,
+        "value": "MCZ:Ent:543980"
+      }
+    ],
+    "internal_id": "4126813",
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 16186,
+        "sha256": "d742a09c7aced4c65e4caf0531b89684b092c341b84dd6fe43a8d8c6ed96301d",
+        "file": "MCZ_ENT_543980_getLocalityHTML.html",
+        "text": "Continent:\nNorth America\nCountry:\nUnited States\nState/Province:\nRhode Island\nCounty:\nWashington\ndwc:highergeographyID:\nhttp://vocab.getty.edu/tgn/1002996\nSpecimens with same Higher Geography\nSpecimens from the same Locality\nSpecimens from the same Collecting Event\nSpecific Locality:\nUSA:Rhode Island,Washington Co.,Exeter, entrance to Ladd School\nVerbatim Locality:\nUSA:Rhode Island,Washington County,Exeter,entrance to Ladd School\nGeoreference:\n41.5775000°, -71.538100°\n(Error radius: 0.773mi)\nBy:\nJonathan Polensvaig\non 2005-02-10 (Source: Alexandria Digital Library Gazetteer)\nDatum:\nWGS84\nRadial of Feature:\n1242.413568 m\nCoordinates Entered As:\ndecimal degrees\nCollecting Source:\nwild caught\nCollected On:\n1985-04-16\nVerbatim Date:\n16/4/1985-16/4/1985\nCollector:\nJudith A. Blake",
+        "anchors": [
+          {
+            "text": "",
+            "href": "https://www.getty.edu/vow/TGNFullDisplay?find=&place=&nation=&english=Y&subjectid=1002996"
+          },
+          {
+            "text": "Specimens with same Higher Geography",
+            "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==North America: United States: Rhode Island: Washington"
+          },
+          {
+            "text": "Specimens from the same Locality",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=USA%3ARhode+Island%2CWashington+Co.%2CExeter%2C+entrance+to+Ladd+School%20(51959)&searchId1=51959"
+          },
+          {
+            "text": "Specimens from the same Collecting Event",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=USA%3ARhode+Island%2CWashington+Co.%2CExeter%2C+entrance+to+Ladd+School%201985-04-16%20(64607)&searchId1=64607"
+          },
+          {
+            "text": "Jonathan Polensvaig",
+            "href": "/agents/Agent.cfm?agent_id=2491"
+          },
+          {
+            "text": "Judith A. Blake",
+            "href": "/agents/Agent.cfm?agent_id=3213"
+          }
+        ],
+        "ids": [
+          "2491",
+          "3213"
+        ]
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "sha256": "2324ec1a50b1bb997b6663ad5e9c1da184352fecd2f2262cce6aa98a43f0e52c",
+        "file": "MCZ_ENT_543980_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 1,
+            "documents": 0
+          }
+        ]
+      }
+    ],
+    "previous_incorrect_internal_id": "543980",
+    "internal_id_extraction": "autocomplete_parsed[0].id",
+    "first_pass_details_invalid": true
+  }
+]

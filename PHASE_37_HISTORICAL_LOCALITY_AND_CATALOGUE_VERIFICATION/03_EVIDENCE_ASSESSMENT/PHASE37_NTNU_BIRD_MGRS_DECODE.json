@@ -1,0 +1,21 @@
+{
+  "catalogNumber": "BIRD-DRY-4729",
+  "occurrenceID": "urn:uuid:0ce3f444-1c90-44b6-8c08-00d60dbd9e38",
+  "publisher_country": "Syria",
+  "publisher_stateProvince": "Hamah",
+  "publisher_county": "Salamiyah",
+  "publisher_locality": "Syria",
+  "publisher_occurrenceRemarks": "Lok.: Syria. Skap:21. Mag.:B Udatert. Ådselgribb (Ådselfugl)",
+  "fieldNumber": "locality: Syria | cartographicCoordinates: 37SDU0874673499",
+  "MGRS_reference": "37SDU0874673499",
+  "MGRS_decoded_latitude": 34.99999681442204,
+  "MGRS_decoded_longitude": 37.99999733028162,
+  "publisher_decimalLatitude": 34.99999226,
+  "publisher_decimalLongitude": 37.99999191,
+  "gbif_decimalLatitude": 34.999992,
+  "gbif_decimalLongitude": 37.999992,
+  "distance_mgrs_to_publisher_coordinate_m": 0.7072005044963977,
+  "distance_publisher_to_gbif_m": 0.029991826753985658,
+  "coordinateUncertaintyInMeters": 100000.0,
+  "interpretation": "MGRS reference decodes to the same rounded 35N,38E point. Despite the MGRS string's numeric precision, publisher uncertainty is 100 km and locality is only Syria / Hamah / Salamiyah; do not treat as a metre-accurate site coordinate."
+}

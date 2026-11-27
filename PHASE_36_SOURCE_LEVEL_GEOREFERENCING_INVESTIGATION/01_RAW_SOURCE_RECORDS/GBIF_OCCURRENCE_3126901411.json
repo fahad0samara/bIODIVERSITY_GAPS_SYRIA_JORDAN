@@ -1,0 +1,256 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/3126901411",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:21.282154+00:00",
+  "data": {
+    "key": 3126901411,
+    "datasetKey": "4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+    "publishingOrgKey": "215fad6d-884d-4127-9635-fad209824cdf",
+    "networkKeys": [
+      "8e30b684-6a54-4aba-aa73-66201c2c736e"
+    ],
+    "installationKey": "19893c10-381e-4534-9bb8-6c37d03ad29e",
+    "hostingOrganizationKey": "3c5e4331-7f2f-4a8d-aa56-81ece7014fc8",
+    "publishingCountry": "AU",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-20T01:40:40.182+00:00",
+    "lastParsed": "2026-11-20T01:59:53.496+00:00",
+    "crawlId": 691,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "644QW",
+          "name": "Silene L.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "formattedName": "<i>Silene</i> L."
+        },
+        "acceptedUsage": {
+          "key": "644QW",
+          "name": "Silene L.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "formattedName": "<i>Silene</i> L."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "VW",
+            "name": "Caryophyllales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "7RZ",
+            "name": "Caryophyllaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "KVT6S",
+            "name": "Sileneae",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "644QW",
+            "name": "Silene",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "3085897",
+          "name": "Silene L.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "formattedName": "<i>Silene</i> L."
+        },
+        "acceptedUsage": {
+          "key": "3085897",
+          "name": "Silene L.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "formattedName": "<i>Silene</i> L."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "422",
+            "name": "Caryophyllales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "2518",
+            "name": "Caryophyllaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3085897",
+            "name": "Silene",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 3085897,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 422,
+    "familyKey": 2518,
+    "genusKey": 3085897,
+    "acceptedTaxonKey": 3085897,
+    "scientificName": "Silene L.",
+    "scientificNameAuthorship": "L.",
+    "acceptedScientificName": "Silene L.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Caryophyllales",
+    "family": "Caryophyllaceae",
+    "genus": "Silene",
+    "taxonRank": "GENUS",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "2021-04-27T00:00:00",
+    "decimalLatitude": 33.5,
+    "decimalLongitude": 36.25,
+    "coordinatePrecision": 0.0166666667,
+    "coordinateUncertaintyInMeters": 10000.0,
+    "continent": "ASIA",
+    "stateProvince": "Dimashq",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "year": 1856,
+    "month": 4,
+    "day": 3,
+    "eventDate": "1856-04-03",
+    "startDayOfYear": 94,
+    "endDayOfYear": 94,
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_CONCEPT_ID_NOT_FOUND"
+    ],
+    "modified": "2021-04-27T16:24:41.000+00:00",
+    "lastInterpreted": "2026-11-20T01:59:53.496+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "afd3e5f0-699c-445a-b98a-abcfe216b488"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "collectionKey": "7777d910-553a-45ac-b0e5-635261c1e992",
+    "isInCluster": false,
+    "recordedBy": "Gaillardot, C.",
+    "identifiedBy": "Vaughan, L.J.",
+    "preparations": "Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "OCEANIA",
+    "rightsHolder": "Royal Botanic Gardens Board",
+    "eventID": "277fa087-3fdd-4afb-80af-536f5f48b1ef",
+    "institutionID": "https://scientific-collections.gbif.org/institution/70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "gbifID": "3126901411",
+    "type": "PhysicalObject",
+    "catalogNumber": "MEL 2499497A",
+    "vernacularName": "Catchfly",
+    "institutionCode": "MEL",
+    "taxonConceptID": "https://id.biodiversity.org.au/taxon/apni/51752607",
+    "identificationRemarks": "Species on label not found published.",
+    "reproductiveCondition": "flowers",
+    "identifier": "afd3e5f0-699c-445a-b98a-abcfe216b488",
+    "recordNumber": "915",
+    "nomenclaturalCode": "ICN",
+    "http://unknown.org/crawl_attempt": "691",
+    "http://unknown.org/taxonRankID": "6000",
+    "georeferenceProtocol": "Google Earth",
+    "verbatimSRS": "epsg:4326",
+    "locality": "Talus a droite de la route de Mezze audela du moulin Tahonet-el-Kiouane a Damas, Syrie [=Slope to the right of the road to La Mazzah beyond the Tahonet-el-Kiouane mill at Damascus, Syria].",
+    "verbatimCoordinateSystem": "degrees decimal minutes",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "verbatimLocality": "Talus a droite de la route de Mezze audela du moulin Tahonet-el-Kiouane a Damas, Syrie [=Slope to the right of the road to La Mazzah beyond the Tahonet-el-Kiouane mill at Damascus, Syria].",
+    "collectionCode": "MEL",
+    "occurrenceID": "afd3e5f0-699c-445a-b98a-abcfe216b488",
+    "locationID": "92b9aa1f-8574-4579-bbd0-839a258efc1d",
+    "higherClassification": "Eukarya | Plantae | Viridaeplantae | Streptophyta | Embryophyta | Tracheophyta | Spermatophytina | Angiospermae | Magnoliopsida | Caryophyllales | Caryophyllaceae",
+    "collectionID": "https://scientific-collections.gbif.org/collection/7777d910-553a-45ac-b0e5-635261c1e992",
+    "identificationID": "01ef5633-75f1-49cd-b8e1-b92ea1a582ac"
+  }
+}

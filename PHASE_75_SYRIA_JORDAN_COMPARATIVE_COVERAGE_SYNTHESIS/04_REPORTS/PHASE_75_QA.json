@@ -1,0 +1,15 @@
+{
+  "phase": 75,
+  "status": "PASS_WITH_COMPARABILITY_LIMITATIONS",
+  "syria_grid_cells": 2289,
+  "jordan_grid_cells": 1136,
+  "combined_features": 3425,
+  "all_epsg6933": true,
+  "regional_gpkg_exists": true,
+  "maps_exist": true,
+  "comparison_rows": 12,
+  "environmental_comparison_complete": false,
+  "retrieval_asymmetry_documented": true,
+  "no_upstream_files_modified": true,
+  "pass": true
+}

@@ -1,0 +1,17 @@
+﻿taxonomic_group,class_or_kingdom,authority_or_resource,url,evidence_role,limitations_and_review_rules
+Plants,Plantae,Plants of the World Online (POWO),https://powo.science.kew.org/,"Taxonomy, synonymy, native range and distribution notes",Use accepted-name page and cited regional floras; cultivated/naturalised status must be distinguished.
+Plants,Plantae,World Flora Online,https://www.worldfloraonline.org/,Taxonomic backbone and plant names,Taxonomic cross-check; not a substitute for regional occurrence evidence.
+Birds,Aves,BirdLife International DataZone,https://datazone.birdlife.org/,"Species factsheets, global range and conservation information",Range polygons are generalized and do not confirm site occupancy.
+Birds,Aves,IOC World Bird List,https://www.worldbirdnames.org/,Bird nomenclature and taxonomy,Taxonomic authority; not a habitat suitability or local status source.
+Mammals,Mammalia,Mammal Diversity Database,https://www.mammaldiversity.org/,Mammal taxonomy and nomenclature,Taxonomy reference; pair with regional mammal literature and IUCN assessment.
+Reptiles,Reptilia,The Reptile Database,https://reptile-database.org/,"Reptile taxonomy, synonymy and distribution references",Check species-level distribution and source citations; distribution may be broad.
+Amphibians,Amphibia,Amphibian Species of the World,https://amphibiansoftheworld.amnh.org/,Amphibian taxonomy and nomenclature,Pair with AmphibiaWeb/IUCN and regional literature.
+Amphibians,Amphibia,AmphibiaWeb,https://amphibiaweb.org/,"Species accounts, ecology and distribution",Account-level information needs citation and regional applicability review.
+Fishes,Teleostei,Eschmeyer's Catalog of Fishes,https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp,Fish taxonomy and nomenclature,Taxonomy source; separate freshwater/introduced status and basin occurrence.
+Fishes,Teleostei,FishBase,https://www.fishbase.se/,"Fish ecology, habitat, biology and distribution",Check native/introduced range and source references; not all data are basin-specific.
+Aquatic invertebrates,Gastropoda;Bivalvia;Malacostraca,MolluscaBase / WoRMS,https://www.marinespecies.org/,Aquatic taxonomic nomenclature and marine/brackish records,WoRMS is marine-focused; use MolluscaBase or freshwater specialist sources for inland taxa.
+Fungi,Fungi,Index Fungorum / Species Fungorum,https://www.indexfungorum.org/,Fungal names and nomenclature,Taxonomic only; ecological claims require primary mycological sources.
+Spiders,Araneae,World Spider Catalog,https://wsc.nmbe.ch/,Spider taxonomy and literature references,Use cited primary literature for habitat and regional distribution.
+Scorpions and other arthropods,Arachnida;Insecta,GBIF COL XR plus specialist order/family revisions,https://www.gbif.org/,Initial taxonomy discovery and occurrence references,No single universal ecology source; review specialist taxonomic literature.
+All assessed groups,All,IUCN Red List spatial data and assessments,https://www.iucnredlist.org/,"Global assessment category, rationale, habitat, threats and mapped range",API requires token; spatial data have licensing conditions and generalized-range limitations.
+Cross-taxa literature,All,OpenAlex Works API,https://api.openalex.org/works,Discovery of scientific literature metadata,"Search hits are candidates only; inspect full text, locality, methods and primary references before extracting traits."

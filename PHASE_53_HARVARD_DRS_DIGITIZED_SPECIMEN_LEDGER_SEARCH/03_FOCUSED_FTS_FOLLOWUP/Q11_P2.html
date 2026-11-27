@@ -1,0 +1,463 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Monomorium Christiansen' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 11 - 20 of 2932</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Monomorium%20Christiansen&page=1'>1</a></li>
+      <li class='active'><a href='#'>2</a></li>
+      <li><a href='/fts/search?query=Monomorium%20Christiansen&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Monomorium%20Christiansen&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Monomorium%20Christiansen&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Monomorium%20Christiansen&page=294'>294</a></li>
+      <li class='next'><a href='/fts/search?query=Monomorium%20Christiansen&page=3'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 11 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14753959?n=128' target='_blank'>University of Kansas. The University of Kansas science bulletin. v.53 (1985-1989).  128</a></h3>
+        <!-- Score 9.049654006958008 -->
+        <div class='result_context' style='clear:both'>Entomol. 
+Mon. Mag. 86:294-298. 
+
+. 1951. Studies in Pharaoh's ant, <b>Monomorium</b> 
+
+
+
+pharaonis (L.) 5. Pupal and adult se.x ratios. 
+
+Entomol. Mon. Mag. 87:185-191. 
+Peacock, A. D. and A. T. Baxter. 1949. Studies in 
+
+Pharaoh's ant, <b>Monomorium</b> pharaonis (L.). </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 12 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14753959?n=124' target='_blank'>University of Kansas. The University of Kansas science bulletin. v.53 (1985-1989).  124</a></h3>
+        <!-- Score 9.029365539550781 -->
+        <div class='result_context' style='clear:both'>FIGS. 
+164-166. <b>Monomorium</b> pergandei. 164 — Female, lateral view. 165 — Petiole of female, posterior view. 
+166 — Postpetiole of female, posterior view. FIGS. 167-170. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 13 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14753959?n=113' target='_blank'>University of Kansas. The University of Kansas science bulletin. v.53 (1985-1989).  113</a></h3>
+        <!-- Score 9.016425132751465 -->
+        <div class='result_context' style='clear:both'>Ant Genus <b>Monomorium</b> 
+
+
+
+103 
+
+
+
+
+
+FIG. 118. Distribution of <b>Monomorium</b> emar- 
+ginatum (closed triangles). 
+
+gust 4, 1955, W. L. Brown, Jr.]; [Plymouth 
+Co., Woods Hole, July 15, 1930, A. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 14 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:17216413?n=609' target='_blank'>Deutsche entomologische Zeitschrift. Jahrg.1908. (1908).  609</a></h3>
+        <!-- Score 9.001766204833984 -->
+        <div class='result_context' style='clear:both'>Ep i w enus a n d r ei n. sp. (Fig. 5 .) 
+
+<b>Monomorium</b> venustum E. Andre. Ann. soc. ent. France v. 51. p. 65. 
+T. 3. f. 16—18 $ anom. (excl. <? et $ norm.). 1881. 
+
+$. Färbung wie <b>Monomorium</b> venustum F. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 15 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14753959?n=75' target='_blank'>University of Kansas. The University of Kansas science bulletin. v.53 (1985-1989).  75</a></h3>
+        <!-- Score 8.989821434020996 -->
+        <div class='result_context' style='clear:both'>THE UNIVERSITY OF KANSAS 
+
+SCIENCE BULLETIN 
+
+Vol. 53, No. 2, pp. 65-119 March 24, 1986 
+
+
+
+A Revision of the Native New World Species 
+
+OF THE Ant Genus <b>Monomorium</b> {minimum Group) 
+
+(Hymenoptera: Formic id ae)^ 
+
+Mark B. DuBoisa 
+
+
+
+Contents 
+
+Abstract 66 
+
+Introduction 66 
+
+General Methods 69 
+
+Keys 74 
+
+Systematic Treatment 75 
+
+<b>Monomorium</b> (<b>Monomorium</b>) minimum species group 75 
+
+M. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 16 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14753959?n=77' target='_blank'>University of Kansas. The University of Kansas science bulletin. v.53 (1985-1989).  77</a></h3>
+        <!-- Score 8.967816352844238 -->
+        <div class='result_context' style='clear:both'>Ant Genus <b>Monomorium</b> 
+
+
+
+67 
+
+
+
+
+
+FIGS. 1-5. <b>Monomorium</b> ergatogyna. Scanning electron microscope photographs. Some photographs 
+enlarged more than others; for actual dimensions, refer to text. 1 — Head of male, frontal view. 2 — 
+Head of worker, frontal view. 3 — Head of queen, frontal view. 4 — Male, lateral view (legs and wings 
+removed). 5 — Queen, lateral view (legs removed). 
+
+
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 17 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:17216413?n=739' target='_blank'>Deutsche entomologische Zeitschrift. Jahrg.1908. (1908).  739</a></h3>
+        <!-- Score 8.967816352844238 -->
+        <div class='result_context' style='clear:both'>Epinotum oben ohne Furche, nur abgeplattet, der Winkel 
+auf dem Profil sehr stumpf; Petiolusknoten und oberer Wulst 
+des Postpetiolus kürzer, daher mehr schuppenartig. — L. 2,6 mm. 
+
+Kreta. 
+
+
+
+
+
+Fig. 8. <b>Monomorium</b> creticum 9- Fig. 9. <b>Monomorium</b> medinae 9- 
+Thorax u. Stielchen. Thorax u. Stielchen. 
+
+
+
+<b>Monomorium</b> medinae For. (Fig. 9.) 
+Ann. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 18 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14753959?n=105' target='_blank'>University of Kansas. The University of Kansas science bulletin. v.53 (1985-1989).  105</a></h3>
+        <!-- Score 8.960334777832031 -->
+        <div class='result_context' style='clear:both'>Biology. This species 
+
+
+
+I 
+
+
+
+93 
+
+
+
+FIG. 93. Distribution oi <b>Monomorium</b> compressum (closed triangles). 
+
+
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 19 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14753959?n=90' target='_blank'>University of Kansas. The University of Kansas science bulletin. v.53 (1985-1989).  90</a></h3>
+        <!-- Score 8.950316429138184 -->
+        <div class='result_context' style='clear:both'>Interval is 0.10 mm. 
+
+1860's or earlier which might have pro- 
+vided the basis for his description. 
+
+Since two species of <b>Monomorium</b>, M. 
+cyaneum and M. minimum, could occur in 
+the Austin, Texas, vicinity, I designate the 
+following queen [MCZ] as neotype of 
+<b>Monomorium</b> minimum to reduce confusion: 
+Texas: Bastrop Co., Bastrop State Park, 
+June 9, 1954, W. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 20 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14267931?n=221' target='_blank'>Harvard University. Museum of Comparative Zoology. Bulletin of the Museum of Comparative Zoology at Harvard College. v.104 (1950).  221</a></h3>
+        <!-- Score 8.93128776550293 -->
+        <div class='result_context' style='clear:both'>creighton: ants of north America 217 
+
+Genus <b>MONOMORIUM</b> Mayr 
+(Plate 25, figures 1-4) 
+
+The majority of the species which belong to <b>Monomorium</b> occur in 
+the Old World. Its representation in North America is especially 
+poor. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Monomorium%20Christiansen&page=1'>1</a></li>
+      <li class='active'><a href='#'>2</a></li>
+      <li><a href='/fts/search?query=Monomorium%20Christiansen&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Monomorium%20Christiansen&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Monomorium%20Christiansen&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Monomorium%20Christiansen&page=294'>294</a></li>
+      <li class='next'><a href='/fts/search?query=Monomorium%20Christiansen&page=3'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

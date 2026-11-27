@@ -1,0 +1,158 @@
+{
+  "phase": 54,
+  "algorithm": "SHA-256",
+  "file_count": 30,
+  "files": [
+    {
+      "path": "00_CONTROL\\acquire_phase54_sources.py",
+      "size_bytes": 4209,
+      "sha256": "31237f326f43fad59a69afec3a2d9e01917e36c17f6cb3f3e2446129f033cee7"
+    },
+    {
+      "path": "00_CONTROL\\finalize_phase54.py",
+      "size_bytes": 20211,
+      "sha256": "d4c140a036c09ca60a19f299bd023bfc9da2ddc3596fbf5795dd7ae4555d2f95"
+    },
+    {
+      "path": "00_CONTROL\\PHASE54_BURTON_RECOVERY.json",
+      "size_bytes": 614,
+      "sha256": "01f641be17573cc0b8ab09a2a8bbd03acf1c2018720addd07b35c44c349ce799"
+    },
+    {
+      "path": "00_CONTROL\\PHASE54_GAZETTEER_ACQUISITION.json",
+      "size_bytes": 7067,
+      "sha256": "42f70c8d87eb1630a5283ac25bf41ee889b4da163e9ce5622f8a928ef076d20a"
+    },
+    {
+      "path": "00_CONTROL\\PHASE54_SOURCE_ACQUISITION.json",
+      "size_bytes": 33370,
+      "sha256": "eaf3f2a253001727f3371aaa326ab5cda3a5e52e4311d06abef4bb590124b328"
+    },
+    {
+      "path": "00_CONTROL\\PHASE54_UPSTREAM_PHASE53_AUDIT.csv",
+      "size_bytes": 17719,
+      "sha256": "a8e8e6c2df97ac23b96ac48d1f5d22e903ce784edf0ae82c4f0ada66c122ba67"
+    },
+    {
+      "path": "00_CONTROL\\PHASE54_WEB_SOURCE_REFERENCE_INDEX.json",
+      "size_bytes": 1137,
+      "sha256": "3efb49c117ebb7c906b9370f298d33bd751158d49cb63573bdaa746ea8e991fb"
+    },
+    {
+      "path": "00_CONTROL\\recover_burton_and_build_phase54_registers.py",
+      "size_bytes": 8666,
+      "sha256": "4a3a7278a924d69b0ccb39fb243f1f3043feb6bd9912134a6e1678604fd3e3b8"
+    },
+    {
+      "path": "01_PRIMARY_SOURCE_PDFS\\BURTON_DRAKE_1872.pdf",
+      "size_bytes": 23744949,
+      "sha256": "3e21ae47a3b014a68d45ef23843b3a5628f82df2b7392813120c7b93160df9a6"
+    },
+    {
+      "path": "01_PRIMARY_SOURCE_PDFS\\CHRISTIANSEN_1958.pdf",
+      "size_bytes": 30558626,
+      "sha256": "317ecc70b893998028e4ec0b1201d4fb1b09d73cd6b33dfeb1ce2ec605f1aaa0"
+    },
+    {
+      "path": "01_PRIMARY_SOURCE_PDFS\\HOBERLANDT_1983.pdf",
+      "size_bytes": 4618391,
+      "sha256": "43e1ba5328c212836c88bc2ecf4586a1c7ec8dcd21338bde4abb51547a600dba"
+    },
+    {
+      "path": "01_PRIMARY_SOURCE_PDFS\\KMENT_JINDRA_2005.pdf",
+      "size_bytes": 424594,
+      "sha256": "9a8aef7fe48e3ff2760b86ba2e2ed723f539314ce8c23588b7ec65636c012858"
+    },
+    {
+      "path": "01_PRIMARY_SOURCE_PDFS\\STUBEL_GUTHE_1889.pdf",
+      "size_bytes": 19831552,
+      "sha256": "17078bfa0fcedb6395c9576582632c944c5337f2df5a5cab46181a615d965584"
+    },
+    {
+      "path": "02_GAZETTEER_RECORDS\\KUMERLOEVE_1975_NONPDF_HTML_RESPONSE.html",
+      "size_bytes": 4421,
+      "sha256": "afcd93e1bb685ccdb7ce41391b0fcc901a3f32462623e2ce7d60ba04af1992b4"
+    },
+    {
+      "path": "02_GAZETTEER_RECORDS\\LAKE_GEONAMES_162763.html",
+      "size_bytes": 187605,
+      "sha256": "a49883dcf08a3272a11debdb138d9620eee93b924d8c24023ae6171275941d73"
+    },
+    {
+      "path": "02_GAZETTEER_RECORDS\\VILLAGE_GEONAMES_162764.html",
+      "size_bytes": 202775,
+      "sha256": "c0f9f6112c22ce506cf89ef4cd18cce6346d817a4317878bf83c618924943a86"
+    },
+    {
+      "path": "03_TEXT_EXTRACTION\\BURTON_DRAKE_1872_FULL_TEXT.txt",
+      "size_bytes": 543504,
+      "sha256": "3a5f8ec2b8338a2e7d97b78bb046dc98b6304922978f15f22b982871cac5c028"
+    },
+    {
+      "path": "03_TEXT_EXTRACTION\\CHRISTIANSEN_1958_FULL_TEXT.txt",
+      "size_bytes": 740673,
+      "sha256": "957ff69a16fd95f37624af29af5d85ca497c7fa588b1228ab8a842172caea8a9"
+    },
+    {
+      "path": "03_TEXT_EXTRACTION\\HOBERLANDT_1983_FULL_TEXT.txt",
+      "size_bytes": 18114,
+      "sha256": "77fa1dae301bb54fcec8bf4373979c77c97444a81972b90aca4fd6bf3eb8e4d1"
+    },
+    {
+      "path": "03_TEXT_EXTRACTION\\KMENT_JINDRA_2005_FULL_TEXT.txt",
+      "size_bytes": 47246,
+      "sha256": "5914ebacf6e5860439393da96c13e8e35c6cdcc4344753de5df39ead2ae52e12"
+    },
+    {
+      "path": "03_TEXT_EXTRACTION\\STUBEL_GUTHE_1889_FULL_TEXT.txt",
+      "size_bytes": 166069,
+      "sha256": "0c04bf3d527e6b11db34e4b8737544dfadb87a47385452ee7b7859365e3e26f6"
+    },
+    {
+      "path": "04_EVIDENCE_REGISTERS\\PHASE54_COLLECTING_EVENT_REGISTER.csv",
+      "size_bytes": 1887,
+      "sha256": "68154b24f457f81e9d528a32f0cfb1731f022b40ee1cb2330ec434e8f1644db1"
+    },
+    {
+      "path": "04_EVIDENCE_REGISTERS\\PHASE54_DECISION_REGISTER.csv",
+      "size_bytes": 1666,
+      "sha256": "a08028a6263434728f93109e4052481983261b60e422cf86c47b2ac1f0616276"
+    },
+    {
+      "path": "04_EVIDENCE_REGISTERS\\PHASE54_EVIDENCE_REGISTER.csv",
+      "size_bytes": 3985,
+      "sha256": "18803e7387513322506db9b21a0bcf19aee65fdd361fe84c92e7656245c28619"
+    },
+    {
+      "path": "04_EVIDENCE_REGISTERS\\PHASE54_TOPONYM_CROSSWALK.csv",
+      "size_bytes": 1468,
+      "sha256": "97835ec09b00907e3b71aff813af2adf76703a76c8370d4a9c745bef5feae557"
+    },
+    {
+      "path": "05_SPATIAL_REFERENCE\\PHASE54_HISTORICAL_LOCALITY_REFERENCE.json",
+      "size_bytes": 773,
+      "sha256": "2838afb8c7bc639aade1aaece4ab7bf40d651f037c8cb8b5c5c1ab48f00d1c96"
+    },
+    {
+      "path": "05_SPATIAL_REFERENCE\\PHASE54_LAKE_AND_VILLAGE_REFERENCE_POINTS.geojson",
+      "size_bytes": 1088,
+      "sha256": "2c38eb6432eae4c018bb7fecc4e85889d7be3d176f4fd040f63b1470deb456ee"
+    },
+    {
+      "path": "06_REPORTS\\PHASE54_FINAL_QA.json",
+      "size_bytes": 925,
+      "sha256": "d857f0f712329913f07d6fdfc68e30587680b90541de744c524426b203f616cf"
+    },
+    {
+      "path": "06_REPORTS\\PHASE54_SUMMARY.json",
+      "size_bytes": 2583,
+      "sha256": "cf434c883f163c9354a13f8aaaa7321d89e52a5df00435794bba76bd854bda36"
+    },
+    {
+      "path": "06_REPORTS\\PHASE_54_REPORT.md",
+      "size_bytes": 6158,
+      "sha256": "e9388b1122da51762f81ebed6ad569bcd32c2c32123b58c66a3c5992a5ee943d"
+    }
+  ],
+  "manifest_self_hash_excluded": true
+}

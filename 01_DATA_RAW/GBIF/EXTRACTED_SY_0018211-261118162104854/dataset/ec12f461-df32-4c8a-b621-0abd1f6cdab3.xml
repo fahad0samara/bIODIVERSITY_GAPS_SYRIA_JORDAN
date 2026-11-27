@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="ec12f461-df32-4c8a-b621-0abd1f6cdab3"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/z4u84w</alternateIdentifier>
+        <alternateIdentifier>https://ipt.vertnet.org/resource?r=almnh_inv</alternateIdentifier>
+        <alternateIdentifier>ec12f461-df32-4c8a-b621-0abd1f6cdab3</alternateIdentifier>
+        <alternateIdentifier>http://ipt.vertnet.org:8080/ipt/resource?r=almnh_inv</alternateIdentifier>
+        <title>Alabama Museum of Natural History Invertebrate Zoology (Arctos)</title>
+        <creator>
+            <individualName>
+                <givenName>Kevin</givenName>
+                <surName>Kocot</surName>
+            </individualName>
+            <organizationName>Alabama Museum of Natural History</organizationName>
+            <positionName>Curator of Invertebrate Zoology</positionName>
+            <address>
+                <city>Tuscaloosa</city>
+                <administrativeArea>Alabama</administrativeArea>
+                <country>UNITED_STATES</country>
+            </address>
+            <electronicMailAddress>kmkocot@ua.edu</electronicMailAddress>
+            <onlineUrl>https://almnh.museums.ua.edu/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-8673-2688</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Kevin</givenName>
+                <surName>Kocot</surName>
+            </individualName>
+            <organizationName>Alabama Museum of Natural History</organizationName>
+            <positionName>Curator of Invertebrate Zoology</positionName>
+            <address>
+                <city>Tuscaloosa</city>
+                <administrativeArea>Alabama</administrativeArea>
+                <country>UNITED_STATES</country>
+            </address>
+            <electronicMailAddress>kmkocot@gmail.com</electronicMailAddress>
+            <onlineUrl>https://almnh.museums.ua.edu/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-8673-2688</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>David</givenName>
+                <surName>Bloom</surName>
+            </individualName>
+            <organizationName>VertNet</organizationName>
+            <positionName>VertNet Coordinator</positionName>
+            <electronicMailAddress>dbloom@vertnet.org</electronicMailAddress>
+            <onlineUrl>http://www.vertnet.org</onlineUrl>
+            <role>PROGRAMMER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Dusty</givenName>
+                <surName>McDonald</surName>
+            </individualName>
+            <organizationName>Arctos</organizationName>
+            <positionName>Arctos Database Programmer</positionName>
+            <electronicMailAddress>dustymc@gmail.com</electronicMailAddress>
+            <onlineUrl>https://arctosdb.org/</onlineUrl>
+            <role>PROGRAMMER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Brooke</givenName>
+                <surName>Bogan</surName>
+            </individualName>
+            <organizationName>Alabama Museum of Natural History</organizationName>
+            <positionName>Collections Manager</positionName>
+            <electronicMailAddress>babogan@ua.edu</electronicMailAddress>
+            <role>POINT_OF_CONTACT</role>
+        </associatedParty>
+        <pubDate>
+                2026-11-14
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>The Invertebrate Zoology Collection contains over 23,000 catalogued lots of marine, freshwater, and terrestrial invertebrates and an estimated 10,000 additional lots of uncatalogued specimens.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <additionalInfo>
+            <para>Arctos Data Ownership and Use: http://arctosdb.org/home/data/; http://vertnet.org/resources/norms.html</para>
+        </additionalInfo>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://collections.museums.ua.edu/collections/</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.vertnet.org/archive.do?r=almnh_inv</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Global with particular strength in Alabama, the Gulf of Mexico, and Antarctica.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>This collection includes marine invertebrates, freshwater molluscs (especially Unionida), and terrestrial gastropods.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Annelida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Arthropoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Brachiopoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Bryozoa</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Cephalorhyncha</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Chaetognatha</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Chordata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Cnidaria</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Ctenophora</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Echinodermata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Entoprocta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Foraminifera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Hemichordata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Kinorhyncha</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Mollusca</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Nematoda</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Nemertea</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Ochrophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Phoronida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Platyhelminthes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Porifera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Sipuncula</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Tardigrada</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Tracheophyta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Xenacoelomorpha</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para>Education and research.</para></purpose>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>monthly</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Kevin</givenName>
+                <surName>Kocot</surName>
+            </individualName>
+            <organizationName>Alabama Museum of Natural History</organizationName>
+            <positionName>Curator of Invertebrate Zoology</positionName>
+            <address>
+                <administrativeArea>ALABAM</administrativeArea>
+                <country>UNITED_STATES</country>
+            </address>
+            <electronicMailAddress>kmkocot@ua.edu</electronicMailAddress>
+            <onlineUrl>https://almnh.museums.ua.edu/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-8673-2688</userId>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:14Z</dateStamp>
+                <citation>Alabama Museum of Natural History Invertebrate Zoology Collection https://arctos.database.museum/collection/ALMNH:Inv https://doi.org/10.15468/z4u84w accessed via GBIF.org on 2026-11-26.</citation>
+                <collection>
+                    <parentCollectionIdentifier>ALMNH</parentCollectionIdentifier>
+                    <collectionIdentifier>https://arctos.database.museum/collection/ALMNH:Inv</collectionIdentifier>
+                    <collectionName>Alabama Museum of Natural History Invertebrate Zoology</collectionName>
+                </collection>
+                <specimenPreservationMethod>OTHER</specimenPreservationMethod>
+                <livingTimePeriod>1850 - present</livingTimePeriod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

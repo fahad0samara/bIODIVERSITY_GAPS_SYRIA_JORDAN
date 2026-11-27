@@ -1,0 +1,9 @@
+MCZ_catalog_number,MCZbase_collection_object_id,GBIF_occurrence_id,reported_taxon_level,verbatim_locality_context,role_in_request
+MCZ:Ent:843621,5930562,6181874806,Monomorium genus-level,"Bahr Ataibe 135-c; Christiansen leg. Syria",PRIMARY_TARGET
+MCZ:Ent:843622,5930564,6181874865,Monomorium genus-level,"Bahr Ataibe 135-c; Christiansen leg. Syria",PRIMARY_TARGET
+MCZ:Ent:843623,5930566,6181874871,Monomorium genus-level,"Bahr Ataibe 135-c; Christiansen leg. Syria",PRIMARY_TARGET
+MCZ:Ent:843624,5930568,6181874812,Monomorium genus-level,"Bahr Ataibe 135-c; Christiansen leg. Syria",PRIMARY_TARGET
+MCZ:Ent:843625,5930572,6181874828,Monomorium genus-level,"Bahr Ataibe 135-c; Christiansen leg. Syria",PRIMARY_TARGET
+MCZ:Ent:843626,5930570,6181874823,Monomorium genus-level,"Bahr Ataibe 135-c; Christiansen leg. Syria",PRIMARY_TARGET
+MCZ:Ent:843668,,,Monomorium genus-level,"Behr Ataibe; reported 235-f in prior local audit",SEPARATE_COMPARISON_ONLY_NOT_LINKED
+MCZ:Ent:543980,,,Tetramorium caespitum,"reported 235-b in prior local audit",SEPARATE_COMPARISON_ONLY_NOT_LINKED

@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="5bc157a5-d52f-4be1-918b-c2950c5e742c"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/7hkc3t</alternateIdentifier>
+        <alternateIdentifier>5bc157a5-d52f-4be1-918b-c2950c5e742c</alternateIdentifier>
+        <alternateIdentifier>https://ipt.ibbr.cnr.it/ipt/resource?r=ita463-vicia</alternateIdentifier>
+        <title>Vicia ervilia, Lathyrus cicera, and Panicum virgatum from the Mediterranean basin (ITA463-Vicia)</title>
+        <creator>
+            <individualName>
+                <givenName>Fulvio</givenName>
+                <surName>Pupilli</surName>
+            </individualName>
+            <organizationName>CNR-IBBR-PG, Institute of Biosciences and Bioresources (IBBR) - Section of Perugia, National Research Council of Italy</organizationName>
+            <positionName>Research Director</positionName>
+            <address>
+                <deliveryPoint>v. Madonna Alta 130</deliveryPoint>
+                <city>Perugia</city>
+                <administrativeArea>PG</administrativeArea>
+                <postalCode>06128</postalCode>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>fulvio.pupilli@cnr.it</electronicMailAddress>
+            <onlineUrl>https://www.ibbr.cnr.it/ibbr/people/fulvio-pupilli</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-7674-794X</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Gabriele</givenName>
+                <surName>Bucci</surName>
+            </individualName>
+            <organizationName>CNR-IBBR, Institute of Biosciences and BioResources, National Research Council of Italy</organizationName>
+            <positionName>Senior Researcher</positionName>
+            <address>
+                <deliveryPoint>v. Madonna del Piano 10</deliveryPoint>
+                <city>Sesto Fiorentino</city>
+                <administrativeArea>FI</administrativeArea>
+                <postalCode>I-50019</postalCode>
+            </address>
+            <electronicMailAddress>gabriele.bucci@cnr.it</electronicMailAddress>
+            <onlineUrl>https://www.ibbr.cnr.it/info/people/gabriele-bucci</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-8931-0344</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Dept. of</givenName>
+                <surName>Bio-Agrifood Sciences</surName>
+            </individualName>
+            <organizationName>National Research Council of Italy (CNR)</organizationName>
+            <positionName>Research Department</positionName>
+            <address>
+                <deliveryPoint>p.le Aldo Moro 7</deliveryPoint>
+                <city>Rome</city>
+                <administrativeArea>RM</administrativeArea>
+                <country>ITALY</country>
+            </address>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Institute of Biosciences and BioResources</givenName>
+                <surName>CNR-IBBR</surName>
+            </individualName>
+            <organizationName>National Research Council of Italy (CNR)</organizationName>
+            <address>
+                <city>Bari</city>
+                <administrativeArea>BA</administrativeArea>
+                <postalCode>I-70126</postalCode>
+                <country>ITALY</country>
+            </address>
+            <role>OWNER</role>
+        </associatedParty>
+        <pubDate>
+                2026-11-17
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>The collection consists of 50 and 47 accessions of the annual legumes Vicia ervilia (adapted to various areas of the Mediterranean basin) and Lathyrus cicera respectively, used at the experimental level as protein source in feed formulations and 24 accessions of the perennial grass Panicum virgatum, used for bio-energy production.. Accessions are maintained in paper bags at -20 °C.   </para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Vicia ervilia; bitter vetch</keyword>
+            <keyword>Lathyrus cicera</keyword>
+            <keyword>Panicum virgatum</keyword>
+            <keyword>Mediterranean Basin</keyword>
+            <keywordThesaurus>none</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <additionalInfo>
+            <para>n/a</para>
+        </additionalInfo>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://biomemory.cnr.it/collections/CNR-IBBR-VLAPP</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.ibbr.cnr.it/ipt/archive.do?r=ita463-vicia</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Italy</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Vicia ervilia</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Vicia ervilia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Lathyrus cicera</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Panicum virgatum</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para>Feed formulations; Food; Bioenergy</para></purpose>
+        <maintenance>
+            <description>
+                <para>Seeds are maintained at -20 °C in refrigerator.</para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Fulvio</givenName>
+                <surName>Pupilli</surName>
+            </individualName>
+            <organizationName>CNR-IBBR-PG, Institute of Biosciences and Bioresources (IBBR) - Section of Perugia</organizationName>
+            <positionName>Reference Person</positionName>
+            <address>
+                <deliveryPoint>v. Madonna Alta 130</deliveryPoint>
+                <city>Perugia</city>
+                <administrativeArea>PG</administrativeArea>
+                <postalCode>06128</postalCode>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>fulvio.pupilli@cnr.it</electronicMailAddress>
+            <onlineUrl>https://www.ibbr.cnr.it/ibbr/people/fulvio-pupilli</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-7674-794X</userId>
+        </contact>
+
+            <project id="PNRR Project IR0000032 | CNR SAC.AD002.173">
+                <title>ITINERIS - Italian Integrated Environmental Research Infrastructures System / BIOMEMORY</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Giovanni Giuseppe</givenName>
+                    <surName>Vendramin</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0001-9921-7872</userId>
+                    <role>PRINCIPAL_INVESTIGATOR</role>
+                </personnel>
+                <abstract>
+                    <para>ITINERIS (PNRR Project IR0000032) Activity 6.5 &quot;Mining and mapping the functional biodiversity in vivo and ex-situ research collections&quot; - This activity is aimed to provide biodiversity (meta)data linked to Natural Science Collections (NSC) in terms of extended digital specimens fully linked to related information (e.g.. images and videos, codification of functional traits, DNA and protein sequences, environmental parameters, etc.). The expected outcome of the activity is the implementation of a national network of biological research collections, including all the existing in vivo and ex-situ collections of biological organisms (animals, plants, fungi, algae, archaea, bacteria, viruses, etc.) which have been created and maintained through past and current research projects. The full digitization of the research collections currently offline will be achieved along with the reorganization, standardization and harmonization of the data and metadata currently available in the main online collections. All the taxonomic, genetic, geographical, ecological, physiological information for each specimen will be organized in an easily searchable platform supported by web-GIS functionalities. Reference to genetic/genomic data for each specimen will allow for the identification of the most interesting material for further genetic/genomic analysis. The availability of such huge amount of information on plant, animal, and microbial genetic resources will pave the way for the dissection of the morpho-physiological and molecular mechanisms of adaptation to climate change. || BIOMEMORY (CNR-DiSBA Project No. SAC.AD002.173) is the network of biological collections of the Department of Biology, Agriculture and Food Sciences (DiSBA) of the National Research Council of Italy (CNR) for bio-monitoring, biodiversity conservation, agri-food and environmental sustainability, and human well-being. The project is aimed to create a network of biobanks (i.e., scientific research collections) where data and metadata associated to biological samples of different nature are collected and stored in a systematic and well-organized way. Maintaining the existing collections will allow their future use for a number of purposes, from the genetic improvement of organisms to face environmental changes (climate-ready organisms) to the fight against epidemics and pandemics affecting humans, animals and plants.</para>
+                </abstract>
+                <funding>
+                    <para>ITINERIS project no. IR0000032 — ITINERIS, Italian Integrated Environmental Research Infrastructures System—CUP B53C22002150006 (D.D. n. 130/2022) Funded by the EU—Next Generation EU—Mission 4 “Education and Research”—Component 2: “From research to business”—Investment 3.1: “Fund for the realisation of an integrated system of research and innovation infrastructures” || BioMemory (CNR-DiSBA Project No. SAC.AD002.173)</para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:45Z</dateStamp>
+                <citation>Pupilli F, Bucci G (2026). Vicia ervilia, Lathyrus cicera, and Panicum virgatum from the Mediterranean basin (ITA463-Vicia). Version 1.1. Consiglio Nazionale delle Ricerche. Occurrence dataset https://doi.org/10.15468/7hkc3t accessed via GBIF.org on 2026-11-26.</citation>
+                <physical>
+                    <objectName>API JSON</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>Darwin Core</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://biomemory.cnr.it/api/occurrences/json/?dataset=139</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <resourceLogoUrl>https://ipt.ibbr.cnr.it/ipt/appLogo.do</resourceLogoUrl>
+                <collection>
+                    
+                    <collectionIdentifier>4b49e8c2-f2a9-439a-af96-c4ba7899f890</collectionIdentifier>
+                    <collectionName>Annual Legumes / Perennial Grass Collection</collectionName>
+                </collection>
+                <formationPeriod>1957-2003</formationPeriod>
+                <specimenPreservationMethod>FREEZE_DRIED</specimenPreservationMethod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

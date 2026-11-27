@@ -1,0 +1,29 @@
+{
+  "phase": 65,
+  "request_type": "revised_draft_only_not_sent",
+  "recipients": {
+    "entomology": "mcz_entomology@fas.harvard.edu",
+    "collections_operations": "mcz_collections_operations@oeb.harvard.edu",
+    "library_archives": "mayrlib@oeb.harvard.edu"
+  },
+  "target_count": 6,
+  "requested_material": [
+    "complete original label stacks/images or verbatim transcriptions",
+    "archival register/ledger/accession/transaction/notebook entries with repository and folio/page citations",
+    "neutral provenance and meaning of 135-c notation",
+    "original date, collector authority evidence and verbatim locality/georeference provenance",
+    "documented series boundaries for six targets",
+    "separately identified comparison only for 235-b, 235-c and MCZ:Ent:843668 / 235-f"
+  ],
+  "explicit_exclusions": [
+    "no specimen loan",
+    "no physical handling",
+    "no new coordinate estimate where none is documented",
+    "no presumption that Keith Christianson agent 24172 and Kenneth A. Christiansen agent 53750 are the same person",
+    "no presumption that 135-c, 235-b, 235-c and 235-f are one series",
+    "no external contact without separate explicit user authorization"
+  ],
+  "sent": false,
+  "external_contact_requires_user_authorization": true,
+  "revision_created_under_user_instruction": true
+}

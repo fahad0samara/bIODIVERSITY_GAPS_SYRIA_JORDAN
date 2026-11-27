@@ -1,0 +1,15 @@
+{
+  "phase": 17,
+  "manifest_file_count": 296,
+  "manifest_verification_failures": [],
+  "metrics_rows": 57,
+  "unique_candidate_ids": 57,
+  "all_extracted": true,
+  "failure_log_bytes": 2,
+  "ndvi_png_count": 57,
+  "ndvi_tif_count": 57,
+  "ndwi_tif_count": 57,
+  "rgb_jpg_count": 57,
+  "chip_tif_count": 57,
+  "pass": true
+}

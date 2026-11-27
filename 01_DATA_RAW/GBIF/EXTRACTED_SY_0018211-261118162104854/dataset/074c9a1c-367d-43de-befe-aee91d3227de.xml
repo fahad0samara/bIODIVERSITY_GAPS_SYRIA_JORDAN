@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="074c9a1c-367d-43de-befe-aee91d3227de"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/waz7bh</alternateIdentifier>
+        <alternateIdentifier>302451</alternateIdentifier>
+        <alternateIdentifier>6C7AFFB2FFD4FFBFAA3FFFC8FFC0FF9F</alternateIdentifier>
+        <title>Contribution to Pentatomoidea (Hemiptera: Heteroptera: Pentatomomorpha) fauna of Tartous with a new record for Syria</title>
+        <creator>
+            <individualName>
+                <givenName>Ali Yaseen</givenName>
+                <surName>Ali</surName>
+            </individualName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>luisschmitz</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <pubDate>
+                2021-12-01
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Ali, Ali Yaseen (2021): Contribution to Pentatomoidea (Hemiptera: Heteroptera: Pentatomomorpha) fauna of Tartous with a new record for Syria. Journal of Insect Biodiversity and Systematics 7 (4): 365-374, DOI: 10.52547/jibs.7.4.365, URL: http://dx.doi.org/10.52547/jibs.7.4.365</para><para>ABSTRACT. A three-year survey of species in the Superfamily Pentatomoidea was conducted during March and November of 2018 through 2020 in Tartous Province, Syria. The identified specimens belonging to four families; i.e. Pentatomidae (21 species), Scutelleridae (2 species), Dinidoridae and Cydnidae each with one species. This is the first faunistic study on the Pentatomoidea in the coastal area of Syria, Tartous. The results represented the first records of Tritomegas sexmaculatus (Rambur, 1839) and its host plants in Tartous, here considered as a newly recorded species for fauna of Syria.</para><para>Received: 22 April, 2021</para><para>Accepted: 12 August, 2021</para><para>Published: 11 October, 2021</para><para>Subject Editor: Farzad Pakarpour</para><para>Key words: Pentatomidae, Scutelleridae, Dinidoridae, Cydnidae, Syrian fauna</para>
+        </abstract>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/6C7AFFB2FFD4FFBFAA3FFFC8FFC0FF9F</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/6C7AFFB2FFD4FFBFAA3FFFC8FFC0FF9F.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:27Z</dateStamp>
+                <citation>Ali A Y, luisschmitz (2021). Contribution to Pentatomoidea (Hemiptera: Heteroptera: Pentatomomorpha) fauna of Tartous with a new record for Syria. Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.15468/waz7bh accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

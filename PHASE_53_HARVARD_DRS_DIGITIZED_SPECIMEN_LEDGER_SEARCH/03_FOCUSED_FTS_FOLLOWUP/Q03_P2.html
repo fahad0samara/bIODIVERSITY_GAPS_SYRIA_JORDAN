@@ -1,0 +1,445 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Bahrat Syria' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 11 - 20 of 24292</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Bahrat%20Syria&page=1'>1</a></li>
+      <li class='active'><a href='#'>2</a></li>
+      <li><a href='/fts/search?query=Bahrat%20Syria&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Bahrat%20Syria&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahrat%20Syria&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahrat%20Syria&page=2430'>2430</a></li>
+      <li class='next'><a href='/fts/search?query=Bahrat%20Syria&page=3'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 11 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.GEN:29995336?n=94' target='_blank'>VOL. 8, No. 11 (NOVEMBER, 1920). CLASSIFIED LIST OF MEMBERS. page VIII. 94</a></h3>
+        <!-- Score 6.1057047843933105 -->
+        <div class='result_context' style='clear:both'>., Importer 
+Hindie, Elias, Importer - . 
+Hochstrasser & Co., Importers 
+Aleppo, <b>Syria</b>. 
+Salonika, Greece. 
+Aleppo, <b>Syria</b>. 
+Salonika, Greece. 
+A'intab, <b>Syria</b>. 
+New York. 
+Beirut, <b>Syria</b>. 
+Roustchouk, Bulgaria. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 12 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.GEN:29995341?n=98' target='_blank'>VOL. 9, No. 1 (JANUARY, 1921) . CLASSIFIED LIST OF MEMBERS American Chamber of Commerce for the Levant. page VIII. 98</a></h3>
+        <!-- Score 6.1057047843933105 -->
+        <div class='result_context' style='clear:both'>
+VIII 
+LEVANT TRADE REVIEW 
+Copper 
+Chammah, Sialiou Y., Imp.. 
+Juda & Salmona, Importers. 
+Aleppo, <b>Syria</b>. 
+Saloniki, Greece. 
+Aleppo, <b>Syria</b>. 
+Saloniki, Greece. 
+Ai'ntab, <b>Syria</b>. 
+Marcopoli, Joseph, Importers 
+Navaro, Isaac J., Importer . 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 13 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.GEN:29995346?n=90' target='_blank'>VOL. 9, No. 3 (MARCH, 1921). CLASSIFIED LIST OF MEMBERS American Chamber of Commerce for the Levant. page VIII. 90</a></h3>
+        <!-- Score 6.1057047843933105 -->
+        <div class='result_context' style='clear:both'>Navaro, Isaac J., Importer. . . 
+Obegi, Charles, & Co., Importers 
+Aleppo, <b>Syria</b>. 
+Saloniki, Greece. 
+Aleppo, <b>Syria</b>. 
+Saloniki, 
+Ai'ntab, <b>Syria</b>. 
+New York. 
+Phelps, Dodge Co., Exporters, 99 John Str 
+Warde, I. & A., & Co., Importers . . . . 
+. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 14 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.GEN:29995344?n=98' target='_blank'>VOL. 9, No. 2 (FEBRUARY, 1921) . CLASSIFIED LIST OF MEMBERS American Chamber of Commerce for the Levant. page VIII. 98</a></h3>
+        <!-- Score 6.1057047843933105 -->
+        <div class='result_context' style='clear:both'>Tarsus, » 
+Mersina, 
+New-York. 
+Aintab, <b>Syria</b>. 
+Adana, Turkey. 
+Beirut, <b>Syria</b>. 
+Bagdad, Mesopotamia. 
+Roustchouk, Bulgaria. 
+Alexandria, Egypt. 
+New York. 
+Beirut, <b>Syria</b>. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 15 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:33118116?n=2' target='_blank'>S Y ft I A F \ fjLB 23 &lt;[9l^ r y K s Y R j A N S Syria for the Syrians —Under the Guardianship of... 2</a></h3>
+        <!-- Score 6.10412073135376 -->
+        <div class='result_context' style='clear:both'>
+S Y ft I A F \ fjLB 23 <[9l^ r y K s Y R j A N S 
+<b>Syria</b> for the Syrians —Under the 
+Guardianship of the United Stales 
+I. THE COUNTRY. 
+The word <b>Syria</b> was first used by the Greeks as a simplified form 
+of the word Assyria. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 16 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:881273?n=25' target='_blank'>Miller, Lucius Hopkins. A study of the Syrian population of greater New York. [New York? : s.n., 1904?]. page 21. 25</a></h3>
+        <!-- Score 6.093767166137695 -->
+        <div class='result_context' style='clear:both'>On the basis of the foregoing facts, the districts of <b>Syria</b> from which the New 
+York colonists come may be arranged in the following order of desirability : North 
+and South Lebanon, Beyrout, North <b>Syria</b>, Damascus, region of Tyre and Coelo- 
+<b>Syria</b>. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 17 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:2766296?n=1374' target='_blank'>3. Bd. ZWÖLFTER ABSCHNITT.  ÜBERBLICK ÜBER DIE GESCHICHTE DER  PROVINZ ARABIA. page 256. 1374</a></h3>
+        <!-- Score 6.085402488708496 -->
+        <div class='result_context' style='clear:both'><b>Syria</b> II <b>Syria</b> II <b>Syria</b> II <b>Syria</b> II SyriaJl__ 
+Aug. Euphr. _ ~~ Euphrat. A. Euphr. Eufratesia Aug. Eufr. Ä. Euphr. A. Euphr. Euphrat. Euphrat. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 18 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14782431?n=93' target='_blank'>Anderson  John  1833-1900. A contribution to the herpetology of Arabia. With a preliminary list of the reptiles and batrachians of Egypt. (1896).  93</a></h3>
+        <!-- Score 6.085227966308594 -->
+        <div class='result_context' style='clear:both'>Per- 
+
+
+
+sia, Baluchistan, 
+
+
+
+
+Afghanistan, Sind, 
+
+
+
+
+N.W. India. 
+
+
+Eremias guttulata, Licht. 
+
+Mogador to Red Sea, 
+
+S. <b>Syria</b>, N. Arabia, 
+
+
+
+Nile Valley (desert) ; 
+
+<b>Syria</b>, Persia, Balu- 
+
+
+
+Socotra. 
+
+chistan, Sind. 
+
+
+T^]rftnnas brevirostris 
+
+
+Per.sia, Beka'a (Coele- 
+<b>syria</b>), S.E. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 19 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.GEN:29995352?n=90' target='_blank'>VOL. 9, No. 5 (MAY, 1921). CLASSIFIED LIST OF MEMBERS American Chamber of Commerce for the Levant. page VIII. 90</a></h3>
+        <!-- Score 6.074339866638184 -->
+        <div class='result_context' style='clear:both'>
+Copper 
+Chammah, Siahou Y., Imp. 
+Aleppo, <b>Syria</b>. 
+Saloniki, Greece. 
+Aleppo, <b>Syria</b>. 
+Saloniki, Greece. 
+Alntab, <b>Syria</b>. 
+New York. 
+Beirut, <b>Syria</b>. 
+Juda & Salmona, Importers 
+Marcopoli, Joseph, Importers 
+Navaro, Isaac J., Importer 
+Obegi, Charles, & Co., Importers 
+Phelps, Dodge Co., Exporters, 99 John Str </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 20 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:12602577?n=2295' target='_blank'>v.4. ASIA. ASIATIC TURKEY. page 308. 2295</a></h3>
+        <!-- Score 6.067506313323975 -->
+        <div class='result_context' style='clear:both'>In ancient geography <b>Syria</b>, besides 
+<b>Syria</b> Proper, included Phoenicia and Palestine, and, according to Pliny, 
+Mesopotamia and Babylonia also. <b>Syria</b> was anciently called Aram ; 
+hence the name of Arimi given to the ancient Syrians, by Homer, 
+Hesiod, and Nonnus. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Bahrat%20Syria&page=1'>1</a></li>
+      <li class='active'><a href='#'>2</a></li>
+      <li><a href='/fts/search?query=Bahrat%20Syria&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Bahrat%20Syria&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahrat%20Syria&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahrat%20Syria&page=2430'>2430</a></li>
+      <li class='next'><a href='/fts/search?query=Bahrat%20Syria&page=3'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

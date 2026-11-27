@@ -1,0 +1,353 @@
+{
+  "url": "https://api.gbif.org/v1/dataset/8138eb72-f762-11e1-a439-00145eb45e9a",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:41.259519+00:00",
+  "data": {
+    "key": "8138eb72-f762-11e1-a439-00145eb45e9a",
+    "installationKey": "712ce2e3-1409-45c1-9bd4-904991c8aa19",
+    "publishingOrganizationKey": "e88c96a3-5884-4e51-a580-e417ca4c9eed",
+    "doi": "10.15468/qxy4mc",
+    "external": false,
+    "numConstituents": 0,
+    "type": "OCCURRENCE",
+    "title": "RBINS DaRWIN",
+    "description": "The Royal Belgian Institute of Natural Sciences houses a precious collection of zoological, anthropological, paleontological, mineralogical and geological materials and data. The renowned Iguanodons from Bernissart, ambassadors of the Belgian science institute in Brussels, represent a natural history collection currently estimated to hold over 37 million specimens. The roots of the present day collection reach far back in history. It evolved from the Natural History collection of Karel of Lotharingen, governor of The Netherlands (1712-1780) and was part of didactic materials owned by the Central School of the City of Brussels. After the independence of Belgium, the City of Brussels donated the collection to the Belgian Government and became part of the autonomous Royal Natural History Museum in 1846, known as the Royal Belgian Institute of Natural Sciences since 1948. Fieldwork by researchers and collaborators, in Belgium and abroad, donations and purchases have been expanding the assets ever since. \nThe data presented in this dataset are coming from the DaRWIN database, the collection management tool of the RBINS. Today, DaRWIN manages information on about 550.000 specimens stored in the institute&#39;s repositories. This number rises on a daily basis thanks to the continued efforts of curators and their adjuncts that are responsible for maintaining the stored specimens and information.\nThe dataset is made available on GBIF and covers the complete collection, as well as subcollections within Vertebrates (mammals, birds, reptiles, amphibians and fish), Invertebrates (acarines, arachnids, Belgian marine invertebrates, brachiopods, bryozoans, marine chelicerates, cnidarians, crustaceans, echinoderms, molluscs and rotifers) and Entomology (beetles, dipterans, heterocerans, hymenopterans, orthopterans and rhopalocerans).",
+    "language": "eng",
+    "citation": {
+      "text": "Pauwels O, Samyn Y, Vandenberghe T (2021). RBINS DaRWIN. Royal Belgian Institute of Natural Sciences. Occurrence dataset https://doi.org/10.15468/qxy4mc accessed via GBIF.org on 2026-11-26.",
+      "citationProvidedBySource": false
+    },
+    "contactsCitation": [
+      {
+        "key": 2339021,
+        "abbreviatedName": "Pauwels O",
+        "firstName": "Olivier",
+        "lastName": "Pauwels",
+        "roles": [
+          "ORIGINATOR"
+        ],
+        "userId": []
+      },
+      {
+        "key": 2339022,
+        "abbreviatedName": "Samyn Y",
+        "firstName": "Yves",
+        "lastName": "Samyn",
+        "roles": [
+          "ORIGINATOR"
+        ],
+        "userId": []
+      },
+      {
+        "key": 2339023,
+        "abbreviatedName": "Vandenberghe T",
+        "firstName": "Thomas",
+        "lastName": "Vandenberghe",
+        "roles": [
+          "METADATA_AUTHOR"
+        ],
+        "userId": [
+          "http://orcid.org/0000-0002-9269-6548"
+        ]
+      }
+    ],
+    "lockedForAutoUpdate": false,
+    "createdBy": "registry-migration.gbif.org",
+    "modifiedBy": "crawler.gbif.org",
+    "created": "2011-11-14T13:27:21.000+00:00",
+    "modified": "2021-03-11T14:12:08.157+00:00",
+    "contacts": [
+      {
+        "key": 2339021,
+        "type": "ORIGINATOR",
+        "primary": true,
+        "userId": [],
+        "firstName": "Olivier",
+        "lastName": "Pauwels",
+        "position": [
+          "curator"
+        ],
+        "email": [],
+        "phone": [],
+        "homepage": [],
+        "organization": "Royal Belgian Institute for Natural Sciences  -  Department of",
+        "address": [
+          "Vautierstraat 29"
+        ],
+        "city": "Brussels",
+        "country": "BE",
+        "postalCode": "1000",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2021-03-11T14:12:08.135+00:00",
+        "modified": "2021-03-11T14:12:08.135+00:00"
+      },
+      {
+        "key": 2339022,
+        "type": "ORIGINATOR",
+        "primary": false,
+        "userId": [],
+        "firstName": "Yves",
+        "lastName": "Samyn",
+        "position": [
+          "curator"
+        ],
+        "email": [],
+        "phone": [],
+        "homepage": [],
+        "organization": "Royal Belgian Institute for Natural Sciences  -  Department of",
+        "address": [
+          "Vautierstraat 29"
+        ],
+        "city": "Brussels",
+        "country": "BE",
+        "postalCode": "1000",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2021-03-11T14:12:08.138+00:00",
+        "modified": "2021-03-11T14:12:08.138+00:00"
+      },
+      {
+        "key": 2339023,
+        "type": "METADATA_AUTHOR",
+        "primary": true,
+        "userId": [
+          "http://orcid.org/0000-0002-9269-6548"
+        ],
+        "firstName": "Thomas",
+        "lastName": "Vandenberghe",
+        "position": [
+          "Data manager"
+        ],
+        "email": [
+          "tvandenberghe@naturalsciences.be"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "Royal Belgian Institute for Natural Sciences",
+        "address": [
+          "Vautierstraat 29"
+        ],
+        "city": "Brussels",
+        "country": "BE",
+        "postalCode": "1000",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2021-03-11T14:12:08.139+00:00",
+        "modified": "2021-03-11T14:12:08.139+00:00"
+      },
+      {
+        "key": 2339024,
+        "type": "CONTENT_PROVIDER",
+        "primary": false,
+        "userId": [
+          "http://orcid.org/0000-0002-4048-7728"
+        ],
+        "firstName": "Patrick",
+        "lastName": "Semal",
+        "position": [
+          "Head of Section Scientific Heritage"
+        ],
+        "email": [
+          "psemal@naturalsciences.be"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "Royal Belgian Institute for Natural Sciences",
+        "address": [
+          "Vautierstraat 29"
+        ],
+        "city": "Brussels",
+        "country": "BE",
+        "postalCode": "1000",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2021-03-11T14:12:08.141+00:00",
+        "modified": "2021-03-11T14:12:08.141+00:00"
+      },
+      {
+        "key": 2339025,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": true,
+        "userId": [],
+        "position": [],
+        "email": [
+          "info@bedic.be"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "Biodiversity and Ecological Data and Information Centre - Royal Belgian Institute for Natural Sciences",
+        "address": [
+          "Vautierstraat 29"
+        ],
+        "city": "Brussels",
+        "country": "BE",
+        "postalCode": "1000",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2021-03-11T14:12:08.142+00:00",
+        "modified": "2021-03-11T14:12:08.142+00:00"
+      }
+    ],
+    "endpoints": [
+      {
+        "key": 572046,
+        "type": "DWC_ARCHIVE",
+        "url": "http://ipt.naturalsciences.be/ipt/archive.do?r=be_rbins_darwin",
+        "createdBy": "e88c96a3-5884-4e51-a580-e417ca4c9eed",
+        "modifiedBy": "e88c96a3-5884-4e51-a580-e417ca4c9eed",
+        "created": "2021-03-11T10:11:50.632+00:00",
+        "modified": "2021-03-11T10:11:50.632+00:00",
+        "machineTags": []
+      },
+      {
+        "key": 572045,
+        "type": "EML",
+        "url": "http://ipt.naturalsciences.be/ipt/eml.do?r=be_rbins_darwin",
+        "createdBy": "e88c96a3-5884-4e51-a580-e417ca4c9eed",
+        "modifiedBy": "e88c96a3-5884-4e51-a580-e417ca4c9eed",
+        "created": "2021-03-11T10:11:50.588+00:00",
+        "modified": "2021-03-11T10:11:50.588+00:00",
+        "machineTags": []
+      }
+    ],
+    "machineTags": [
+      {
+        "key": 33710256,
+        "namespace": "crawler.gbif.org",
+        "name": "crawl_attempt",
+        "value": "404",
+        "createdBy": "crawler.gbif.org",
+        "created": "2026-11-26T00:24:50.242+00:00"
+      },
+      {
+        "key": 33130685,
+        "namespace": "pipelines.gbif.org",
+        "name": "allowCoordinatesFlipping",
+        "value": "true",
+        "createdBy": "MattBlissett",
+        "created": "2026-10-08T14:19:18.196+00:00"
+      }
+    ],
+    "tags": [],
+    "identifiers": [
+      {
+        "key": 252149,
+        "type": "URL",
+        "identifier": "http://ipt.naturalsciences.be/ipt/resource?r=be_rbins_darwin",
+        "createdBy": "crawler.gbif.org",
+        "created": "2021-01-26T11:03:34.359+00:00",
+        "primary": false
+      },
+      {
+        "key": 90615,
+        "type": "URL",
+        "identifier": "http://ipt.biodiversity.be/resource?r=rbinscollections",
+        "createdBy": "crawler.gbif.org",
+        "created": "2017-02-27T18:50:21.701+00:00",
+        "primary": false
+      },
+      {
+        "key": 90614,
+        "type": "UUID",
+        "identifier": "8138eb72-f762-11e1-a439-00145eb45e9a",
+        "createdBy": "crawler.gbif.org",
+        "created": "2017-02-27T18:50:21.699+00:00",
+        "primary": false
+      },
+      {
+        "key": 6470,
+        "type": "GBIF_PORTAL",
+        "identifier": "13690",
+        "createdBy": "registry-migration.gbif.org",
+        "created": "2012-09-05T14:03:44.000+00:00",
+        "primary": false
+      }
+    ],
+    "comments": [
+      {
+        "key": 12681,
+        "content": "licensing consultation 2016: deletion due to missing license clearance",
+        "createdBy": "License Import script",
+        "modifiedBy": "License Import script",
+        "created": "2016-08-19T13:13:00.445+00:00",
+        "modified": "2016-08-19T13:13:00.445+00:00"
+      }
+    ],
+    "bibliographicCitations": [],
+    "curatorialUnits": [],
+    "taxonomicCoverages": [
+      {
+        "coverages": [
+          {
+            "scientificName": "Animalia",
+            "rank": {
+              "verbatim": "Kingdom",
+              "interpreted": "KINGDOM"
+            }
+          }
+        ]
+      }
+    ],
+    "geographicCoverages": [
+      {
+        "description": "Worldwide",
+        "boundingBox": {
+          "minLatitude": -90.0,
+          "maxLatitude": 90.0,
+          "minLongitude": -180.0,
+          "maxLongitude": 180.0,
+          "globalCoverage": true
+        }
+      }
+    ],
+    "temporalCoverages": [
+      {
+        "@type": "range",
+        "start": "1814-09-01T00:00:00.000+00:00",
+        "end": "2019-01-09T00:00:00.000+00:00"
+      }
+    ],
+    "keywordCollections": [
+      {
+        "thesaurus": "N/A",
+        "keywords": [
+          "DaRWIN",
+          "RBINS",
+          "Biodiversity",
+          "natural history collection"
+        ]
+      },
+      {
+        "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml",
+        "keywords": [
+          "Occurrence"
+        ]
+      },
+      {
+        "thesaurus": "GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml",
+        "keywords": [
+          "Specimen"
+        ]
+      }
+    ],
+    "countryCoverage": [],
+    "collections": [],
+    "dataDescriptions": [],
+    "dataLanguage": "eng",
+    "pubDate": "2021-03-11T00:00:00.000+00:00",
+    "maintenanceUpdateFrequency": "CONTINUALLY",
+    "maintenanceDescription": "",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "dwca": {
+      "coreType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+      "extensions": [
+        "http://rs.iobis.org/obis/terms/ExtendedMeasurementOrFact"
+      ],
+      "modified": "2026-03-03T20:18:58.516+00:00"
+    },
+    "approximateCounts": {
+      "occurrenceCount": 636115
+    }
+  }
+}

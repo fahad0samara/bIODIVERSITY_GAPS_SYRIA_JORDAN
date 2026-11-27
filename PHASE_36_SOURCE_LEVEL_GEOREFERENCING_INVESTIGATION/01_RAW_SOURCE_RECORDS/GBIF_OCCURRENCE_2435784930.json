@@ -1,0 +1,257 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/2435784930",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:22.617591+00:00",
+  "data": {
+    "key": 2435784930,
+    "datasetKey": "4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+    "publishingOrgKey": "215fad6d-884d-4127-9635-fad209824cdf",
+    "networkKeys": [
+      "8e30b684-6a54-4aba-aa73-66201c2c736e"
+    ],
+    "installationKey": "19893c10-381e-4534-9bb8-6c37d03ad29e",
+    "hostingOrganizationKey": "3c5e4331-7f2f-4a8d-aa56-81ece7014fc8",
+    "publishingCountry": "AU",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-20T01:40:40.182+00:00",
+    "lastParsed": "2026-11-20T01:59:49.273+00:00",
+    "crawlId": 691,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "9CKVF",
+          "name": "Genista L.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "formattedName": "<i>Genista</i> L."
+        },
+        "acceptedUsage": {
+          "key": "9CKVF",
+          "name": "Genista L.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "formattedName": "<i>Genista</i> L."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "383",
+            "name": "Fabales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "623QT",
+            "name": "Fabaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "9CKVF",
+            "name": "Genista",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2940025",
+          "name": "Genista L.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "formattedName": "<i>Genista</i> L."
+        },
+        "acceptedUsage": {
+          "key": "2940025",
+          "name": "Genista L.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "formattedName": "<i>Genista</i> L."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1370",
+            "name": "Fabales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "5386",
+            "name": "Fabaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2940025",
+            "name": "Genista",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 2940025,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 1370,
+    "familyKey": 5386,
+    "genusKey": 2940025,
+    "acceptedTaxonKey": 2940025,
+    "scientificName": "Genista L.",
+    "scientificNameAuthorship": "L.",
+    "acceptedScientificName": "Genista L.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Genista",
+    "taxonRank": "GENUS",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.5167,
+    "decimalLongitude": 36.2833,
+    "coordinatePrecision": 0.0166666667,
+    "coordinateUncertaintyInMeters": 25000.0,
+    "elevation": 1524.0,
+    "elevationAccuracy": 0.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "year": 1855,
+    "month": 6,
+    "day": 4,
+    "eventDate": "1855-06-04",
+    "startDayOfYear": 155,
+    "endDayOfYear": 155,
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_CONCEPT_ID_NOT_FOUND"
+    ],
+    "modified": "2012-09-25T12:23:58.000+00:00",
+    "lastInterpreted": "2026-11-20T01:59:49.273+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "3b8230e5-d7b6-4a64-839f-118be55c7a09"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "collectionKey": "7777d910-553a-45ac-b0e5-635261c1e992",
+    "isInCluster": false,
+    "recordedBy": "Kotschy, C.G.T.",
+    "preparations": "Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [
+      {
+        "type": "WIKIDATA",
+        "value": "http://www.wikidata.org/entity/Q113299"
+      }
+    ],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "OCEANIA",
+    "rightsHolder": "Royal Botanic Gardens Board",
+    "eventID": "7e6526b0-1abc-11e3-90a2-6c626d51f2da",
+    "habitat": "In sabulosis aquiloni obversis.",
+    "institutionID": "https://scientific-collections.gbif.org/institution/70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "dynamicProperties": "{miscellaneousNotes: Th. Kotschy Iter syriacum 1855. 'P.E. Gibbs in Notes Roy. Bot. Gard. Edinburgh 27(1): 40 (1966) cited this collection (E, TCD) as the type of G. libanotica despite the date on the labels being later than that of publication of the name (1849). However, in Fl. Turkey 3: 27 (1970), Gibbs cited a Bossier collection as the type.' - Annot. N.G. Karunajeewa 4 May 2010.}",
+    "gbifID": "2435784930",
+    "type": "PhysicalObject",
+    "catalogNumber": "MEL 2345346A",
+    "vernacularName": "Broom",
+    "institutionCode": "MEL",
+    "taxonConceptID": "https://id.biodiversity.org.au/node/apni/7231684",
+    "verbatimElevation": "5000 ft",
+    "reproductiveCondition": "flowers",
+    "identifier": "3b8230e5-d7b6-4a64-839f-118be55c7a09",
+    "recordNumber": "23",
+    "nomenclaturalCode": "ICN",
+    "http://unknown.org/crawl_attempt": "691",
+    "http://unknown.org/taxonRankID": "6000",
+    "verbatimSRS": "epsg:4326",
+    "locality": "Montis Garbi loco &apos;Berberis&apos;. Circa Zebdaine [Zabdin] prope Damascum [Damascus. Lat/long is for Zabdin.]",
+    "verbatimCoordinateSystem": "degrees decimal minutes",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "verbatimLocality": "Montis Garbi loco &apos;Berberis&apos;. Circa Zebdaine [Zabdin] prope Damascum [Damascus. Lat/long is for Zabdin.]",
+    "collectionCode": "MEL",
+    "occurrenceID": "3b8230e5-d7b6-4a64-839f-118be55c7a09",
+    "locationID": "bdc90e16-1abc-11e3-90a2-6c626d51f2da",
+    "occurrenceRemarks": "Th. Kotschy Iter syriacum 1855. &apos;P.E. Gibbs in Notes Roy. Bot. Gard. Edinburgh 27(1): 40 (1966) cited this collection (E, TCD) as the type of G. libanotica despite the date on the labels being later than that of publication of the name (1849). However, in Fl. Turkey 3: 27 (1970), Gibbs cited a Bossier collection as the type.&apos; - Annot. N.G. Karunajeewa 4 May 2010.",
+    "higherClassification": "Eukarya | Plantae | Viridaeplantae | Streptophyta | Embryophyta | Tracheophyta | Spermatophytina | Angiospermae | Magnoliopsida | Fabales | Fabaceae | Genista",
+    "collectionID": "https://scientific-collections.gbif.org/collection/7777d910-553a-45ac-b0e5-635261c1e992",
+    "identificationID": "41e99b3a-1abd-11e3-90a2-6c626d51f2da"
+  }
+}

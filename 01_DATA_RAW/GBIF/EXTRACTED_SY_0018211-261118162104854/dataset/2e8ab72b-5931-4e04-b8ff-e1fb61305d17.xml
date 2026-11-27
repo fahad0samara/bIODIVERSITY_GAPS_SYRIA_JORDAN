@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="2e8ab72b-5931-4e04-b8ff-e1fb61305d17"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/ngrz4b</alternateIdentifier>
+        <title>Royal Botanic Gardens, Kew - Fungarium Specimens</title>
+        <creator>
+            <organizationName>Royal Botanic Gardens, Kew</organizationName>
+            <electronicMailAddress>contact@kew.org</electronicMailAddress>
+            <onlineUrl>https://kew.org</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <organizationName>RBGK Fungarium Digital Collections Unit</organizationName>
+            <address>
+                <deliveryPoint>Fungarium &amp; Royal Botanic Gardens, Kew, Richmond, Surrey, TW9 3AE, UK</deliveryPoint>
+            </address>
+            <phone>+44 (0)208 332 5206</phone>
+            <electronicMailAddress>mycology[at]kew.org</electronicMailAddress>
+        </metadataProvider>
+        <pubDate>
+                2026-01-01
+        </pubDate>
+        <language>en</language>
+        <abstract>
+            <para>The Fungarium at the Royal Botanic Gardens, Kew contains the largest collection of dried fungi in the world. Together with the CABI collection [collection code IMI], it contains about 1.25 million specimens, including the British National Collections (ca. 300,000 specimens), approximately 50,000 types, and other specimens from over 240 countries on all seven continents. The collection was founded in 1879 with the donation of 20,000 specimens from the Rev. Miles J. Berkeley, and continues to grow. Many important historical specimens are maintained in the Fungarium, including specimens collected by Charles Darwin during his voyage on the H.M.S. Beagle. These collections remain the focus of much active collections-based research pursued by the Kew Mycology Team.</para>
+        </abstract>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://sftp.kew.org/pub/data-repositories/DwCA/Royal%20Botanic%20Gardens,%20Kew%20-%20Fungarium%20Specimens%20DwCA.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <organizationName>RBGK Fungarium Digital Collections Unit</organizationName>
+            <address>
+                <deliveryPoint>Fungarium &amp; Royal Botanic Gardens, Kew, Richmond, Surrey, TW9 3AE, UK</deliveryPoint>
+            </address>
+            <phone>+44 (0)208 332 5206</phone>
+            <electronicMailAddress>mycology[at]kew.org</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:13Z</dateStamp>
+                <citation>Royal Botanic Gardens, Kew (2026). Royal Botanic Gardens, Kew - Fungarium Specimens. Occurrence dataset https://doi.org/10.15468/ngrz4b accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

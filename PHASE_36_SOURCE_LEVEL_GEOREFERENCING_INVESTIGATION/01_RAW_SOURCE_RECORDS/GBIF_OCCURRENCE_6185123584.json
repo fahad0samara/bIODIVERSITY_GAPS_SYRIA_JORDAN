@@ -1,0 +1,383 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/6185123584",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:46.533702+00:00",
+  "data": {
+    "key": 6185123584,
+    "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+    "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "datasetCategory": [
+      "CitizenScience"
+    ],
+    "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+    "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "publishingCountry": "US",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-19T00:42:59.795+00:00",
+    "lastParsed": "2026-11-19T21:39:42.345+00:00",
+    "crawlId": 615,
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/625626418/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/625626418",
+          "http://purl.org/dc/terms/rightsHolder": "Ali Ali",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "625626418",
+          "http://purl.org/dc/terms/creator": "Ali Ali",
+          "http://purl.org/dc/terms/created": "2026-03-17T11:22:47-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/625626443/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/625626443",
+          "http://purl.org/dc/terms/rightsHolder": "Ali Ali",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "625626443",
+          "http://purl.org/dc/terms/creator": "Ali Ali",
+          "http://purl.org/dc/terms/created": "2026-03-17T11:22:50-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/625626476/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/625626476",
+          "http://purl.org/dc/terms/rightsHolder": "Ali Ali",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "625626476",
+          "http://purl.org/dc/terms/creator": "Ali Ali",
+          "http://purl.org/dc/terms/created": "2026-03-17T11:22:41-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/625627778/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/625627778",
+          "http://purl.org/dc/terms/rightsHolder": "Ali Ali",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "625627778",
+          "http://purl.org/dc/terms/creator": "Ali Ali",
+          "http://purl.org/dc/terms/created": "2026-03-17T11:23:04-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/625627792/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/625627792",
+          "http://purl.org/dc/terms/rightsHolder": "Ali Ali",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "625627792",
+          "http://purl.org/dc/terms/creator": "Ali Ali",
+          "http://purl.org/dc/terms/created": "2026-03-17T11:22:58-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "66JPY",
+          "name": "Anagyris foetida L.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "genericName": "Anagyris",
+          "specificEpithet": "foetida",
+          "formattedName": "<i>Anagyris</i> <i>foetida</i> L."
+        },
+        "acceptedUsage": {
+          "key": "66JPY",
+          "name": "Anagyris foetida L.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "genericName": "Anagyris",
+          "specificEpithet": "foetida",
+          "formattedName": "<i>Anagyris</i> <i>foetida</i> L."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "383",
+            "name": "Fabales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "623QT",
+            "name": "Fabaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "9CJRJ",
+            "name": "Anagyris",
+            "rank": "GENUS"
+          },
+          {
+            "key": "66JPY",
+            "name": "Anagyris foetida",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "LC",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2946427",
+          "name": "Anagyris foetida L.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "genericName": "Anagyris",
+          "specificEpithet": "foetida",
+          "formattedName": "<i>Anagyris</i> <i>foetida</i> L."
+        },
+        "acceptedUsage": {
+          "key": "2946427",
+          "name": "Anagyris foetida L.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "L.",
+          "genericName": "Anagyris",
+          "specificEpithet": "foetida",
+          "formattedName": "<i>Anagyris</i> <i>foetida</i> L."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1370",
+            "name": "Fabales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "5386",
+            "name": "Fabaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2946426",
+            "name": "Anagyris",
+            "rank": "GENUS"
+          },
+          {
+            "key": "2946427",
+            "name": "Anagyris foetida",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "LC",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 2946427,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 1370,
+    "familyKey": 5386,
+    "genusKey": 2946426,
+    "speciesKey": 2946427,
+    "acceptedTaxonKey": 2946427,
+    "scientificName": "Anagyris foetida L.",
+    "scientificNameAuthorship": "L.",
+    "acceptedScientificName": "Anagyris foetida L.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Fabales",
+    "family": "Fabaceae",
+    "genus": "Anagyris",
+    "species": "Anagyris foetida",
+    "genericName": "Anagyris",
+    "specificEpithet": "foetida",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "LC",
+    "dateIdentified": "2026-03-17T08:42:16",
+    "decimalLatitude": 34.7061,
+    "decimalLongitude": 36.117588,
+    "coordinateUncertaintyInMeters": 28790.0,
+    "continent": "ASIA",
+    "stateProvince": "Tartus",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.14_1",
+        "name": "Tartus"
+      },
+      "level2": {
+        "gid": "SYR.14.4_1",
+        "name": "Safita"
+      }
+    },
+    "year": 2026,
+    "month": 3,
+    "day": 17,
+    "eventDate": "2026-03-17T11:22:50",
+    "startDayOfYear": 76,
+    "endDayOfYear": 76,
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_ID_NOT_FOUND"
+    ],
+    "modified": "2026-03-17T11:13:57.000+00:00",
+    "lastInterpreted": "2026-11-19T21:39:42.345+00:00",
+    "references": "https://www.inaturalist.org/observations/343446965",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "343446965"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/625626418",
+        "created": "2026-03-17T18:22:47.000+00:00",
+        "creator": "Ali Ali",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ali Ali",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/625626418/original.jpg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/625626443",
+        "created": "2026-03-17T18:22:50.000+00:00",
+        "creator": "Ali Ali",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ali Ali",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/625626443/original.jpg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/625626476",
+        "created": "2026-03-17T18:22:41.000+00:00",
+        "creator": "Ali Ali",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ali Ali",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/625626476/original.jpg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/625627778",
+        "created": "2026-03-17T18:23:04.000+00:00",
+        "creator": "Ali Ali",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ali Ali",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/625627778/original.jpg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/625627792",
+        "created": "2026-03-17T18:22:58.000+00:00",
+        "creator": "Ali Ali",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ali Ali",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/625627792/original.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetName": "iNaturalist research-grade observations",
+    "recordedBy": "Ali Ali",
+    "identifiedBy": "Ali Ali",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "rightsHolder": "Ali Ali",
+    "identifier": "343446965",
+    "informationWithheld": "Coordinate uncertainty increased to 28790m at the request of the observer",
+    "http://unknown.org/nick": "ali__ali",
+    "verbatimEventDate": "2026-03-17 11:22:50",
+    "http://unknown.org/crawl_attempt": "616",
+    "dynamicProperties": "{\"leaves\":\"green leaves\"}",
+    "http://unknown.org/status": "not_reviewed",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Observations",
+    "verbatimLocality": "Syria",
+    "gbifID": "6185123584",
+    "occurrenceID": "https://www.inaturalist.org/observations/343446965",
+    "taxonID": "183315",
+    "http://unknown.org/captive_cultivated": "wild",
+    "catalogNumber": "343446965",
+    "institutionCode": "iNaturalist",
+    "eventTime": "11:22:50+03:00",
+    "reproductiveCondition": "no flowers or fruits",
+    "identificationID": "775095629"
+  }
+}

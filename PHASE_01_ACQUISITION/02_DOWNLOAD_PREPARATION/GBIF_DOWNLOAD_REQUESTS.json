@@ -1,0 +1,13 @@
+{
+  "submitted_utc": "2026-11-26T05:08:00.541699+00:00",
+  "format": "DWCA",
+  "scope": "All taxa; all occurrence records (coordinate and non-coordinate records retained)",
+  "requests": [
+    {
+      "country": "SY",
+      "name": "Syria",
+      "http_status": 401,
+      "error": ""
+    }
+  ]
+}

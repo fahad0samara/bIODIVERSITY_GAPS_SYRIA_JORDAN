@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="66710da6-058b-423f-ad8b-712a66ae63ec"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.5852/ejt.2018.481</alternateIdentifier>
+        <alternateIdentifier>22177</alternateIdentifier>
+        <alternateIdentifier>66710da6-058b-423f-ad8b-712a66ae63ec</alternateIdentifier>
+        <alternateIdentifier>10.15468/fdktmy</alternateIdentifier>
+        <alternateIdentifier>DED86A3A-76F3-499A-A655-3B9B2A5EF345</alternateIdentifier>
+        <alternateIdentifier>FFD856686D313A6DFF9FFFFCBC72FFB1</alternateIdentifier>
+        <title>Contribution to the knowledge of the Clytrini of the Eastern Mediterranean, the Near East and the Arabian Peninsula, with descriptions of four new species (Coleoptera: Chrysomelidae: Cryptocephalinae)</title>
+        <creator>
+            <individualName>
+                <givenName>Jan</givenName>
+                <surName>Bezděk</surName>
+            </individualName>
+            <electronicMailAddress>bezdek@mendelu.cz</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>valdenar</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <pubDate>
+                2018-12-04
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Bezděk, Jan (2018): Contribution to the knowledge of the Clytrini of the Eastern Mediterranean, the Near East and the Arabian Peninsula, with descriptions of four new species (Coleoptera: Chrysomelidae: Cryptocephalinae). European Journal of Taxonomy 481: 1-37, DOI: 10.5852/ejt.2018.481</para><para>Abstract. Four new species of the tribe Clytrini Kirby, 1837, Labidostomis bcharrensis sp. nov. (Lebanon), Tituboea friedmani sp. nov. (Israel), Tituboea harteni sp. nov. (United Arab Emirates) and Tituboea radeki sp. nov. (Yemen, Oman), and the formerly unknown females of Labidostomis damavandensis Rapilly, 1984 and Saudiclytra wittmeri Medvedev, 1979 are described. The following new synonyms are proposed: Coptocephala coptocephaloides (Lacordaire, 1848) &amp;#61; Coptocephala furthi Medvedev, 1992 syn. nov., Labidostomis rufa (Waltl, 1838) &amp;#61; Labidostomis rufa (Lacordaire, 1848) syn. nov., Tituboea olivieri (Lacordaire, 1848) &amp;#61; Tituboea femoralis Medvedev, 1962 syn. nov., Saudiclytra wittmeri (Medvedev, 1979) &amp;#61; Saudiclytra spinifemorata Medvedev, El Torkey &amp; Al Dhafer, 2014 syn. nov. A neotype is designated for Clythra (Tituboea) olivieri Lacordaire, 1848. Tituboea decemguttata Walker, 1871 is considered as nomen dubium. The variability of the elytral pattern of Afrophthalma arabica (Bryant, 1957) is delimited. New country records and comments on distribution of Clytrini species from the eastern Mediterranean, the Near East and the Arabian Peninsula are presented.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Arabian Peninsula</keyword>
+            <keyword>new synonymy</keyword>
+            <keyword>Mediterranean</keyword>
+            <keyword>taxonomy</keyword>
+            <keyword>Near East</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/FFD856686D313A6DFF9FFFFCBC72FFB1</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/FFD856686D313A6DFF9FFFFCBC72FFB1.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:59Z</dateStamp>
+                <citation>Bezděk J, valdenar (2018). Contribution to the knowledge of the Clytrini of the Eastern Mediterranean, the Near East and the Arabian Peninsula, with descriptions of four new species (Coleoptera: Chrysomelidae: Cryptocephalinae). European Journal of Taxonomy. Checklist dataset https://doi.org/10.5852/ejt.2018.481 accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

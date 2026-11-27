@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="4af4947a-c9d6-42ed-9af0-5c51ac265f51"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.5281/zenodo.3754300</alternateIdentifier>
+        <alternateIdentifier>22970</alternateIdentifier>
+        <alternateIdentifier>10.15468/7qx8c3</alternateIdentifier>
+        <alternateIdentifier>4af4947a-c9d6-42ed-9af0-5c51ac265f51</alternateIdentifier>
+        <alternateIdentifier>FFAEFF8DFFEEFFE1377BF250FFAAFF8D</alternateIdentifier>
+        <title>Revision der westpaläarktischen Arten der Gattungen Oligota MANNERHEƗM, 1830 und Holobus SOLƗER, 1849 (Coleoptera, Staphylinidae, Aleocharinae, Hypocyphtini)</title>
+        <creator>
+            <individualName>
+                <givenName>Andreas</givenName>
+                <surName>Kapp</surName>
+            </individualName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>valdenar</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <pubDate>
+                2019-07-26
+        </pubDate>
+        <language>GERMAN</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Kapp, Andreas (2019): Revision der westpaläarktischen Arten der Gattungen Oligota MANNERHEƗM, 1830 und Holobus SOLƗER, 1849 (Coleoptera, Staphylinidae, Aleocharinae, Hypocyphtini). Linzer biologische Beiträge 51 (1): 587-698, DOI: 10.5281/zenodo.3754300</para>
+        </abstract>
+        <keywordSet>
+            <keyword>new species</keyword>
+            <keyword>Aleocharinae</keyword>
+            <keyword>Staphylinidae</keyword>
+            <keyword>Coleoptera</keyword>
+            <keyword>biogeography</keyword>
+            <keyword>Holobus</keyword>
+            <keyword>intraspecific variation</keyword>
+            <keyword>taxonomy</keyword>
+            <keyword>key to species</keyword>
+            <keyword>Oligota</keyword>
+            <keyword>ecology</keyword>
+            <keyword>West Palearctic region</keyword>
+            <keyword>lectotype designations</keyword>
+            <keyword>new synonymies</keyword>
+            <keyword>distribution maps</keyword>
+            <keyword>Hypocyphtini</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/FFAEFF8DFFEEFFE1377BF250FFAAFF8D</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/FFAEFF8DFFEEFFE1377BF250FFAAFF8D.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:34Z</dateStamp>
+                <citation>Kapp A, valdenar (2019). Revision der westpaläarktischen Arten der Gattungen Oligota MANNERHEƗM, 1830 und Holobus SOLƗER, 1849 (Coleoptera, Staphylinidae, Aleocharinae, Hypocyphtini). Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.5281/zenodo.3754300 accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

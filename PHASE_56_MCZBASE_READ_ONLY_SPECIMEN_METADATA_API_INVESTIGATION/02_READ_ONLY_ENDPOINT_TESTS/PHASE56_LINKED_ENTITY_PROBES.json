@@ -1,0 +1,1620 @@
+[
+  {
+    "name": "AGENT_BY_ID",
+    "url": "https://mczbase.mcz.harvard.edu/agents/component/search.cfc",
+    "params": {
+      "method": "getAgents",
+      "agent_id": "24172",
+      "returnformat": "json"
+    },
+    "status": 200,
+    "final_url": "https://mczbase.mcz.harvard.edu/agents/component/search.cfc?method=getAgents&agent_id=24172&returnformat=json",
+    "bytes": 592,
+    "content_type": "text/html;charset=UTF-8",
+    "sha256": "72784d2e8277f42601ba1261024f2e0975d8cf474e60f08285738dd0492a7ac5",
+    "saved_file": "02_READ_ONLY_ENDPOINT_TESTS\\AGENT_BY_ID.json",
+    "parsed": [
+      {
+        "initials": "",
+        "married": "",
+        "last_plus_initials": "",
+        "collections_scope": "Mala (50); Ent (19)",
+        "agent_id": 24172,
+        "maiden": "",
+        "agent_name": "Keith Christianson",
+        "author": "",
+        "last_name": "Christianson",
+        "initials_plus_last": "K. Christianson",
+        "second_author": "",
+        "first_name": "Keith",
+        "abbreviation": "",
+        "id_link": "<a href='/agents/Agent.cfm?agent_id24172' target='_blank'>Keith Christianson *</a>",
+        "acronym": "",
+        "agentguid": "",
+        "preferred": "Keith Christianson",
+        "aka": "",
+        "birth_date": "",
+        "death_date": "",
+        "middle_name": "",
+        "suffix": "",
+        "agent_type": "person",
+        "expanded": "",
+        "full": "",
+        "prefix": "",
+        "edited": "*"
+      }
+    ]
+  },
+  {
+    "name": "AGENT_NAME_CHRISTIANSON",
+    "url": "https://mczbase.mcz.harvard.edu/agents/component/search.cfc",
+    "params": {
+      "method": "getAgents",
+      "last_name": "Christianson",
+      "returnformat": "json"
+    },
+    "status": 200,
+    "final_url": "https://mczbase.mcz.harvard.edu/agents/component/search.cfc?method=getAgents&last_name=Christianson&returnformat=json",
+    "bytes": 1818,
+    "content_type": "text/html;charset=UTF-8",
+    "sha256": "b126ee2c403e394c130a1166418f794d95f31629119c0c8decd0ef4b4f21d0ce",
+    "saved_file": "02_READ_ONLY_ENDPOINT_TESTS\\AGENT_NAME_CHRISTIANSON.json",
+    "parsed": [
+      {
+        "initials": "",
+        "married": "",
+        "last_plus_initials": "",
+        "collections_scope": "Mala (1)",
+        "agent_id": 41828,
+        "maiden": "",
+        "agent_name": "K. Christianson",
+        "author": "",
+        "last_name": "Christianson",
+        "initials_plus_last": "",
+        "second_author": "",
+        "first_name": "K.",
+        "abbreviation": "",
+        "id_link": "<a href='/agents/Agent.cfm?agent_id41828' target='_blank'>K. Christianson </a>",
+        "acronym": "",
+        "agentguid": "",
+        "preferred": "K. Christianson",
+        "aka": "Chiristianson, K.",
+        "birth_date": "",
+        "death_date": "",
+        "middle_name": "",
+        "suffix": "",
+        "agent_type": "person",
+        "expanded": "",
+        "full": "",
+        "prefix": "",
+        "edited": ""
+      },
+      {
+        "initials": "",
+        "married": "",
+        "last_plus_initials": "",
+        "collections_scope": "Mala (50); Ent (19)",
+        "agent_id": 24172,
+        "maiden": "",
+        "agent_name": "Keith Christianson",
+        "author": "",
+        "last_name": "Christianson",
+        "initials_plus_last": "K. Christianson",
+        "second_author": "",
+        "first_name": "Keith",
+        "abbreviation": "",
+        "id_link": "<a href='/agents/Agent.cfm?agent_id24172' target='_blank'>Keith Christianson *</a>",
+        "acronym": "",
+        "agentguid": "",
+        "preferred": "Keith Christianson",
+        "aka": "",
+        "birth_date": "",
+        "death_date": "",
+        "middle_name": "",
+        "suffix": "",
+        "agent_type": "person",
+        "expanded": "",
+        "full": "",
+        "prefix": "",
+        "edited": "*"
+      },
+      {
+        "initials": "",
+        "married": "",
+        "last_plus_initials": "",
+        "collections_scope": "IZ (1)",
+        "agent_id": 82504,
+        "maiden": "",
+        "agent_name": "R.E. Ryckman, C.P. Christianson, D. Spence",
+        "author": "",
+        "last_name": "R.E. Ryckman, C.P. Christianson, D. Spence",
+        "initials_plus_last": "",
+        "second_author": "",
+        "first_name": "",
+        "abbreviation": "",
+        "id_link": "<a href='/agents/Agent.cfm?agent_id82504' target='_blank'>R.E. Ryckman, C.P. Christianson, D. Spence </a>",
+        "acronym": "",
+        "agentguid": "",
+        "preferred": "R.E. Ryckman, C.P. Christianson, D. Spence",
+        "aka": "",
+        "birth_date": "",
+        "death_date": "",
+        "middle_name": "",
+        "suffix": "",
+        "agent_type": "person",
+        "expanded": "",
+        "full": "",
+        "prefix": "",
+        "edited": ""
+      }
+    ]
+  },
+  {
+    "name": "AGENT_NAME_CHRISTIANSEN",
+    "url": "https://mczbase.mcz.harvard.edu/agents/component/search.cfc",
+    "params": {
+      "method": "getAgents",
+      "last_name": "Christiansen",
+      "returnformat": "json"
+    },
+    "status": 200,
+    "final_url": "https://mczbase.mcz.harvard.edu/agents/component/search.cfc?method=getAgents&last_name=Christiansen&returnformat=json",
+    "bytes": 4001,
+    "content_type": "text/html;charset=UTF-8",
+    "sha256": "c0bd069413dc491810af0b759acffccb853066940e58d7d56af99734934e5573",
+    "saved_file": "02_READ_ONLY_ENDPOINT_TESTS\\AGENT_NAME_CHRISTIANSEN.json",
+    "parsed": [
+      {
+        "initials": "",
+        "married": "",
+        "last_plus_initials": "",
+        "collections_scope": "Herp (14)",
+        "agent_id": 3041,
+        "maiden": "",
+        "agent_name": "A. Christiansen",
+        "author": "",
+        "last_name": "Christiansen",
+        "initials_plus_last": "",
+        "second_author": "",
+        "first_name": "A.",
+        "abbreviation": "",
+        "id_link": "<a href='/agents/Agent.cfm?agent_id3041' target='_blank'>A. Christiansen </a>",
+        "acronym": "",
+        "agentguid": "",
+        "preferred": "A. Christiansen",
+        "aka": "",
+        "birth_date": "",
+        "death_date": "",
+        "middle_name": "",
+        "suffix": "",
+        "agent_type": "person",
+        "expanded": "",
+        "full": "",
+        "prefix": "",
+        "edited": ""
+      },
+      {
+        "initials": "",
+        "married": "",
+        "last_plus_initials": "",
+        "collections_scope": "IZ (1)",
+        "agent_id": 90678,
+        "maiden": "",
+        "agent_name": "C. Christiansen",
+        "author": "",
+        "last_name": "Christiansen",
+        "initials_plus_last": "",
+        "second_author": "",
+        "first_name": "C.",
+        "abbreviation": "",
+        "id_link": "<a href='/agents/Agent.cfm?agent_id90678' target='_blank'>C. Christiansen </a>",
+        "acronym": "",
+        "agentguid": "",
+        "preferred": "C. Christiansen",
+        "aka": "",
+        "birth_date": "",
+        "death_date": "",
+        "middle_name": "",
+        "suffix": "",
+        "agent_type": "person",
+        "expanded": "",
+        "full": "",
+        "prefix": "",
+        "edited": ""
+      },
+      {
+        "initials": "",
+        "married": "",
+        "last_plus_initials": "",
+        "collections_scope": "Ent (2)",
+        "agent_id": 112294,
+        "maiden": "",
+        "agent_name": "Christiansen",
+        "author": "",
+        "last_name": "Christiansen",
+        "initials_plus_last": "",
+        "second_author": "",
+        "first_name": "",
+        "abbreviation": "",
+        "id_link": "<a href='/agents/Agent.cfm?agent_id112294' target='_blank'>Christiansen </a>",
+        "acronym": "",
+        "agentguid": "",
+        "preferred": "Christiansen",
+        "aka": "",
+        "birth_date": "",
+        "death_date": "",
+        "middle_name": "",
+        "suffix": "",
+        "agent_type": "person",
+        "expanded": "",
+        "full": "",
+        "prefix": "",
+        "edited": ""
+      },
+      {
+        "initials": "",
+        "married": "",
+        "last_plus_initials": "",
+        "collections_scope": "",
+        "agent_id": 123510,
+        "maiden": "",
+        "agent_name": "Grant Christiansen",
+        "author": "",
+        "last_name": "Christiansen",
+        "initials_plus_last": "",
+        "second_author": "",
+        "first_name": "Grant",
+        "abbreviation": "",
+        "id_link": "<a href='/agents/Agent.cfm?agent_id123510' target='_blank'>Grant Christiansen *</a>",
+        "acronym": "",
+        "agentguid": "",
+        "preferred": "Grant Christiansen",
+        "aka": "",
+        "birth_date": "",
+        "death_date": "",
+        "middle_name": "",
+        "suffix": "",
+        "agent_type": "person",
+        "expanded": "",
+        "full": "",
+        "prefix": "",
+        "edited": "*"
+      },
+      {
+        "initials": "",
+        "married": "",
+        "last_plus_initials": "",
+        "collections_scope": "Mala (4); Ent (130); Ich (1); IZ (40)",
+        "agent_id": 53750,
+        "maiden": "",
+        "agent_name": "Kenneth A. Christiansen",
+        "author": "Christiansen, K.",
+        "last_name": "Christiansen",
+        "initials_plus_last": "K. Christiansen",
+        "second_author": "K. Christiansen",
+        "first_name": "Kenneth",
+        "abbreviation": "",
+        "id_link": "<a href='/agents/Agent.cfm?agent_id53750' target='_blank'>Kenneth A. Christiansen *</a>",
+        "acronym": "",
+        "agentguid": "",
+        "preferred": "Kenneth A. Christiansen",
+        "aka": "Dr. Kenneth Christiansen",
+        "birth_date": "",
+        "death_date": "",
+        "middle_name": "A.",
+        "suffix": "",
+        "agent_type": "person",
+        "expanded": "",
+        "full": "",
+        "prefix": "Dr.",
+        "edited": "*"
+      },
+      {
+        "initials": "",
+        "married": "",
+        "last_plus_initials": "",
+        "collections_scope": "Mamm (1)",
+        "agent_id": 21545,
+        "maiden": "",
+        "agent_name": "Otto Christiansen",
+        "author": "",
+        "last_name": "Christiansen",
+        "initials_plus_last": "",
+        "second_author": "",
+        "first_name": "Otto",
+        "abbreviation": "",
+        "id_link": "<a href='/agents/Agent.cfm?agent_id21545' target='_blank'>Otto Christiansen </a>",
+        "acronym": "",
+        "agentguid": "",
+        "preferred": "Otto Christiansen",
+        "aka": "",
+        "birth_date": "",
+        "death_date": "",
+        "middle_name": "",
+        "suffix": "",
+        "agent_type": "person",
+        "expanded": "",
+        "full": "",
+        "prefix": "",
+        "edited": ""
+      },
+      {
+        "initials": "",
+        "married": "",
+        "last_plus_initials": "",
+        "collections_scope": "Ent (3)",
+        "agent_id": 103173,
+        "maiden": "",
+        "agent_name": "Tim Christiansen",
+        "author": "",
+        "last_name": "Christiansen",
+        "initials_plus_last": "",
+        "second_author": "",
+        "first_name": "Tim",
+        "abbreviation": "",
+        "id_link": "<a href='/agents/Agent.cfm?agent_id103173' target='_blank'>Tim Christiansen </a>",
+        "acronym": "",
+        "agentguid": "",
+        "preferred": "Tim Christiansen",
+        "aka": "",
+        "birth_date": "",
+        "death_date": "",
+        "middle_name": "",
+        "suffix": "",
+        "agent_type": "person",
+        "expanded": "",
+        "full": "",
+        "prefix": "",
+        "edited": ""
+      }
+    ]
+  },
+  {
+    "name": "AGENT_KENNETH_CHRISTIANSEN",
+    "url": "https://mczbase.mcz.harvard.edu/agents/component/search.cfc",
+    "params": {
+      "method": "getAgents",
+      "first_name": "Kenneth",
+      "last_name": "Christiansen",
+      "returnformat": "json"
+    },
+    "status": 200,
+    "final_url": "https://mczbase.mcz.harvard.edu/agents/component/search.cfc?method=getAgents&first_name=Kenneth&last_name=Christiansen&returnformat=json",
+    "bytes": 687,
+    "content_type": "text/html;charset=UTF-8",
+    "sha256": "a25361d77a7b637f576fd911479c6caa2d504042d58808273e1f7d0f2ccdb3ec",
+    "saved_file": "02_READ_ONLY_ENDPOINT_TESTS\\AGENT_KENNETH_CHRISTIANSEN.json",
+    "parsed": [
+      {
+        "initials": "",
+        "married": "",
+        "last_plus_initials": "",
+        "collections_scope": "Mala (4); Ent (130); Ich (1); IZ (40)",
+        "agent_id": 53750,
+        "maiden": "",
+        "agent_name": "Kenneth A. Christiansen",
+        "author": "Christiansen, K.",
+        "last_name": "Christiansen",
+        "initials_plus_last": "K. Christiansen",
+        "second_author": "K. Christiansen",
+        "first_name": "Kenneth",
+        "abbreviation": "",
+        "id_link": "<a href='/agents/Agent.cfm?agent_id53750' target='_blank'>Kenneth A. Christiansen *</a>",
+        "acronym": "",
+        "agentguid": "",
+        "preferred": "Kenneth A. Christiansen",
+        "aka": "Dr. Kenneth Christiansen",
+        "birth_date": "",
+        "death_date": "",
+        "middle_name": "A.",
+        "suffix": "",
+        "agent_type": "person",
+        "expanded": "",
+        "full": "",
+        "prefix": "Dr.",
+        "edited": "*"
+      }
+    ]
+  },
+  {
+    "name": "AGENT_ANY_CHRISTIANSEN",
+    "url": "https://mczbase.mcz.harvard.edu/agents/component/search.cfc",
+    "params": {
+      "method": "getAgents",
+      "anyName": "Christiansen",
+      "returnformat": "json"
+    },
+    "status": 200,
+    "final_url": "https://mczbase.mcz.harvard.edu/agents/component/search.cfc?method=getAgents&anyName=Christiansen&returnformat=json",
+    "bytes": 4001,
+    "content_type": "text/html;charset=UTF-8",
+    "sha256": "c0bd069413dc491810af0b759acffccb853066940e58d7d56af99734934e5573",
+    "saved_file": "02_READ_ONLY_ENDPOINT_TESTS\\AGENT_ANY_CHRISTIANSEN.json",
+    "parsed": [
+      {
+        "initials": "",
+        "married": "",
+        "last_plus_initials": "",
+        "collections_scope": "Herp (14)",
+        "agent_id": 3041,
+        "maiden": "",
+        "agent_name": "A. Christiansen",
+        "author": "",
+        "last_name": "Christiansen",
+        "initials_plus_last": "",
+        "second_author": "",
+        "first_name": "A.",
+        "abbreviation": "",
+        "id_link": "<a href='/agents/Agent.cfm?agent_id3041' target='_blank'>A. Christiansen </a>",
+        "acronym": "",
+        "agentguid": "",
+        "preferred": "A. Christiansen",
+        "aka": "",
+        "birth_date": "",
+        "death_date": "",
+        "middle_name": "",
+        "suffix": "",
+        "agent_type": "person",
+        "expanded": "",
+        "full": "",
+        "prefix": "",
+        "edited": ""
+      },
+      {
+        "initials": "",
+        "married": "",
+        "last_plus_initials": "",
+        "collections_scope": "IZ (1)",
+        "agent_id": 90678,
+        "maiden": "",
+        "agent_name": "C. Christiansen",
+        "author": "",
+        "last_name": "Christiansen",
+        "initials_plus_last": "",
+        "second_author": "",
+        "first_name": "C.",
+        "abbreviation": "",
+        "id_link": "<a href='/agents/Agent.cfm?agent_id90678' target='_blank'>C. Christiansen </a>",
+        "acronym": "",
+        "agentguid": "",
+        "preferred": "C. Christiansen",
+        "aka": "",
+        "birth_date": "",
+        "death_date": "",
+        "middle_name": "",
+        "suffix": "",
+        "agent_type": "person",
+        "expanded": "",
+        "full": "",
+        "prefix": "",
+        "edited": ""
+      },
+      {
+        "initials": "",
+        "married": "",
+        "last_plus_initials": "",
+        "collections_scope": "Ent (2)",
+        "agent_id": 112294,
+        "maiden": "",
+        "agent_name": "Christiansen",
+        "author": "",
+        "last_name": "Christiansen",
+        "initials_plus_last": "",
+        "second_author": "",
+        "first_name": "",
+        "abbreviation": "",
+        "id_link": "<a href='/agents/Agent.cfm?agent_id112294' target='_blank'>Christiansen </a>",
+        "acronym": "",
+        "agentguid": "",
+        "preferred": "Christiansen",
+        "aka": "",
+        "birth_date": "",
+        "death_date": "",
+        "middle_name": "",
+        "suffix": "",
+        "agent_type": "person",
+        "expanded": "",
+        "full": "",
+        "prefix": "",
+        "edited": ""
+      },
+      {
+        "initials": "",
+        "married": "",
+        "last_plus_initials": "",
+        "collections_scope": "",
+        "agent_id": 123510,
+        "maiden": "",
+        "agent_name": "Grant Christiansen",
+        "author": "",
+        "last_name": "Christiansen",
+        "initials_plus_last": "",
+        "second_author": "",
+        "first_name": "Grant",
+        "abbreviation": "",
+        "id_link": "<a href='/agents/Agent.cfm?agent_id123510' target='_blank'>Grant Christiansen *</a>",
+        "acronym": "",
+        "agentguid": "",
+        "preferred": "Grant Christiansen",
+        "aka": "",
+        "birth_date": "",
+        "death_date": "",
+        "middle_name": "",
+        "suffix": "",
+        "agent_type": "person",
+        "expanded": "",
+        "full": "",
+        "prefix": "",
+        "edited": "*"
+      },
+      {
+        "initials": "",
+        "married": "",
+        "last_plus_initials": "",
+        "collections_scope": "Mala (4); Ent (130); Ich (1); IZ (40)",
+        "agent_id": 53750,
+        "maiden": "",
+        "agent_name": "Kenneth A. Christiansen",
+        "author": "Christiansen, K.",
+        "last_name": "Christiansen",
+        "initials_plus_last": "K. Christiansen",
+        "second_author": "K. Christiansen",
+        "first_name": "Kenneth",
+        "abbreviation": "",
+        "id_link": "<a href='/agents/Agent.cfm?agent_id53750' target='_blank'>Kenneth A. Christiansen *</a>",
+        "acronym": "",
+        "agentguid": "",
+        "preferred": "Kenneth A. Christiansen",
+        "aka": "Dr. Kenneth Christiansen",
+        "birth_date": "",
+        "death_date": "",
+        "middle_name": "A.",
+        "suffix": "",
+        "agent_type": "person",
+        "expanded": "",
+        "full": "",
+        "prefix": "Dr.",
+        "edited": "*"
+      },
+      {
+        "initials": "",
+        "married": "",
+        "last_plus_initials": "",
+        "collections_scope": "Mamm (1)",
+        "agent_id": 21545,
+        "maiden": "",
+        "agent_name": "Otto Christiansen",
+        "author": "",
+        "last_name": "Christiansen",
+        "initials_plus_last": "",
+        "second_author": "",
+        "first_name": "Otto",
+        "abbreviation": "",
+        "id_link": "<a href='/agents/Agent.cfm?agent_id21545' target='_blank'>Otto Christiansen </a>",
+        "acronym": "",
+        "agentguid": "",
+        "preferred": "Otto Christiansen",
+        "aka": "",
+        "birth_date": "",
+        "death_date": "",
+        "middle_name": "",
+        "suffix": "",
+        "agent_type": "person",
+        "expanded": "",
+        "full": "",
+        "prefix": "",
+        "edited": ""
+      },
+      {
+        "initials": "",
+        "married": "",
+        "last_plus_initials": "",
+        "collections_scope": "Ent (3)",
+        "agent_id": 103173,
+        "maiden": "",
+        "agent_name": "Tim Christiansen",
+        "author": "",
+        "last_name": "Christiansen",
+        "initials_plus_last": "",
+        "second_author": "",
+        "first_name": "Tim",
+        "abbreviation": "",
+        "id_link": "<a href='/agents/Agent.cfm?agent_id103173' target='_blank'>Tim Christiansen </a>",
+        "acronym": "",
+        "agentguid": "",
+        "preferred": "Tim Christiansen",
+        "aka": "",
+        "birth_date": "",
+        "death_date": "",
+        "middle_name": "",
+        "suffix": "",
+        "agent_type": "person",
+        "expanded": "",
+        "full": "",
+        "prefix": "",
+        "edited": ""
+      }
+    ]
+  },
+  {
+    "name": "EVENT_SPECIMEN_SEARCH",
+    "url": "https://mczbase.mcz.harvard.edu/Specimens.cfm",
+    "params": {
+      "execute": "true",
+      "builderMaxRows": "1",
+      "action": "builderSearch",
+      "nestdepth1": "0",
+      "field1": "CATALOGED_ITEM:CATALOGED ITEM_COLLECTING_EVENT_ID",
+      "searchText1": "Bahr Ataibe 1700-01-01 / 2013-12-31 (1590239)",
+      "searchId1": "1590239"
+    },
+    "status": 200,
+    "final_url": "https://mczbase.mcz.harvard.edu/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED+ITEM_COLLECTING_EVENT_ID&searchText1=Bahr+Ataibe+1700-01-01+%2F+2013-12-31+%281590239%29&searchId1=1590239",
+    "bytes": 481125,
+    "content_type": "text/html;charset=UTF-8",
+    "sha256": "343dd45c8ab6c2e90c1e3f982d7e94d9133e727600d2079ed429b96ad827fd61",
+    "saved_file": "02_READ_ONLY_ENDPOINT_TESTS\\EVENT_SPECIMEN_SEARCH.html",
+    "title": "Search Specimens | Build Parameters | MCZbase",
+    "text": "Search Specimens | Build Parameters | MCZbase Skip to main content Harvard University HARVARD.EDU Museum of Comparative Zoology MCZ BASE :The Database of the Zoological Collections MCZbase requires Javascript to function. Username: Password: Minimal Specimen Search Browse Data About MCZbase Citing MCZbase Search Specimens Specimens (old) Taxonomy Media Media (old) Places Agents Publications Projects Browse Browse Specimens Featured Collections Holdings Help About MCZbase Citing MCZbase Controlled Vocabularies Specimen Search Builder Help Holdings API Username: Password: Find Specimen Records 2491240 records Tab into search form Show Help Hide Help Basic Search Keyword Search Search Builder Identifiers Collection Catalog Number Example: 1,1-4,A-1,R1-4 Other ID Type Other ID Numbers Enter other ID numbers separated by commas (not spaces); use a dash for ranges, or \"=\" for an exact match. Example: 10,20–30,=BT-782 or Other ID Type Other ID Numbers Enter other ID numbers separated by commas (no spaces); use a dash for ranges, or \"=\" for an exact match. Example: 10,20–30,=BT-782 Taxonomy show more Any Taxonomic Element Search Any Id Current Id Only Scientific Name Authorship Type Status/Citation (↓) show more Phylum (↓) Class Order Family Genus Specific Name Determiner Cited In Nature of ID ID based on geography (2575) ID based on molecular data (3595) ID to species group (40) curatorial ID (9164) erroneous citation (152) erroneous on label (991) expert ID (751576) field ID (15435) legacy (354247) migration (1614717) non-expert ID (8601) revised taxonomy (98882) sp. based on geog. (214) ssp. based on geog. (4553) type ID (93439) ID Remarks Common Name Geography show more Any Geography (keywords) Higher Geography Specific Locality show more Continent/Ocean Country State/Province County/Shire/Parish Ocean Region Ocean Sub-Region Sea (↓) Island Group Island Land Feature Water Feature Geological Attribute Georeference Verification (↓) Miniumum Depth (m) Maximum Depth (m) Miniumum Elevation (m) Maximum Elevation (m) Coll. Event show more Collector Collecting Source (↓) open pick list Date Collected Example: yyyy-mm-dd/yyyy-mm-dd Verbatim Date show more Date Began Example: yyyy-mm-dd/yyyy-mm-dd Date Ended Example: yyyy-mm-dd/yyyy-mm-dd Verbatim Locality Specimen show more Part Name Preserve Method (↓) Has Relationship (Any) (↓) Media Type (Any) (↓) show more Collection Object Remarks Part Remarks Preparator Lot Count Disposition (↓) Disposition Remarks Part Attribute Type (Any) (↓) Part Attribute Value (Any) Part Attribute Units (Any) (↓) Part Attribute Remarks (Any) Condition General Keyword Search Date Entered Enter the begin and end date for the collection of the object. Enter one date if they are the same date. Example: yyyy-mm-dd/yyyy-mm-dd. Entered By Last Updated on Enter the begin and end date for the last update of the specimen. Enter one date if they are the same date. Example: yyyy-mm-dd/yyyy-mm-dd. Last Updated By Named Group (Any) Search Reset New Search Results: Grid Select: Text Single Cell Single Row Multiple Rows (click, drag, release) Multiple Cells (click, drag, release) Limit to Collection(s) Keyword(s) Keyword search button - click to search MCZbase Search Reset New Search Results: Grid Select: Text Single Cell Single Row Multiple Rows (click, drag, release) Multiple Cells (click, drag, release) Add ( ( (( ((( (((( ((((( Search Field Attribute Determination Method (Attributes:ATTRIBUTES) method by which the attribute value was determined Attribute Determined By Agent (pick) (Attributes:ATTRIBUTES) agent who asserted the attribute value Attribute Determined Date [yyyy-mm-dd] (Attributes:ATTRIBUTES) date on which the attribute value was determined. Attribute Remark (Attributes:ATTRIBUTES) remarks concerning the attribute value Attribute Type (Attributes:ATTRIBUTES) the kind of atrribute Attribute Units (Attributes:ATTRIBUTES) units, if any, for the attribute value. Attribute Value (Attributes:ATTRIBUTES) the value of the attribute Associated Species (Cataloged Item:COLL_OBJECT_REMARK) Species found in association with the collection object in its gathering. Catalog Number (Cataloged Item:CATALOGED_ITEM) The catalog number of the cataloged item, including any prefix or suffix. Automatically assembled from cat_num_prefix, cat_num_integer, and cat_num_suffix. Catalog Number Integer (Cataloged Item:CATALOGED_ITEM) The numeric portion of the catalog number. Catalog Number Prefix (Cataloged Item:CATALOGED_ITEM) The prefix portion of the catalog number, if any. Including any separator. Example \"R-\" Catalog Number Suffix (Cataloged Item:CATALOGED_ITEM) The suffix portion of the catalog number, if any. Including any separator. Example \"-a\" Cataloged Item Type (Cataloged Item:CATALOGED_ITEM) The type of the cataloged item, FS=fossil voucher, BI=biological preserved specimen, HO=human observation. Broadly corresponds to dwc:basisOfRecord and the Darwin Core classes. Coll Object Entered Date [yyyy-mm-dd] (Cataloged Item:COLL_OBJECT) The date on which the collection object record was created. Coll Object Remarks (Cataloged Item:COLL_OBJECT_REMARK) Comments or notes regarding the specimen. Coll Object Type [not working yet] (Cataloged Item:COLL_OBJECT) type of collection object record, for cataloged item or for part thereof. Domain: SP, CI, SS Collecting Event (pick specific locality/date) (Cataloged Item:CATALOGED_ITEM) The collecting event in which this cataloged item was collected. Collection (pick) (Cataloged Item:CATALOGED_ITEM) Foreign key to the collection within which this cataloged item is held. Enforces virtual private database limitiations on collection. Collection Code (Cataloged Item:CATALOGED_ITEM) The collection code for the collection within which this cataloged item is held. Autopopulated convenience field with value obtained from collection. Disposition Remarks (Cataloged Item:COLL_OBJECT_REMARK) Comments or notes regarding the disposition of the collection object. Entered By Person (pick) (Cataloged Item:COLL_OBJECT) The agent who created the collection object record. GUID (pick by GUID/Locality/Identification) (Cataloged Item:CATALOGED_ITEM) cataloged items are a subtype of collection objects. Last Edit Date (dwc:modified) [yyyy-mm-dd] (Cataloged Item:COLL_OBJECT) The date on which the collection object record was most recently edited Last Edited By (pick) (Cataloged Item:COLL_OBJECT) The agent who most recently edited the collection object record. Lot Count (Cataloged Item:COLL_OBJECT) The number of items making up the collection object. Lot Count Modifier (Cataloged Item:COLL_OBJECT) A textual modifier for the lot count indicating range or uncertainty in the count. Microhabitat (Cataloged Item:COLL_OBJECT_REMARK) Microhabitat information related to the gathering of the collection object. See also collecting_event.habitat_desc for habitat information. Other Number (Cataloged Item:COLL_OBJ_OTHER_ID_NUM) The value of the other number, assembled automatically by concatenationg other-id_prefix, other_id_number, and other_id_suffix. No additional characters are included in the concatenation. Other Number Integer (Cataloged Item:COLL_OBJ_OTHER_ID_NUM) The numeric portion of the other number. Other Number Prefix (Cataloged Item:COLL_OBJ_OTHER_ID_NUM) An alphanumeric prefix for the other number. If a separator is needed between the prefix and the number, it must be included in the prefix. Other Number Suffix (Cataloged Item:COLL_OBJ_OTHER_ID_NUM) An alphanumeric prefix for the other number. If a separator is needed between the other umber and the suffix, it must be included in the suffix. Other Number Type (Cataloged Item:COLL_OBJ_OTHER_ID_NUM) The type of the other number Cit Current Flag (Citations:CITATION) Deprecated? Flag indicating whether this is a current citation or not. Domain: 0, 1. Almost all values are 1, Not used in UI. Citation Category (Primary,Secondary,Voucher) (Citations:CTCITATION_TYPE_STATUS) Citation Description (Citations:CTCITATION_TYPE_STATUS) Citation Page IRI (Citations:CITATION) A URI at which a resource representing the page in the publication on which the collection object is cited occurs. Citation Remarks (Citations:CITATION) Comments or notes about the citation. Citation Text (Citations:CITATION) Text quoted from the citation. Citation Type Status (Citations:CITATION) Primary, Secondary, or Voucher status, or other category of assertion about the cataloged item asserted by the publication. Cited Collection Object (pick) (Citations:CITATION) The collection object mentioned in the publication Cited Genus (Citations:TAXONOMY) Taxonomic genus into which the taxon is placed, or the generic epithet for the taxon. Cited Publication (pick) (Citations:CITATION) The publication being cited Cited Taxon Name (pick) (Citations:CITATION) The taxon name applied to the collection object in the publication. Family of cited taxon (Citations:TAXONOMY) Taxonomic Family into which the taxon is placed. Occurs Page Number (Citations:CITATION) The first page number in the publication on which the collection object is cited using the cited taxon name. Reported Year of Publcation (Citations:CITATION) Year that the portion of the publication containing the citation is reported to have been published. Taxonomic Order of cited taxon (Citations:TAXONOMY) Taxonomic order into which the taxon is placed. Accepted Lat Long Flag (Collecting Events:LAT_LONG) Flag indicating if this is the accepted georeference for a locality. 1 is accepted, 2 is not accepted. Agent who set Date Determined (pick) (Collecting Events:COLLECTING_EVENT) Began Date (yyyy-mm-dd) (Collecting Events:COLLECTING_EVENT) Date the known temporal range containing the collecting event started on, in yyyy-mm-dd format. Use 1700-01-01 if constraint for earyest possible date is not known. Collecting Event (pick) (Collecting Events:COLLECTING_EVENT) Surrogate numeric primary key. Collecting Events Source Authority (Collecting Events:GEOG_AUTH_REC) Authoritative source for the information in the higher geography record. Collecting Events Valid Catalog Term Flag (Collecting Events:GEOG_AUTH_REC) Flag indicating if this higher geography can be used in data entry: (1) yes, (0) no. Collecting Method (Collecting Events:COLLECTING_EVENT) Means by which material collected in this collecting event were collected or recorded. Collecting Source (Collecting Events:COLLECTING_EVENT) General sort of provenance for material recorded in this collecting event. Collecting Time (Collecting Events:COLLECTING_EVENT) Time of day during which the collecting event occurred. Continent Ocean (Collecting Events:GEOG_AUTH_REC) Continent or Ocean for the higher geography. Country (Collecting Events:GEOG_AUTH_REC) Country level entity for the higher geography. County/Shire/Parish (Collecting Events:GEOG_AUTH_REC) Secondary division of a country for the higher geography. Does not include the word County for counties. Curated Flag (Collecting Events:LOCALITY) Marker that this locality record has been edited and curated to a target state and shouldn't normally be edited. Date Began Date [yyyy-mm-dd] (Collecting Events:COLLECTING_EVENT) deprecated field, legacy values retained. Date Ended Date [yyyy-mm-dd] (Collecting Events:COLLECTING_EVENT) deprecated field, legacy values retained. Datum (Collecting Events:LAT_LONG) The horizontal geodedic datum or spatial reference system including geodetic datum for the georeference. Day of year for end of event (dwc:endDayOfYear) (Collecting Events:COLLECTING_EVENT) Day of year for start of event (dwc:startDayOfYear) (Collecting Events:COLLECTING_EVENT) Dec Lat Min (Collecting Events:LAT_LONG) For coordinates with an orig_lat_long_units of decimal minutes, the decimal minutes portion of the latitude. Dec Latitude (Collecting Events:LAT_LONG) Semiautomatic, the latitude portion of the georeference represented as decimal degrees in the range -90 to 90. Expected to be populated for all georeferences, but this is not enforced. Dec Long Min (Collecting Events:LAT_LONG) For coordinates with an orig_lat_long_units of decimal minutes, the decimal minutes portion of the longitude. Dec Longitude (Collecting Events:LAT_LONG) Semiautomatic, the longitude portion of the georeference represented as decimal degrees in the range -180 to 180. Expected to be populated for all georeferences, but this is not enforced. Depth Units (Collecting Events:LOCALITY) Units for min and max depth. Ended Date (yyyy-mm-dd) (Collecting Events:COLLECTING_EVENT) Date the known temporal range containing the collecting event ended on in yyyy-mm-dd format, if event is known to a single day, this should be the same value as BEGAN_DATE. If date is unknown, may be the date of data entry as an end boundary for a poorly known range. Earlier practice was to use 2100-12-31 as an unknown upper bound. Extent (Collecting Events:LAT_LONG) The distance from a point defined by lat/long coordinates to the outer perimeter of the feature of origin Feature (Collecting Events:GEOG_AUTH_REC) Land feature for the higher geography. Field Verified Flag (Collecting Events:LAT_LONG) Unused. Deprecated. Flag indicating verification status of this georeference. Fish Field Number (Collecting Events:COLLECTING_EVENT) Field number assigned to the collecting event by the Ichtyology department. GPS/GNSS Accuracy (Collecting Events:LAT_LONG) If georefernece was obtained from a GNSS/GPS reciever, the accuracy for the coordinate asserted by that recever at the time the location was recorded. Geolocate Number of Results (Collecting Events:LAT_LONG) For georeferences returned from geolocate, either automated or manual, the number of results found by geolocate out of which the georeference was selected. Geological Attribute Determined Date [yyyy-mm-dd] (Collecting Events:GEOLOGY_ATTRIBUTES) date on which the attribute value was determined for this locality Geological Attribute Determined Method (Collecting Events:GEOLOGY_ATTRIBUTES) method by which the attribute value was determined for this locality Geological Attribute Determiner (pick) (Collecting Events:GEOLOGY_ATTRIBUTES) agent id for the person who applied this attribute to this locality Geological Attribute Remark (Collecting Events:GEOLOGY_ATTRIBUTES) remarks concerning this geological attribute. Geological Atttribute Value (Collecting Events:GEOLOGY_ATTRIBUTES) value of attribute Geology Attribute (Collecting Events:GEOLOGY_ATTRIBUTES) type of attribute Georef Updated Date [yyyy-mm-dd] (Collecting Events:LOCALITY) Georeference Determined By Agent (pick) (Collecting Events:LAT_LONG) Agent who made this georefernce. Georeference Determined Date [yyyy/mm/dd] (Collecting Events:LAT_LONG) Date on which this georeference was made. Georeference Max Error Units (Collecting Events:LAT_LONG) Units for max_error_distance. Georeference Maximum Error Distance (Collecting Events:LAT_LONG) Error radius for the georeference around the single specified coordinate. Georefe",
+    "links": [
+      {
+        "text": "Skip to main content",
+        "href": "#content"
+      },
+      {
+        "text": "Harvard University HARVARD.EDU",
+        "href": "http://www.harvard.edu/"
+      },
+      {
+        "text": "Museum of Comparative Zoology",
+        "href": "https://www.mcz.harvard.edu"
+      },
+      {
+        "text": "MCZ BASE :The Database of the Zoological Collections",
+        "href": "/"
+      },
+      {
+        "text": "",
+        "href": "https://www.mcz.harvard.edu"
+      },
+      {
+        "text": "Minimal Specimen Search",
+        "href": "/SpecimensHTML.cfm"
+      },
+      {
+        "text": "Browse Data",
+        "href": "/specimens/browseSpecimens.cfm?target=noscript"
+      },
+      {
+        "text": "About MCZbase",
+        "href": "https://mcz.harvard.edu/database"
+      },
+      {
+        "text": "Citing MCZbase",
+        "href": "/info/HowToCite.cfm"
+      },
+      {
+        "text": "Search",
+        "href": "#"
+      },
+      {
+        "text": "Specimens",
+        "href": "/Specimens.cfm"
+      },
+      {
+        "text": "Specimens (old)",
+        "href": "/SpecimenSearch.cfm"
+      },
+      {
+        "text": "Taxonomy",
+        "href": "/Taxa.cfm"
+      },
+      {
+        "text": "Media",
+        "href": "/media/findMedia.cfm"
+      },
+      {
+        "text": "Media (old)",
+        "href": "/MediaSearch.cfm"
+      },
+      {
+        "text": "Places",
+        "href": "/showLocality.cfm"
+      },
+      {
+        "text": "Agents",
+        "href": "/Agents.cfm"
+      },
+      {
+        "text": "Publications",
+        "href": "/Publications.cfm"
+      },
+      {
+        "text": "Projects",
+        "href": "/Projects.cfm"
+      },
+      {
+        "text": "Browse",
+        "href": "#"
+      },
+      {
+        "text": "Browse Specimens",
+        "href": "/specimens/browseSpecimens.cfm"
+      },
+      {
+        "text": "Featured Collections",
+        "href": "/grouping/index.cfm"
+      },
+      {
+        "text": "Holdings",
+        "href": "/collections/index.cfm"
+      },
+      {
+        "text": "Help",
+        "href": "#"
+      },
+      {
+        "text": "About MCZbase",
+        "href": "https://mcz.harvard.edu/database"
+      },
+      {
+        "text": "Citing MCZbase",
+        "href": "/info/HowToCite.cfm"
+      },
+      {
+        "text": "Controlled Vocabularies",
+        "href": "/vocabularies/ControlledVocabulary.cfm"
+      },
+      {
+        "text": "Specimen Search Builder Help",
+        "href": "/specimens/viewSpecimenSearchMetadata.cfm?action=search&execute=true&method=getcf_spec_search_cols&access_role=PUBLIC"
+      },
+      {
+        "text": "Holdings",
+        "href": "/collections/index.cfm"
+      },
+      {
+        "text": "API",
+        "href": "/info/api.cfm"
+      },
+      {
+        "text": "Add",
+        "href": "javascript:void(0);"
+      },
+      {
+        "text": "Acknowledgment of Harmful Content",
+        "href": "https://mcz.harvard.edu/acknowledgment-harmful-content"
+      },
+      {
+        "text": "How to Cite MCZbase",
+        "href": "/info/HowToCite.cfm"
+      },
+      {
+        "text": "Feedback / Report Errors",
+        "href": "/info/bugs.cfm"
+      },
+      {
+        "text": "Privacy",
+        "href": "https://mcz.harvard.edu/privacy-policy"
+      },
+      {
+        "text": "User Agreement",
+        "href": "https://mcz.harvard.edu/user-agreement"
+      },
+      {
+        "text": "Accessibility",
+        "href": "http://accessibility.harvard.edu/"
+      },
+      {
+        "text": "Report Copyright Infringement",
+        "href": "http://www.harvard.edu/reporting-copyright-infringements"
+      },
+      {
+        "text": "➤",
+        "href": "#"
+      }
+    ]
+  },
+  {
+    "name": "LOCALITY_SPECIMEN_SEARCH",
+    "url": "https://mczbase.mcz.harvard.edu/Specimens.cfm",
+    "params": {
+      "execute": "true",
+      "builderMaxRows": "1",
+      "action": "builderSearch",
+      "nestdepth1": "0",
+      "field1": "LOCALITY:LOCALITY_LOCALITY_ID_PICK",
+      "searchText1": "Bahr Ataibe (1193178)",
+      "searchId1": "1193178"
+    },
+    "status": 200,
+    "final_url": "https://mczbase.mcz.harvard.edu/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Bahr+Ataibe+%281193178%29&searchId1=1193178",
+    "bytes": 481030,
+    "content_type": "text/html;charset=UTF-8",
+    "sha256": "0a8b07faa7b427ead2c6344dbc8480f7acbe1fd4681fc302b75c807e1900b886",
+    "saved_file": "02_READ_ONLY_ENDPOINT_TESTS\\LOCALITY_SPECIMEN_SEARCH.html",
+    "title": "Search Specimens | Build Parameters | MCZbase",
+    "text": "Search Specimens | Build Parameters | MCZbase Skip to main content Harvard University HARVARD.EDU Museum of Comparative Zoology MCZ BASE :The Database of the Zoological Collections MCZbase requires Javascript to function. Username: Password: Minimal Specimen Search Browse Data About MCZbase Citing MCZbase Search Specimens Specimens (old) Taxonomy Media Media (old) Places Agents Publications Projects Browse Browse Specimens Featured Collections Holdings Help About MCZbase Citing MCZbase Controlled Vocabularies Specimen Search Builder Help Holdings API Username: Password: Find Specimen Records 2491240 records Tab into search form Show Help Hide Help Basic Search Keyword Search Search Builder Identifiers Collection Catalog Number Example: 1,1-4,A-1,R1-4 Other ID Type Other ID Numbers Enter other ID numbers separated by commas (not spaces); use a dash for ranges, or \"=\" for an exact match. Example: 10,20–30,=BT-782 or Other ID Type Other ID Numbers Enter other ID numbers separated by commas (no spaces); use a dash for ranges, or \"=\" for an exact match. Example: 10,20–30,=BT-782 Taxonomy show more Any Taxonomic Element Search Any Id Current Id Only Scientific Name Authorship Type Status/Citation (↓) show more Phylum (↓) Class Order Family Genus Specific Name Determiner Cited In Nature of ID ID based on geography (2575) ID based on molecular data (3595) ID to species group (40) curatorial ID (9164) erroneous citation (152) erroneous on label (991) expert ID (751576) field ID (15435) legacy (354247) migration (1614717) non-expert ID (8601) revised taxonomy (98882) sp. based on geog. (214) ssp. based on geog. (4553) type ID (93439) ID Remarks Common Name Geography show more Any Geography (keywords) Higher Geography Specific Locality show more Continent/Ocean Country State/Province County/Shire/Parish Ocean Region Ocean Sub-Region Sea (↓) Island Group Island Land Feature Water Feature Geological Attribute Georeference Verification (↓) Miniumum Depth (m) Maximum Depth (m) Miniumum Elevation (m) Maximum Elevation (m) Coll. Event show more Collector Collecting Source (↓) open pick list Date Collected Example: yyyy-mm-dd/yyyy-mm-dd Verbatim Date show more Date Began Example: yyyy-mm-dd/yyyy-mm-dd Date Ended Example: yyyy-mm-dd/yyyy-mm-dd Verbatim Locality Specimen show more Part Name Preserve Method (↓) Has Relationship (Any) (↓) Media Type (Any) (↓) show more Collection Object Remarks Part Remarks Preparator Lot Count Disposition (↓) Disposition Remarks Part Attribute Type (Any) (↓) Part Attribute Value (Any) Part Attribute Units (Any) (↓) Part Attribute Remarks (Any) Condition General Keyword Search Date Entered Enter the begin and end date for the collection of the object. Enter one date if they are the same date. Example: yyyy-mm-dd/yyyy-mm-dd. Entered By Last Updated on Enter the begin and end date for the last update of the specimen. Enter one date if they are the same date. Example: yyyy-mm-dd/yyyy-mm-dd. Last Updated By Named Group (Any) Search Reset New Search Results: Grid Select: Text Single Cell Single Row Multiple Rows (click, drag, release) Multiple Cells (click, drag, release) Limit to Collection(s) Keyword(s) Keyword search button - click to search MCZbase Search Reset New Search Results: Grid Select: Text Single Cell Single Row Multiple Rows (click, drag, release) Multiple Cells (click, drag, release) Add ( ( (( ((( (((( ((((( Search Field Attribute Determination Method (Attributes:ATTRIBUTES) method by which the attribute value was determined Attribute Determined By Agent (pick) (Attributes:ATTRIBUTES) agent who asserted the attribute value Attribute Determined Date [yyyy-mm-dd] (Attributes:ATTRIBUTES) date on which the attribute value was determined. Attribute Remark (Attributes:ATTRIBUTES) remarks concerning the attribute value Attribute Type (Attributes:ATTRIBUTES) the kind of atrribute Attribute Units (Attributes:ATTRIBUTES) units, if any, for the attribute value. Attribute Value (Attributes:ATTRIBUTES) the value of the attribute Associated Species (Cataloged Item:COLL_OBJECT_REMARK) Species found in association with the collection object in its gathering. Catalog Number (Cataloged Item:CATALOGED_ITEM) The catalog number of the cataloged item, including any prefix or suffix. Automatically assembled from cat_num_prefix, cat_num_integer, and cat_num_suffix. Catalog Number Integer (Cataloged Item:CATALOGED_ITEM) The numeric portion of the catalog number. Catalog Number Prefix (Cataloged Item:CATALOGED_ITEM) The prefix portion of the catalog number, if any. Including any separator. Example \"R-\" Catalog Number Suffix (Cataloged Item:CATALOGED_ITEM) The suffix portion of the catalog number, if any. Including any separator. Example \"-a\" Cataloged Item Type (Cataloged Item:CATALOGED_ITEM) The type of the cataloged item, FS=fossil voucher, BI=biological preserved specimen, HO=human observation. Broadly corresponds to dwc:basisOfRecord and the Darwin Core classes. Coll Object Entered Date [yyyy-mm-dd] (Cataloged Item:COLL_OBJECT) The date on which the collection object record was created. Coll Object Remarks (Cataloged Item:COLL_OBJECT_REMARK) Comments or notes regarding the specimen. Coll Object Type [not working yet] (Cataloged Item:COLL_OBJECT) type of collection object record, for cataloged item or for part thereof. Domain: SP, CI, SS Collecting Event (pick specific locality/date) (Cataloged Item:CATALOGED_ITEM) The collecting event in which this cataloged item was collected. Collection (pick) (Cataloged Item:CATALOGED_ITEM) Foreign key to the collection within which this cataloged item is held. Enforces virtual private database limitiations on collection. Collection Code (Cataloged Item:CATALOGED_ITEM) The collection code for the collection within which this cataloged item is held. Autopopulated convenience field with value obtained from collection. Disposition Remarks (Cataloged Item:COLL_OBJECT_REMARK) Comments or notes regarding the disposition of the collection object. Entered By Person (pick) (Cataloged Item:COLL_OBJECT) The agent who created the collection object record. GUID (pick by GUID/Locality/Identification) (Cataloged Item:CATALOGED_ITEM) cataloged items are a subtype of collection objects. Last Edit Date (dwc:modified) [yyyy-mm-dd] (Cataloged Item:COLL_OBJECT) The date on which the collection object record was most recently edited Last Edited By (pick) (Cataloged Item:COLL_OBJECT) The agent who most recently edited the collection object record. Lot Count (Cataloged Item:COLL_OBJECT) The number of items making up the collection object. Lot Count Modifier (Cataloged Item:COLL_OBJECT) A textual modifier for the lot count indicating range or uncertainty in the count. Microhabitat (Cataloged Item:COLL_OBJECT_REMARK) Microhabitat information related to the gathering of the collection object. See also collecting_event.habitat_desc for habitat information. Other Number (Cataloged Item:COLL_OBJ_OTHER_ID_NUM) The value of the other number, assembled automatically by concatenationg other-id_prefix, other_id_number, and other_id_suffix. No additional characters are included in the concatenation. Other Number Integer (Cataloged Item:COLL_OBJ_OTHER_ID_NUM) The numeric portion of the other number. Other Number Prefix (Cataloged Item:COLL_OBJ_OTHER_ID_NUM) An alphanumeric prefix for the other number. If a separator is needed between the prefix and the number, it must be included in the prefix. Other Number Suffix (Cataloged Item:COLL_OBJ_OTHER_ID_NUM) An alphanumeric prefix for the other number. If a separator is needed between the other umber and the suffix, it must be included in the suffix. Other Number Type (Cataloged Item:COLL_OBJ_OTHER_ID_NUM) The type of the other number Cit Current Flag (Citations:CITATION) Deprecated? Flag indicating whether this is a current citation or not. Domain: 0, 1. Almost all values are 1, Not used in UI. Citation Category (Primary,Secondary,Voucher) (Citations:CTCITATION_TYPE_STATUS) Citation Description (Citations:CTCITATION_TYPE_STATUS) Citation Page IRI (Citations:CITATION) A URI at which a resource representing the page in the publication on which the collection object is cited occurs. Citation Remarks (Citations:CITATION) Comments or notes about the citation. Citation Text (Citations:CITATION) Text quoted from the citation. Citation Type Status (Citations:CITATION) Primary, Secondary, or Voucher status, or other category of assertion about the cataloged item asserted by the publication. Cited Collection Object (pick) (Citations:CITATION) The collection object mentioned in the publication Cited Genus (Citations:TAXONOMY) Taxonomic genus into which the taxon is placed, or the generic epithet for the taxon. Cited Publication (pick) (Citations:CITATION) The publication being cited Cited Taxon Name (pick) (Citations:CITATION) The taxon name applied to the collection object in the publication. Family of cited taxon (Citations:TAXONOMY) Taxonomic Family into which the taxon is placed. Occurs Page Number (Citations:CITATION) The first page number in the publication on which the collection object is cited using the cited taxon name. Reported Year of Publcation (Citations:CITATION) Year that the portion of the publication containing the citation is reported to have been published. Taxonomic Order of cited taxon (Citations:TAXONOMY) Taxonomic order into which the taxon is placed. Accepted Lat Long Flag (Collecting Events:LAT_LONG) Flag indicating if this is the accepted georeference for a locality. 1 is accepted, 2 is not accepted. Agent who set Date Determined (pick) (Collecting Events:COLLECTING_EVENT) Began Date (yyyy-mm-dd) (Collecting Events:COLLECTING_EVENT) Date the known temporal range containing the collecting event started on, in yyyy-mm-dd format. Use 1700-01-01 if constraint for earyest possible date is not known. Collecting Event (pick) (Collecting Events:COLLECTING_EVENT) Surrogate numeric primary key. Collecting Events Source Authority (Collecting Events:GEOG_AUTH_REC) Authoritative source for the information in the higher geography record. Collecting Events Valid Catalog Term Flag (Collecting Events:GEOG_AUTH_REC) Flag indicating if this higher geography can be used in data entry: (1) yes, (0) no. Collecting Method (Collecting Events:COLLECTING_EVENT) Means by which material collected in this collecting event were collected or recorded. Collecting Source (Collecting Events:COLLECTING_EVENT) General sort of provenance for material recorded in this collecting event. Collecting Time (Collecting Events:COLLECTING_EVENT) Time of day during which the collecting event occurred. Continent Ocean (Collecting Events:GEOG_AUTH_REC) Continent or Ocean for the higher geography. Country (Collecting Events:GEOG_AUTH_REC) Country level entity for the higher geography. County/Shire/Parish (Collecting Events:GEOG_AUTH_REC) Secondary division of a country for the higher geography. Does not include the word County for counties. Curated Flag (Collecting Events:LOCALITY) Marker that this locality record has been edited and curated to a target state and shouldn't normally be edited. Date Began Date [yyyy-mm-dd] (Collecting Events:COLLECTING_EVENT) deprecated field, legacy values retained. Date Ended Date [yyyy-mm-dd] (Collecting Events:COLLECTING_EVENT) deprecated field, legacy values retained. Datum (Collecting Events:LAT_LONG) The horizontal geodedic datum or spatial reference system including geodetic datum for the georeference. Day of year for end of event (dwc:endDayOfYear) (Collecting Events:COLLECTING_EVENT) Day of year for start of event (dwc:startDayOfYear) (Collecting Events:COLLECTING_EVENT) Dec Lat Min (Collecting Events:LAT_LONG) For coordinates with an orig_lat_long_units of decimal minutes, the decimal minutes portion of the latitude. Dec Latitude (Collecting Events:LAT_LONG) Semiautomatic, the latitude portion of the georeference represented as decimal degrees in the range -90 to 90. Expected to be populated for all georeferences, but this is not enforced. Dec Long Min (Collecting Events:LAT_LONG) For coordinates with an orig_lat_long_units of decimal minutes, the decimal minutes portion of the longitude. Dec Longitude (Collecting Events:LAT_LONG) Semiautomatic, the longitude portion of the georeference represented as decimal degrees in the range -180 to 180. Expected to be populated for all georeferences, but this is not enforced. Depth Units (Collecting Events:LOCALITY) Units for min and max depth. Ended Date (yyyy-mm-dd) (Collecting Events:COLLECTING_EVENT) Date the known temporal range containing the collecting event ended on in yyyy-mm-dd format, if event is known to a single day, this should be the same value as BEGAN_DATE. If date is unknown, may be the date of data entry as an end boundary for a poorly known range. Earlier practice was to use 2100-12-31 as an unknown upper bound. Extent (Collecting Events:LAT_LONG) The distance from a point defined by lat/long coordinates to the outer perimeter of the feature of origin Feature (Collecting Events:GEOG_AUTH_REC) Land feature for the higher geography. Field Verified Flag (Collecting Events:LAT_LONG) Unused. Deprecated. Flag indicating verification status of this georeference. Fish Field Number (Collecting Events:COLLECTING_EVENT) Field number assigned to the collecting event by the Ichtyology department. GPS/GNSS Accuracy (Collecting Events:LAT_LONG) If georefernece was obtained from a GNSS/GPS reciever, the accuracy for the coordinate asserted by that recever at the time the location was recorded. Geolocate Number of Results (Collecting Events:LAT_LONG) For georeferences returned from geolocate, either automated or manual, the number of results found by geolocate out of which the georeference was selected. Geological Attribute Determined Date [yyyy-mm-dd] (Collecting Events:GEOLOGY_ATTRIBUTES) date on which the attribute value was determined for this locality Geological Attribute Determined Method (Collecting Events:GEOLOGY_ATTRIBUTES) method by which the attribute value was determined for this locality Geological Attribute Determiner (pick) (Collecting Events:GEOLOGY_ATTRIBUTES) agent id for the person who applied this attribute to this locality Geological Attribute Remark (Collecting Events:GEOLOGY_ATTRIBUTES) remarks concerning this geological attribute. Geological Atttribute Value (Collecting Events:GEOLOGY_ATTRIBUTES) value of attribute Geology Attribute (Collecting Events:GEOLOGY_ATTRIBUTES) type of attribute Georef Updated Date [yyyy-mm-dd] (Collecting Events:LOCALITY) Georeference Determined By Agent (pick) (Collecting Events:LAT_LONG) Agent who made this georefernce. Georeference Determined Date [yyyy/mm/dd] (Collecting Events:LAT_LONG) Date on which this georeference was made. Georeference Max Error Units (Collecting Events:LAT_LONG) Units for max_error_distance. Georeference Maximum Error Distance (Collecting Events:LAT_LONG) Error radius for the georeference around the single specified coordinate. Georefe",
+    "links": [
+      {
+        "text": "Skip to main content",
+        "href": "#content"
+      },
+      {
+        "text": "Harvard University HARVARD.EDU",
+        "href": "http://www.harvard.edu/"
+      },
+      {
+        "text": "Museum of Comparative Zoology",
+        "href": "https://www.mcz.harvard.edu"
+      },
+      {
+        "text": "MCZ BASE :The Database of the Zoological Collections",
+        "href": "/"
+      },
+      {
+        "text": "",
+        "href": "https://www.mcz.harvard.edu"
+      },
+      {
+        "text": "Minimal Specimen Search",
+        "href": "/SpecimensHTML.cfm"
+      },
+      {
+        "text": "Browse Data",
+        "href": "/specimens/browseSpecimens.cfm?target=noscript"
+      },
+      {
+        "text": "About MCZbase",
+        "href": "https://mcz.harvard.edu/database"
+      },
+      {
+        "text": "Citing MCZbase",
+        "href": "/info/HowToCite.cfm"
+      },
+      {
+        "text": "Search",
+        "href": "#"
+      },
+      {
+        "text": "Specimens",
+        "href": "/Specimens.cfm"
+      },
+      {
+        "text": "Specimens (old)",
+        "href": "/SpecimenSearch.cfm"
+      },
+      {
+        "text": "Taxonomy",
+        "href": "/Taxa.cfm"
+      },
+      {
+        "text": "Media",
+        "href": "/media/findMedia.cfm"
+      },
+      {
+        "text": "Media (old)",
+        "href": "/MediaSearch.cfm"
+      },
+      {
+        "text": "Places",
+        "href": "/showLocality.cfm"
+      },
+      {
+        "text": "Agents",
+        "href": "/Agents.cfm"
+      },
+      {
+        "text": "Publications",
+        "href": "/Publications.cfm"
+      },
+      {
+        "text": "Projects",
+        "href": "/Projects.cfm"
+      },
+      {
+        "text": "Browse",
+        "href": "#"
+      },
+      {
+        "text": "Browse Specimens",
+        "href": "/specimens/browseSpecimens.cfm"
+      },
+      {
+        "text": "Featured Collections",
+        "href": "/grouping/index.cfm"
+      },
+      {
+        "text": "Holdings",
+        "href": "/collections/index.cfm"
+      },
+      {
+        "text": "Help",
+        "href": "#"
+      },
+      {
+        "text": "About MCZbase",
+        "href": "https://mcz.harvard.edu/database"
+      },
+      {
+        "text": "Citing MCZbase",
+        "href": "/info/HowToCite.cfm"
+      },
+      {
+        "text": "Controlled Vocabularies",
+        "href": "/vocabularies/ControlledVocabulary.cfm"
+      },
+      {
+        "text": "Specimen Search Builder Help",
+        "href": "/specimens/viewSpecimenSearchMetadata.cfm?action=search&execute=true&method=getcf_spec_search_cols&access_role=PUBLIC"
+      },
+      {
+        "text": "Holdings",
+        "href": "/collections/index.cfm"
+      },
+      {
+        "text": "API",
+        "href": "/info/api.cfm"
+      },
+      {
+        "text": "Add",
+        "href": "javascript:void(0);"
+      },
+      {
+        "text": "Acknowledgment of Harmful Content",
+        "href": "https://mcz.harvard.edu/acknowledgment-harmful-content"
+      },
+      {
+        "text": "How to Cite MCZbase",
+        "href": "/info/HowToCite.cfm"
+      },
+      {
+        "text": "Feedback / Report Errors",
+        "href": "/info/bugs.cfm"
+      },
+      {
+        "text": "Privacy",
+        "href": "https://mcz.harvard.edu/privacy-policy"
+      },
+      {
+        "text": "User Agreement",
+        "href": "https://mcz.harvard.edu/user-agreement"
+      },
+      {
+        "text": "Accessibility",
+        "href": "http://accessibility.harvard.edu/"
+      },
+      {
+        "text": "Report Copyright Infringement",
+        "href": "http://www.harvard.edu/reporting-copyright-infringements"
+      },
+      {
+        "text": "➤",
+        "href": "#"
+      }
+    ]
+  },
+  {
+    "name": "AGENT_PAGE",
+    "url": "https://mczbase.mcz.harvard.edu/agents/Agent.cfm",
+    "params": {
+      "agent_id": "24172"
+    },
+    "status": 200,
+    "final_url": "https://mczbase.mcz.harvard.edu/agents/Agent.cfm?agent_id=24172",
+    "bytes": 39655,
+    "content_type": "text/html;charset=UTF-8",
+    "sha256": "aacded98d965844121c3dab1c52c0c0c5a92d8ca839574cfdda686b07f310558",
+    "saved_file": "02_READ_ONLY_ENDPOINT_TESTS\\AGENT_PAGE.html",
+    "title": "Agent Details | MCZbase",
+    "text": "Agent Details | MCZbase Skip to main content Harvard University HARVARD.EDU Museum of Comparative Zoology MCZ BASE :The Database of the Zoological Collections MCZbase requires Javascript to function. Username: Password: Minimal Specimen Search Browse Data About MCZbase Citing MCZbase Search Specimens Specimens (old) Taxonomy Media Media (old) Places Agents Publications Projects Browse Browse Specimens Featured Collections Holdings Help About MCZbase Citing MCZbase Controlled Vocabularies Specimen Search Builder Help Holdings API Username: Password: Keith Christianson* person Names for this agent Keith Christianson Keith Christianson (preferred) K. Christianson (initials plus last) Subject of 0 Media Records No media showing this agent Relationships with other agents (0) None to other agents None from other agents Annotations (0) There are no annotations on this agent record. Collector (in 2 collections) Mala ( 50 records ) in years 1950-1953 Ent ( 19 records ) in years 1952-1997 All Map of Georeferenced Localities Heatmap Points Color Specimen record density per locality Collector (in 25 families) Entognatha: Hypogastruridae ( 1 record ) in year 1997 Gastropoda: Cerithiidae ( 1 record ) none known to year Gastropoda: Clausiliidae ( 2 records ) none known to year Gastropoda: Discidae ( 1 record ) in year 1950 Gastropoda: Enidae ( 2 records ) in year 1953 Gastropoda: Euconulidae ( 1 record ) in year 1950 Gastropoda: Gastrodontidae ( 5 records ) in year 1950 Gastropoda: Helicellidae ( 3 records ) in year 1952 Gastropoda: Helicidae ( 1 record ) in year 1953 Gastropoda: Helminthoglyptidae ( 1 record ) in year 1950 Gastropoda: Janthinidae ( 1 record ) none known to year Gastropoda: Littorinidae ( 1 record ) none known to year Gastropoda: Lymnaeidae ( 4 records ) none known to year Gastropoda: Melanopsidae ( 8 records ) in year 1953 Gastropoda: Micromelaniidae ( 1 record ) none known to year Gastropoda: Muricidae ( 1 record ) none known to year Gastropoda: Polygyridae ( 1 record ) in year 1950 Gastropoda: Pupillidae ( 1 record ) in year 1950 Gastropoda: Spiraxidae ( 3 records ) none known to year Gastropoda: Strobilopsidae ( 2 records ) in year 1950 Gastropoda: Succineidae ( 1 record ) in year 1950 Gastropoda: Trochidae ( 2 records ) none known to year Gastropoda: Vitrinidae ( 1 record ) in year 1950 Gastropoda: Zonitidae ( 6 records ) in years 1950-1952 Insecta: Formicidae ( 18 records ) in years 1952-1953 Author (of 0 scientific names in MCZbase) Not the author of any scientific names in MCZbase Preparator (of material in 0 collections) Not a preparator of any material in MCZbase Determiner (in 0 collections) None Attribute Determiner (0 categories) None Publications (0) [Those Citing MCZ material (0)] No publications Acknowledgment of Harmful Content How to Cite MCZbase Feedback / Report Errors Privacy User Agreement Copyright Ⓒ 2026 The President and Fellows of Harvard College. Accessibility | Report Copyright Infringement ➤",
+    "links": [
+      {
+        "text": "Skip to main content",
+        "href": "#content"
+      },
+      {
+        "text": "Harvard University HARVARD.EDU",
+        "href": "http://www.harvard.edu/"
+      },
+      {
+        "text": "Museum of Comparative Zoology",
+        "href": "https://www.mcz.harvard.edu"
+      },
+      {
+        "text": "MCZ BASE :The Database of the Zoological Collections",
+        "href": "/"
+      },
+      {
+        "text": "",
+        "href": "https://www.mcz.harvard.edu"
+      },
+      {
+        "text": "Minimal Specimen Search",
+        "href": "/SpecimensHTML.cfm"
+      },
+      {
+        "text": "Browse Data",
+        "href": "/specimens/browseSpecimens.cfm?target=noscript"
+      },
+      {
+        "text": "About MCZbase",
+        "href": "https://mcz.harvard.edu/database"
+      },
+      {
+        "text": "Citing MCZbase",
+        "href": "/info/HowToCite.cfm"
+      },
+      {
+        "text": "Search",
+        "href": "#"
+      },
+      {
+        "text": "Specimens",
+        "href": "/Specimens.cfm"
+      },
+      {
+        "text": "Specimens (old)",
+        "href": "/SpecimenSearch.cfm"
+      },
+      {
+        "text": "Taxonomy",
+        "href": "/Taxa.cfm"
+      },
+      {
+        "text": "Media",
+        "href": "/media/findMedia.cfm"
+      },
+      {
+        "text": "Media (old)",
+        "href": "/MediaSearch.cfm"
+      },
+      {
+        "text": "Places",
+        "href": "/showLocality.cfm"
+      },
+      {
+        "text": "Agents",
+        "href": "/Agents.cfm"
+      },
+      {
+        "text": "Publications",
+        "href": "/Publications.cfm"
+      },
+      {
+        "text": "Projects",
+        "href": "/Projects.cfm"
+      },
+      {
+        "text": "Browse",
+        "href": "#"
+      },
+      {
+        "text": "Browse Specimens",
+        "href": "/specimens/browseSpecimens.cfm"
+      },
+      {
+        "text": "Featured Collections",
+        "href": "/grouping/index.cfm"
+      },
+      {
+        "text": "Holdings",
+        "href": "/collections/index.cfm"
+      },
+      {
+        "text": "Help",
+        "href": "#"
+      },
+      {
+        "text": "About MCZbase",
+        "href": "https://mcz.harvard.edu/database"
+      },
+      {
+        "text": "Citing MCZbase",
+        "href": "/info/HowToCite.cfm"
+      },
+      {
+        "text": "Controlled Vocabularies",
+        "href": "/vocabularies/ControlledVocabulary.cfm"
+      },
+      {
+        "text": "Specimen Search Builder Help",
+        "href": "/specimens/viewSpecimenSearchMetadata.cfm?action=search&execute=true&method=getcf_spec_search_cols&access_role=PUBLIC"
+      },
+      {
+        "text": "Holdings",
+        "href": "/collections/index.cfm"
+      },
+      {
+        "text": "API",
+        "href": "/info/api.cfm"
+      },
+      {
+        "text": "50 records",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&collection_id=3"
+      },
+      {
+        "text": "19 records",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&collection_id=9"
+      },
+      {
+        "text": "All",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172"
+      },
+      {
+        "text": "1 record",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Hypogastruridae"
+      },
+      {
+        "text": "1 record",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Cerithiidae"
+      },
+      {
+        "text": "2 records",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Clausiliidae"
+      },
+      {
+        "text": "1 record",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Discidae"
+      },
+      {
+        "text": "2 records",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Enidae"
+      },
+      {
+        "text": "1 record",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Euconulidae"
+      },
+      {
+        "text": "5 records",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Gastrodontidae"
+      },
+      {
+        "text": "3 records",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Helicellidae"
+      },
+      {
+        "text": "1 record",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Helicidae"
+      },
+      {
+        "text": "1 record",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Helminthoglyptidae"
+      },
+      {
+        "text": "1 record",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Janthinidae"
+      },
+      {
+        "text": "1 record",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Littorinidae"
+      },
+      {
+        "text": "4 records",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Lymnaeidae"
+      },
+      {
+        "text": "8 records",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Melanopsidae"
+      },
+      {
+        "text": "1 record",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Micromelaniidae"
+      },
+      {
+        "text": "1 record",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Muricidae"
+      },
+      {
+        "text": "1 record",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Polygyridae"
+      },
+      {
+        "text": "1 record",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Pupillidae"
+      },
+      {
+        "text": "3 records",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Spiraxidae"
+      },
+      {
+        "text": "2 records",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Strobilopsidae"
+      },
+      {
+        "text": "1 record",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Succineidae"
+      },
+      {
+        "text": "2 records",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Trochidae"
+      },
+      {
+        "text": "1 record",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Vitrinidae"
+      },
+      {
+        "text": "6 records",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Zonitidae"
+      },
+      {
+        "text": "18 records",
+        "href": "/Specimens.cfm?execute=true&action=fixedSearch&collector_agent_id=24172&family=Formicidae"
+      },
+      {
+        "text": "Acknowledgment of Harmful Content",
+        "href": "https://mcz.harvard.edu/acknowledgment-harmful-content"
+      },
+      {
+        "text": "How to Cite MCZbase",
+        "href": "/info/HowToCite.cfm"
+      },
+      {
+        "text": "Feedback / Report Errors",
+        "href": "/info/bugs.cfm"
+      },
+      {
+        "text": "Privacy",
+        "href": "https://mcz.harvard.edu/privacy-policy"
+      },
+      {
+        "text": "User Agreement",
+        "href": "https://mcz.harvard.edu/user-agreement"
+      },
+      {
+        "text": "Accessibility",
+        "href": "http://accessibility.harvard.edu/"
+      },
+      {
+        "text": "Report Copyright Infringement",
+        "href": "http://www.harvard.edu/reporting-copyright-infringements"
+      },
+      {
+        "text": "➤",
+        "href": "#"
+      }
+    ]
+  },
+  {
+    "name": "COLLECTING_EVENT_PAGE",
+    "url": "https://mczbase.mcz.harvard.edu/collecting_events/CollectingEvent.cfm",
+    "params": {
+      "collecting_event_id": "1590239"
+    },
+    "status": 404,
+    "final_url": "https://mczbase.mcz.harvard.edu/collecting_events/CollectingEvent.cfm?collecting_event_id=1590239",
+    "bytes": 19676,
+    "content_type": "text/html;charset=UTF-8",
+    "sha256": "66e7309a8045b76a174540873c0889257c8b55c104c0b9aa4c64039a59cde49d",
+    "saved_file": "02_READ_ONLY_ENDPOINT_TESTS\\COLLECTING_EVENT_PAGE.html",
+    "title": "MCZbase: 404 Error: Resource not found | MCZbase",
+    "text": "MCZbase: 404 Error: Resource not found | MCZbase Skip to main content Harvard University HARVARD.EDU Museum of Comparative Zoology MCZ BASE :The Database of the Zoological Collections MCZbase requires Javascript to function. Username: Password: Minimal Specimen Search Browse Data About MCZbase Citing MCZbase Search Specimens Specimens (old) Taxonomy Media Media (old) Places Agents Publications Projects Browse Browse Specimens Featured Collections Holdings Help About MCZbase Citing MCZbase Controlled Vocabularies Specimen Search Builder Help Holdings API Username: Password: 404! The page you tried to access does not exist. If you followed a link from within MCZbase, please submit a bug report containing any information that might help us resolve this issue. If you followed an external link, please use your back button and tell the webmaster that something is broken, or submit a bug report telling us how you got this error. Search for Taxon Names (search form) Search for Projects and Publications (search form) If you're trying to find specimens, you may: Search for specimens (search form) Access them by URLs of the format: https://mczbase.mcz.harvard.edu/guid/{institution}:{collection}:{catnum} Example: https://mczbase.mcz.harvard.edu/guid/MCZ:Mamm:1 Some specimens are restricted. You may contact us for more information. Occasionally, a specimen is recataloged. You may be able to find them by using Other Identifiers in Specimen Search. A message has been sent to the site administrator. Use the menu in the header to continue navigating MCZbase. Acknowledgment of Harmful Content How to Cite MCZbase Feedback / Report Errors Privacy User Agreement Copyright Ⓒ 2026 The President and Fellows of Harvard College. Accessibility | Report Copyright Infringement ➤",
+    "links": [
+      {
+        "text": "Skip to main content",
+        "href": "#content"
+      },
+      {
+        "text": "Harvard University HARVARD.EDU",
+        "href": "http://www.harvard.edu/"
+      },
+      {
+        "text": "Museum of Comparative Zoology",
+        "href": "https://www.mcz.harvard.edu"
+      },
+      {
+        "text": "MCZ BASE :The Database of the Zoological Collections",
+        "href": "/"
+      },
+      {
+        "text": "",
+        "href": "https://www.mcz.harvard.edu"
+      },
+      {
+        "text": "Minimal Specimen Search",
+        "href": "/SpecimensHTML.cfm"
+      },
+      {
+        "text": "Browse Data",
+        "href": "/specimens/browseSpecimens.cfm?target=noscript"
+      },
+      {
+        "text": "About MCZbase",
+        "href": "https://mcz.harvard.edu/database"
+      },
+      {
+        "text": "Citing MCZbase",
+        "href": "/info/HowToCite.cfm"
+      },
+      {
+        "text": "Search",
+        "href": "#"
+      },
+      {
+        "text": "Specimens",
+        "href": "/Specimens.cfm"
+      },
+      {
+        "text": "Specimens (old)",
+        "href": "/SpecimenSearch.cfm"
+      },
+      {
+        "text": "Taxonomy",
+        "href": "/Taxa.cfm"
+      },
+      {
+        "text": "Media",
+        "href": "/media/findMedia.cfm"
+      },
+      {
+        "text": "Media (old)",
+        "href": "/MediaSearch.cfm"
+      },
+      {
+        "text": "Places",
+        "href": "/showLocality.cfm"
+      },
+      {
+        "text": "Agents",
+        "href": "/Agents.cfm"
+      },
+      {
+        "text": "Publications",
+        "href": "/Publications.cfm"
+      },
+      {
+        "text": "Projects",
+        "href": "/Projects.cfm"
+      },
+      {
+        "text": "Browse",
+        "href": "#"
+      },
+      {
+        "text": "Browse Specimens",
+        "href": "/specimens/browseSpecimens.cfm"
+      },
+      {
+        "text": "Featured Collections",
+        "href": "/grouping/index.cfm"
+      },
+      {
+        "text": "Holdings",
+        "href": "/collections/index.cfm"
+      },
+      {
+        "text": "Help",
+        "href": "#"
+      },
+      {
+        "text": "About MCZbase",
+        "href": "https://mcz.harvard.edu/database"
+      },
+      {
+        "text": "Citing MCZbase",
+        "href": "/info/HowToCite.cfm"
+      },
+      {
+        "text": "Controlled Vocabularies",
+        "href": "/vocabularies/ControlledVocabulary.cfm"
+      },
+      {
+        "text": "Specimen Search Builder Help",
+        "href": "/specimens/viewSpecimenSearchMetadata.cfm?action=search&execute=true&method=getcf_spec_search_cols&access_role=PUBLIC"
+      },
+      {
+        "text": "Holdings",
+        "href": "/collections/index.cfm"
+      },
+      {
+        "text": "API",
+        "href": "/info/api.cfm"
+      },
+      {
+        "text": "submit a bug report",
+        "href": "/info/bugs.cfm"
+      },
+      {
+        "text": "submit a bug report",
+        "href": "/info/bugs.cfm"
+      },
+      {
+        "text": "Search for Taxon Names (search form)",
+        "href": "/TaxonomySearch"
+      },
+      {
+        "text": "Search for Projects and Publications (search form)",
+        "href": "/SpecimenUsage"
+      },
+      {
+        "text": "Search for specimens (search form)",
+        "href": "/SpecimenSearch"
+      },
+      {
+        "text": "https://mczbase.mcz.harvard.edu/guid/MCZ:Mamm:1",
+        "href": "https://mczbase.mcz.harvard.edu/guid/MCZ:Mamm:1"
+      },
+      {
+        "text": "contact us",
+        "href": "/contact.cfm"
+      },
+      {
+        "text": "Acknowledgment of Harmful Content",
+        "href": "https://mcz.harvard.edu/acknowledgment-harmful-content"
+      },
+      {
+        "text": "How to Cite MCZbase",
+        "href": "/info/HowToCite.cfm"
+      },
+      {
+        "text": "Feedback / Report Errors",
+        "href": "/info/bugs.cfm"
+      },
+      {
+        "text": "Privacy",
+        "href": "https://mcz.harvard.edu/privacy-policy"
+      },
+      {
+        "text": "User Agreement",
+        "href": "https://mcz.harvard.edu/user-agreement"
+      },
+      {
+        "text": "Accessibility",
+        "href": "http://accessibility.harvard.edu/"
+      },
+      {
+        "text": "Report Copyright Infringement",
+        "href": "http://www.harvard.edu/reporting-copyright-infringements"
+      },
+      {
+        "text": "➤",
+        "href": "#"
+      }
+    ]
+  },
+  {
+    "name": "LOCALITY_PAGE",
+    "url": "https://mczbase.mcz.harvard.edu/localities/Locality.cfm",
+    "params": {
+      "locality_id": "1193178"
+    },
+    "status": 403,
+    "final_url": "https://mczbase.mcz.harvard.edu/localities/Locality.cfm?locality_id=1193178",
+    "bytes": 16278,
+    "content_type": "text/html;charset=UTF-8",
+    "sha256": "97e14deee51e59537e5e9343fc20276bcef063514a4fd6fb660942b386e08c10",
+    "saved_file": "02_READ_ONLY_ENDPOINT_TESTS\\LOCALITY_PAGE.html",
+    "title": "Edit Locality | MCZbase",
+    "text": "Edit Locality | MCZbase Skip to main content Harvard University HARVARD.EDU Museum of Comparative Zoology MCZ BASE :The Database of the Zoological Collections MCZbase requires Javascript to function. Username: Password: Minimal Specimen Search Browse Data About MCZbase Citing MCZbase Search Specimens Specimens (old) Taxonomy Media Media (old) Places Agents Publications Projects Browse Browse Specimens Featured Collections Holdings Help About MCZbase Citing MCZbase Controlled Vocabularies Specimen Search Builder Help Holdings API Username: Password: You tried to visit a form for which you are not authorized, or your login has expired . If this message is in error, please contact us .",
+    "links": [
+      {
+        "text": "Skip to main content",
+        "href": "#content"
+      },
+      {
+        "text": "Harvard University HARVARD.EDU",
+        "href": "http://www.harvard.edu/"
+      },
+      {
+        "text": "Museum of Comparative Zoology",
+        "href": "https://www.mcz.harvard.edu"
+      },
+      {
+        "text": "MCZ BASE :The Database of the Zoological Collections",
+        "href": "/"
+      },
+      {
+        "text": "",
+        "href": "https://www.mcz.harvard.edu"
+      },
+      {
+        "text": "Minimal Specimen Search",
+        "href": "/SpecimensHTML.cfm"
+      },
+      {
+        "text": "Browse Data",
+        "href": "/specimens/browseSpecimens.cfm?target=noscript"
+      },
+      {
+        "text": "About MCZbase",
+        "href": "https://mcz.harvard.edu/database"
+      },
+      {
+        "text": "Citing MCZbase",
+        "href": "/info/HowToCite.cfm"
+      },
+      {
+        "text": "Search",
+        "href": "#"
+      },
+      {
+        "text": "Specimens",
+        "href": "/Specimens.cfm"
+      },
+      {
+        "text": "Specimens (old)",
+        "href": "/SpecimenSearch.cfm"
+      },
+      {
+        "text": "Taxonomy",
+        "href": "/Taxa.cfm"
+      },
+      {
+        "text": "Media",
+        "href": "/media/findMedia.cfm"
+      },
+      {
+        "text": "Media (old)",
+        "href": "/MediaSearch.cfm"
+      },
+      {
+        "text": "Places",
+        "href": "/showLocality.cfm"
+      },
+      {
+        "text": "Agents",
+        "href": "/Agents.cfm"
+      },
+      {
+        "text": "Publications",
+        "href": "/Publications.cfm"
+      },
+      {
+        "text": "Projects",
+        "href": "/Projects.cfm"
+      },
+      {
+        "text": "Browse",
+        "href": "#"
+      },
+      {
+        "text": "Browse Specimens",
+        "href": "/specimens/browseSpecimens.cfm"
+      },
+      {
+        "text": "Featured Collections",
+        "href": "/grouping/index.cfm"
+      },
+      {
+        "text": "Holdings",
+        "href": "/collections/index.cfm"
+      },
+      {
+        "text": "Help",
+        "href": "#"
+      },
+      {
+        "text": "About MCZbase",
+        "href": "https://mcz.harvard.edu/database"
+      },
+      {
+        "text": "Citing MCZbase",
+        "href": "/info/HowToCite.cfm"
+      },
+      {
+        "text": "Controlled Vocabularies",
+        "href": "/vocabularies/ControlledVocabulary.cfm"
+      },
+      {
+        "text": "Specimen Search Builder Help",
+        "href": "/specimens/viewSpecimenSearchMetadata.cfm?action=search&execute=true&method=getcf_spec_search_cols&access_role=PUBLIC"
+      },
+      {
+        "text": "Holdings",
+        "href": "/collections/index.cfm"
+      },
+      {
+        "text": "API",
+        "href": "/info/api.cfm"
+      },
+      {
+        "text": "login has expired",
+        "href": "/login.cfm"
+      },
+      {
+        "text": "contact us",
+        "href": "/contact.cfm"
+      }
+    ]
+  }
+]

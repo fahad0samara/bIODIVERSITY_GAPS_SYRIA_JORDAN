@@ -1,0 +1,35 @@
+{
+  "phase": 23,
+  "phase_name": "Species Literature Evidence Review",
+  "created_utc": "2026-11-26T08:44:18Z",
+  "phase22_manifest_verified_before": true,
+  "phase22_manifest_entries": 21,
+  "source_bibliography_rows": 33068,
+  "unique_reference_entities": 25981,
+  "unique_doi": 346,
+  "doi_lookup_status_counts": {
+    "OK": 330,
+    "NO_DOI": 25635,
+    "NOT_FOUND": 16
+  },
+  "regional_screening_counts": {
+    "NO_EXPLICIT_REGIONAL_SIGNAL": 25696,
+    "JORDAN_EXPLICIT": 61,
+    "BROADER_LEVANT_OR_NEIGHBOUR_SIGNAL": 160,
+    "SYRIA_EXPLICIT": 62,
+    "SYRIA_AND_JORDAN_EXPLICIT": 2
+  },
+  "references_with_abstract": 81,
+  "references_without_abstract": 25900,
+  "regional_review_queue_references": 285,
+  "taxon_reference_link_rows": 33068,
+  "unique_taxa_in_bibliography": 2117,
+  "methods_note": "Deduplication key priority: normalized DOI, then reference_id, then SHA-256 of normalized citation. Regional terms screened only in available citation, Crossref title, abstract, journal and subject metadata. Flags are bibliographic signals, not confirmation of study location, taxon occurrence, occupancy, abundance or habitat use. No full-text review was performed.",
+  "limitations": [
+    "Crossref coverage is incomplete; no DOI does not mean a work is invalid or unavailable.",
+    "Crossref abstracts are not consistently deposited and may be absent.",
+    "Citation strings can be incomplete, historic, taxonomic or nomenclatural rather than ecological studies.",
+    "Keyword hits require human review; a country mention may occur in background or references rather than study area.",
+    "This is metadata screening, not a full-text systematic review or taxonomic expert validation."
+  ]
+}

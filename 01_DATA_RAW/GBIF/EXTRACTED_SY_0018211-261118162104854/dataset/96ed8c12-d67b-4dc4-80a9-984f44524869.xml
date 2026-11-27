@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="96ed8c12-d67b-4dc4-80a9-984f44524869"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.82144/9f3cf851</alternateIdentifier>
+        <alternateIdentifier>10.15468/cy9bk5</alternateIdentifier>
+        <alternateIdentifier>https://ipt.env.duke.edu/resource?r=zd_1903_1deg</alternateIdentifier>
+        <alternateIdentifier>96ed8c12-d67b-4dc4-80a9-984f44524869</alternateIdentifier>
+        <alternateIdentifier>https://obis.org/dataset/143984ec-ceaa-4344-bf95-7bbe2fd14c5c</alternateIdentifier>
+        <alternateIdentifier>https://www.gbif.org/dataset/96ed8c12-d67b-4dc4-80a9-984f44524869</alternateIdentifier>
+        <alternateIdentifier>https://seamap.env.duke.edu/dataset/1903</alternateIdentifier>
+        <alternateIdentifier>http://ipt.env.duke.edu/resource?r=zd_1903_1deg</alternateIdentifier>
+        <shortName>zd_1903</shortName>
+        <title>Zakynthos 2007: Loggerhead Turtles (aggregated per 1-degree cell)</title>
+        <creator>
+            <individualName>
+                <givenName>Judith</givenName>
+                <surName>Zbinden</surName>
+            </individualName>
+            <organizationName>Marine Turtle Research Group</organizationName>
+            <positionName>Primary contact</positionName>
+            <electronicMailAddress>judith.zbinden@googlemail.com</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <surName>Satellite Tracking and Analysis Tool</surName>
+            </individualName>
+            <organizationName>seaturtle.org</organizationName>
+            <electronicMailAddress>mcoyne@seaturtle.org</electronicMailAddress>
+            <onlineUrl>http://www.seaturtle.org/tracking/</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>OBIS-SEAMAP</surName>
+            </individualName>
+            <organizationName>Marine Geospatial Ecology Lab, Duke University</organizationName>
+            <address>
+                <deliveryPoint>A328 LSRC building</deliveryPoint>
+                <city>Durham</city>
+                <administrativeArea>NC</administrativeArea>
+                <postalCode>27708</postalCode>
+                <country>UNITED_STATES</country>
+            </address>
+            <electronicMailAddress>seamap-contact@duke.edu</electronicMailAddress>
+            <onlineUrl>https://seamap.env.duke.edu</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <surName>OBIS-SEAMAP</surName>
+            </individualName>
+            <organizationName>Marine Geospatial Ecology Lab, Duke University</organizationName>
+            <address>
+                <deliveryPoint>A328 LSRC building</deliveryPoint>
+                <city>Durham</city>
+                <administrativeArea>NC</administrativeArea>
+                <postalCode>27708</postalCode>
+                <country>UNITED_STATES</country>
+            </address>
+            <electronicMailAddress>seamap-contact@duke.edu</electronicMailAddress>
+            <onlineUrl>https://seamap.env.duke.edu</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Judith</givenName>
+                <surName>Zbinden</surName>
+            </individualName>
+            <organizationName>Marine Turtle Research Group</organizationName>
+            <positionName>Primary contact</positionName>
+            <electronicMailAddress>judith.zbinden@googlemail.com</electronicMailAddress>
+            <role>OWNER</role>
+        </associatedParty>
+        <pubDate>
+                2025-10-08
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>Original provider:
+Marine Turtle Research Group
+
+Dataset credits:
+Data provider
+Marine Turtle Research Group
+Originating data center
+&lt;a href&amp;#61;&amp;#39;http://www.seaturtle.org/tracking/&amp;#39; target&amp;#61;&amp;#39;_blank&amp;#39;&gt;Satellite Tracking and Analysis Tool (STAT)&lt;/a&gt;
+Project partner
+This project is carried out by Judith Zbinden, Brendan Godley and additional members of the Marine Turtle Research Group at the University of Exeter, Cornwall Campus. Fieldwork is carried out in cooperation with ARCHELON, The Sea Turtle Protection Society of Greece. This greek NGO has been monitored turtles and their habitat on Zakynthos since the 1983. The research is approved by the National Marine Park of Zakynthos.&lt;br&gt;&lt;br&gt;Judith Zbinden is supported by a grant from the Swiss National Science Foundation. Stable isotope analysis will be conducted at the Life Sciences Community Stable Isotope Facility, hosted by the Scottish Universities Environmental Research Centre. &lt;br&gt;
+Project sponsor or sponsor description
+Satellite tracking is sponsored by three Swiss Foundation: The MAVA - Stifung für Naturschutz continued its involvement with the study population and is founding the majoriy of transmitters. Additional funds are provided by the Basler Stifung fuer biologische Forschung as well as the Karl Mayer Stiftung.
+
+Abstract:
+The main aim of this project is to expand on previously conducted satellite tracking (by the University of Bern, Switzerland) to understand migration patterns and foraging area location of the largest loggerhead sea turtle breeding aggregation in the Mediterranean on Zakynthos, Greece. Such knowledge is key to protection of adults away from the breeding area. The area of Zakynthos becoming very well protected in the last years by a national marine park, matching protection of these same individuals at sea is imperative for population health. &lt;br&gt;Additionally, we aim to further investigate over-wintering behaviour in one of the presumably important foraging areas for the population, the Adriatic Sea. Water temperatures in its northern part drop far below what loggerheads can deal with, and extended over-wintering migrations have been observed in previously tracked individuals. Part of the transmitters we deploy in the current project not only render location information, but will allow to infer to diving patterns. &lt;br&gt;&lt;br&gt;Beyond satellite tracking, we investiate the suitability of a complimentary method, namely stable isotope analysis, for the study of sea turtle migration. If these chemical compounds differ in the tissue of turtles occupying geographically distinct foraging areas, it should be possible to infer to an individual¢s foraging location from samples obtained at the breeding area. To this aim, different tissues allowing non-intrusive sampling (e.g. commensal barnacle, scute flakes, non-viable eggs) are collected. &lt;br&gt;&lt;br&gt;The nesting area of Zakynthos comprises six individual nesting beaches (Marathonissi, East Laganas, Kalamaki, Daphni, Sekania and Gerakas) in a small geographical area. ARCHELON tagging data has revealed that most female turtles use different beaches for nesting, both within (Loggerheads lay several clutches during a nesting season, but typically only reproduce every few years) and between seasons. &lt;br&gt;
+ This dataset is a summarized representation of the telemetry locations aggregated per species per 1-degree cell.
+</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Marine Biology</keyword>
+            <keyword>Tagged animal</keyword>
+            <keyword>Telemetry</keyword>
+            <keywordThesaurus>N/A</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <additionalInfo>
+            <para>marine, harvested by iOBIS. &lt;a href=&apos;http://www.seaturtle.org/tracking/index.shtml?project_id=226&apos; target=&apos;_new&apos;&gt;Visit STAT&apos;s project page&lt;/a&gt; for additional information.</para>
+        </additionalInfo>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://seamap.env.duke.edu/dataset/1903</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.env.duke.edu/archive.do?r=zd_1903_1deg</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Oceans</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-37.47</westBoundingCoordinate>
+                    <eastBoundingCoordinate>74.501</eastBoundingCoordinate>
+                    <northBoundingCoordinate>55.809</northBoundingCoordinate>
+                    <southBoundingCoordinate>28.495</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2007-07-11
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2009-05-28
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Scientific names are based on the Integrated Taxonomic Information System (ITIS).</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Caretta caretta</taxonRankValue>
+                    <commonName>Loggerhead sea turtle</commonName>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para/></purpose>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Judith</givenName>
+                <surName>Zbinden</surName>
+            </individualName>
+            <organizationName>Marine Turtle Research Group</organizationName>
+            <positionName>Primary contact</positionName>
+            <electronicMailAddress>judith.zbinden@googlemail.com</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>NA</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>NA</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>NA</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+            <project >
+                <title>Zakynthos 2007: Loggerhead Turtles</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Judith</givenName>
+                    <surName>Zbinden</surName>
+                    </individualName>
+                    <role>OWNER</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para>NA</para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:37Z</dateStamp>
+                <citation identifier="https://doi.org/10.82144/9f3cf851">Zbinden J. 2024. Zakynthos 2007: Loggerhead Turtles. 1.0.0. Dataset published in OBIS-SEAMAP and originated from Satellite Tracking and Analysis Tool (STAT; http://www.seaturtle.org/tracking/index.shtml?project_id=226). https://doi.org/10.82144/9f3cf851. accessed via GBIF.org on 2025-12-17. accessed via GBIF.org on 2026-11-26.</citation>
+                <bibliography>
+                <citation identifier="https://www.int-res.com/abstracts/meps/v301/meps301001">Coyne, M. S., and B. J. Godley. 2005. Satellite Tracking and Analysis Tool (STAT): an integrated system for archiving, analyzing and mapping animal tracking data. Marine Ecology Progress Series: Vol. 301: 1-7.</citation>
+                </bibliography>
+                <physical>
+                    <objectName>OBIS-SEAMAP Dataset Page</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>Interactive map</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://seamap.env.duke.edu/dataset/1903</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <physical>
+                    <objectName>FGDC Metadata</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>XML</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://seamap.env.duke.edu/dataset/1903/fgdc</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <physical>
+                    <objectName>EML Metadata</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>XML</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://seamap.env.duke.edu/dataset/1903/eml</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <physical>
+                    <objectName>STAT Project Page</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>Original web site</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">http://www.seaturtle.org/tracking/index.shtml?project_id=226</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <collection>
+                    <parentCollectionIdentifier>OBIS-SEAMAP</parentCollectionIdentifier>
+                    <collectionIdentifier>zd_1903_1deg</collectionIdentifier>
+                    <collectionName>zd_1903_1deg</collectionName>
+                </collection>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

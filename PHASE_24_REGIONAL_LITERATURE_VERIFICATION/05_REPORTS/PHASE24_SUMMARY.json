@@ -1,0 +1,53 @@
+{
+  "phase": 24,
+  "phase_name": "Regional Literature Verification and Evidence Assessment",
+  "status": "PASS_WITH_COVERAGE_LIMITATIONS",
+  "phase23_manifest_verified_before_and_after": true,
+  "phase23_manifest_entries": 14,
+  "regional_reference_queue": 285,
+  "crossref_citation_searches": 271,
+  "crossref_conservative_match_assessments": {
+    "NOT_ACCEPTED_OR_NO_MATCH": 228,
+    "HIGH_CANDIDATE": 51,
+    "REVIEW_CANDIDATE": 6
+  },
+  "openalex_lookup_status": {
+    "DOI_MATCH": 13,
+    "NOT_FOUND": 12,
+    "SEARCH_WEAK_MATCH": 5,
+    "DOI_MATCH_WITH_ABSTRACT_REJECTED": 1,
+    "SEARCH_HTTP_429": 254
+  },
+  "regional_scope_assessments": {
+    "JORDAN_IN_TITLE_OR_ABSTRACT": 10,
+    "UNRESOLVED": 113,
+    "COUNTRY_IN_CITATION_ONLY": 106,
+    "BROADER_LEVANT_IN_TITLE_OR_ABSTRACT": 41,
+    "SYRIA_IN_TITLE_OR_ABSTRACT": 12,
+    "BOTH_COUNTRIES_IN_TITLE_OR_ABSTRACT": 3
+  },
+  "automated_evidence_classes": {
+    "POTENTIAL_PRIMARY_OR_TAXONOMIC_COUNTRY_EVIDENCE": 15,
+    "UNRESOLVED_OR_FALSE_POSITIVE": 218,
+    "BROADER_LEVANT_CONTEXT": 41,
+    "COUNTRY_TEXTUAL_SIGNAL_REQUIRES_FULLTEXT": 10,
+    "BIBLIOGRAPHIC_MATCH_REVIEW": 1
+  },
+  "abstracts_after_enrichment": 28,
+  "manually_verified_sources": 15,
+  "source_evidence_claims": 15,
+  "explicit_taxon_name_links": 30,
+  "phase22_exact_taxon_name_matches": 9,
+  "phase22_no_exact_taxon_name_match": 21,
+  "fulltext_local_pdf_count": 1,
+  "wrong_pdf_rejected_and_deleted": 1,
+  "interpretation": "The manually verified source register is the evidence-bearing subset. Automated search matches and regional keywords remain candidate signals. No claim of current occupancy, abundance, or field-confirmed presence is made.",
+  "limitations": [
+    "OpenAlex citation search was constrained by shared unauthenticated API rate limits; 429 responses were retained, not repeatedly retried.",
+    "Crossref bibliographic matching is conservative and remains a candidate until the citation/title/year/author are checked.",
+    "Only selected sources were manually checked; this is not a complete systematic review of all 285 records.",
+    "Most source records are historical or taxonomic; they cannot be interpreted as current occurrence or abundance.",
+    "A source may concern a neighbouring country or broader Levant; Lebanon-only and historical Palestine/Syria records are separated from direct modern country evidence.",
+    "The full text of the Dibbeen paper was reviewed locally; other sources were verified from publisher abstracts, article extracts, or specialist repositories."
+  ]
+}

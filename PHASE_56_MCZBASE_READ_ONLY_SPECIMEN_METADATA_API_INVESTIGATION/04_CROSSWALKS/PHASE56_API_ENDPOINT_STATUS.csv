@@ -1,0 +1,9 @@
+endpoint,method,result,scope,notes
+specimens/component/public.cfc,getLocalityHTML,HTTP 200,6 target + 13 additional specimens,"Read-only original locality, collector and collecting-event HTML"
+specimens/component/public.cfc,getMediaCounts,HTTP 200,6 target + 13 additional specimens,"Counts linked show images, ledger scans and documents"
+localities/component/search.cfc,getCollectingEvents_queryExecute,HTTP 200,7 collecting-event IDs,Returned event metadata and specimen counts
+specimens/component/search.cfc,executeFixedSearch,HTTP 200,18 Keith-agent and 82 Kenneth-agent Formicidae records,Search results retrieved by agent ID and family
+agents/component/search.cfc,getAgents,HTTP 200,Keith Christianson and Kenneth A. Christiansen agent records,Separate agent IDs and collection scopes
+/guid/MCZ:Ent:*,JSON-LD / Turtle / HTML negotiation,HTTP 403,6 target GUIDs x 3 content types,Cookie challenge returned; no RDF payload acquired
+localities/component/search.cfc,getLocalities / getCollectingEvents,Database Access response,2 methods,Not publicly accessible through these generic methods
+Specimens.cfm,fixed/builder search page,HTTP 200 page shell,Search form only via non-JavaScript request,CFC search endpoint used for actual results

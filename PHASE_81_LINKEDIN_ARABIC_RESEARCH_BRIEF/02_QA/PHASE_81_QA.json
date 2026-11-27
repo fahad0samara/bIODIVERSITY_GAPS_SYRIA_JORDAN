@@ -1,0 +1,31 @@
+{
+  "phase": "81",
+  "name": "Arabic LinkedIn research brief",
+  "status": "PASS",
+  "pass": true,
+  "pdf_pages": 5,
+  "pdf_opens": true,
+  "cover_embedded_images": 1,
+  "arabic_text_chars": 5421,
+  "required_content_checks": {
+    "78,047": true,
+    "188,939": true,
+    "1,880": true,
+    "54.04%": true,
+    "56.60%": true,
+    "10.15468/dl.db66ec": true,
+    "193,490": true
+  },
+  "all_required_content_present": true,
+  "cover_map_source": "Phase 75 regional GBIF record coverage map",
+  "source_map_sha256": "68678a89fc674cd6744d575e7447ebdcffb1bc35468225e07ccef82f862a4960",
+  "pdf_bytes": 2361159,
+  "pdf_sha256": "dadbfaf3222329f932dd287fbdd0cd842b8acb41907ad5a0d9b319c528301c11",
+  "scientific_guardrails": [
+    "record coverage is not true richness or abundance",
+    "no-record cells are not confirmed absences",
+    "candidate cells are not field-approved",
+    "Jordan is a dated public API snapshot, not a registered GBIF download"
+  ],
+  "prior_phases_modified": false
+}

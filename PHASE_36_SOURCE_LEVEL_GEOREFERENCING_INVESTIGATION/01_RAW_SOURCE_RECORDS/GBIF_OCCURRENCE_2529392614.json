@@ -1,0 +1,314 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/2529392614",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:34.735964+00:00",
+  "data": {
+    "key": 2529392614,
+    "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+    "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "datasetCategory": [
+      "CitizenScience"
+    ],
+    "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+    "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "publishingCountry": "US",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-19T00:42:59.795+00:00",
+    "lastParsed": "2026-11-19T20:44:15.534+00:00",
+    "crawlId": 615,
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/58047902/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/58047902",
+          "http://purl.org/dc/terms/rightsHolder": "mnauky",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "58047902",
+          "http://purl.org/dc/terms/creator": "mnauky",
+          "http://purl.org/dc/terms/created": "2019-12-15T22:12:15-08:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "occurrenceStatus": "DETECTED",
+    "lifeStage": "Adult",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "TVGD",
+          "name": "Chelonia mydas (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Chelonia",
+          "specificEpithet": "mydas",
+          "formattedName": "<i>Chelonia</i> <i>mydas</i> (Linnaeus, 1758)"
+        },
+        "acceptedUsage": {
+          "key": "TVGD",
+          "name": "Chelonia mydas (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Chelonia",
+          "specificEpithet": "mydas",
+          "formattedName": "<i>Chelonia</i> <i>mydas</i> (Linnaeus, 1758)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CH2",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "8V4V3",
+            "name": "Vertebrata",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "8V4V5",
+            "name": "Gnathostomata",
+            "rank": "INFRAPHYLUM"
+          },
+          {
+            "key": "8VVWB",
+            "name": "Osteichthyes",
+            "rank": "PARVPHYLUM"
+          },
+          {
+            "key": "9CK8W",
+            "name": "Tetrapoda",
+            "rank": "MEGACLASS"
+          },
+          {
+            "key": "RP",
+            "name": "Reptilia",
+            "rank": "CLASS"
+          },
+          {
+            "key": "477",
+            "name": "Testudines",
+            "rank": "ORDER"
+          },
+          {
+            "key": "87BW5",
+            "name": "Cryptodira",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "87BWH",
+            "name": "Chelonioidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "83J",
+            "name": "Cheloniidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3MPC",
+            "name": "Chelonia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "TVGD",
+            "name": "Chelonia mydas",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "LC",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2442225",
+          "name": "Chelonia mydas (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Chelonia",
+          "specificEpithet": "mydas",
+          "formattedName": "<i>Chelonia</i> <i>mydas</i> (Linnaeus, 1758)"
+        },
+        "acceptedUsage": {
+          "key": "2442225",
+          "name": "Chelonia mydas (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Chelonia",
+          "specificEpithet": "mydas",
+          "formattedName": "<i>Chelonia</i> <i>mydas</i> (Linnaeus, 1758)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "44",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "11418114",
+            "name": "Testudines",
+            "rank": "CLASS"
+          },
+          {
+            "key": "9413",
+            "name": "Cheloniidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2441864",
+            "name": "Chelonia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "2442225",
+            "name": "Chelonia mydas",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "LC",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 2442225,
+    "kingdomKey": 1,
+    "phylumKey": 44,
+    "classKey": 11418114,
+    "familyKey": 9413,
+    "genusKey": 2441864,
+    "speciesKey": 2442225,
+    "acceptedTaxonKey": 2442225,
+    "scientificName": "Chelonia mydas (Linnaeus, 1758)",
+    "scientificNameAuthorship": "(Linnaeus, 1758)",
+    "acceptedScientificName": "Chelonia mydas (Linnaeus, 1758)",
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Cheloniidae",
+    "genus": "Chelonia",
+    "species": "Chelonia mydas",
+    "genericName": "Chelonia",
+    "specificEpithet": "mydas",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "LC",
+    "dateIdentified": "2019-12-16T08:33:22",
+    "decimalLatitude": 35.855809,
+    "decimalLongitude": 35.897398,
+    "coordinateUncertaintyInMeters": 28620.0,
+    "continent": "ASIA",
+    "stateProvince": "Lattakia",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.11_1",
+        "name": "Lattakia"
+      },
+      "level2": {
+        "gid": "SYR.11.3_1",
+        "name": "Latakia"
+      }
+    },
+    "year": 1998,
+    "month": 7,
+    "day": 27,
+    "eventDate": "1998-07-27T22:12",
+    "startDayOfYear": 208,
+    "endDayOfYear": 208,
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_ID_NOT_FOUND"
+    ],
+    "modified": "2026-06-30T21:23:17.000+00:00",
+    "lastInterpreted": "2026-11-19T20:44:15.534+00:00",
+    "references": "https://www.inaturalist.org/observations/36697595",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "36697595"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/58047902",
+        "created": "2019-12-16T06:12:15.000+00:00",
+        "creator": "mnauky",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "mnauky",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/58047902/original.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetName": "iNaturalist research-grade observations",
+    "recordedBy": "mnauky",
+    "identifiedBy": "Alexey Katz",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Testudines",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [
+      {
+        "type": "ORCID",
+        "value": "https://orcid.org/0000-0003-3738-4960"
+      }
+    ],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "rightsHolder": "mnauky",
+    "identifier": "36697595",
+    "informationWithheld": "Coordinate uncertainty increased to 28620m to protect threatened taxon",
+    "http://unknown.org/nick": "mnauky",
+    "verbatimEventDate": "1998/07/27 10:12 PM CEST",
+    "http://unknown.org/crawl_attempt": "616",
+    "dynamicProperties": "{\"evidenceOfPresence\":\"organism\"}",
+    "http://unknown.org/status": "not_reviewed",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Observations",
+    "gbifID": "2529392614",
+    "occurrenceID": "https://www.inaturalist.org/observations/36697595",
+    "taxonID": "39659",
+    "http://unknown.org/captive_cultivated": "wild",
+    "catalogNumber": "36697595",
+    "institutionCode": "iNaturalist",
+    "vitality": "dead",
+    "eventTime": "22:12:00+02:00",
+    "identificationID": "80742907"
+  }
+}

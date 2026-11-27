@@ -1,0 +1,481 @@
+{
+  "url": "https://api.gbif.org/v1/dataset/e3b959d6-fcbe-4a28-a166-e4a807c340a0",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:47.692008+00:00",
+  "data": {
+    "key": "e3b959d6-fcbe-4a28-a166-e4a807c340a0",
+    "installationKey": "a957a663-2f17-415f-b1c8-5cf6398df8ed",
+    "publishingOrganizationKey": "8edbbde0-055e-11d8-b850-b8a03c50a862",
+    "doi": "10.15468/r1woj3",
+    "version": "43.106",
+    "external": false,
+    "numConstituents": 0,
+    "type": "OCCURRENCE",
+    "subtype": "SPECIMEN",
+    "title": "MVZ Bird Collection (Arctos)",
+    "description": "<p>The MVZ bird collection is one of the largest in the United States. It houses over 185,000 catalogued specimens, including 174 holotype and 2 syntypes. The majority of specimens are study skins, but the collection also contains over 21,000 skeletal specimens and 3,200 fluid-preserved specimens. Other types of preparations include flat specimens (wings, skins) and body skins with skeletons (&#34;schmoos&#34;). Tissues, anatomical parts (e.g., syrinx, stomach contents), and parasites are routinely preserved with specimens. Many specimens also are associated with cataloged audio recordings.</p>",
+    "language": "eng",
+    "homepage": "http://mvz.berkeley.edu/Bird_Collection.html",
+    "citation": {
+      "text": "Cicero C (2026). MVZ Bird Collection (Arctos). Version 43.106. Museum of Vertebrate Zoology. Occurrence dataset https://doi.org/10.15468/r1woj3 accessed via GBIF.org on 2026-11-26.",
+      "citationProvidedBySource": false
+    },
+    "contactsCitation": [
+      {
+        "key": 7661404,
+        "abbreviatedName": "Cicero C",
+        "firstName": "Carla",
+        "lastName": "Cicero",
+        "roles": [
+          "METADATA_AUTHOR",
+          "ORIGINATOR"
+        ],
+        "userId": []
+      }
+    ],
+    "lockedForAutoUpdate": false,
+    "createdBy": "registry-migration.gbif.org",
+    "modifiedBy": "crawler.gbif.org",
+    "created": "2013-04-13T01:10:03.000+00:00",
+    "modified": "2026-10-28T07:08:37.575+00:00",
+    "contacts": [
+      {
+        "key": 7661404,
+        "type": "ORIGINATOR",
+        "primary": true,
+        "userId": [],
+        "firstName": "Carla",
+        "lastName": "Cicero",
+        "position": [
+          "Emeritus Staff Curator of Birds"
+        ],
+        "email": [
+          "ccicero@berkeley.edu"
+        ],
+        "phone": [],
+        "homepage": [
+          "http://mvz.berkeley.edu"
+        ],
+        "organization": "Museum of Vertebrate Zoology, UC Berkeley",
+        "address": [
+          "3101 Valley Life Science Building"
+        ],
+        "city": "Berkeley",
+        "province": "CA",
+        "country": "US",
+        "postalCode": "94720-3160",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-10-28T07:08:37.539+00:00",
+        "modified": "2026-10-28T07:08:37.539+00:00"
+      },
+      {
+        "key": 7661405,
+        "type": "METADATA_AUTHOR",
+        "primary": true,
+        "userId": [],
+        "firstName": "Carla",
+        "lastName": "Cicero",
+        "position": [
+          "Emeritus Staff Curator of Birds"
+        ],
+        "email": [
+          "ccicero@berkeley.edu"
+        ],
+        "phone": [],
+        "homepage": [
+          "http://mvz.berkeley.edu"
+        ],
+        "organization": "Museum of Vertebrate Zoology, UC Berkeley",
+        "address": [
+          "3101 Valley Life Science Building"
+        ],
+        "city": "Berkeley",
+        "province": "CA",
+        "country": "US",
+        "postalCode": "94720-3160",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-10-28T07:08:37.542+00:00",
+        "modified": "2026-10-28T07:08:37.542+00:00"
+      },
+      {
+        "key": 7661406,
+        "type": "PROGRAMMER",
+        "primary": false,
+        "userId": [],
+        "firstName": "David",
+        "lastName": "Bloom",
+        "position": [
+          "VertNet Coordinator"
+        ],
+        "email": [
+          "dbloom@vertnet.org"
+        ],
+        "phone": [],
+        "homepage": [],
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-10-28T07:08:37.543+00:00",
+        "modified": "2026-10-28T07:08:37.543+00:00"
+      },
+      {
+        "key": 7661407,
+        "type": "PROGRAMMER",
+        "primary": false,
+        "userId": [],
+        "firstName": "Dusty",
+        "lastName": "McDonald",
+        "position": [
+          "Arctos Database Programmer"
+        ],
+        "email": [
+          "dustymc@gmail.com"
+        ],
+        "phone": [],
+        "homepage": [
+          "http://arctos.database.museum"
+        ],
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-10-28T07:08:37.544+00:00",
+        "modified": "2026-10-28T07:08:37.544+00:00"
+      },
+      {
+        "key": 7661408,
+        "type": "POINT_OF_CONTACT",
+        "primary": false,
+        "userId": [],
+        "firstName": "Rauri",
+        "lastName": "Bowie",
+        "position": [
+          "Faculty Curator of Birds"
+        ],
+        "email": [
+          "bowie@berkeley.edu"
+        ],
+        "phone": [
+          "(510) 643 1617"
+        ],
+        "homepage": [
+          "http://mvz.berkeley.edu"
+        ],
+        "organization": "Museum of Vertebrate Zoology, UC Berkeley",
+        "address": [
+          "3101 Valley Life Sciences Building"
+        ],
+        "city": "Berkeley",
+        "province": "CA",
+        "country": "US",
+        "postalCode": "94720-3160",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-10-28T07:08:37.546+00:00",
+        "modified": "2026-10-28T07:08:37.546+00:00"
+      },
+      {
+        "key": 7661409,
+        "type": "POINT_OF_CONTACT",
+        "primary": false,
+        "userId": [],
+        "firstName": "Diego",
+        "lastName": "Ocampo",
+        "position": [
+          "Staff Curator of Birds"
+        ],
+        "email": [
+          "ocampod@berkeley.edu"
+        ],
+        "phone": [
+          "(510) 642-7868"
+        ],
+        "homepage": [
+          "http://mvz.berkeley.edu"
+        ],
+        "organization": "Museum of Vertebrate Zoology, UC Berkeley",
+        "address": [
+          "3101 Valley Life Science Building"
+        ],
+        "city": "Berkeley",
+        "province": "CA",
+        "country": "US",
+        "postalCode": "94720-3160",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-10-28T07:08:37.547+00:00",
+        "modified": "2026-10-28T07:08:37.547+00:00"
+      },
+      {
+        "key": 7661410,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": true,
+        "userId": [],
+        "firstName": "Carla",
+        "lastName": "Cicero",
+        "position": [
+          "Emeritus Staff Curator of Birds"
+        ],
+        "email": [
+          "ccicero@berkeley.edu"
+        ],
+        "phone": [],
+        "homepage": [
+          "http://mvz.berkeley.edu"
+        ],
+        "organization": "Museum of Vertebrate Zoology, UC Berkeley",
+        "address": [
+          "3101 Valley Life Science Building"
+        ],
+        "city": "Berkeley",
+        "province": "CA",
+        "country": "US",
+        "postalCode": "94720-3160",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-10-28T07:08:37.548+00:00",
+        "modified": "2026-10-28T07:08:37.548+00:00"
+      }
+    ],
+    "endpoints": [
+      {
+        "key": 1334943,
+        "type": "DWC_ARCHIVE",
+        "url": "https://ipt.vertnet.org/archive.do?r=mvz_bird",
+        "createdBy": "8edbbde0-055e-11d8-b850-b8a03c50a862",
+        "modifiedBy": "8edbbde0-055e-11d8-b850-b8a03c50a862",
+        "created": "2026-10-28T00:34:55.965+00:00",
+        "modified": "2026-10-28T00:34:55.965+00:00",
+        "machineTags": []
+      },
+      {
+        "key": 1334942,
+        "type": "EML",
+        "url": "https://ipt.vertnet.org/eml.do?r=mvz_bird",
+        "createdBy": "8edbbde0-055e-11d8-b850-b8a03c50a862",
+        "modifiedBy": "8edbbde0-055e-11d8-b850-b8a03c50a862",
+        "created": "2026-10-28T00:34:55.880+00:00",
+        "modified": "2026-10-28T00:34:55.880+00:00",
+        "machineTags": []
+      }
+    ],
+    "machineTags": [
+      {
+        "key": 33709438,
+        "namespace": "crawler.gbif.org",
+        "name": "crawl_attempt",
+        "value": "543",
+        "createdBy": "crawler.gbif.org",
+        "created": "2026-11-25T23:54:09.520+00:00"
+      },
+      {
+        "key": 33129519,
+        "namespace": "pipelines.gbif.org",
+        "name": "allowCoordinatesFlipping",
+        "value": "true",
+        "createdBy": "MattBlissett",
+        "created": "2026-10-08T14:14:53.504+00:00"
+      }
+    ],
+    "tags": [],
+    "identifiers": [
+      {
+        "key": 363462,
+        "type": "URL",
+        "identifier": "https://ipt.vertnet.org/resource?r=mvz_bird",
+        "createdBy": "crawler.gbif.org",
+        "created": "2024-04-09T18:15:31.722+00:00",
+        "primary": false
+      },
+      {
+        "key": 98572,
+        "type": "URL",
+        "identifier": "http://ipt.vertnet.org:8080/ipt/resource?r=mvz_bird",
+        "createdBy": "crawler.gbif.org",
+        "created": "2017-04-05T01:20:39.243+00:00",
+        "primary": false
+      },
+      {
+        "key": 23901,
+        "type": "URL",
+        "identifier": "http://ipt.vertnet.org:8080/ipt/resource.do?r=mvz_bird",
+        "createdBy": "crawler.gbif.org",
+        "created": "2015-02-20T04:19:16.113+00:00",
+        "primary": false
+      },
+      {
+        "key": 23900,
+        "type": "UUID",
+        "identifier": "e3b959d6-fcbe-4a28-a166-e4a807c340a0",
+        "createdBy": "crawler.gbif.org",
+        "created": "2015-02-20T04:19:16.111+00:00",
+        "primary": false
+      },
+      {
+        "key": 13233,
+        "type": "GBIF_PORTAL",
+        "identifier": "14801",
+        "createdBy": "registry-migration.gbif.org",
+        "created": "2013-04-16T08:24:39.000+00:00",
+        "primary": false
+      }
+    ],
+    "comments": [
+      {
+        "key": 30340,
+        "content": "Auto-deletion of stale records: 3 occurrence(s) flagged for deletion. 177 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-12-19T23:50:02.201+00:00",
+        "modified": "2019-12-19T23:50:02.201+00:00"
+      },
+      {
+        "key": 29371,
+        "content": "Auto-deletion of stale records: 3 occurrence(s) flagged for deletion. 172 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-11-19T23:52:05.107+00:00",
+        "modified": "2019-11-19T23:52:05.107+00:00"
+      },
+      {
+        "key": 28972,
+        "content": "Auto-deletion of stale records: 3 occurrence(s) flagged for deletion. 168 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-10-20T23:49:53.317+00:00",
+        "modified": "2019-10-20T23:49:53.317+00:00"
+      },
+      {
+        "key": 28645,
+        "content": "Auto-deletion of stale records: 1869 occurrence(s) flagged for deletion. 166 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-09-24T00:06:16.093+00:00",
+        "modified": "2019-09-24T00:06:16.093+00:00"
+      },
+      {
+        "key": 28280,
+        "content": "Auto-deletion of stale records: 3 occurrence(s) flagged for deletion. 165 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-09-03T23:49:42.911+00:00",
+        "modified": "2019-09-03T23:49:42.911+00:00"
+      },
+      {
+        "key": 22223,
+        "content": "Auto-deletion of stale records: 0 occurrence(s) flagged for deletion. 123 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-01-02T11:58:59.601+00:00",
+        "modified": "2019-01-02T11:58:59.601+00:00"
+      },
+      {
+        "key": 22183,
+        "content": "Auto-deletion of stale records: 18698 occurrence(s) flagged for deletion. 123 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2018-12-31T23:57:38.229+00:00",
+        "modified": "2018-12-31T23:57:38.229+00:00"
+      },
+      {
+        "key": 17764,
+        "content": "Auto-deletion of stale records: 2 occurrence(s) flagged for deletion. 89 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2018-05-11T13:56:12.622+00:00",
+        "modified": "2018-05-11T13:56:12.622+00:00"
+      },
+      {
+        "key": 15016,
+        "content": "Auto-deletion of stale records: 16 occurrence(s) flagged for deletion. 57 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2017-07-18T07:43:24.479+00:00",
+        "modified": "2017-07-18T07:43:24.479+00:00"
+      },
+      {
+        "key": 6166,
+        "content": "Import script set license to CC0_1_0",
+        "createdBy": "License Import script",
+        "modifiedBy": "License Import script",
+        "created": "2016-08-18T12:36:25.225+00:00",
+        "modified": "2016-08-18T12:36:25.225+00:00"
+      }
+    ],
+    "bibliographicCitations": [],
+    "curatorialUnits": [],
+    "taxonomicCoverages": [
+      {
+        "description": "The collection is taxonomically synoptic, with representatives of every Recent order of birds. For most orders there is at least 70% representation at the generic level.",
+        "coverages": [
+          {
+            "scientificName": "Aves",
+            "rank": {
+              "verbatim": "class",
+              "interpreted": "CLASS"
+            }
+          }
+        ]
+      }
+    ],
+    "geographicCoverages": [
+      {
+        "description": "The MVZ bird collections are global. Geographic strengths are western North America from Alaska and British Columbia through southern Mexico. In addition, there are major series of specimens from Central America (especially Guatemala, El Salvador, and Costa Rica), South America (in particular, Colombia, Peru, Paraguay, and Argentina), the Hawaiian Islands, the South Pacific, Australia, and Africa.",
+        "boundingBox": {
+          "minLatitude": -90.0,
+          "maxLatitude": 90.0,
+          "minLongitude": -180.0,
+          "maxLongitude": 180.0,
+          "globalCoverage": true
+        }
+      }
+    ],
+    "temporalCoverages": [
+      {
+        "@type": "verbatim",
+        "period": "1832 to present",
+        "type": "LIVING_TIME_PERIOD"
+      }
+    ],
+    "keywordCollections": [
+      {
+        "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml",
+        "keywords": [
+          "Occurrence"
+        ]
+      },
+      {
+        "thesaurus": "GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml",
+        "keywords": [
+          "Specimen"
+        ]
+      },
+      {
+        "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml",
+        "keywords": [
+          "Occurrence"
+        ]
+      }
+    ],
+    "countryCoverage": [],
+    "collections": [],
+    "dataDescriptions": [],
+    "dataLanguage": "eng",
+    "additionalInfo": "http://vertnet.org/resources/norms.html",
+    "pubDate": "2026-10-28T00:00:00.000+00:00",
+    "maintenanceUpdateFrequency": "UNKOWN",
+    "maintenanceDescription": "",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "dwca": {
+      "coreType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+      "extensions": [
+        "http://rs.tdwg.org/ac/terms/Multimedia"
+      ],
+      "modified": "2026-10-28T07:08:37.474+00:00"
+    },
+    "approximateCounts": {
+      "occurrenceCount": 197100
+    }
+  }
+}

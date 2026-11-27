@@ -1,0 +1,281 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/3108812375",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:21.828177+00:00",
+  "data": {
+    "key": 3108812375,
+    "datasetKey": "4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+    "publishingOrgKey": "215fad6d-884d-4127-9635-fad209824cdf",
+    "networkKeys": [
+      "8e30b684-6a54-4aba-aa73-66201c2c736e"
+    ],
+    "installationKey": "19893c10-381e-4534-9bb8-6c37d03ad29e",
+    "hostingOrganizationKey": "3c5e4331-7f2f-4a8d-aa56-81ece7014fc8",
+    "publishingCountry": "AU",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-20T01:40:40.182+00:00",
+    "lastParsed": "2026-11-20T02:00:16.030+00:00",
+    "crawlId": 691,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "4XDFW",
+          "name": "Silene vulgaris (Moench) Garcke",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Moench) Garcke",
+          "genericName": "Silene",
+          "specificEpithet": "vulgaris",
+          "formattedName": "<i>Silene</i> <i>vulgaris</i> (Moench) Garcke"
+        },
+        "acceptedUsage": {
+          "key": "4XDFW",
+          "name": "Silene vulgaris (Moench) Garcke",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Moench) Garcke",
+          "genericName": "Silene",
+          "specificEpithet": "vulgaris",
+          "formattedName": "<i>Silene</i> <i>vulgaris</i> (Moench) Garcke"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "VW",
+            "name": "Caryophyllales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "7RZ",
+            "name": "Caryophyllaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "KVT6S",
+            "name": "Sileneae",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "644QW",
+            "name": "Silene",
+            "rank": "GENUS"
+          },
+          {
+            "key": "4XDFW",
+            "name": "Silene vulgaris",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "LC",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "9172281",
+          "name": "Silene vulgaris (Moench) Garcke",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Moench) Garcke",
+          "genericName": "Silene",
+          "specificEpithet": "vulgaris",
+          "formattedName": "<i>Silene</i> <i>vulgaris</i> (Moench) Garcke"
+        },
+        "acceptedUsage": {
+          "key": "9172281",
+          "name": "Silene vulgaris (Moench) Garcke",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Moench) Garcke",
+          "genericName": "Silene",
+          "specificEpithet": "vulgaris",
+          "formattedName": "<i>Silene</i> <i>vulgaris</i> (Moench) Garcke"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "422",
+            "name": "Caryophyllales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "2518",
+            "name": "Caryophyllaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3085897",
+            "name": "Silene",
+            "rank": "GENUS"
+          },
+          {
+            "key": "9172281",
+            "name": "Silene vulgaris",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "LC",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 9172281,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 422,
+    "familyKey": 2518,
+    "genusKey": 3085897,
+    "speciesKey": 9172281,
+    "acceptedTaxonKey": 9172281,
+    "scientificName": "Silene vulgaris (Moench) Garcke",
+    "scientificNameAuthorship": "(Moench) Garcke",
+    "acceptedScientificName": "Silene vulgaris (Moench) Garcke",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Caryophyllales",
+    "family": "Caryophyllaceae",
+    "genus": "Silene",
+    "species": "Silene vulgaris",
+    "genericName": "Silene",
+    "specificEpithet": "vulgaris",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "LC",
+    "dateIdentified": "2021-03-30T00:00:00",
+    "decimalLatitude": 33.516667,
+    "decimalLongitude": 36.283333,
+    "coordinatePrecision": 0.0166666667,
+    "coordinateUncertaintyInMeters": 10000.0,
+    "continent": "ASIA",
+    "stateProvince": "Dimashq",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "year": 1856,
+    "month": 4,
+    "day": 21,
+    "eventDate": "1856-04-21",
+    "startDayOfYear": 112,
+    "endDayOfYear": 112,
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_CONCEPT_ID_NOT_FOUND"
+    ],
+    "modified": "2021-03-30T15:26:52.000+00:00",
+    "lastInterpreted": "2026-11-20T02:00:16.030+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "8d8b295b-c312-4393-be1e-86d4e70dc3fc"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "collectionKey": "7777d910-553a-45ac-b0e5-635261c1e992",
+    "isInCluster": true,
+    "recordedBy": "Gaillardot, C.",
+    "identifiedBy": "National Herbarium of Victoria (MEL)",
+    "preparations": "Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "OCEANIA",
+    "rightsHolder": "Royal Botanic Gardens Board",
+    "eventID": "778d87e9-2631-4c32-b2aa-41cb24cb7078",
+    "habitat": "Dans les blé [=In the wheat].",
+    "institutionID": "https://scientific-collections.gbif.org/institution/70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "gbifID": "3108812375",
+    "type": "PhysicalObject",
+    "catalogNumber": "MEL 2497407A",
+    "vernacularName": "Bladder Campion",
+    "institutionCode": "MEL",
+    "taxonConceptID": "https://id.biodiversity.org.au/node/apni/2897570",
+    "identificationRemarks": "fide: Plants of the World Online, accessed 30 Mar. 2021.",
+    "reproductiveCondition": "flowers | buds",
+    "identifier": "8d8b295b-c312-4393-be1e-86d4e70dc3fc",
+    "recordNumber": "880",
+    "nomenclaturalCode": "ICN",
+    "http://unknown.org/crawl_attempt": "691",
+    "http://unknown.org/taxonRankID": "7000",
+    "georeferenceProtocol": "Google Earth",
+    "verbatimSRS": "epsg:4326",
+    "locality": "À l&apos;Ouest du Bouston-et-Nashé près Damas, Syrie [=To the West of Bustan-et-Nashé garden, near Damascus, Syria].",
+    "verbatimCoordinateSystem": "degrees decimal minutes",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "verbatimLocality": "À l&apos;Ouest du Bouston-et-Nashé près Damas, Syrie [=To the West of Bustan-et-Nashé garden, near Damascus, Syria].",
+    "collectionCode": "MEL",
+    "occurrenceID": "8d8b295b-c312-4393-be1e-86d4e70dc3fc",
+    "previousIdentifications": "Silene inflata Sm., Boissier P.E., Silene inflata Sm. (Boiss.).",
+    "locationID": "e7547567-591f-4c37-ba48-9ea3bae4781c",
+    "http://unknown.org/species": "Silene vulgaris",
+    "higherClassification": "Eukarya | Plantae | Viridaeplantae | Streptophyta | Embryophyta | Tracheophyta | Spermatophytina | Angiospermae | Magnoliopsida | Caryophyllales | Caryophyllaceae | Silene",
+    "collectionID": "https://scientific-collections.gbif.org/collection/7777d910-553a-45ac-b0e5-635261c1e992",
+    "identificationID": "7d6eb0f2-5f2c-4947-8912-b004349fa2c3"
+  }
+}

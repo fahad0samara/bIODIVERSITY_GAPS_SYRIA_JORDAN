@@ -1,0 +1,279 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/1809603044",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:56.315455+00:00",
+  "data": {
+    "key": 1809603044,
+    "datasetKey": "1bec5de3-758c-4ed2-ab13-1597601ad07a",
+    "publishingOrgKey": "a8144f37-5ff7-4137-9400-94b5b2ea4ec4",
+    "networkKeys": [
+      "17abcf75-2f1e-46dd-bf75-a5b21dd02655",
+      "379a0de5-f377-4661-9a30-33dd844e7b9a"
+    ],
+    "installationKey": "c4e83f8a-f24c-4573-a197-f085ca242917",
+    "hostingOrganizationKey": "64795dcb-ad74-41b3-95e5-cc52ba754776",
+    "publishingCountry": "NO",
+    "protocol": "EML",
+    "lastCrawled": "2026-11-25T12:03:20.916+00:00",
+    "lastParsed": "2026-11-25T12:08:08.625+00:00",
+    "crawlId": 2376,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "individualCount": 1,
+    "occurrenceStatus": "DETECTED",
+    "sex": "Indeterminate",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "LFGY8",
+          "name": "Aphodius ictericus (Laicharting, 1781)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Laicharting, 1781)",
+          "genericName": "Aphodius",
+          "specificEpithet": "ictericus",
+          "formattedName": "<i>Aphodius</i> <i>ictericus</i> (Laicharting, 1781)"
+        },
+        "acceptedUsage": {
+          "key": "M8TX",
+          "name": "Bodiloides ictericus (Laicharting, 1781)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Laicharting, 1781)",
+          "genericName": "Bodiloides",
+          "specificEpithet": "ictericus",
+          "formattedName": "<i>Bodiloides</i> <i>ictericus</i> (Laicharting, 1781)"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "C2L",
+            "name": "Coleoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "DDHNW",
+            "name": "Polyphaga",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "L2PGK",
+            "name": "Staphyliniformia",
+            "rank": "SERIES_ZOOLOGY"
+          },
+          {
+            "key": "KVT23",
+            "name": "Scarabaeoidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "6278C",
+            "name": "Scarabaeidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "8RYQ6",
+            "name": "Aphodiinae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "8TLFL",
+            "name": "Aphodiini",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "8TPQD",
+            "name": "Aphodiina",
+            "rank": "SUBTRIBE"
+          },
+          {
+            "key": "62HG2",
+            "name": "Bodiloides",
+            "rank": "GENUS"
+          },
+          {
+            "key": "M8TX",
+            "name": "Bodiloides ictericus",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "5875399",
+          "name": "Aphodius ictericus (Laicharting, 1781)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Laicharting, 1781)",
+          "genericName": "Aphodius",
+          "specificEpithet": "ictericus",
+          "formattedName": "<i>Aphodius</i> <i>ictericus</i> (Laicharting, 1781)"
+        },
+        "acceptedUsage": {
+          "key": "1065353",
+          "name": "Bodiloides ictericus (Laicharting, 1781)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Laicharting, 1781)",
+          "genericName": "Bodiloides",
+          "specificEpithet": "ictericus",
+          "formattedName": "<i>Bodiloides</i> <i>ictericus</i> (Laicharting, 1781)"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1470",
+            "name": "Coleoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "5840",
+            "name": "Scarabaeidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "1065351",
+            "name": "Bodiloides",
+            "rank": "GENUS"
+          },
+          {
+            "key": "1065353",
+            "name": "Bodiloides ictericus",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 5875399,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 1470,
+    "familyKey": 5840,
+    "genusKey": 1065351,
+    "speciesKey": 1065353,
+    "acceptedTaxonKey": 1065353,
+    "scientificName": "Aphodius ictericus (Laicharting, 1781)",
+    "scientificNameAuthorship": "(Laicharting, 1781)",
+    "acceptedScientificName": "Bodiloides ictericus (Laicharting, 1781)",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Coleoptera",
+    "family": "Scarabaeidae",
+    "genus": "Bodiloides",
+    "species": "Bodiloides ictericus",
+    "genericName": "Aphodius",
+    "specificEpithet": "ictericus",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "SYNONYM",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.0,
+    "decimalLongitude": 38.0,
+    "coordinateUncertaintyInMeters": 100000.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.8_1",
+        "name": "Hamah"
+      },
+      "level2": {
+        "gid": "SYR.8.5_1",
+        "name": "Salamiyah"
+      }
+    },
+    "distanceFromCentroidInMeters": 0.0,
+    "issues": [
+      "COUNTRY_DERIVED_FROM_COORDINATES",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT",
+      "INSTITUTION_MATCH_FUZZY",
+      "INSTITUTION_COLLECTION_MISMATCH"
+    ],
+    "modified": "2012-10-02T00:00:00.000+00:00",
+    "lastInterpreted": "2026-11-25T12:08:08.625+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "urn:uuid:4FC0381E-E7AD-4D04-913F-712D03D1E6C9"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "aa1e5367-c95e-493f-88cc-a34ccfbf4b36",
+    "isInCluster": false,
+    "datasetName": "Utenlandsk samling (Coleoptera)",
+    "recordedBy": "Reitter,",
+    "identifiedBy": "Anon",
+    "preparations": "Pinned",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "urn:uuid:4FC0381E-E7AD-4D04-913F-712D03D1E6C9",
+    "catalogNumber": "DRY-131168",
+    "http://unknown.org/crawl_attempt": "2376",
+    "institutionCode": "NTNU-VM",
+    "identificationQualifier": "0",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "TI",
+    "materialSampleID": "4fc0381e-e7ad-4d04-913f-712d03d1e6c9",
+    "gbifID": "1809603044",
+    "occurrenceID": "urn:uuid:4FC0381E-E7AD-4D04-913F-712D03D1E6C9"
+  }
+}

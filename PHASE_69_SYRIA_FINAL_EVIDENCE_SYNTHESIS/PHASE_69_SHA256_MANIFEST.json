@@ -1,0 +1,36 @@
+{
+  "phase": 69,
+  "algorithm": "SHA-256",
+  "entries": [
+    {
+      "path": "PHASE_69_SYRIA_FINAL_EVIDENCE_SYNTHESIS\\01_FINAL_TABLES\\SYRIA_FINAL_57_CANDIDATE_SCREENING_REGISTER.csv",
+      "size_bytes": 42826,
+      "sha256": "2c9e0522fc5f998b816da513ca64a480a5a4317c30fff7aa8e69304ed2a0c42e"
+    },
+    {
+      "path": "PHASE_69_SYRIA_FINAL_EVIDENCE_SYNTHESIS\\01_FINAL_TABLES\\FINAL_SYNTHESIS_INPUT_PROVENANCE.csv",
+      "size_bytes": 1707,
+      "sha256": "3f54c0ad1501e7a1b2f15f282cd1243e1697f3798c474c841bdcab95111432c7"
+    },
+    {
+      "path": "PHASE_69_SYRIA_FINAL_EVIDENCE_SYNTHESIS\\01_FINAL_TABLES\\FINAL_EVIDENCE_STATUS_MATRIX.csv",
+      "size_bytes": 2813,
+      "sha256": "1f5d7b19d917a68320512bfd2eb92edf2fbb1d69feef63cde0c0e6b5a2d3ddcd"
+    },
+    {
+      "path": "PHASE_69_SYRIA_FINAL_EVIDENCE_SYNTHESIS\\03_REPORTS\\SYRIA_FINAL_EVIDENCE_SUMMARY.json",
+      "size_bytes": 4686,
+      "sha256": "c43cf59afebf3e7cb297208aae23938fd0ad1cadd3e990e11626cf9681bed430"
+    },
+    {
+      "path": "PHASE_69_SYRIA_FINAL_EVIDENCE_SYNTHESIS\\03_REPORTS\\SYRIA_FINAL_EVIDENCE_SYNTHESIS.md",
+      "size_bytes": 7286,
+      "sha256": "08d2eff360c8f9626b3edee6ac002ff5fb6800a7db10ec4b9915f8fa6fa8ba60"
+    },
+    {
+      "path": "PHASE_69_SYRIA_FINAL_EVIDENCE_SYNTHESIS\\03_REPORTS\\PHASE_69_QA.json",
+      "size_bytes": 404,
+      "sha256": "88db25da87682e30a8ed0fd3f9730a37ae840fc8d5f5a7f3d73d2b5e454eeed1"
+    }
+  ]
+}

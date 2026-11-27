@@ -1,0 +1,869 @@
+{
+  "phase": 72,
+  "status": "PARTIAL_PUBLIC_API_ACQUISITION_NOT_READY",
+  "complete": false,
+  "api_query": "country=JO AND hasCoordinate=true",
+  "expected_total_records": 193490,
+  "expected_pages": 677,
+  "completed_pages": 121,
+  "records_in_saved_pages": 36300,
+  "unique_gbif_ids": 36300,
+  "duplicate_id_rows": 0,
+  "wrong_country_code_rows": 0,
+  "invalid_or_missing_coordinate_rows": 0,
+  "completion_pct": 17.87,
+  "record_count_pct": 18.76,
+  "partition_counts": {
+    "OTHER_DATASETS_GROUP_01": 36300
+  },
+  "partial_page_files_sha256_manifest": [
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_000000.json.gz",
+      "sha256": "beafb343d0ce285aaffc87dfa64d400cd8afd19fe2fe8cdeae0711de70867869",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 0
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_000300.json.gz",
+      "sha256": "1cd80d1b4baa35fa2068eed80cee7e8ce5ab66ca1b1f741bd6610af00398ae76",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 300
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_000600.json.gz",
+      "sha256": "bc85f1893c6e0bf67913711174a18f2cdd3ea1580d7af293fcaf01bb7f351c8a",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 600
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_000900.json.gz",
+      "sha256": "0e4c7bce05b9bdeb2b98134b190dc17e11046477142fe77a1bb11c17fbd5f2f2",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 900
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_001200.json.gz",
+      "sha256": "35fced18614c10d890d73edf064c1a50288a0bb2eb1f27cc16ddd33a0f8c5ff5",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 1200
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_001500.json.gz",
+      "sha256": "c8797a346da37b50a7b545939389390450ea25b7d7e599cc7368f688384b1756",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 1500
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_001800.json.gz",
+      "sha256": "a8d00597d6739302b1c3fcfddae980f5b51ddf4740207f843cb9321ca51fe53f",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 1800
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_002100.json.gz",
+      "sha256": "3d4dacc4784f8e4f10f479462a33c56c04b40dc98fc71abf910b69f071671cca",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 2100
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_002400.json.gz",
+      "sha256": "ff0d49c6086a56b71320474c1e0385338e7d96604b65043ac0509c831c94af40",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 2400
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_002700.json.gz",
+      "sha256": "d1d64f39e1ba3e93fc289220935bf723aec7cc269c66af4fbc2b84cd3edf46ba",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 2700
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_003000.json.gz",
+      "sha256": "e34e42f3dce045ec81227e5d03853c97ceecd051a9bd8c2a5853e853cc394df9",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 3000
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_003300.json.gz",
+      "sha256": "3aff51e650bfead521c2f7d592f46f9bbab98c7744e26ea79f4c153584b5d315",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 3300
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_003600.json.gz",
+      "sha256": "21657af986a4162694242204ea628ba1096f92fbd6f2b737327a14c40e176883",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 3600
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_003900.json.gz",
+      "sha256": "ed2fccdfdeb5dc70ce0153b92c08c3e1f04b98b9170acf8898d4198b9683a842",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 3900
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_004200.json.gz",
+      "sha256": "064feee9aabc9863251b42296236673c01e70012670ad651c259af876094ab10",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 4200
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_004500.json.gz",
+      "sha256": "32f2842e35688846a395b3a69e60a6bed6463b61b49c22b4ad4f5836fe27f8fb",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 4500
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_004800.json.gz",
+      "sha256": "21a957eba4246ce0c0b5a74db49bfeef176d8e75e30236e1c20467bd1d5e4d43",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 4800
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_005100.json.gz",
+      "sha256": "64f760723d3514729395a7881d84270fb81ccd5f9f09c311b131532547215ceb",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 5100
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_005400.json.gz",
+      "sha256": "2f5d40b7b3b9065b9c09119ade9e321ebccb792dcbc40ab9cba8e195de97933f",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 5400
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_005700.json.gz",
+      "sha256": "306b1d7bd05cf2b6a1f5d920c5f7604af7779a967ff1daf4e9d3321577fb7827",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 5700
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_006000.json.gz",
+      "sha256": "eae8b8e01e58150e9cafdd8aaf72097ca5ad5d39b8db5f2ec8a273f21e52e2d7",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 6000
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_006300.json.gz",
+      "sha256": "b7d530ae4a5a9b6e3f6e499571196534add350110942d397cc130edcf0d50aa9",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 6300
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_006600.json.gz",
+      "sha256": "75108502aeda978becac6b5d61e744e0b2dbb41b71abcd6f5e366bac49f7c796",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 6600
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_006900.json.gz",
+      "sha256": "ed6767b911793e0a1c7481d8cbcb735f291e8f89cf00861e32f91062e82f1819",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 6900
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_007200.json.gz",
+      "sha256": "e7a011f7bbf2b7b7b915bc7aae0e79407134462f6ced8dd1cb77494797a5240c",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 7200
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_007500.json.gz",
+      "sha256": "94971933d377ebb82221f6855874299626909af1bdea2b0086ea24ab434afaa5",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 7500
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_007800.json.gz",
+      "sha256": "adc4c0a5037b77ec6bdf334597b451b11987cdefcaad3746bf86e373ffef3d7f",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 7800
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_008100.json.gz",
+      "sha256": "0c646787fac640cf574af6f97047424e55ae97ff44726349e154280de09ab04c",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 8100
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_008400.json.gz",
+      "sha256": "d3c53b8f6d1ec5548bc4f261ce8d02faf6a0a05ef9523c2757c19c94ff4be8d8",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 8400
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_008700.json.gz",
+      "sha256": "372d12894381c602b3d1ebe49e97e90185244c46a0e60a3ac9eca762bf5e472f",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 8700
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_009000.json.gz",
+      "sha256": "ad981e562105baaecd94fa6826394c188271e2616dd858e56f5b7917983e973e",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 9000
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_009300.json.gz",
+      "sha256": "2bceddaf04a1c4f816226e9339857b7deae93611b43f8726d2fb19e36ca67c8c",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 9300
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_009600.json.gz",
+      "sha256": "3eea2379d4b80fd46c97610faecd24cd31c4bdbfc04a1c7cf8d06149ada56ab9",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 9600
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_009900.json.gz",
+      "sha256": "6391a3064cc4c9662240ef4a75b03048933289441f12d74db0a9c76e1186c3d9",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 9900
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_010200.json.gz",
+      "sha256": "9bf44be2ba77d83c56a0e084a48e7851482b5088ce10dbbb30ed59c12f8e4d5b",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 10200
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_010500.json.gz",
+      "sha256": "5a5b250c53333e34efe9a8c6dec6178393b0d41e935d302ce8e65c796cf097f9",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 10500
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_010800.json.gz",
+      "sha256": "399610d0ee0a7220ba842b90a857ac6402d17717c3f7ee32397b52ad4f0dd302",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 10800
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_011100.json.gz",
+      "sha256": "473ebf66f8d2674516ebb371b4b1854b4306a6c7a30f43f9abbb77781b1961a4",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 11100
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_011400.json.gz",
+      "sha256": "3436793c5b065bf80a3bfd3d38f0e2896db786f6c6d6d7a445286eba86dbcca8",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 11400
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_011700.json.gz",
+      "sha256": "788d9ed75f545af1cc6dd1be588cfe35b3aa45f9c45ccdc7ff1723b4e397b5bc",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 11700
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_012000.json.gz",
+      "sha256": "daba92a5886dd48422190ba4dede7a266a4a7e55dafa6587b7685b2147b76a6f",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 12000
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_012300.json.gz",
+      "sha256": "78014cdc290b4b434599f01fd915a42d70bef9d574de3dee24a2ef72c72d1303",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 12300
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_012600.json.gz",
+      "sha256": "65bc626e1d641da69bcc7dce3a4ebc2cc20c710242682c9a47e652da6a3f6f84",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 12600
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_012900.json.gz",
+      "sha256": "320290cc8885bb9038cfa515f44cbd667d7e3c9e5c6524b6278b0e6f80ee2020",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 12900
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_013200.json.gz",
+      "sha256": "f0d329f08ddf101172344f1f03d4e6a79d98f7e27d9ab64461f8d6ccc59a7eff",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 13200
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_013500.json.gz",
+      "sha256": "3ab51615c563733f90a48cdec4f24febcdcf1ef809803b947cb7e35a24e779f6",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 13500
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_013800.json.gz",
+      "sha256": "017cb180db5cb47cc26954df84a81ca04d44001ff0ec7f09b4b5292ecff1e79b",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 13800
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_014100.json.gz",
+      "sha256": "533ea9f0afd24fec3883ec56c485c4adea5d6381f19e5de3f4736078a9498e1a",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 14100
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_014400.json.gz",
+      "sha256": "02a8a5a150cb686913de3304025816d073a719d0cdd34c57b5da5bc8cd3c7103",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 14400
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_014700.json.gz",
+      "sha256": "2993a7fd2dcfdfb5a2f1001c25ab19acf01f9681c7417db4e378c79f769bd0b0",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 14700
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_015000.json.gz",
+      "sha256": "aac129f679ee8b40021f602b813556898bd0d1f1c514e1e504524a7b7eb28e2f",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 15000
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_015300.json.gz",
+      "sha256": "c7311585b335eab580a6035081b4e5e3cc18d28d97de5008fd42f2aa7d86ec53",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 15300
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_015600.json.gz",
+      "sha256": "2582eba6d57937f694f4a56be705897801b21012b32f746423f03b031fe94d89",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 15600
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_015900.json.gz",
+      "sha256": "00c1e30b550e82a297693a6f32c4906b639303ef305acfdeb450a75df8f7693d",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 15900
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_016200.json.gz",
+      "sha256": "5119a4ea8e47af3f635b2359cf3ec8a0b22daf77e404354db39332e83c87627c",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 16200
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_016500.json.gz",
+      "sha256": "500317b8aa58151d99c216a6d28c701fdebca25a5e1b3c2ec97bf98ce7034b99",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 16500
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_016800.json.gz",
+      "sha256": "7ac716a81c75110b844a98c58b0580133297c840ffd2e0830c0e66c35dcc2ff2",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 16800
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_017100.json.gz",
+      "sha256": "ce1853bcd4bd65a70aa7878262785a50fc05041f6cb8b8d14056d456a7c5ec98",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 17100
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_017400.json.gz",
+      "sha256": "3473eba7a3b61944523fc84f9ddf5ef2bd1db7e0dfd97d5b07bd8681119639cb",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 17400
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_017700.json.gz",
+      "sha256": "67b91cad66b17732312095ff673eb3ffb118cf674c03c65ea09aa790b48db16d",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 17700
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_018000.json.gz",
+      "sha256": "42b1f83841c4edc971943ef5e6259388aec8e45018136294e0d7374430f6fd08",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 18000
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_018300.json.gz",
+      "sha256": "53b2aa3a46194993912e9292d03c3571a191da06837ca34ced7b7adf7994a90c",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 18300
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_018600.json.gz",
+      "sha256": "463db367b32a7be5a4876461b9035c49fe1cb093e589b2d431f62bf7e3bfb025",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 18600
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_018900.json.gz",
+      "sha256": "0588e3ea67cec5f98df36b963cb167bdf2ea20b80e230d10715a5dfa5b0e7fd6",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 18900
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_019200.json.gz",
+      "sha256": "d11e8ffd7348a742c118f49dbd1ba8478b7cdf71b57fd37b41f761096818aa13",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 19200
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_019500.json.gz",
+      "sha256": "d83af286cba4bca8bc3edf1bd08991dee30c1de66b27f8e1c998592caa34c333",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 19500
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_019800.json.gz",
+      "sha256": "9a42034ba9142f585e67be34ec289717bcdb1d245987b9e7031f099c8fe70396",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 19800
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_020100.json.gz",
+      "sha256": "c8e37ffd9a26b964354ee3ceb8c40ac499261588ab39827d4d3c5ebb82bbfc54",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 20100
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_020400.json.gz",
+      "sha256": "8930822894779a58adc06402f964fba7d175ed80957593edb450351425fb47b7",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 20400
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_020700.json.gz",
+      "sha256": "6c6b43b4de06efce629552e9d06d44d6e959e5f3c4b72e184cee40266cf0ed84",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 20700
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_021000.json.gz",
+      "sha256": "c55e2f84c85c9fe9ff8879b08e2842df514469bc5ee455cd4bd4e4799c7f6ce3",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 21000
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_021300.json.gz",
+      "sha256": "8437571dbed7f551b54a7d6175fd5321dff9079bd20c75be26f2cede804fbe17",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 21300
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_021600.json.gz",
+      "sha256": "0f6977fcc7cb8a98eeb498a74d9d8d740c7212e7550bfc87bc24cfca133ff839",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 21600
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_021900.json.gz",
+      "sha256": "c7a9cdfe38594b7ff890dc3727a15a2bf162b2e3c8ac35c3af271db691f191f3",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 21900
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_022200.json.gz",
+      "sha256": "89836a25e9dde1b9d875aa3d51bf130480ef4b172ea29c1903b1f2d79fa17ef9",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 22200
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_022500.json.gz",
+      "sha256": "b1992b34c108b54215ef17af34f9b83c38441afa5ff58baddd4bb590c9eb2b5d",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 22500
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_022800.json.gz",
+      "sha256": "f87c6126edfd6e9c1c0f3668b6d9958ebd768936e56d44111ae96f2be52456d5",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 22800
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_023100.json.gz",
+      "sha256": "c524a7b10ff805ef1f130127934cbe9a9811cccbfde9f025e7f7136489d718d5",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 23100
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_023400.json.gz",
+      "sha256": "6f567c3530c07d340512d5c9597f05984012c958095dfe89b7e024adec13a39d",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 23400
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_023700.json.gz",
+      "sha256": "ad4782401524bdc90c208d2d41fd7b8f57b347d89290eb6eb23e9deb3f061113",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 23700
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_024000.json.gz",
+      "sha256": "3901d9cad93845dbcfdbdd6bdd3a89f562403a3fed6c1d796445e59bbf318e8c",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 24000
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_024300.json.gz",
+      "sha256": "c6a7750b080f1c63b1cbb2423a5b5d1aac85193ba8013710c2a2f400e2a6c6bc",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 24300
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_024600.json.gz",
+      "sha256": "7a5a41bca0d4308d6638f86993b5f6cbcc3f76c058d2aad49eed263a67b7934a",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 24600
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_024900.json.gz",
+      "sha256": "da398a710227518b5049672780a3968a8677fcd408186b72afb1e645e6953bd7",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 24900
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_025200.json.gz",
+      "sha256": "3e170b199a4d22912ac4f72221c7a2cd3f9748f091c4dd7d0b6c6083554e368a",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 25200
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_025500.json.gz",
+      "sha256": "ee29d0f76da1356f33591f8204f521222fce4f264a3662131bd46a72809ab1a4",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 25500
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_025800.json.gz",
+      "sha256": "d9bbaffe1ebb3776d27bc941156fa9e0f432e5004f09ae3866fbd7276cbc3617",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 25800
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_026100.json.gz",
+      "sha256": "ab85025b4f7db2d487486d598874fbb3859b20f5056518739c35d7b8f5301ddf",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 26100
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_026400.json.gz",
+      "sha256": "a9320363c90b50d10dd18bdbb002521c7aa232f3c506d748560e7957021695a7",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 26400
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_026700.json.gz",
+      "sha256": "e31314251bfc12a7d495393ee9146ee58e41f2a2ba2d5b43ea270a42b64a7c1c",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 26700
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_027000.json.gz",
+      "sha256": "1b47f87857bb39ca5a72f5d1dc0a63a814a7caf52d58253be9a953f31ea3fec9",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 27000
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_027300.json.gz",
+      "sha256": "978934fee20d5ddfae195a67051f6e1e1149a13849f8e9d45ab763d37431278b",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 27300
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_027600.json.gz",
+      "sha256": "904e280a20ca3c535bc0f818d1cd0c8d6fc16348d68da63d382fcae7c7c564c8",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 27600
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_027900.json.gz",
+      "sha256": "aa6f20c5cd1e46c531c7004a0bab745f8699ecc23836aa6d2514d5b890738c7f",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 27900
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_028200.json.gz",
+      "sha256": "0b3823099edc246380cf358e3d35f274b9ac081a6398fd204c885d7db21b09fb",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 28200
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_028500.json.gz",
+      "sha256": "fa1adde5fddc43700086c67b6c36ecce28ec666911eeb57d99df9c1a349c974b",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 28500
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_028800.json.gz",
+      "sha256": "b0cc29e4e60e5d9b8c828687d4869c283a3dfb54e2406172b7e5470409ec66ac",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 28800
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_029100.json.gz",
+      "sha256": "83444f6fe66f70d56c3a309b39c362b5dd4216a689564976ea614e2c6cc45916",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 29100
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_029400.json.gz",
+      "sha256": "c9a5cd3c2a7e573eefd364d529287b4376fe334069003db3a7a827f73b6f54d9",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 29400
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_029700.json.gz",
+      "sha256": "2a0d2fe0de2379c7efd56ee9a7b14942b97fa753696f22fe284cce74ba0e94ea",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 29700
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_030000.json.gz",
+      "sha256": "0bff90766bd7f5a89eeee73c5fab48b79072f8aeb11c9f7ed88a328ae415e6d8",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 30000
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_030300.json.gz",
+      "sha256": "29ff8de4fe41547801f8cfb81678399941cafd872a85b35ef4779dd9c25c3204",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 30300
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_030600.json.gz",
+      "sha256": "86bb6f9b2d9e89d007b2c2ac6c72ea15139cf29cff7682ddeb8f99377b98cc71",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 30600
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_030900.json.gz",
+      "sha256": "2eaac0089119fb37cede7db35690a7585dfeec2010ed73c6b9e127abf14b5793",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 30900
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_031200.json.gz",
+      "sha256": "ea67291fed70dfc88b3ccbf04cadda61618d78e10525473d3731b4e7f4b8a07a",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 31200
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_031500.json.gz",
+      "sha256": "748c740566fe412b51911422c70d6be832e803f0ae746ee28dcde849220f20c5",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 31500
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_031800.json.gz",
+      "sha256": "47f0784b2d28405d61afd053c98cfd689f3a332f51e6572262e7d52eb3c731da",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 31800
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_032100.json.gz",
+      "sha256": "da40078f77fe1e2f2e358cc51751080977d253332ba4099c48641f12373d5ac0",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 32100
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_032400.json.gz",
+      "sha256": "4aaeac991e06c64d9f24aab58763c690d58236bf4ed7e78e0c0ccbba5a844f77",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 32400
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_032700.json.gz",
+      "sha256": "88dbdacea79671f88c32476d2f9db1992e163d39a342fee39a77850226b55395",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 32700
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_033000.json.gz",
+      "sha256": "24cb57799c3c79300cb68e6175e784441a0c94ce2cc621ef4f01ce0d53a47acd",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 33000
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_033300.json.gz",
+      "sha256": "1f3bf21b68ab8ce66accbc1bdb40c482822fac9457fbfca50f0b0c279d79f1e8",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 33300
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_033600.json.gz",
+      "sha256": "ec9620d42c0c40ac44600610f5e133a387108250d3d4dbd90de0e484f97cec39",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 33600
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_033900.json.gz",
+      "sha256": "c1f063f41f42d454df714d4a7792bea364883e77ba31f1f7e4756c8b12affa8b",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 33900
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_034200.json.gz",
+      "sha256": "a29304d7c8d4a285125afc49d137e8c977ab558dea845876ac934b1543a35522",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 34200
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_034500.json.gz",
+      "sha256": "8408ca418723aaf3f068f6b21450273bffc1ef93f84370d2eed05b7a8eab45f0",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 34500
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_034800.json.gz",
+      "sha256": "9273ac4aa2e057f5c2795159a0bb6443afedc3414928c46f2f1fbaa45612f95c",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 34800
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_035100.json.gz",
+      "sha256": "659e36d03565860e1724e901cb6cf83091eda9e250e2524c513d1cbf90c9064b",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 35100
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_035400.json.gz",
+      "sha256": "8e442cc745f4610857c748fb792aaea85a98210106addc45a1563ea607ac53b0",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 35400
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_035700.json.gz",
+      "sha256": "3f4544465425789516190d6c4c9751a89c7472688099553a1f91f9555bdf91ee",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 35700
+    },
+    {
+      "file": "OTHER_DATASETS_GROUP_01__offset_036000.json.gz",
+      "sha256": "5465954f7164b145c1e7e471a8235b0af3217ebd9e42accb8304d8c48b7bc7fb",
+      "records": 300,
+      "partition_id": "OTHER_DATASETS_GROUP_01",
+      "offset": 36000
+    }
+  ],
+  "note": "Saved page files are individually complete and hash-verified, but the acquisition is incomplete and these first pages are not a representative sample. They must not be used for final spatial analysis. The public search API process stopped before completion; official GBIF bulk download is preferred after the user completes browser human verification and is signed in."
+}

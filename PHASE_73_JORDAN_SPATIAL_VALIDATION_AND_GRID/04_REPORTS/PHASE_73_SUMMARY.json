@@ -1,0 +1,37 @@
+{
+  "phase": 73,
+  "status": "SPATIAL_VALIDATION_AND_GRID_COMPLETE_WITH_QUALIFICATIONS",
+  "api_coordinate_rows": 193490,
+  "valid_numeric_coordinate_rows": 193490,
+  "invalid_or_missing_coordinate_rows": 0,
+  "inside_jordan_polygon": 188939,
+  "outside_jordan_polygon": 4551,
+  "inside_share_of_api_rows_pct": 97.6479,
+  "country_boundary_source": "Natural Earth Admin 0 Countries 1:10m v5.1.1",
+  "country_boundary_feature": "Jordan (SOVEREIGNT=Jordan)",
+  "boundary_crs": "EPSG:4326",
+  "boundary_valid": true,
+  "shared_lattice_origin_epsg6933": {
+    "x": 3435270.909543402,
+    "y": 3900651.331334994
+  },
+  "lattice_alignment_reference": "Syria Phase 04 grid origin and orientation",
+  "grid_cells": 1136,
+  "grid_definition": "10 km across-flats hexagons; EPSG:6933; clipped to Natural Earth Jordan polygon; exact lattice origin and orientation shared with Syria Phase 04 grid",
+  "records_assigned_to_grid": 188939,
+  "records_unassigned_after_country_filter": 0,
+  "cells_with_records": 643,
+  "cells_without_records": 493,
+  "area_cells_with_records_km2": 53038.01,
+  "area_cells_without_records_km2": 35824.646,
+  "max_records_per_cell": 12834,
+  "median_records_nonempty_cell": 18.0,
+  "outputs": {
+    "inside_csv_gzip": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\01_COUNTRY_VALIDATION\\GBIF_JORDAN_OCCURRENCES_POINT_IN_POLYGON.csv.gz",
+    "outside_review_csv_gzip": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\01_COUNTRY_VALIDATION\\GBIF_JORDAN_COORDINATES_OUTSIDE_COUNTRY_REVIEW.csv.gz",
+    "grid_csv": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\02_HEX_COVERAGE\\JORDAN_GBIF_10KM_HEX_COVERAGE.csv",
+    "grid_gpkg": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\02_HEX_COVERAGE\\JORDAN_GBIF_10KM_HEX_COVERAGE.gpkg",
+    "map": "PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\03_MAPS\\JORDAN_GBIF_10KM_HEX_RECORD_COVERAGE.png"
+  },
+  "interpretation": "Point-in-polygon country scope screen only; no claim of coordinate precision or ecological validity. Zero-record cells are observation-coverage gaps, not species absence."
+}

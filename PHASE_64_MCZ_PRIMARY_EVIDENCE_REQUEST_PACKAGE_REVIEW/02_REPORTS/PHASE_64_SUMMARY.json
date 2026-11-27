@@ -1,0 +1,12 @@
+{
+  "phase": 64,
+  "status": "REVIEW_COMPLETE_AUTHOR_APPROVAL_REQUIRED",
+  "phase52_package_sent": false,
+  "external_contact_sent": false,
+  "source_corroboration": "No independent specimen-level corroboration established in Phase63 local corpus",
+  "recommended_refinements": 6,
+  "upstream_modified": false,
+  "author_approval_required_for_revision": true,
+  "author_approval_required_for_external_contact": true,
+  "created_utc": "2026-11-26T16:46:20.003908+00:00"
+}

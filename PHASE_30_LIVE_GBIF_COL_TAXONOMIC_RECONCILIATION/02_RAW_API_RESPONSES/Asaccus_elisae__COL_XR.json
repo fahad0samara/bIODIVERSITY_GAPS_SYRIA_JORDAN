@@ -1,0 +1,114 @@
+{
+  "name": "Asaccus elisae",
+  "checklist": "COL_XR",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Asaccus+elisae&checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:37:55.713468+00:00",
+  "response": {
+    "usage": {
+      "key": "H464",
+      "name": "Asaccus elisae (Werner, 1896)",
+      "canonicalName": "Asaccus elisae",
+      "authorship": "(Werner, 1896)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Asaccus",
+      "specificEpithet": "elisae",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Asaccus</i> <i>elisae</i> (Werner, 1896)"
+    },
+    "classification": [
+      {
+        "key": "CS5HF",
+        "name": "Eukaryota",
+        "rank": "DOMAIN"
+      },
+      {
+        "key": "N",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "CH2",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "8V4V3",
+        "name": "Vertebrata",
+        "rank": "SUBPHYLUM"
+      },
+      {
+        "key": "8V4V5",
+        "name": "Gnathostomata",
+        "rank": "INFRAPHYLUM"
+      },
+      {
+        "key": "8VVWB",
+        "name": "Osteichthyes",
+        "rank": "PARVPHYLUM"
+      },
+      {
+        "key": "9CK8W",
+        "name": "Tetrapoda",
+        "rank": "MEGACLASS"
+      },
+      {
+        "key": "RP",
+        "name": "Reptilia",
+        "rank": "CLASS"
+      },
+      {
+        "key": "45C",
+        "name": "Squamata",
+        "rank": "ORDER"
+      },
+      {
+        "key": "87BW6",
+        "name": "Gekkota",
+        "rank": "SUBORDER"
+      },
+      {
+        "key": "625KM",
+        "name": "Phyllodactylidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "33JT",
+        "name": "Asaccus",
+        "rank": "GENUS"
+      },
+      {
+        "key": "H464",
+        "name": "Asaccus elisae",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; singleMatch=5",
+      "timeTaken": 7,
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 8,
+        "nameParse": 1,
+        "luceneMatch": 7
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "LEAST_CONCERN",
+        "statusCode": "LC",
+        "sourceId": "164739"
+      }
+    ],
+    "synonym": false,
+    "left": 2411975,
+    "right": 2411978
+  }
+}

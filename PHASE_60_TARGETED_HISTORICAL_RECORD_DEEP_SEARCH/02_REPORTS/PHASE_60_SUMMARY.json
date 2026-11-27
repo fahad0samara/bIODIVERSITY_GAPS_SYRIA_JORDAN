@@ -1,0 +1,18 @@
+{
+  "files_text_audited": 87,
+  "total_matches": 2431,
+  "series_code_hits": 276,
+  "locality_term_hits": 906,
+  "folders": [
+    "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_54_BAHR_ATAIBE_HISTORICAL_TOPONYM_AND_LOCALITY_RESOLUTION",
+    "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_55_CHRISTIANSEN_PUBLICATION_AND_COLLECTION_SERIES_CROSSWALK",
+    "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_57_COLLECTOR_IDENTITY_AND_HISTORICAL_FIELD_SERIES_RECONCILIATION",
+    "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_58_MCZ_COLLECTION_EVENT_EXPANSION",
+    "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_59_HISTORICAL_LOCALITY_LINKAGE_AUDIT"
+  ],
+  "phase": 60,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "target_linkage": "UNRESOLVED",
+  "changes_to_evidence": false,
+  "contact_sent": false
+}

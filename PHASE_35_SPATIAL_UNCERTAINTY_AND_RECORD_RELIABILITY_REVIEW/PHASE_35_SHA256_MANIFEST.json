@@ -1,0 +1,71 @@
+{
+  "phase": 35,
+  "file_count": 13,
+  "files": [
+    {
+      "path": "00_CONTROL/run_phase35.py",
+      "bytes": 15319,
+      "sha256": "3d9312dae4d2cb7a6fcf919a51458a65650dd411afa5aa14950cff51155df212"
+    },
+    {
+      "path": "00_CONTROL/verify_phase35.py",
+      "bytes": 1701,
+      "sha256": "9344b2ae8954b9e56bf118b5d51bc0c85afd42daefe907d0193700bac8e142f7"
+    },
+    {
+      "path": "01_RECORD_RELIABILITY/PHASE35_GBIF_ISSUE_CODE_FREQUENCY.csv",
+      "bytes": 1328,
+      "sha256": "d5090123584e7896106c859844cfd89e313416cc720501ab3b4e5391e4e125cb"
+    },
+    {
+      "path": "01_RECORD_RELIABILITY/PHASE35_RECORD_LEVEL_RELIABILITY.csv",
+      "bytes": 2592216,
+      "sha256": "498051f971f0df37305b25b3f53ef192c5f11635e1c57c1e2b7437fb2d600047"
+    },
+    {
+      "path": "02_SITE_RELIABILITY/PHASE35_57_SITE_RELIABILITY_LEDGER.csv",
+      "bytes": 5380,
+      "sha256": "1411bb2d69d7a85c89d4c664a0b56a30e1bd000db1613a0a4d960a1b774ba2a1"
+    },
+    {
+      "path": "03_SPATIAL_UNCERTAINTY/PHASE35_FOUR_UNRETURNED_ID_REGISTER.csv",
+      "bytes": 602,
+      "sha256": "66da58e793e79187ed0dde3f521b99c31910555dc494d759d9088a2c74a425b9"
+    },
+    {
+      "path": "03_SPATIAL_UNCERTAINTY/PHASE35_MULTI_SITE_AND_EXTREME_UNCERTAINTY_QUEUE.csv",
+      "bytes": 155563,
+      "sha256": "bd003890fb796ccfaca878e1c4699e7f3df8f0134280fb24ac1925345a52bec6"
+    },
+    {
+      "path": "03_SPATIAL_UNCERTAINTY/PHASE35_REPEATED_COORDINATE_CLUSTERS.csv",
+      "bytes": 20266,
+      "sha256": "35e5056165c2e941e2eb9fb079e2a0990c371b7d23ec4855cf35191f088d25f8"
+    },
+    {
+      "path": "03_SPATIAL_UNCERTAINTY/PHASE35_SPATIAL_REVIEW_RECORDS.csv",
+      "bytes": 241522,
+      "sha256": "94f428e3f0f32535d6f8aced811b41c812c4d4aabe38eee686766c477dca8642"
+    },
+    {
+      "path": "04_REPORTS/PHASE35_FINAL_QA.json",
+      "bytes": 630,
+      "sha256": "6a1d8a76bc5388c14ce78adf3af0df3ebc90114230dfad218148562270ac80e4"
+    },
+    {
+      "path": "04_REPORTS/PHASE35_SUMMARY.json",
+      "bytes": 2140,
+      "sha256": "a69040b494408784abbde8d9505a544ddea9945639759f114f1a590e96bd1b21"
+    },
+    {
+      "path": "04_REPORTS/PHASE35_UPSTREAM_MANIFEST_AUDIT.json",
+      "bytes": 453,
+      "sha256": "69c5942be31b859db49acba1128d48b20b58c8b4a89e9cb2d49dad5e07067e8e"
+    },
+    {
+      "path": "04_REPORTS/PHASE_35_REPORT.md",
+      "bytes": 2564,
+      "sha256": "f25b9d1aa0b89d8d8352c6281f2b83ef8e7114442b6f558d547e12b71bce83ac"
+    }
+  ]
+}

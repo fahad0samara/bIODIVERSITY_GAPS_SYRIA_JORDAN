@@ -1,0 +1,53 @@
+{
+  "phase": 38,
+  "algorithm": "SHA-256",
+  "manifest_self_excluded": true,
+  "file_count": 9,
+  "files": [
+    {
+      "path": "00_CONTROL/patch_phase38.py",
+      "bytes": 2897,
+      "sha256": "d8280c3d505fc676fb8185c6bc7ff60befc25b36cfbc37fbb17700064d1c940c"
+    },
+    {
+      "path": "00_CONTROL/PHASE38_UPSTREAM_MANIFEST_AUDIT.csv",
+      "bytes": 926,
+      "sha256": "9cd71cfb5692c1c171c7449d04e554823065d09fa094fda963cb03ad8ccc957a"
+    },
+    {
+      "path": "00_CONTROL/run_phase38.py",
+      "bytes": 12773,
+      "sha256": "ebba13b0190e44c45e7e57460c4c936d61ec1f76e8da3caf1b430428687a49b7"
+    },
+    {
+      "path": "01_EVIDENCE_NORMALIZATION/PHASE38_SOURCE_TO_RECORD_PROVENANCE.csv",
+      "bytes": 46250,
+      "sha256": "2b390e5a03a9fee8072f9da809c3060a6fa7e4b0a09ee985070308de76dbdee0"
+    },
+    {
+      "path": "02_RECORD_TO_CANDIDATE_IMPACT/PHASE38_UNRETURNED_ID_REGISTER.csv",
+      "bytes": 380,
+      "sha256": "1fcc568a2081b3ffd9dde4da6c6ed0ee8867f0b8a901442637fabb6ecb82bd11"
+    },
+    {
+      "path": "03_HISTORICAL_LOCALITY_REVIEW/PHASE38_HARVARD_MCZ_LOCALITY_TRIAGE.csv",
+      "bytes": 11110,
+      "sha256": "16653d2bb41c4c24fa801f33c92e7788db8c93272a519bb3c0715377e4254cdf"
+    },
+    {
+      "path": "04_SITE_LEVEL_SUMMARY/PHASE38_CANDIDATE_SITE_IMPACT_57.csv",
+      "bytes": 5461,
+      "sha256": "81638b6fd6eb0dc18c2a705ff53224c265c1694ce6f0814e161b2377e933dddf"
+    },
+    {
+      "path": "05_REPORTS/PHASE38_SUMMARY.json",
+      "bytes": 1253,
+      "sha256": "88b4ac2ccfd5944606aa32dc39a23daa84d9cb6680b6d755e79a5ed76b96036c"
+    },
+    {
+      "path": "05_REPORTS/PHASE_38_REPORT.md",
+      "bytes": 1658,
+      "sha256": "40884ccd0246858c776b780fe9ce79ec605e2ee118cfe5522b79bc9a8353ba94"
+    }
+  ]
+}

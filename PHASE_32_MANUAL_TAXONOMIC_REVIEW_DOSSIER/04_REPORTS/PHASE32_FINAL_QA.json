@@ -1,0 +1,24 @@
+{
+  "phase": 32,
+  "qa_completed_utc": "2026-11-26T10:49:07.824186+00:00",
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "checks": {
+    "eight_review_rows": true,
+    "eight_author_decisions_pending": true,
+    "eight_authority_evidence_rows": true,
+    "all_source_names_preserved": true,
+    "no_site_link_change_authorized": true,
+    "all_11_upstream_manifests_verified": true,
+    "upstream_file_count_175": true,
+    "phase32_manifest_7_files": true,
+    "phase32_hashes_clean": true
+  },
+  "upstream_entries_verified": 175,
+  "phase32_manifest_files": 9,
+  "phase32_hash_failures": [],
+  "limitations": [
+    "Manual desk review is not specimen re-identification",
+    "Author approval remains pending for all eight taxa",
+    "No occurrence, site linkage, site ranking or source-country scope was modified"
+  ]
+}

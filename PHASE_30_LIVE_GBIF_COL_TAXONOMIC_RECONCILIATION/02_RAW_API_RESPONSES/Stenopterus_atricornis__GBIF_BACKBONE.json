@@ -1,0 +1,82 @@
+{
+  "name": "Stenopterus atricornis",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Stenopterus+atricornis&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:37:48.213842+00:00",
+  "response": {
+    "usage": {
+      "key": "5005592",
+      "name": "Stenopterus atricornis Pic, 1891",
+      "canonicalName": "Stenopterus atricornis",
+      "authorship": "Pic, 1891",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Stenopterus",
+      "specificEpithet": "atricornis",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Stenopterus</i> <i>atricornis</i> Pic, 1891"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "54",
+        "name": "Arthropoda",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "216",
+        "name": "Insecta",
+        "rank": "CLASS"
+      },
+      {
+        "key": "1470",
+        "name": "Coleoptera",
+        "rank": "ORDER"
+      },
+      {
+        "key": "5602",
+        "name": "Cerambycidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "1146756",
+        "name": "Stenopterus",
+        "rank": "GENUS"
+      },
+      {
+        "key": "5005592",
+        "name": "Stenopterus atricornis",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; singleMatch=5",
+      "timeTaken": 11,
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 11,
+        "nameParse": 0,
+        "luceneMatch": 11
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "NEAR_THREATENED",
+        "statusCode": "NT",
+        "sourceId": "157825"
+      }
+    ],
+    "synonym": false
+  }
+}

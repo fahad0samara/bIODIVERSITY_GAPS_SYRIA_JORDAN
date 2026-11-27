@@ -1,0 +1,18 @@
+{
+  "phase": 23,
+  "status": "PARTIAL_AUTOMATED_ABSTRACT_SCREEN_ONLY",
+  "candidate_rows": 156,
+  "unique_works": 156,
+  "metadata_fetches_complete": true,
+  "metadata_errors": 0,
+  "screening_rows_reconciled": true,
+  "regional_candidates_reconciled": 8,
+  "oa_queue_reconciled": 0,
+  "abstract_text_not_persisted": true,
+  "no_fulltext_downloaded": true,
+  "traits_verified": 0,
+  "iucn_verified": 0,
+  "phase20_unchanged": true,
+  "phase21_unchanged": true,
+  "phase22_unchanged": true
+}

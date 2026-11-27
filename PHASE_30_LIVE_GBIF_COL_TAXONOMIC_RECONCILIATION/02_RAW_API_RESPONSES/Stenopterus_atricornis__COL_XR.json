@@ -1,0 +1,356 @@
+{
+  "name": "Stenopterus atricornis",
+  "checklist": "COL_XR",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Stenopterus+atricornis&checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:37:47.749196+00:00",
+  "response": {
+    "usage": {
+      "key": "6ZN75",
+      "name": "Stenopterus atricornis Pic, 1891",
+      "canonicalName": "Stenopterus atricornis",
+      "authorship": "Pic, 1891",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Stenopterus",
+      "specificEpithet": "atricornis",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Stenopterus</i> <i>atricornis</i> Pic, 1891"
+    },
+    "classification": [
+      {
+        "key": "CS5HF",
+        "name": "Eukaryota",
+        "rank": "DOMAIN"
+      },
+      {
+        "key": "N",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "RT",
+        "name": "Arthropoda",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "L2655",
+        "name": "Hexapoda",
+        "rank": "SUBPHYLUM"
+      },
+      {
+        "key": "H6",
+        "name": "Insecta",
+        "rank": "CLASS"
+      },
+      {
+        "key": "C2L",
+        "name": "Coleoptera",
+        "rank": "ORDER"
+      },
+      {
+        "key": "DDHNW",
+        "name": "Polyphaga",
+        "rank": "SUBORDER"
+      },
+      {
+        "key": "KZYT4",
+        "name": "Cucujiformia",
+        "rank": "SERIES_ZOOLOGY"
+      },
+      {
+        "key": "KV5BH",
+        "name": "Chrysomeloidea",
+        "rank": "SUPERFAMILY"
+      },
+      {
+        "key": "BJ5MR",
+        "name": "Cerambycidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "BM4GM",
+        "name": "Cerambycinae",
+        "rank": "SUBFAMILY"
+      },
+      {
+        "key": "BM4JY",
+        "name": "Stenopterini",
+        "rank": "TRIBE"
+      },
+      {
+        "key": "BJDX5",
+        "name": "Stenopterus",
+        "rank": "GENUS"
+      },
+      {
+        "key": "6ZN75",
+        "name": "Stenopterus atricornis",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 97,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; nextMatch=0",
+      "timeTaken": 12,
+      "alternatives": [
+        {
+          "usage": {
+            "key": "VCZDT",
+            "name": "Stenopterus (Stenopterus) atricornis Pic, 1891",
+            "canonicalName": "Stenopterus atricornis",
+            "authorship": "Pic, 1891",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Stenopterus",
+            "infragenericEpithet": "Stenopterus",
+            "specificEpithet": "atricornis",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Stenopterus</i> (<i>Stenopterus</i>) <i>atricornis</i> Pic, 1891"
+          },
+          "acceptedUsage": {
+            "key": "6ZN75",
+            "name": "Stenopterus atricornis Pic, 1891",
+            "canonicalName": "Stenopterus atricornis",
+            "authorship": "Pic, 1891",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Stenopterus",
+            "specificEpithet": "atricornis",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Stenopterus</i> <i>atricornis</i> Pic, 1891"
+          },
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "RT",
+              "name": "Arthropoda",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "L2655",
+              "name": "Hexapoda",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "H6",
+              "name": "Insecta",
+              "rank": "CLASS"
+            },
+            {
+              "key": "C2L",
+              "name": "Coleoptera",
+              "rank": "ORDER"
+            },
+            {
+              "key": "DDHNW",
+              "name": "Polyphaga",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "KZYT4",
+              "name": "Cucujiformia",
+              "rank": "SERIES_ZOOLOGY"
+            },
+            {
+              "key": "KV5BH",
+              "name": "Chrysomeloidea",
+              "rank": "SUPERFAMILY"
+            },
+            {
+              "key": "BJ5MR",
+              "name": "Cerambycidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "BM4GM",
+              "name": "Cerambycinae",
+              "rank": "SUBFAMILY"
+            },
+            {
+              "key": "BM4JY",
+              "name": "Stenopterini",
+              "rank": "TRIBE"
+            },
+            {
+              "key": "BJDX5",
+              "name": "Stenopterus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "6ZN75",
+              "name": "Stenopterus atricornis",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "EXACT",
+            "confidence": 97,
+            "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=0; score=114",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true,
+          "left": 375323,
+          "right": 375324
+        },
+        {
+          "usage": {
+            "key": "KW27F",
+            "name": "Stenoterus atricornis (Pic, 1891)",
+            "canonicalName": "Stenoterus atricornis",
+            "authorship": "(Pic, 1891)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Stenoterus",
+            "specificEpithet": "atricornis",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Stenoterus</i> <i>atricornis</i> (Pic, 1891)"
+          },
+          "acceptedUsage": {
+            "key": "6ZN75",
+            "name": "Stenopterus atricornis Pic, 1891",
+            "canonicalName": "Stenopterus atricornis",
+            "authorship": "Pic, 1891",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Stenopterus",
+            "specificEpithet": "atricornis",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Stenopterus</i> <i>atricornis</i> Pic, 1891"
+          },
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "RT",
+              "name": "Arthropoda",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "L2655",
+              "name": "Hexapoda",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "H6",
+              "name": "Insecta",
+              "rank": "CLASS"
+            },
+            {
+              "key": "C2L",
+              "name": "Coleoptera",
+              "rank": "ORDER"
+            },
+            {
+              "key": "DDHNW",
+              "name": "Polyphaga",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "KZYT4",
+              "name": "Cucujiformia",
+              "rank": "SERIES_ZOOLOGY"
+            },
+            {
+              "key": "KV5BH",
+              "name": "Chrysomeloidea",
+              "rank": "SUPERFAMILY"
+            },
+            {
+              "key": "BJ5MR",
+              "name": "Cerambycidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "BM4GM",
+              "name": "Cerambycinae",
+              "rank": "SUBFAMILY"
+            },
+            {
+              "key": "BM4JY",
+              "name": "Stenopterini",
+              "rank": "TRIBE"
+            },
+            {
+              "key": "BJDX5",
+              "name": "Stenopterus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "6ZN75",
+              "name": "Stenopterus atricornis",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 79,
+            "note": "Similarity: name=75; authorship=0; classification=-2; rank=6; status=0; score=79",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true,
+          "left": 375323,
+          "right": 375324
+        }
+      ],
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 12,
+        "nameParse": 0,
+        "luceneMatch": 12
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "NEAR_THREATENED",
+        "statusCode": "NT",
+        "sourceId": "157825"
+      }
+    ],
+    "synonym": false,
+    "left": 375323,
+    "right": 375324
+  }
+}

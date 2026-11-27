@@ -1,0 +1,24 @@
+stratum,PRIMARY,RESERVE
+Bare/sparse vegetation | Q1 lowest,2,2
+Bare/sparse vegetation | Q2 lower-middle,2,2
+Bare/sparse vegetation | Q3 upper-middle,2,2
+Bare/sparse vegetation | Q4 highest,2,2
+Built-up | Q1 lowest,1,1
+Built-up | Q2 lower-middle,1,0
+Built-up | Q3 upper-middle,1,1
+Built-up | Q4 highest,1,1
+Cropland | Q1 lowest,2,2
+Cropland | Q2 lower-middle,2,2
+Cropland | Q3 upper-middle,2,2
+Cropland | Q4 highest,1,1
+Grassland | Q1 lowest,1,1
+Grassland | Q2 lower-middle,1,1
+Grassland | Q3 upper-middle,1,1
+Grassland | Q4 highest,1,1
+Permanent water | Q1 lowest,1,1
+Shrubland | Q4 highest,1,0
+Tree cover | Q1 lowest,1,1
+Tree cover | Q2 lower-middle,1,1
+Tree cover | Q3 upper-middle,1,1
+Tree cover | Q4 highest,1,1
+[NO_DATA] | No elevation data,1,0

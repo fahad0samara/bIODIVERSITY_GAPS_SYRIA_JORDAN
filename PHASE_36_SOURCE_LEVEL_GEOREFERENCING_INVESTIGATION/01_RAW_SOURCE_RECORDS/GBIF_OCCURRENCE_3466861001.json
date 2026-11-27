@@ -1,0 +1,274 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/3466861001",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:25.664897+00:00",
+  "data": {
+    "key": 3466861001,
+    "datasetKey": "4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+    "publishingOrgKey": "215fad6d-884d-4127-9635-fad209824cdf",
+    "networkKeys": [
+      "8e30b684-6a54-4aba-aa73-66201c2c736e"
+    ],
+    "installationKey": "19893c10-381e-4534-9bb8-6c37d03ad29e",
+    "hostingOrganizationKey": "3c5e4331-7f2f-4a8d-aa56-81ece7014fc8",
+    "publishingCountry": "AU",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-20T01:40:40.182+00:00",
+    "lastParsed": "2026-11-20T01:59:54.043+00:00",
+    "crawlId": 691,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "6QQTT",
+          "name": "Lythrum junceum Banks & Sol.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Banks & Sol.",
+          "genericName": "Lythrum",
+          "specificEpithet": "junceum",
+          "formattedName": "<i>Lythrum</i> <i>junceum</i> Banks & Sol."
+        },
+        "acceptedUsage": {
+          "key": "6QQTT",
+          "name": "Lythrum junceum Banks & Sol.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Banks & Sol.",
+          "genericName": "Lythrum",
+          "specificEpithet": "junceum",
+          "formattedName": "<i>Lythrum</i> <i>junceum</i> Banks & Sol."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "3LY",
+            "name": "Myrtales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "624JG",
+            "name": "Lythraceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "628KQ",
+            "name": "Lythroideae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "5HWH",
+            "name": "Lythrum",
+            "rank": "GENUS"
+          },
+          {
+            "key": "6QQTT",
+            "name": "Lythrum junceum",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "LC",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "3988701",
+          "name": "Lythrum junceum Banks & Sol.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Banks & Sol.",
+          "genericName": "Lythrum",
+          "specificEpithet": "junceum",
+          "formattedName": "<i>Lythrum</i> <i>junceum</i> Banks & Sol."
+        },
+        "acceptedUsage": {
+          "key": "3988701",
+          "name": "Lythrum junceum Banks & Sol.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Banks & Sol.",
+          "genericName": "Lythrum",
+          "specificEpithet": "junceum",
+          "formattedName": "<i>Lythrum</i> <i>junceum</i> Banks & Sol."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "690",
+            "name": "Myrtales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "6684",
+            "name": "Lythraceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3188731",
+            "name": "Lythrum",
+            "rank": "GENUS"
+          },
+          {
+            "key": "3988701",
+            "name": "Lythrum junceum",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "LC",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 3988701,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 690,
+    "familyKey": 6684,
+    "genusKey": 3188731,
+    "speciesKey": 3988701,
+    "acceptedTaxonKey": 3988701,
+    "scientificName": "Lythrum junceum Banks & Sol.",
+    "scientificNameAuthorship": "Banks & Sol.",
+    "acceptedScientificName": "Lythrum junceum Banks & Sol.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Myrtales",
+    "family": "Lythraceae",
+    "genus": "Lythrum",
+    "species": "Lythrum junceum",
+    "genericName": "Lythrum",
+    "specificEpithet": "junceum",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "LC",
+    "dateIdentified": "2022-01-12T00:00:00",
+    "decimalLatitude": 33.5102,
+    "decimalLongitude": 36.29128,
+    "coordinatePrecision": 1.0,
+    "coordinateUncertaintyInMeters": 25000.0,
+    "continent": "ASIA",
+    "stateProvince": "Dimashq",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_CONCEPT_ID_NOT_FOUND"
+    ],
+    "modified": "2022-02-22T11:12:27.000+00:00",
+    "lastInterpreted": "2026-11-20T01:59:54.043+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "e53cbc91-0940-45dd-84ce-4599aa6b0293"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "collectionKey": "7777d910-553a-45ac-b0e5-635261c1e992",
+    "isInCluster": false,
+    "recordedBy": "Gaillardot, C.",
+    "identifiedBy": "National Herbarium of Victoria (MEL)",
+    "preparations": "Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "OCEANIA",
+    "rightsHolder": "Royal Botanic Gardens Board",
+    "eventID": "4b17555f-3faa-47ef-ba54-e357c7ac75f4",
+    "institutionID": "https://scientific-collections.gbif.org/institution/70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "gbifID": "3466861001",
+    "type": "PhysicalObject",
+    "catalogNumber": "MEL 2515844A",
+    "vernacularName": "Mediterranean Loosestrife",
+    "institutionCode": "MEL",
+    "taxonConceptID": "https://id.biodiversity.org.au/node/apni/2919085",
+    "identificationRemarks": "fide: Plants of the World Online, accessed 12 January 2022.",
+    "reproductiveCondition": "flowers",
+    "identifier": "e53cbc91-0940-45dd-84ce-4599aa6b0293",
+    "recordNumber": "s.n.",
+    "nomenclaturalCode": "ICN",
+    "http://unknown.org/crawl_attempt": "691",
+    "http://unknown.org/taxonRankID": "7000",
+    "georeferenceProtocol": "GeoNames",
+    "verbatimSRS": "epsg:4326",
+    "locality": "Damascus.",
+    "verbatimCoordinateSystem": "decimal degrees",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "verbatimLocality": "Damascus.",
+    "collectionCode": "MEL",
+    "occurrenceID": "e53cbc91-0940-45dd-84ce-4599aa6b0293",
+    "previousIdentifications": "Lythrum ?graefferi Ten., Lythrum graefferi? Tenor.",
+    "locationID": "772a0206-90da-4765-9dcc-d12b7cc5d669",
+    "http://unknown.org/species": "Lythrum junceum",
+    "higherClassification": "Eukarya | Plantae | Viridaeplantae | Streptophyta | Embryophyta | Tracheophyta | Spermatophytina | Angiospermae | Magnoliopsida | Myrtales | Lythraceae | Lythrum",
+    "collectionID": "https://scientific-collections.gbif.org/collection/7777d910-553a-45ac-b0e5-635261c1e992",
+    "identificationID": "3d342924-a986-47f8-9f3a-7f763edcea24"
+  }
+}

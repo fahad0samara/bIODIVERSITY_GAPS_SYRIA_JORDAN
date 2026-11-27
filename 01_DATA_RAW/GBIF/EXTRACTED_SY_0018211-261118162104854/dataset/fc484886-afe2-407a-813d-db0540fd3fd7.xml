@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="fc484886-afe2-407a-813d-db0540fd3fd7"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/x82kjz</alternateIdentifier>
+        <alternateIdentifier>https://ipt.gbif.it/resource?r=mediterraneannisliterature</alternateIdentifier>
+        <title>Distribution of invertebrate cryptogenic and non-native species in the Mediterranean Sea</title>
+        <creator>
+            <individualName>
+                <givenName>Antonina</givenName>
+                <surName>Badalucco</surName>
+            </individualName>
+            <organizationName>University of Palermo</organizationName>
+            <positionName>PhD student</positionName>
+            <address>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>antonina.badalucco@unipa.it</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-5003-0692</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Martina</givenName>
+                <surName>Pulieri</surName>
+            </individualName>
+            <organizationName>University of Palermo</organizationName>
+            <positionName>PhD student</positionName>
+            <address>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>martina.pulieri@unipa.it</electronicMailAddress>
+            <userId directory="https://orcid.org/">0009-0001-9691-1989</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sabrina</givenName>
+                <surName>Lo Brutto</surName>
+            </individualName>
+            <organizationName>University of Palermo</organizationName>
+            <positionName>Professor</positionName>
+            <address>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>sabrina.lobrutto@unipa.it</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-9964-904X</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Antonina</givenName>
+                <surName>Badalucco</surName>
+            </individualName>
+            <organizationName>University of Palermo</organizationName>
+            <positionName>PhD student</positionName>
+            <address>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>antonina.badalucco@unipa.it</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-5003-0692</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Martina</givenName>
+                <surName>Pulieri</surName>
+            </individualName>
+            <organizationName>University of Palermo</organizationName>
+            <positionName>PhD student</positionName>
+            <address>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>martina.pulieri@unipa.it</electronicMailAddress>
+            <userId directory="https://orcid.org/">0009-0001-9691-1989</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Sabrina</givenName>
+                <surName>Lo Brutto</surName>
+            </individualName>
+            <organizationName>University of Palermo</organizationName>
+            <positionName>Professor</positionName>
+            <address>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>sabrina.lobrutto@unipa.it</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-9964-904X</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Martina</givenName>
+                <surName>Pulieri</surName>
+            </individualName>
+            <organizationName>University of Palermo</organizationName>
+            <positionName>PhD student</positionName>
+            <address>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>martina.pulieri@unipa.it</electronicMailAddress>
+            <userId directory="https://orcid.org/">0009-0001-9691-1989</userId>
+            <role>CURATOR</role>
+        </associatedParty>
+        <pubDate>
+                2026-01-01
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset provides an updated on the inventory of the Mediterranean non-indigenous species (NIS) and cryptogenic species, based on published data. The dataset currently includes twenty-seven species, comprising 1,102 records, referring to 6 phyla, 8 classes, 13 orders, 23 families and 25 genera. The occurrence dataset covers 19 countries, with Italy being the country with the highest number of reports.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Marine invertebrate</keyword>
+            <keywordThesaurus>Environmental Thesaurus: https://vocabs.lter-europe.net/EnvThes/</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Alien species</keyword>
+            <keywordThesaurus>Alien Species Thesaurus: https://kos.lifewatch.eu/thesauri/alienspecies/</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Non-native</keyword>
+            <keywordThesaurus>Traits Thesaurus: https://kos.lifewatch.eu/thesauri/traits/</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Harbor</keyword>
+            <keyword>Biofouling</keyword>
+            <keywordThesaurus>Ecotoxicology thesaurus: http://data.loterre.fr/ark:/67375/3WV</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Mediterranean Sea</keyword>
+            <keywordThesaurus>Marine Strategy Framework Directive Vocabulary: http://dd.eionet.europa.eu/vocabulary/msfd/</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.gbif.it/archive.do?r=mediterraneannisliterature</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Mediterranean marine waters, including the sub-basins: Western Mediterranean Sea, Central Mediterranean and Ionian Sea, Adriatic Sea and Eastern Mediterranean Sea.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-5.443</westBoundingCoordinate>
+                    <eastBoundingCoordinate>36.186</eastBoundingCoordinate>
+                    <northBoundingCoordinate>45.703</northBoundingCoordinate>
+                    <southBoundingCoordinate>30.377</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1822-01-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2025-03-24
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Gymnolaemata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Pycnogonida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bivalvia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Polychaeta</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Malacostraca</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Ascidiacea</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Phyllodocida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Calcarea</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unknown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Sabrina</givenName>
+                <surName>Lo Brutto</surName>
+            </individualName>
+            <organizationName>University of Palermo</organizationName>
+            <positionName>Professor</positionName>
+            <address>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>sabrina.lobrutto@unipa.it</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-9964-904X</userId>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Antonina</givenName>
+                <surName>Badalucco</surName>
+            </individualName>
+            <organizationName>University of Palermo</organizationName>
+            <positionName>PhD student</positionName>
+            <address>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>antonina.badalucco@unipa.it</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-5003-0692</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>A systematic review of the scientific literature was performed to reconstruct their distribution in the Mediterranean Sea. The literature review was conducted using Google Scholar’s advanced search tool, with the scientific names of the individual NIS combined with the term &quot;Mediterranean Sea&quot; as search terms. This review enabled the analysis of approximately 250 scientific articles, from which the data was extracted.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Based on the available literature, the biogeographic status of each species (introduced or cryptogenic) was assessed.</para>
+                </description>
+            </methodStep>
+            <qualityControl>
+                <description>
+                    <para>Scientific names was verified and updated using the World Register of Marine Species (WoRMS) (https://www.marinespecies.org/). Geographic coordinates of sampling sites were validated in QGIS.</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+            <project id="CN_00000033">
+                <title>National Biodiversity Future Center</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Sabrina</givenName>
+                    <surName>Lo Brutto</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0002-9964-904X</userId>
+                    <role>PRINCIPAL_INVESTIGATOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Antonina</givenName>
+                    <surName>Badalucco</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0002-5003-0692</userId>
+                    <role>CONTENT_PROVIDER</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Martina</givenName>
+                    <surName>Pulieri</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0009-0001-9691-1989</userId>
+                    <role>CONTENT_PROVIDER</role>
+                </personnel>
+                <abstract>
+                    <para>The National Biodiversity Future Center (NBFC) is the first National Research and Innovation Center dedicated to biodiversity, funded by the MUR through European Union funds - NextGenerationEU. It is a coordinating structure that unites and enhances research efforts, while simultaneously making knowledge and technologies accessible to diverse actors working on the territory. There are more than 2,000 researchers from research centers, universities and companies working within the center implementing basic, applied and innovation research actions dedicated to Mediterranean biodiversity to generate value for the country. The objective of this project is to identify suitable strategies for monitoring, conserving, restoring and valorising the biodiversity of species and habitats in different Italian regions. The Center provides scientific knowledge and technological innovation that make it possible to face biodiversity loss, support ecosystem resilience, monitor endangered species, and restore disturbed biological communities, contributing to the goal of protecting 30% of Italy&apos;s territory by 2030, as required by the European Union.</para>
+                </abstract>
+                <funding>
+                    <para>Project funded under the National Recovery and Resilience Plan (NRRP), Mission 4 Component 2 Investment 1.4 - Call for tender No. 3138 of 16 December 2021, rectified by Decree n.3175 of 18 December 2021 of Italian Ministry of University and Research funded by the European Union – NextGenerationEU Award Number: Project code CN_00000033, Concession Decree No. 1034 of 17 June 2022 adopted by the Italian Ministry of University and Research, CUP B73C22000790001, Project title “National Biodiversity Future Center - NBFC</para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:57Z</dateStamp>
+                <citation>Badalucco A, Pulieri M, Lo Brutto S (2026). Distribution of invertebrate cryptogenic and non-native species in the Mediterranean Sea. University of Palermo. Occurrence dataset https://doi.org/10.15468/x82kjz accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

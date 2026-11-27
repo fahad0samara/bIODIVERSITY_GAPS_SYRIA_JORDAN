@@ -1,0 +1,229 @@
+{
+  "name": "Chelonia mydas",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Chelonia+mydas&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:37:54.432382+00:00",
+  "response": {
+    "usage": {
+      "key": "2442225",
+      "name": "Chelonia mydas (Linnaeus, 1758)",
+      "canonicalName": "Chelonia mydas",
+      "authorship": "(Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Chelonia",
+      "specificEpithet": "mydas",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Chelonia</i> <i>mydas</i> (Linnaeus, 1758)"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "44",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "11418114",
+        "name": "Testudines",
+        "rank": "CLASS"
+      },
+      {
+        "key": "9413",
+        "name": "Cheloniidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "2441864",
+        "name": "Chelonia",
+        "rank": "GENUS"
+      },
+      {
+        "key": "2442225",
+        "name": "Chelonia mydas",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 97,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; nextMatch=0",
+      "timeTaken": 7,
+      "alternatives": [
+        {
+          "usage": {
+            "key": "8940269",
+            "name": "Chelonia mydas Gray, 1831",
+            "canonicalName": "Chelonia mydas",
+            "authorship": "Gray, 1831",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Chelonia",
+            "specificEpithet": "mydas",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Chelonia</i> <i>mydas</i> Gray, 1831"
+          },
+          "acceptedUsage": {
+            "key": "2442225",
+            "name": "Chelonia mydas (Linnaeus, 1758)",
+            "canonicalName": "Chelonia mydas",
+            "authorship": "(Linnaeus, 1758)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Chelonia",
+            "specificEpithet": "mydas",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Chelonia</i> <i>mydas</i> (Linnaeus, 1758)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11418114",
+              "name": "Testudines",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9413",
+              "name": "Cheloniidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2441864",
+              "name": "Chelonia",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2442225",
+              "name": "Chelonia mydas",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "EXACT",
+            "confidence": 97,
+            "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=0; score=114",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true
+        },
+        {
+          "usage": {
+            "key": "5220380",
+            "name": "Chelone mydas Boulenger, 1889",
+            "canonicalName": "Chelone mydas",
+            "authorship": "Boulenger, 1889",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Chelone",
+            "specificEpithet": "mydas",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Chelone</i> <i>mydas</i> Boulenger, 1889"
+          },
+          "acceptedUsage": {
+            "key": "2442225",
+            "name": "Chelonia mydas (Linnaeus, 1758)",
+            "canonicalName": "Chelonia mydas",
+            "authorship": "(Linnaeus, 1758)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Chelonia",
+            "specificEpithet": "mydas",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Chelonia</i> <i>mydas</i> (Linnaeus, 1758)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11418114",
+              "name": "Testudines",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9413",
+              "name": "Cheloniidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2441864",
+              "name": "Chelonia",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2442225",
+              "name": "Chelonia mydas",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 69,
+            "note": "Similarity: name=65; authorship=0; classification=-2; rank=6; status=0; score=69",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true
+        }
+      ],
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 7,
+        "nameParse": 0,
+        "luceneMatch": 7
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "LEAST_CONCERN",
+        "statusCode": "LC",
+        "sourceId": "4615"
+      }
+    ],
+    "synonym": false
+  }
+}

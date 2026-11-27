@@ -1,0 +1,47 @@
+{
+  "phase": 43,
+  "algorithm": "SHA-256",
+  "file_count": 8,
+  "files": [
+    {
+      "path": "00_CONTROL\\run_phase43.py",
+      "size_bytes": 11757,
+      "sha256": "e620533daf14faa773565b355a7690fef6e690f7ac78e7020dc339902b3cc3b1"
+    },
+    {
+      "path": "01_RECORD_LEVEL_COMPARISON\\PHASE43_135C_VS_235B_RECORD_CROSSWALK.csv",
+      "size_bytes": 3313,
+      "sha256": "ef3ddaf21d89da5c0929026c4136e6ac603b06d355970367c38382210b23e741"
+    },
+    {
+      "path": "01_RECORD_LEVEL_COMPARISON\\PHASE43_PHASE39_CROSSWALK.csv",
+      "size_bytes": 1879,
+      "sha256": "1ce34eb9a4d22f728b9106da63b536bba06e71b24b42275c23d675da1dc4cdbb"
+    },
+    {
+      "path": "02_HISTORICAL_SOURCE_REVIEW\\PHASE43_HOBERLANDT_1983_SOURCE_EXTRACTION.json",
+      "size_bytes": 1334,
+      "sha256": "3f9b96d382a7aa8d8a5a8491f97c4aad26ceacb7a29c9409b955c2ae8b37bb5b"
+    },
+    {
+      "path": "03_IDENTITY_ADJUDICATION\\PHASE43_CATALOGUE_NUMBER_ADJUDICATION.json",
+      "size_bytes": 1609,
+      "sha256": "ad219c0c65de0d60cc6b09d6442fb865f022bde487f3eefb6d7fa0019529c5c7"
+    },
+    {
+      "path": "04_REPORTS\\PHASE43_FINAL_QA.json",
+      "size_bytes": 1020,
+      "sha256": "13cef618ab00b21aaf115feb981eacc6d6e3d756a63678d1723bd4150e6b661d"
+    },
+    {
+      "path": "04_REPORTS\\PHASE43_UPSTREAM_PHASE42_MANIFEST_AUDIT.json",
+      "size_bytes": 76,
+      "sha256": "66d8ccead103b411356e0cd8a9b60937c87dcb1f9e9027f0613c92a47801ba5d"
+    },
+    {
+      "path": "04_REPORTS\\PHASE_43_REPORT.md",
+      "size_bytes": 2425,
+      "sha256": "2fa5d450994a747834f11fcaa2507f2a868e3414272866f8036efc2185dcbd5d"
+    }
+  ]
+}

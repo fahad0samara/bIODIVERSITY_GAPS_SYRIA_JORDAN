@@ -1,0 +1,258 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/1809581254",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:03.830032+00:00",
+  "data": {
+    "key": 1809581254,
+    "datasetKey": "1bec5de3-758c-4ed2-ab13-1597601ad07a",
+    "publishingOrgKey": "a8144f37-5ff7-4137-9400-94b5b2ea4ec4",
+    "networkKeys": [
+      "17abcf75-2f1e-46dd-bf75-a5b21dd02655",
+      "379a0de5-f377-4661-9a30-33dd844e7b9a"
+    ],
+    "installationKey": "c4e83f8a-f24c-4573-a197-f085ca242917",
+    "hostingOrganizationKey": "64795dcb-ad74-41b3-95e5-cc52ba754776",
+    "publishingCountry": "NO",
+    "protocol": "EML",
+    "lastCrawled": "2026-11-25T12:03:20.916+00:00",
+    "lastParsed": "2026-11-25T12:08:08.375+00:00",
+    "crawlId": 2376,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "individualCount": 1,
+    "occurrenceStatus": "DETECTED",
+    "sex": "Indeterminate",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "DDLRP",
+          "name": "Lydus Dejean, 1821",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Dejean, 1821",
+          "formattedName": "<i>Lydus</i> Dejean, 1821"
+        },
+        "acceptedUsage": {
+          "key": "DDLRP",
+          "name": "Lydus Dejean, 1821",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Dejean, 1821",
+          "formattedName": "<i>Lydus</i> Dejean, 1821"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "C2L",
+            "name": "Coleoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "DDHNW",
+            "name": "Polyphaga",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "KZYT4",
+            "name": "Cucujiformia",
+            "rank": "SERIES_ZOOLOGY"
+          },
+          {
+            "key": "KVWC5",
+            "name": "Tenebrionoidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "KVJL2",
+            "name": "Meloidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "DDLR2",
+            "name": "Meloinae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "DDLRN",
+            "name": "Lyttini",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "DDLRP",
+            "name": "Lydus",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "4406816",
+          "name": "Lydus Dejean, 1821",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Dejean, 1821",
+          "formattedName": "<i>Lydus</i> Dejean, 1821"
+        },
+        "acceptedUsage": {
+          "key": "4406816",
+          "name": "Lydus Dejean, 1821",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Dejean, 1821",
+          "formattedName": "<i>Lydus</i> Dejean, 1821"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1470",
+            "name": "Coleoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "4742",
+            "name": "Meloidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "4406816",
+            "name": "Lydus",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      }
+    },
+    "taxonKey": 4406816,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 1470,
+    "familyKey": 4742,
+    "genusKey": 4406816,
+    "acceptedTaxonKey": 4406816,
+    "scientificName": "Lydus Dejean, 1821",
+    "scientificNameAuthorship": "Dejean, 1821",
+    "acceptedScientificName": "Lydus Dejean, 1821",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Coleoptera",
+    "family": "Meloidae",
+    "genus": "Lydus",
+    "taxonRank": "GENUS",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.0,
+    "decimalLongitude": 38.0,
+    "coordinateUncertaintyInMeters": 100000.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.8_1",
+        "name": "Hamah"
+      },
+      "level2": {
+        "gid": "SYR.8.5_1",
+        "name": "Salamiyah"
+      }
+    },
+    "distanceFromCentroidInMeters": 0.0,
+    "year": 1885,
+    "eventDate": "1885",
+    "issues": [
+      "COUNTRY_DERIVED_FROM_COORDINATES",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_MATCH_HIGHERRANK",
+      "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT",
+      "INSTITUTION_MATCH_FUZZY",
+      "INSTITUTION_COLLECTION_MISMATCH"
+    ],
+    "modified": "2012-11-07T00:00:00.000+00:00",
+    "lastInterpreted": "2026-11-25T12:08:08.375+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "urn:uuid:AB270C55-5C10-4814-AABB-095672BFCEC2"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "aa1e5367-c95e-493f-88cc-a34ccfbf4b36",
+    "isInCluster": false,
+    "datasetName": "Utenlandsk samling (Coleoptera)",
+    "recordedBy": "F Leuthner",
+    "identifiedBy": "Anon",
+    "preparations": "Pinned",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "urn:uuid:AB270C55-5C10-4814-AABB-095672BFCEC2",
+    "catalogNumber": "DRY-134551",
+    "http://unknown.org/crawl_attempt": "2376",
+    "institutionCode": "NTNU-VM",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "TI",
+    "materialSampleID": "ab270c55-5c10-4814-aabb-095672bfcec2",
+    "gbifID": "1809581254",
+    "occurrenceID": "urn:uuid:AB270C55-5C10-4814-AABB-095672BFCEC2"
+  }
+}

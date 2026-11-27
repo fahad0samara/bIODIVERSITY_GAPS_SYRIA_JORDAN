@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="f76bfff0-17a0-11de-9d16-b8a03c50a862"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/fsybuc</alternateIdentifier>
+        <alternateIdentifier>https://ipt.gbif.pl/resource?r=uwr_mnhw_wrsl_main</alternateIdentifier>
+        <alternateIdentifier>http://ipt.gbif.pl:8080/resource?r=uwr_mnhw_wrsl_main</alternateIdentifier>
+        <alternateIdentifier>f76bfff0-17a0-11de-9d16-b8a03c50a862</alternateIdentifier>
+        <alternateIdentifier>8182</alternateIdentifier>
+        <title>WRSL Main Collection</title>
+        <creator>
+            <individualName>
+                <givenName>Krzysztof</givenName>
+                <surName>Świerkosz</surName>
+            </individualName>
+            <organizationName>University of Wrocław, Museum of Natural History</organizationName>
+            <positionName>Professor</positionName>
+            <address>
+                <deliveryPoint>Sienkiewicza 21</deliveryPoint>
+                <city>Wrocław</city>
+                <administrativeArea>Dolnośląskie</administrativeArea>
+                <postalCode>50-335</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>krzysztof.swierkosz@uwr.edu.pl</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-5145-178X</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Krzysztof</givenName>
+                <surName>Świerkosz</surName>
+            </individualName>
+            <organizationName>University of Wrocław, Museum of Natural History</organizationName>
+            <positionName>Professor</positionName>
+            <address>
+                <deliveryPoint>Sienkiewicza 21</deliveryPoint>
+                <city>Wrocław</city>
+                <administrativeArea>Dolnośląskie</administrativeArea>
+                <postalCode>50-335</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>krzysztof.swierkosz@uwr.edu.pl</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-5145-178X</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Jacek</givenName>
+                <surName>Stefaniak</surName>
+            </individualName>
+            <organizationName>University of Wrocław, Museum of Natural History</organizationName>
+            <positionName>Data Technician</positionName>
+            <address>
+                <deliveryPoint>Sienkiewicza 21</deliveryPoint>
+                <city>Wrocław</city>
+                <administrativeArea>Dolnośląskie</administrativeArea>
+                <postalCode>50-335</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>jacek.stefaniak@uwr.edu.pl</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-3299-5025</userId>
+        </metadataProvider>
+        <pubDate>
+                2025-07-14
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>The main and the largest part of the collection stored in Herbarium WRSL. It covers a broad range of families of vascular plants collected all over the world. Among others, the most important contributors were: C.G. Baenitz (Europe, America), J. Bornmüller (cryptogamous plants), H. Handel-Mazzetti (China), F.K. Karo (Poland), C.A. Lauterbach.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.gbif.pl/archive.do?r=uwr_mnhw_wrsl_main</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Global coverage</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1822-02-26
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2000-05-18
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Woodsiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Sinopteridaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Dryopteridaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Actiniopteridaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Stromatopteridaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Orchidaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Davalliaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Psilotaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Thelypteridaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Boraginaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Lomariopsidaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Blechnaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Marsileaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Schizaeaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cryptogrammaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Marattiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Equisetaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Oleandraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Grammitidaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Salviniaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Plagiogyriaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Aspidiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Polypodiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Dicksoniaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Dennstaedtiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Selaginellaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Hypolepidaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Lycopodiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Osmundaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Hymenophyllaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Gleicheniaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Aspleniaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Matoniaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cheiropleuriaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cyatheaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Isoetaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Ophioglossaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Onocleaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Pteridaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Adiantaceae</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Krzysztof</givenName>
+                <surName>Świerkosz</surName>
+            </individualName>
+            <organizationName>University of Wrocław, Museum of Natural History</organizationName>
+            <positionName>Professor</positionName>
+            <address>
+                <deliveryPoint>Sienkiewicza 21</deliveryPoint>
+                <city>Wrocław</city>
+                <administrativeArea>Dolnośląskie</administrativeArea>
+                <postalCode>50-335</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>krzysztof.swierkosz@uwr.edu.pl</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-5145-178X</userId>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Jacek</givenName>
+                <surName>Stefaniak</surName>
+            </individualName>
+            <organizationName>University of Wrocław, Museum of Natural History</organizationName>
+            <positionName>Data Technician</positionName>
+            <address>
+                <deliveryPoint>Sienkiewicza 21</deliveryPoint>
+                <city>Wrocław</city>
+                <administrativeArea>Dolnośląskie</administrativeArea>
+                <postalCode>50-335</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>jacek.stefaniak@uwr.edu.pl</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-3299-5025</userId>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:34Z</dateStamp>
+                <citation>Świerkosz K, Stefaniak J (2025). WRSL Main Collection. University of Wrocław. Occurrence dataset https://doi.org/10.15468/fsybuc accessed via GBIF.org on 2026-11-26.</citation>
+                <collection>
+                    
+                    <collectionIdentifier>MNHW</collectionIdentifier>
+                    <collectionName>Museum of Natural History, University of Wrocław Collection</collectionName>
+                </collection>
+                <collection>
+                    
+                    <collectionIdentifier>WRSL</collectionIdentifier>
+                    <collectionName>Herbarium of the Museum of Natural History of the University of Wrocław</collectionName>
+                </collection>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

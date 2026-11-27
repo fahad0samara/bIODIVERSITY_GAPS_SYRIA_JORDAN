@@ -1,0 +1,261 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/2805652792",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:18.495914+00:00",
+  "data": {
+    "key": 2805652792,
+    "datasetKey": "816e9038-f762-11e1-a439-00145eb45e9a",
+    "publishingOrgKey": "fe9d23a5-5514-4d6e-b05b-d115425cd159",
+    "installationKey": "604ebe0a-f762-11e1-a439-00145eb45e9a",
+    "hostingOrganizationKey": "fe9d23a5-5514-4d6e-b05b-d115425cd159",
+    "publishingCountry": "DE",
+    "protocol": "BIOCASE_XML_ARCHIVE",
+    "lastCrawled": "2026-10-31T18:59:05.790+00:00",
+    "lastParsed": "2026-11-06T02:52:09.392+00:00",
+    "crawlId": 364,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "P8PTM",
+          "name": "Formica rufibarbis var. clara Forel, 1886",
+          "rank": "VARIETY",
+          "code": "ZOOLOGICAL",
+          "authorship": "Forel, 1886",
+          "genericName": "Formica",
+          "specificEpithet": "rufibarbis",
+          "infraspecificEpithet": "clara",
+          "formattedName": "<i>Formica</i> <i>rufibarbis</i> var. <i>clara</i> Forel, 1886"
+        },
+        "acceptedUsage": {
+          "key": "6JH87",
+          "name": "Formica clara Forel, 1886",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Forel, 1886",
+          "genericName": "Formica",
+          "specificEpithet": "clara",
+          "formattedName": "<i>Formica</i> <i>clara</i> Forel, 1886"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "HYM",
+            "name": "Hymenoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "KZPW7",
+            "name": "Apocrita",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "KZMNP",
+            "name": "Aculeata",
+            "rank": "INFRAORDER"
+          },
+          {
+            "key": "VGRS7",
+            "name": "Formicoidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "CLRKP",
+            "name": "Formicidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "CLWPD",
+            "name": "Formicinae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "CLWPG",
+            "name": "Formicini",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "4KS4",
+            "name": "Formica",
+            "rank": "GENUS"
+          },
+          {
+            "key": "6JH87",
+            "name": "Formica clara",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "7586450",
+          "name": "Formica rufibarbis var. clara Forel, 1886",
+          "rank": "VARIETY",
+          "code": "ZOOLOGICAL",
+          "authorship": "Forel, 1886",
+          "genericName": "Formica",
+          "specificEpithet": "rufibarbis",
+          "infraspecificEpithet": "clara",
+          "formattedName": "<i>Formica</i> <i>rufibarbis</i> var. <i>clara</i> Forel, 1886"
+        },
+        "acceptedUsage": {
+          "key": "1315076",
+          "name": "Formica clara Forel, 1886",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Forel, 1886",
+          "genericName": "Formica",
+          "specificEpithet": "clara",
+          "formattedName": "<i>Formica</i> <i>clara</i> Forel, 1886"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1457",
+            "name": "Hymenoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "4342",
+            "name": "Formicidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "1314840",
+            "name": "Formica",
+            "rank": "GENUS"
+          },
+          {
+            "key": "1315076",
+            "name": "Formica clara",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 7586450,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 1457,
+    "familyKey": 4342,
+    "genusKey": 1314840,
+    "speciesKey": 1315076,
+    "acceptedTaxonKey": 1315076,
+    "scientificName": "Formica rufibarbis var. clara Forel, 1886",
+    "scientificNameAuthorship": "Forel, 1886",
+    "acceptedScientificName": "Formica clara Forel, 1886",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Hymenoptera",
+    "family": "Formicidae",
+    "genus": "Formica",
+    "species": "Formica clara",
+    "genericName": "Formica",
+    "specificEpithet": "rufibarbis",
+    "infraspecificEpithet": "clara",
+    "taxonRank": "VARIETY",
+    "taxonomicStatus": "SYNONYM",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.51,
+    "decimalLongitude": 36.3,
+    "coordinateUncertaintyInMeters": 10000.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "issues": [
+      "COUNTRY_INVALID",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "RECORDED_DATE_INVALID",
+      "INSTITUTION_MATCH_NONE"
+    ],
+    "modified": "2020-07-03T09:13:23.000+00:00",
+    "lastInterpreted": "2026-11-06T02:52:09.392+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "urn:catalog:NMOK:Hymenoptera coll. Leininger:141193"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "catalogNumber": "141193",
+    "http://unknown.org/crawl_attempt": "391",
+    "institutionCode": "NMOK",
+    "http://unknown.org/declaredCount": "0",
+    "locality": "Damas",
+    "collectionCode": "Hymenoptera coll. Leininger",
+    "gbifID": "2805652792"
+  }
+}

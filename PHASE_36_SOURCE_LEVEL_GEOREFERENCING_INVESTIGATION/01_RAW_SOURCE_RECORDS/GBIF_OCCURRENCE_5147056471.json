@@ -1,0 +1,324 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/5147056471",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:18.509587+00:00",
+  "data": {
+    "key": 5147056471,
+    "datasetKey": "0daed095-478a-4af6-abf5-18acb790fbb2",
+    "publishingOrgKey": "8edbbde0-055e-11d8-b850-b8a03c50a862",
+    "networkKeys": [
+      "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+      "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e",
+      "1f2c0cbe-40df-43f6-ba07-e76133e78c31"
+    ],
+    "installationKey": "a957a663-2f17-415f-b1c8-5cf6398df8ed",
+    "hostingOrganizationKey": "2053a639-84c3-4be5-b8bc-96b6d88a976c",
+    "publishingCountry": "US",
+    "protocol": "EML",
+    "lastCrawled": "2026-11-04T08:56:29.069+00:00",
+    "lastParsed": "2026-11-06T02:04:21.292+00:00",
+    "crawlId": 543,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "sex": "Female",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "44NK3",
+          "name": "Mus (Mus) musculus Linnaeus, 1758",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Linnaeus, 1758",
+          "genericName": "Mus",
+          "infragenericEpithet": "Mus",
+          "specificEpithet": "musculus",
+          "formattedName": "<i>Mus</i> (<i>Mus</i>) <i>musculus</i> Linnaeus, 1758"
+        },
+        "acceptedUsage": {
+          "key": "44NK3",
+          "name": "Mus (Mus) musculus Linnaeus, 1758",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Linnaeus, 1758",
+          "genericName": "Mus",
+          "infragenericEpithet": "Mus",
+          "specificEpithet": "musculus",
+          "formattedName": "<i>Mus</i> (<i>Mus</i>) <i>musculus</i> Linnaeus, 1758"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CH2",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "8V4V3",
+            "name": "Vertebrata",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "8V4V5",
+            "name": "Gnathostomata",
+            "rank": "INFRAPHYLUM"
+          },
+          {
+            "key": "8VVWB",
+            "name": "Osteichthyes",
+            "rank": "PARVPHYLUM"
+          },
+          {
+            "key": "9CK8W",
+            "name": "Tetrapoda",
+            "rank": "MEGACLASS"
+          },
+          {
+            "key": "6224G",
+            "name": "Mammalia",
+            "rank": "CLASS"
+          },
+          {
+            "key": "6226C",
+            "name": "Theria",
+            "rank": "SUBCLASS"
+          },
+          {
+            "key": "LG",
+            "name": "Eutheria",
+            "rank": "INFRACLASS"
+          },
+          {
+            "key": "3Z5",
+            "name": "Rodentia",
+            "rank": "ORDER"
+          },
+          {
+            "key": "622X6",
+            "name": "Myomorpha",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "622LW",
+            "name": "Muroidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "624PH",
+            "name": "Muridae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "JXJ",
+            "name": "Murinae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "5VV3",
+            "name": "Mus",
+            "rank": "GENUS"
+          },
+          {
+            "key": "8NSQW",
+            "name": "Mus",
+            "rank": "SUBGENUS"
+          },
+          {
+            "key": "44NK3",
+            "name": "Mus musculus",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "LC",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "7429082",
+          "name": "Mus musculus Linnaeus, 1758",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Linnaeus, 1758",
+          "genericName": "Mus",
+          "specificEpithet": "musculus",
+          "formattedName": "<i>Mus</i> <i>musculus</i> Linnaeus, 1758"
+        },
+        "acceptedUsage": {
+          "key": "7429082",
+          "name": "Mus musculus Linnaeus, 1758",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Linnaeus, 1758",
+          "genericName": "Mus",
+          "specificEpithet": "musculus",
+          "formattedName": "<i>Mus</i> <i>musculus</i> Linnaeus, 1758"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "44",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "359",
+            "name": "Mammalia",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1459",
+            "name": "Rodentia",
+            "rank": "ORDER"
+          },
+          {
+            "key": "5510",
+            "name": "Muridae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "9800657",
+            "name": "Mus",
+            "rank": "GENUS"
+          },
+          {
+            "key": "7429082",
+            "name": "Mus musculus",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "LC",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      }
+    },
+    "taxonKey": 7429082,
+    "kingdomKey": 1,
+    "phylumKey": 44,
+    "classKey": 359,
+    "orderKey": 1459,
+    "familyKey": 5510,
+    "genusKey": 9800657,
+    "speciesKey": 7429082,
+    "acceptedTaxonKey": 7429082,
+    "scientificName": "Mus musculus Linnaeus, 1758",
+    "scientificNameAuthorship": "Linnaeus, 1758",
+    "acceptedScientificName": "Mus musculus Linnaeus, 1758",
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "order": "Rodentia",
+    "family": "Muridae",
+    "genus": "Mus",
+    "species": "Mus musculus",
+    "genericName": "Mus",
+    "specificEpithet": "musculus",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "LC",
+    "dateIdentified": "2000-05-26T00:00:00",
+    "decimalLatitude": 33.5,
+    "decimalLongitude": 36.3,
+    "coordinateUncertaintyInMeters": 15412.0,
+    "continent": "ASIA",
+    "stateProvince": "Damascus",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "higherGeography": "Syria, Damascus",
+    "georeferencedBy": "Andrea Caiozzi-Cofre",
+    "year": 1942,
+    "month": 7,
+    "day": 28,
+    "eventDate": "1942-07-28",
+    "startDayOfYear": 209,
+    "endDayOfYear": 209,
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_MATCH_HIGHERRANK",
+      "INSTITUTION_MATCH_FUZZY",
+      "INSTITUTION_COLLECTION_MISMATCH"
+    ],
+    "modified": "2025-10-10T02:28:00.013+00:00",
+    "lastInterpreted": "2026-11-06T02:04:21.292+00:00",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "https://arctos.database.museum/guid/MVZ:Mamm:100016"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "59175240-4500-42b9-9e98-42ae299a5e9b",
+    "isInCluster": false,
+    "otherCatalogNumbers": "collector number 130",
+    "recordedBy": "Collector(s): Thane A. Riney",
+    "identifiedBy": "Museum of Vertebrate Zoology",
+    "preparations": "skin, study; skull",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Mammalia",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "institutionID": "MVZ",
+    "dynamicProperties": "[{\"attribute_date\": null, \"attribute_type\": \"sex\", \"attribute_units\": null, \"attribute_value\": \"female\", \"attribute_method\": null, \"attribute_remark\": null, \"attribute_determiner\": {\"agentID\": \"https://arctos.database.museum/agent/10014238\", \"agent_name\": \"Museum of Vertebrate Zoology\"}}, {\"attribute_date\": null, \"attribute_type\": \"verbatim agent\", \"attribute_units\": null, \"attribute_value\": \"D. Stroud\", \"attribute_method\": \"collector\", \"attribute_remark\": \"first name=D.|last name=Stroud|aka=Stroud D.|aka=Stroud, D.\", \"attribute_determiner\": {\"agentID\": \"https://arctos.database.museum/agent/0\", \"agent_name\": \"unknown\"}}]",
+    "gbifID": "5147056471",
+    "language": "en",
+    "type": "PhysicalObject",
+    "locationAccordingTo": "Andrea Caiozzi-Cofre",
+    "catalogNumber": "MVZ:Mamm:100016",
+    "institutionCode": "MVZ",
+    "eventTime": "1942-07-28",
+    "identifier": "https://arctos.database.museum/guid/MVZ:Mamm:100016",
+    "georeferencedDate": "2003-08-01 00:00:00",
+    "recordNumber": "130",
+    "verbatimEventDate": "28 Jul 1942",
+    "http://unknown.org/crawl_attempt": "544",
+    "georeferenceProtocol": "MaNIS georeferencing guidelines",
+    "locality": "Dimashq",
+    "verbatimCoordinateSystem": "decimal degrees",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "verbatimLocality": "Damascus",
+    "collectionCode": "Mammalogy",
+    "occurrenceID": "https://arctos.database.museum/guid/MVZ:Mamm:100016",
+    "previousIdentifications": "[{\"made_date\": \"2000-05-26\", \"taxa_formula\": \"A\", \"taxon_concept\": null, \"scientific_name\": \"Mus musculus praetextus\", \"identificationID\": \"https://arctos.database.museum/guid/MVZ:Mamm:100016/IID10701990\", \"sensu_publication\": null, \"identification_taxa\": [{\"taxon\": {\"ftn\": \"Animalia, Chordata, Mammalia, Rodentia, Sciurognathi, Muridae, Murinae, Mus, Mus musculus, Mus musculus praetextus\", \"name\": \"Mus musculus praetextus\", \"ctrms\": [{\"psn\": 1, \"typ\": \"kingdom\", \"term\": \"Animalia\"}, {\"psn\": 2, \"typ\": \"phylum\", \"term\": \"Chordata\"}, {\"psn\": 3, \"typ\": \"class\", \"term\": \"Mammalia\"}, {\"psn\": 4, \"typ\": \"order\", \"term\": \"Rodentia\"}, {\"psn\": 5, \"typ\": \"suborder\", \"term\": \"Sciurognathi\"}, {\"psn\": 6, \"typ\": \"family\", \"term\": \"Muridae\"}, {\"psn\": 7, \"typ\": \"subfamily\", \"term\": \"Murinae\"}, {\"psn\": 8, \"typ\": \"genus\", \"term\": \"Mus\"}, {\"psn\": 9, \"typ\": \"species\", \"term\": \"Mus musculus\"}, {\"psn\": 10, \"typ\": \"subspecies\", \"term\": \"Mus musculus praetextus\"}], \"nctrms\": [{\"typ\": \"display_name\", \"term\": \"<i>Mus musculus praetextus</i>\"}, {\"typ\": \"display_name\", \"term\": \"<i>Mus musculus praetextus</i>\"}, {\"typ\": \"nomenclatural_code\", \"term\": \"ICZN\"}, {\"typ\": \"scientific_name\", \"term\": \"Mus musculus praetextus\"}, {\"typ\": \"scientific_name\", \"term\": \"Mus musculus praetextus\"}, {\"typ\": \"source_authority\", \"term\": \"Museum of Vertebrate Zoology\"}, {\"typ\": \"taxon_status\", \"term\": \"valid\"}], \"source\": \"Arctos\", \"classification_id\": \"https://arctos.database.museum/name/Mus musculus praetextus#Arctos\"}, \"taxon_id\": \"https://arctos.database.museum/name/Mus musculus praetextus\", \"variable\": \"A\"}], \"identification_order\": 1, \"identification_agents\": [{\"agentID\": \"https://arctos.database.museum/agent/10014238\", \"agent_name\": \"Museum of Vertebrate Zoology\"}], \"identification_remarks\": null, \"identification_attributes\": [{\"attribute_date\": null, \"attribute_type\": \"nature of identification\", \"attribute_units\": null, \"attribute_value\": \"revised taxonomy\", \"attribute_method\": null, \"attribute_remark\": null, \"attribute_determiner\": null}]}, {\"made_date\": \"1999-01-27\", \"taxa_formula\": \"A\", \"taxon_concept\": null, \"scientific_name\": \"Mus musculus gentilis\", \"identificationID\": \"https://arctos.database.museum/guid/MVZ:Mamm:100016/IID10461620\", \"sensu_publication\": null, \"identification_taxa\": [{\"taxon\": {\"ftn\": \"Animalia, Chordata, Mammalia, Rodentia, Sciurognathi, Muridae, Murinae, Mus, Mus musculus, Mus musculus gentilis\", \"name\": \"Mus musculus gentilis\", \"ctrms\": [{\"psn\": 1, \"typ\": \"kingdom\", \"term\": \"Animalia\"}, {\"psn\": 2, \"typ\": \"phylum\", \"term\": \"Chordata\"}, {\"psn\": 3, \"typ\": \"class\", \"term\": \"Mammalia\"}, {\"psn\": 4, \"typ\": \"order\", \"term\": \"Rodentia\"}, {\"psn\": 5, \"typ\": \"suborder\", \"term\": \"Sciurognathi\"}, {\"psn\": 6, \"typ\": \"family\", \"term\": \"Muridae\"}, {\"psn\": 7, \"typ\": \"subfamily\", \"term\": \"Murinae\"}, {\"psn\": 8, \"typ\": \"genus\", \"term\": \"Mus\"}, {\"psn\": 9, \"typ\": \"species\", \"term\": \"Mus musculus\"}, {\"psn\": 10, \"typ\": \"subspecies\", \"term\": \"Mus musculus gentilis\"}], \"nctrms\": [{\"typ\": \"display_name\", \"term\": \"<i>Mus musculus gentilis</i>\"}, {\"typ\": \"display_name\", \"term\": \"<i>Mus musculus gentilis</i>\"}, {\"typ\": \"nomenclatural_code\", \"term\": \"ICZN\"}, {\"typ\": \"scientific_name\", \"term\": \"Mus musculus gentilis\"}, {\"typ\": \"scientific_name\", \"term\": \"Mus musculus gentilis\"}, {\"typ\": \"source_authority\", \"term\": \"Museum of Vertebrate Zoology\"}, {\"typ\": \"taxon_status\", \"term\": \"valid\"}], \"source\": \"Arctos\", \"classification_id\": \"https://arctos.database.museum/name/Mus musculus gentilis#Arctos\"}, \"taxon_id\": \"https://arctos.database.museum/name/Mus musculus gentilis\", \"variable\": \"A\"}], \"identification_order\": 0, \"identification_agents\": [{\"agentID\": \"https://arctos.database.museum/agent/10014238\", \"agent_name\": \"Museum of Vertebrate Zoology\"}], \"identification_remarks\": \"Former nature_of_id: legacy.\", \"identification_attributes\": null}]",
+    "accessRights": "http://mvz.berkeley.edu/mvzdata_terms",
+    "higherClassification": "Animalia, Chordata, Mammalia, Rodentia, Sciurognathi, Muridae, Murinae, Mus, Mus musculus, Mus musculus praetextus",
+    "collectionID": "https://arctos.database.museum/collection/MVZ:Mamm",
+    "georeferenceSources": "gazetteer"
+  }
+}

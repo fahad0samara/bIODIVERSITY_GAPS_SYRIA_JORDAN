@@ -1,0 +1,9 @@
+﻿EVIDENCE_REQUEST,CURRENT_PACKAGE_COVERAGE,PHASE64_REVIEW,ACTION
+Six target specimens and identifiers,All six MCZ catalogue numbers and GBIF IDs listed,Adequate; retain exact identifiers,No change required
+Original labels,"Requests front/reverse and secondary labels, unit trays/series labels","Explicitly request complete label stack, scale, image identifier and transcription if images cannot be shared",Future revision only after author approval
+Original collection records,"Register, ledger, accession, transaction, notebooks, lists and correspondence requested","Request collection/volume, page or folio, entry identifier and date range searched",Future revision only after author approval
+135-c notation provenance,Asks source from which notation was transcribed,"Ask neutrally whether it denotes field number, station, lot, series suffix or later curatorial notation",Future revision only after author approval
+Date and collector,Requests original date and collector details,Request exact transcription and authority source; keep Keith Christianson distinct from Kenneth A. Christiansen,Future revision only after author approval
+Series boundaries,Asks whether six specimens form one series and relation to 235-b/235-c,Add 235-f only as a separate comparison; numeric proximity is not linkage evidence,Future revision only after author approval
+Locality/georeference,Requests original locality and existing provenance,"Request original spelling, cited map/reference, georeferencer and recorded uncertainty; no new estimate",Retain and clarify
+No-contact limits,No loan/handling; no unsupported coordinate inference,No contact sent; no authorization inferred,Mandatory hold

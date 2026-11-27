@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="975cba89-3060-41dc-b6ab-785fa1f5b4f5"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.82144/e71ed378</alternateIdentifier>
+        <alternateIdentifier>10.15468/nnwh9q</alternateIdentifier>
+        <alternateIdentifier>https://ipt.env.duke.edu/resource?r=zd_786_1deg</alternateIdentifier>
+        <alternateIdentifier>975cba89-3060-41dc-b6ab-785fa1f5b4f5</alternateIdentifier>
+        <alternateIdentifier>https://obis.org/dataset/769730e3-b6e0-454b-9850-74d02c8dc448</alternateIdentifier>
+        <alternateIdentifier>https://www.gbif.org/dataset/975cba89-3060-41dc-b6ab-785fa1f5b4f5</alternateIdentifier>
+        <alternateIdentifier>https://seamap.env.duke.edu/dataset/786</alternateIdentifier>
+        <alternateIdentifier>http://ipt.env.duke.edu/resource?r=zd_786_1deg</alternateIdentifier>
+        <shortName>zd_786</shortName>
+        <title>Dekamer- Pamukkale Universitesi, Deniz Kaplumbagalarý Arastýrma Merkezi (Pamukkale UniversitySea Turtle Research Center- Dekamer) (aggregated per 1-degree cell)</title>
+        <creator>
+            <individualName>
+                <givenName>YAKUP</givenName>
+                <surName>KASKA</surName>
+            </individualName>
+            <organizationName>DEKAMER-DENIZ KAPLUMBAGALARI ARASTIRMA MERKEZI (SEA TURTLE RESEARCH CENTER)</organizationName>
+            <positionName>Primary contact</positionName>
+            <electronicMailAddress>yakupkaska@gmail.com</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <surName>Satellite Tracking and Analysis Tool</surName>
+            </individualName>
+            <organizationName>seaturtle.org</organizationName>
+            <electronicMailAddress>mcoyne@seaturtle.org</electronicMailAddress>
+            <onlineUrl>http://www.seaturtle.org/tracking/</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>OBIS-SEAMAP</surName>
+            </individualName>
+            <organizationName>Marine Geospatial Ecology Lab, Duke University</organizationName>
+            <address>
+                <deliveryPoint>A328 LSRC building</deliveryPoint>
+                <city>Durham</city>
+                <administrativeArea>NC</administrativeArea>
+                <postalCode>27708</postalCode>
+                <country>UNITED_STATES</country>
+            </address>
+            <electronicMailAddress>seamap-contact@duke.edu</electronicMailAddress>
+            <onlineUrl>https://seamap.env.duke.edu</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <surName>OBIS-SEAMAP</surName>
+            </individualName>
+            <organizationName>Marine Geospatial Ecology Lab, Duke University</organizationName>
+            <address>
+                <deliveryPoint>A328 LSRC building</deliveryPoint>
+                <city>Durham</city>
+                <administrativeArea>NC</administrativeArea>
+                <postalCode>27708</postalCode>
+                <country>UNITED_STATES</country>
+            </address>
+            <electronicMailAddress>seamap-contact@duke.edu</electronicMailAddress>
+            <onlineUrl>https://seamap.env.duke.edu</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>YAKUP</givenName>
+                <surName>KASKA</surName>
+            </individualName>
+            <organizationName>DEKAMER-DENIZ KAPLUMBAGALARI ARASTIRMA MERKEZI (SEA TURTLE RESEARCH CENTER)</organizationName>
+            <positionName>Primary contact</positionName>
+            <electronicMailAddress>yakupkaska@gmail.com</electronicMailAddress>
+            <role>OWNER</role>
+        </associatedParty>
+        <pubDate>
+                2025-10-07
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>Original provider:
+Dekamer
+
+Dataset credits:
+Data provider
+DEKAMER-DENIZ KAPLUMBAGALARI ARASTIRMA MERKEZI (SEA TURTLE RESEARCH CENTER)
+Originating data center
+&lt;a href&amp;#61;&amp;#39;http://www.seaturtle.org/tracking/&amp;#39; target&amp;#61;&amp;#39;_blank&amp;#39;&gt;Satellite Tracking and Analysis Tool (STAT)&lt;/a&gt;
+Project partner
+Directorate of the Conservation of Nature and National Natural Parks and the Environmental Protection Agency for Special Areas of Turkish Ministry of Environment of Forestry, the Municipality of the Dalyan, and Pamukkale University, RAC/SPA (Regional Activity Center/Special Protected Areas), Mugla Governor, SZN from Italy and BTC Pipeline Company.
+Project sponsor or sponsor description
+BTC Pipeline Company is sponsoring the project
+
+Abstract:
+The Sea Turtle Rescue Center (DEKAMER) were established in 2009 in Dalyan, Mugla-Turkey after a protocol was agreed upon between the Directorate of the Conservation of Nature and National Natural Parks and the Environmental Protection Agency for Special Areas of Turkish Ministry of Environment of Forestry, the Municipality of the Dalyan, and Pamukkale University. Later that year, the Higher Educational Council of Turkey officially recognized the rescue center and its constitution was published in the Turkish Official Newspaper. Despite there being a number of nesting and foraging grounds along the Mediterranean coast of Turkey, only one turtle rescue centre has been established following the RAC/SPA (Regional Activity Center/Special Protected Areas) guidelines (RAC/SPA, 2004). The center is set up for year-round activity to help educate the public about conservation efforts for sea turtles. DEKAMER will act as the regular body, monitoring Dalyan beach for nesting activities, by accepting volunteers from all Universities worldwide.  Any injured turtles found along the Mediterranean coast of Turkey are also brought the center, where care of their necessary medical treatment and rehabilitation is given. DEKAMER is open for both national and international collaborations in all types of scientific studies.&lt;br&gt;&lt;br&gt;The sea turtles from Turkey will be monitored in the Mediterranean Sea. These turtles have either been chosen as post rehabilitation candidates and/or post nesting activity candidates.&lt;br&gt;&lt;br&gt;The main aim of this study is to protect the natural habitats of the sea turtles, by learning their wintering, migration and foraging grounds. With this work we aim to learn the migration routes of sea turtles in the Mediterranean, and we will also concentrate on conserving their marine habitats, not only their nesting beaches.&lt;br&gt;&lt;br&gt;The rehabilitation centers are doing a very good job in educating the public about the need and conservation of sea turtles and to raise the awareness of the public and visitors to the center of the plyt of the worlds sea turtles. One of the best tests of the success and adaptation of life back to the wild after rehabilitation of the released animal sack wild is to follow them in the sea. This can only be achieved with satellite telemetry.&lt;br&gt;&lt;br&gt;Satellite tracking facilitates rapid identification of critical habitats, thus representing a valuable tool for elucidating management requirements. In the case of small threatened rookeries the methodology is particularly useful, as with moderate capital investment detailed information can be gathered very quickly. By tracking rehabilitated and nesting green and loggerhead turtles, we set out to rapidly delineate habitats (nesting beaches, inter-nesting areas, migratory routes, and foraging grounds) utilized by turtles originating from Turkey. In this way, we aimed to highlight prioritize areas for conservation. There have only been a few monitored turtles from nesting beaches, this work will be the first one aimed at the monitoring of turtles post-rehabilitation and post-nesting.&lt;br&gt;
+ This dataset is a summarized representation of the telemetry locations aggregated per species per 1-degree cell.
+</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Marine Biology</keyword>
+            <keyword>Tagged animal</keyword>
+            <keyword>Telemetry</keyword>
+            <keywordThesaurus>N/A</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Observation</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <additionalInfo>
+            <para>marine, harvested by iOBIS. &lt;a href=&apos;http://www.seaturtle.org/tracking/index.shtml?project_id=674&apos; target=&apos;_new&apos;&gt;Visit STAT&apos;s project page&lt;/a&gt; for additional information.</para>
+        </additionalInfo>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://seamap.env.duke.edu/dataset/786</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.env.duke.edu/archive.do?r=zd_786_1deg</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Oceans</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-45.182</westBoundingCoordinate>
+                    <eastBoundingCoordinate>35.936</eastBoundingCoordinate>
+                    <northBoundingCoordinate>45.424</northBoundingCoordinate>
+                    <southBoundingCoordinate>30.879</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                2011-10-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2016-10-19
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Scientific names are based on the Integrated Taxonomic Information System (ITIS).</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Caretta caretta</taxonRankValue>
+                    <commonName>Loggerhead sea turtle</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Species</taxonRankName>
+                    <taxonRankValue>Chelonia mydas</taxonRankValue>
+                    <commonName>Green sea turtle</commonName>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para/></purpose>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>YAKUP</givenName>
+                <surName>KASKA</surName>
+            </individualName>
+            <organizationName>DEKAMER-DENIZ KAPLUMBAGALARI ARASTIRMA MERKEZI (SEA TURTLE RESEARCH CENTER)</organizationName>
+            <positionName>Primary contact</positionName>
+            <electronicMailAddress>yakupkaska@gmail.com</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>NA</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>NA</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>NA</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+            <project >
+                <title>Dekamer- Pamukkale Universitesi, Deniz Kaplumbagalarý Arastýrma Merkezi (Pamukkale UniversitySea Turtle Research Center- Dekamer)</title>
+                <personnel>
+                    <individualName>
+                    <givenName>YAKUP</givenName>
+                    <surName>KASKA</surName>
+                    </individualName>
+                    <role>OWNER</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para>NA</para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:31Z</dateStamp>
+                <citation identifier="https://doi.org/10.82144/e71ed378">KASKA Y. 2025. Dekamer- Pamukkale Universitesi, Deniz Kaplumbagalarý Arastýrma Merkezi (Pamukkale UniversitySea Turtle Research Center- Dekamer). 1.0.0. Dataset published in OBIS-SEAMAP and originated from Satellite Tracking and Analysis Tool (STAT; http://www.seaturtle.org/tracking/index.shtml?project_id=674). https://doi.org/10.82144/e71ed378. accessed via GBIF.org on 2025-12-17. accessed via GBIF.org on 2026-11-26.</citation>
+                <bibliography>
+                <citation identifier="https://www.int-res.com/abstracts/meps/v301/meps301001">Coyne, M. S., and B. J. Godley. 2005. Satellite Tracking and Analysis Tool (STAT): an integrated system for archiving, analyzing and mapping animal tracking data. Marine Ecology Progress Series: Vol. 301: 1-7.</citation>
+                </bibliography>
+                <physical>
+                    <objectName>OBIS-SEAMAP Dataset Page</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>Interactive map</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://seamap.env.duke.edu/dataset/786</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <physical>
+                    <objectName>FGDC Metadata</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>XML</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://seamap.env.duke.edu/dataset/786/fgdc</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <physical>
+                    <objectName>EML Metadata</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>XML</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://seamap.env.duke.edu/dataset/786/eml</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <physical>
+                    <objectName>STAT Project Page</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>Original web site</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">http://www.seaturtle.org/tracking/index.shtml?project_id=674</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <collection>
+                    <parentCollectionIdentifier>OBIS-SEAMAP</parentCollectionIdentifier>
+                    <collectionIdentifier>zd_786_1deg</collectionIdentifier>
+                    <collectionName>zd_786_1deg</collectionName>
+                </collection>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

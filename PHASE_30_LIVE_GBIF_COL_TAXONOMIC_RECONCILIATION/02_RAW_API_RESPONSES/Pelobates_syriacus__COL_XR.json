@@ -1,0 +1,113 @@
+{
+  "name": "Pelobates syriacus",
+  "checklist": "COL_XR",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Pelobates+syriacus&checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:38:18.470501+00:00",
+  "response": {
+    "usage": {
+      "key": "76CZJ",
+      "name": "Pelobates syriacus Boettger, 1889",
+      "canonicalName": "Pelobates syriacus",
+      "authorship": "Boettger, 1889",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Pelobates",
+      "specificEpithet": "syriacus",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Pelobates</i> <i>syriacus</i> Boettger, 1889"
+    },
+    "classification": [
+      {
+        "key": "CS5HF",
+        "name": "Eukaryota",
+        "rank": "DOMAIN"
+      },
+      {
+        "key": "N",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "CH2",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "8V4V3",
+        "name": "Vertebrata",
+        "rank": "SUBPHYLUM"
+      },
+      {
+        "key": "8V4V5",
+        "name": "Gnathostomata",
+        "rank": "INFRAPHYLUM"
+      },
+      {
+        "key": "8VVWB",
+        "name": "Osteichthyes",
+        "rank": "PARVPHYLUM"
+      },
+      {
+        "key": "9CK8W",
+        "name": "Tetrapoda",
+        "rank": "MEGACLASS"
+      },
+      {
+        "key": "PH",
+        "name": "Amphibia",
+        "rank": "CLASS"
+      },
+      {
+        "key": "PW",
+        "name": "Anura",
+        "rank": "ORDER"
+      },
+      {
+        "key": "625SW",
+        "name": "Pelobatidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "63KTS",
+        "name": "Pelobates",
+        "rank": "GENUS"
+      },
+      {
+        "key": "76CZJ",
+        "name": "Pelobates syriacus",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; singleMatch=5",
+      "timeTaken": 10,
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 10,
+        "nameParse": 0,
+        "luceneMatch": 10
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "LEAST_CONCERN",
+        "statusCode": "LC",
+        "sourceId": "172313717"
+      }
+    ],
+    "environments": [
+      "FRESHWATER",
+      "TERRESTRIAL"
+    ],
+    "synonym": false,
+    "left": 2324496,
+    "right": 2324497
+  }
+}

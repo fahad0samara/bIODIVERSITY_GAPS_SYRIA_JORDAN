@@ -1,0 +1,436 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="b671bcf9-201f-4b3a-844d-fafb504162a7"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/gxet5m</alternateIdentifier>
+        <alternateIdentifier>b671bcf9-201f-4b3a-844d-fafb504162a7</alternateIdentifier>
+        <alternateIdentifier>https://ipt.ibbr.cnr.it/ipt/resource?r=ibba-mlip-fungi</alternateIdentifier>
+        <shortName>IBBA-MLIP-FUNGI</shortName>
+        <title>Microbiology Lab IBBA Pisa Collection of Fungi (IBBA-MLIP-FUNGI)</title>
+        <creator>
+            <individualName>
+                <givenName>Cristiana</givenName>
+                <surName>Sbrana</surName>
+            </individualName>
+            <organizationName>CNR-IBBA-PI, Institute of Agriculture Biology and Biotechnology (IBBA), National Research Council of Italy</organizationName>
+            <positionName>Curator and scientific responsible of the collection</positionName>
+            <address>
+                <deliveryPoint>v. Moruzzi 1</deliveryPoint>
+                <city>Pisa</city>
+                <administrativeArea>PI</administrativeArea>
+                <postalCode>I-56124</postalCode>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>cristiana.sbrana@cnr.it</electronicMailAddress>
+            <onlineUrl>https://ibba.cnr.it/staff/cristiana-sbrana/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-8058-8566</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Carolina</givenName>
+                <surName>Chiellini</surName>
+            </individualName>
+            <organizationName>CNR-IBBA-PI, Institute of Agriculture Biology and Biotechnology (IBBA), National Research Council of Italy</organizationName>
+            <positionName>Curator and scientific responsible of the collection</positionName>
+            <address>
+                <deliveryPoint>v. Moruzzi 1</deliveryPoint>
+                <city>Pisa</city>
+                <administrativeArea>PI</administrativeArea>
+                <postalCode>I-56124</postalCode>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>carolina.chiellini@cnr.it</electronicMailAddress>
+            <onlineUrl>https://ibba.cnr.it/en/staff/carolina-chiellini/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-0756-6459</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Gabriele</givenName>
+                <surName>Bucci</surName>
+            </individualName>
+            <organizationName>CNR-IBBR, Institute of Biosciences and BioResources, National Research Council of Italy</organizationName>
+            <positionName>Senior Researcher</positionName>
+            <address>
+                <deliveryPoint>v. Madonna del Piano 10</deliveryPoint>
+                <city>Sesto Fiorentino</city>
+                <administrativeArea>FI</administrativeArea>
+                <postalCode>I-50019</postalCode>
+            </address>
+            <electronicMailAddress>gabriele.bucci@cnr.it</electronicMailAddress>
+            <onlineUrl>https://www.ibbr.cnr.it/info/people/gabriele-bucci</onlineUrl>
+            <userId directory="https://orcid.org/">gabriele.bucci@cnr.it</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Dept. of</givenName>
+                <surName>Bio-Agrifood Sciences</surName>
+            </individualName>
+            <organizationName>National Research Council of Italy (CNR)</organizationName>
+            <positionName>Research Department</positionName>
+            <address>
+                <deliveryPoint>p.le Aldo Moro 7</deliveryPoint>
+                <city>Rome</city>
+                <administrativeArea>RM</administrativeArea>
+                <country>ITALY</country>
+            </address>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Institute of Agriculture Biology and Biotechnology</givenName>
+                <surName>CNR-IBBA-PI</surName>
+            </individualName>
+            <organizationName>National Research Council of Italy</organizationName>
+            <address>
+                <city>Pisa</city>
+                <administrativeArea>PI</administrativeArea>
+                <postalCode>I-56124</postalCode>
+                <country>ITALY</country>
+            </address>
+            <role>OWNER</role>
+        </associatedParty>
+        <pubDate>
+                2026-11-17
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>MLIP collection preserves fungal, microalgal and bacterial strains, mainly isolated from the Mediterranean agro-food and natural systems. It contains in vivo and in vitro cultures of arbuscular mycorrhizal fungal (AMF) isolates, endophytic bacteria from Canapa sp., Psoralea sp., phycospheric and mycorrhizospheric/rhizospheric bacteria.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>source of molecules of nutraceutical interest (microalgae).</keyword>
+            <keyword>bioremediation</keyword>
+            <keyword>phycoremediation</keyword>
+            <keyword>biocontrol agents</keyword>
+            <keyword>Crop biofertilizers and biostimulants (either single isolates or consortia)</keyword>
+            <keywordThesaurus>none</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <additionalInfo>
+            <para>Samples collected and analyzed within the following research projects: CNR BioGenRes (http://www.biogenres.cnr.it/).</para>
+        </additionalInfo>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://biomemory.cnr.it/collections/CNR-IBBA-MLIP</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.ibbr.cnr.it/ipt/archive.do?r=ibba-mlip-fungi</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Italy</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Glomeromycotan fungi, 35 species from 16 families (Glomeraceae, Physalacriaceae, Pleurotaceae, Polyporaceae, Strophariaceae, Fomitopsidaceae, Metschnikowiaceae, Agaricaceae, Auriculariaceae, Hymenochaetaceae, Saccharomycetes, 
+Saccotheciaceae, Debaryomycetaceae, Microbotryomycetes (incertae sedis), Omphalotaceae, Sporidiobolaceae).</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Fungi</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Pleurotaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Polyporaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Sporidiobolaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Glomeraceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Omphalotaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Auriculariaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Agaricomycetes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Metschnikowiaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Debaryomycetaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Glomerales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Polyporales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Saccotheciaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Microbotryomycetes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Incertae sedis</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Basidiomycota</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Saccharomycetes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Auriculariales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Saccharomycetales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Sporidiobolales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Glomeromycetes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Physalacriaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Agaricales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Agaricaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Microbotryomycetes incertae sedis</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Fomitopsidaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Hymenochaetaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Strophariaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Saccharomycetes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Ascomycota</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Hymenochaetales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Dothideomycetes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Dothideales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Glomeromycota</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para>Crop biofertilizers and biostimulants (either single isolates or consortia), biocontrol agents, bioremediation, phycoremediation, source of molecules of nutraceutical interest (microalgae).</para></purpose>
+        <maintenance>
+            <description>
+                <para>Cryo: Frezeer at -80 °C and -20 °C, in cryovials with 20% glycerol. Fresh cultures: Refrigerator at 4°C in vials with (i) roots/spore suspensions from in vitro AMF cultures, (ii) roots/spores/mycelium in soil from in vivo AMF cultures, (iii) Vials/plates streaks of bacterial isolates on agar media. Microalgal strains are maintained under controlled light and temperature condition in a growth chamber, both as liquid culture and in agar plates for long storage.</para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Cristiana</givenName>
+                <surName>Sbrana</surName>
+            </individualName>
+            <organizationName>CNR-IBBA-PI, Institute of Agriculture Biology and Biotechnology (IBBA) - Section of Pisa</organizationName>
+            <positionName>Reference Person</positionName>
+            <address>
+                <deliveryPoint>v. Moruzzi 1</deliveryPoint>
+                <city>Pisa</city>
+                <administrativeArea>PI</administrativeArea>
+                <postalCode>I-56124</postalCode>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>cristiana.sbrana@cnr.it</electronicMailAddress>
+            <onlineUrl>https://ibba.cnr.it/staff/cristiana-sbrana/</onlineUrl>
+            <userId directory="https://orcid.org/">gabriele.bucci@cnr.it</userId>
+        </contact>
+
+            <project id="PNRR Project IR0000032 | CNR SAC.AD002.173">
+                <title>ITINERIS - Italian Integrated Environmental Research Infrastructures System / BIOMEMORY</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Cristiana</givenName>
+                    <surName>Sbrana</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0002-8058-8566</userId>
+                    <role>ADMINISTRATIVE_POINT_OF_CONTACT</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Carolina</givenName>
+                    <surName>Chiellini</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0002-0756-6459</userId>
+                    <role>ADMINISTRATIVE_POINT_OF_CONTACT</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Eleonora</givenName>
+                    <surName>Fornaro</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0009-0008-0886-5339</userId>
+                    <role>PROGRAMMER</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Massimo</givenName>
+                    <surName>Ianigro</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0003-1256-771X</userId>
+                    <role>PROGRAMMER</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Marina</givenName>
+                    <surName>Tumolo</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0001-8182-0454</userId>
+                    <role>AUTHOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Giovanni Giuseppe</givenName>
+                    <surName>Vendramin</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0001-9921-7872</userId>
+                    <role>AUTHOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Aldo</givenName>
+                    <surName>Ceriotti</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0002-8230-8863</userId>
+                    <role>AUTHOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Gabriele</givenName>
+                    <surName>Bucci</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0001-8931-0344</userId>
+                    <role>CUSTODIAN_STEWARD</role>
+                </personnel>
+                <abstract>
+                    <para>ITINERIS (PNRR Project IR0000032) Activity 6.5 &quot;Mining and mapping the functional biodiversity in vivo and ex-situ research collections&quot; - This activity is aimed to provide biodiversity (meta)data linked to Natural Science Collections (NSC) in terms of extended digital specimens fully linked to related information (e.g.. images and videos, codification of functional traits, DNA and protein sequences, environmental parameters, etc.). The expected outcome of the activity is the implementation of a national network of biological research collections, including all the existing in vivo and ex-situ collections of biological organisms (animals, plants, fungi, algae, archaea, bacteria, viruses, etc.) which have been created and maintained through past and current research projects.
+
+BIOMEMORY (CNR-DiSBA Project No. SAC.AD002.173) is the network of biological collections of the Department of Biology, Agriculture and Food Sciences (DiSBA) of the National Research Council of Italy (CNR) for bio-monitoring, biodiversity conservation, agri-food and environmental sustainability, and human well-being. The project is aimed to create a network of biobanks (i.e., scientific research collections) where data and metadata associated to biological samples of different nature are collected and stored in a systematic and well-organized way. Maintaining the existing collections will allow their future use for a number of purposes, from the genetic improvement of organisms to face environmental changes (climate-ready organisms) to the fight against epidemics and pandemics affecting humans, animals and plants.</para>
+                </abstract>
+                <funding>
+                    <para>ITINERIS project no. IR0000032 — ITINERIS, Italian Integrated Environmental Research Infrastructures System—CUP B53C22002150006 (D.D. n. 130/2022) Funded by the EU—Next Generation EU—Mission 4 “Education and Research”—Component 2: “From research to business”—Investment 3.1: “Fund for the realisation of an integrated system of research and innovation infrastructures” || BIOMEMORY Project (CNR-DiSBA Project No. SAC.AD002.173</para>
+                </funding>
+                <award>
+                    <funderName>Consiglio Nazionale delle Ricerche</funderName>
+                    <funderIdentifier>https://doi.org/10.13039/501100004462</funderIdentifier>
+                    <awardNumber>CNR-DiSBA no. SAC.AD002.173</awardNumber>
+                    <title>BioMemory Project (CNR-DiSBA)</title>
+                    <awardUrl>https://www.disba.cnr.it/en/</awardUrl>
+                </award>
+                <award>
+                    <funderName>Ministero dell&apos;Università e della Ricerca</funderName>
+                    <funderIdentifier>https://ror.org/0341vw408</funderIdentifier>
+                    <awardNumber>PNRR Project IR0000032</awardNumber>
+                    <title>ITINERIS - Italian Integrated Environmental Research Infrastructures System</title>
+                    <awardUrl>https://itineris.cnr.it/</awardUrl>
+                </award>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:32Z</dateStamp>
+                <citation identifier="https://doi.org/10.15468/gxet5m">Sbrana C, Chiellini C, Bucci G (2026). Microbiology Lab IBBA Pisa Collection of Fungi (IBBA-MLIP-FUNGI). Version 1.3. Consiglio Nazionale delle Ricerche. Occurrence dataset https://doi.org/10.15468/gxet5m accessed via GBIF.org on 2026-11-26.</citation>
+                <physical>
+                    <objectName>API JSON</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>Darwin Core</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://biomemory.cnr.it/api/occurrences/json/?dataset=126</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <resourceLogoUrl>https://ibba.cnr.it/wp-content/themes/ibba/images/logo.png</resourceLogoUrl>
+                <collection>
+                    
+                    <collectionIdentifier>85bb62f8-dc53-41d0-b0b0-980acdaa461d</collectionIdentifier>
+                    <collectionName>Microbiology Lab IBBA Pisa Collection (MLIP)</collectionName>
+                </collection>
+                <formationPeriod>2018-2021</formationPeriod>
+                <specimenPreservationMethod>REFRIGERATED</specimenPreservationMethod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

@@ -1,0 +1,295 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/3025640525",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:59.294230+00:00",
+  "data": {
+    "key": 3025640525,
+    "datasetKey": "8138eb72-f762-11e1-a439-00145eb45e9a",
+    "publishingOrgKey": "e88c96a3-5884-4e51-a580-e417ca4c9eed",
+    "networkKeys": [
+      "17abcf75-2f1e-46dd-bf75-a5b21dd02655",
+      "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+    ],
+    "installationKey": "712ce2e3-1409-45c1-9bd4-904991c8aa19",
+    "hostingOrganizationKey": "e88c96a3-5884-4e51-a580-e417ca4c9eed",
+    "publishingCountry": "BE",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-31T18:59:10.018+00:00",
+    "lastParsed": "2026-11-05T21:47:56.595+00:00",
+    "crawlId": 374,
+    "extensions": {
+      "http://rs.iobis.org/obis/terms/ExtendedMeasurementOrFact": [
+        {
+          "http://rs.tdwg.org/dwc/terms/measurementUnit": "Number of individuals in container",
+          "http://rs.tdwg.org/dwc/terms/measurementType": "count",
+          "http://rs.tdwg.org/dwc/terms/occurrenceID": "https://darwin.naturalsciences.be/uri/object/54d7e01d-0b35-49ed-8deb-eb498acb3a90",
+          "http://rs.iobis.org/obis/terms/measurementTypeID": "vocab.nerc.ac.uk/collection/P01/current/OCOUNT01",
+          "http://rs.tdwg.org/dwc/terms/measurementValue": "2"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/measurementType": "lifestage",
+          "http://rs.tdwg.org/dwc/terms/occurrenceID": "https://darwin.naturalsciences.be/uri/object/54d7e01d-0b35-49ed-8deb-eb498acb3a90",
+          "http://rs.iobis.org/obis/terms/measurementTypeID": "vocab.nerc.ac.uk/collection/P01/current/LSTAGE01",
+          "http://rs.tdwg.org/dwc/terms/measurementValue": "unknown",
+          "http://rs.iobis.org/obis/terms/measurementValueID": "http://vocab.nerc.ac.uk/collection/S11/current/S1152"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/measurementType": "sex",
+          "http://rs.tdwg.org/dwc/terms/occurrenceID": "https://darwin.naturalsciences.be/uri/object/54d7e01d-0b35-49ed-8deb-eb498acb3a90",
+          "http://rs.iobis.org/obis/terms/measurementTypeID": "vocab.nerc.ac.uk/collection/P01/current/ENTSEX01",
+          "http://rs.tdwg.org/dwc/terms/measurementValue": "unknown",
+          "http://rs.iobis.org/obis/terms/measurementValueID": "http://vocab.nerc.ac.uk/collection/S10/current/S104"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "sex": "Indeterminate",
+    "lifeStage": "Unknown",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "7QQXY",
+          "name": "Cochlostoma (Obscurella) obscurum (Draparnaud, 1805)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Draparnaud, 1805)",
+          "genericName": "Cochlostoma",
+          "infragenericEpithet": "Obscurella",
+          "specificEpithet": "obscurum",
+          "formattedName": "<i>Cochlostoma</i> (<i>Obscurella</i>) <i>obscurum</i> (Draparnaud, 1805)"
+        },
+        "acceptedUsage": {
+          "key": "48BDZ",
+          "name": "Obscurella obscura (Draparnaud, 1805)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Draparnaud, 1805)",
+          "genericName": "Obscurella",
+          "specificEpithet": "obscura",
+          "formattedName": "<i>Obscurella</i> <i>obscura</i> (Draparnaud, 1805)"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "M2L",
+            "name": "Mollusca",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "7NF3Y",
+            "name": "Gastropoda",
+            "rank": "CLASS"
+          },
+          {
+            "key": "9WLSP",
+            "name": "Caenogastropoda",
+            "rank": "SUBCLASS"
+          },
+          {
+            "key": "7NF7Y",
+            "name": "Architaenioglossa",
+            "rank": "ORDER"
+          },
+          {
+            "key": "NHK54",
+            "name": "Cyclophoroidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "7NGVY",
+            "name": "Cochlostomatidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "7PB3N",
+            "name": "Obscurella",
+            "rank": "GENUS"
+          },
+          {
+            "key": "48BDZ",
+            "name": "Obscurella obscura",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_FUZZY"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "4561907",
+          "name": "Cochlostoma obscurum (Draparnaud, 1805)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Draparnaud, 1805)",
+          "genericName": "Cochlostoma",
+          "specificEpithet": "obscurum",
+          "formattedName": "<i>Cochlostoma</i> <i>obscurum</i> (Draparnaud, 1805)"
+        },
+        "acceptedUsage": {
+          "key": "9395376",
+          "name": "Obscurella obscura (Draparnaud, 1805)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Draparnaud, 1805)",
+          "genericName": "Obscurella",
+          "specificEpithet": "obscura",
+          "formattedName": "<i>Obscurella</i> <i>obscura</i> (Draparnaud, 1805)"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "52",
+            "name": "Mollusca",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "225",
+            "name": "Gastropoda",
+            "rank": "CLASS"
+          },
+          {
+            "key": "455",
+            "name": "Architaenioglossa",
+            "rank": "ORDER"
+          },
+          {
+            "key": "3243891",
+            "name": "Cochlostomatidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3244827",
+            "name": "Obscurella",
+            "rank": "GENUS"
+          },
+          {
+            "key": "9395376",
+            "name": "Obscurella obscura",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_FUZZY"
+        ]
+      }
+    },
+    "taxonKey": 4561907,
+    "kingdomKey": 1,
+    "phylumKey": 52,
+    "classKey": 225,
+    "orderKey": 455,
+    "familyKey": 3243891,
+    "genusKey": 3244827,
+    "speciesKey": 9395376,
+    "acceptedTaxonKey": 9395376,
+    "scientificName": "Cochlostoma obscurum (Draparnaud, 1805)",
+    "scientificNameAuthorship": "(Draparnaud, 1805)",
+    "acceptedScientificName": "Obscurella obscura (Draparnaud, 1805)",
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "order": "Architaenioglossa",
+    "family": "Cochlostomatidae",
+    "genus": "Obscurella",
+    "species": "Obscurella obscura",
+    "genericName": "Cochlostoma",
+    "specificEpithet": "obscurum",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "SYNONYM",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.0,
+    "decimalLongitude": 38.0,
+    "coordinateUncertaintyInMeters": 999999.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.8_1",
+        "name": "Hamah"
+      },
+      "level2": {
+        "gid": "SYR.8.5_1",
+        "name": "Salamiyah"
+      }
+    },
+    "distanceFromCentroidInMeters": 0.0,
+    "issues": [
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_MATCH_FUZZY",
+      "TYPE_STATUS_INVALID",
+      "INSTITUTION_MATCH_NONE"
+    ],
+    "lastInterpreted": "2026-11-05T21:47:56.595+00:00",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "organismQuantity": 2.0,
+    "organismQuantityType": "SpecimensInContainer",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "https://darwin.naturalsciences.be/uri/object/54d7e01d-0b35-49ed-8deb-eb498acb3a90"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "isInCluster": true,
+    "datasetID": "be_rbins_darwin",
+    "datasetName": "Royal Belgian Institute of Natural Sciences Collection",
+    "otherCatalogNumbers": "urn:catalog:RBINS:IG:8262",
+    "identifiedBy": "Unknown , De Jaer",
+    "preparations": "container type: plateau-caisse; preservation method: dry",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Gastropoda",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "rightsHolder": "Royal Belgian Institute of Natural Sciences",
+    "identifier": "https://darwin.naturalsciences.be/uri/object/54d7e01d-0b35-49ed-8deb-eb498acb3a90",
+    "institutionID": "https://www.wikidata.org/wiki/Q222297",
+    "nomenclaturalCode": "ICZN",
+    "http://unknown.org/crawl_attempt": "401",
+    "locality": "Syria",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "fieldNumber": "8262",
+    "language": "en",
+    "collectionCode": "urn:catalog:RBINS:INVERTEBRATES-MOLLUSCA-GENERAL COLLECTION",
+    "verbatimLocality": "Syria, Syrie",
+    "gbifID": "3025640525",
+    "occurrenceID": "https://darwin.naturalsciences.be/uri/object/54d7e01d-0b35-49ed-8deb-eb498acb3a90",
+    "type": "PhysicalObject",
+    "catalogNumber": "HIST.141",
+    "disposition": "Present",
+    "institutionCode": "RBINS-Scientific Heritage",
+    "locationID": "http://www.geonames.org/163843",
+    "ownerInstitutionCode": "RBINS",
+    "collectionID": "http://collections.naturalsciences.be/109",
+    "parentNameUsage": "Cochlostoma Jan, 1830"
+  }
+}

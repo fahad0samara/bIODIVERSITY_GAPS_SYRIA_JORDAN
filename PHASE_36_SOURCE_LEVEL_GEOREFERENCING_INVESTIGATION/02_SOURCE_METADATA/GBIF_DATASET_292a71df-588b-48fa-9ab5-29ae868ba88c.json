@@ -1,0 +1,501 @@
+{
+  "url": "https://api.gbif.org/v1/dataset/292a71df-588b-48fa-9ab5-29ae868ba88c",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:35.355414+00:00",
+  "data": {
+    "key": "292a71df-588b-48fa-9ab5-29ae868ba88c",
+    "installationKey": "b1304814-56cc-434e-8d40-2b24fa21526f",
+    "publishingOrganizationKey": "39adeab9-6ec9-4c56-801e-7144d0eb630c",
+    "doi": "10.15468/kht1r3",
+    "version": "20261108",
+    "external": false,
+    "numConstituents": 0,
+    "type": "OCCURRENCE",
+    "title": "Bird ringing and recovery database (TIPU)",
+    "description": "<p>Dataset contains observations of birds ringed in Finland and reported encounters of the birds, both from Finland and abroad.\n\nRing numbers have been hidden.\nData quality: Bird ringing requires a permit, which includes training and examination of bird identification skills. All ring recoveries are validated by experts.</p>",
+    "language": "eng",
+    "homepage": "https://tun.fi/HR.48",
+    "logoUrl": "https://www.helsinki.fi/assets/drupal/media-image/LUOMUS_musta.png",
+    "citation": {
+      "text": "Finnish Museum of Natural History - Zoology Unit (2026). Bird ringing and recovery database (TIPU). Version 20261108. Occurrence dataset https://doi.org/10.15468/kht1r3 accessed via GBIF.org on 2026-11-26.",
+      "citationProvidedBySource": false
+    },
+    "contactsCitation": [],
+    "lockedForAutoUpdate": false,
+    "createdBy": "04fd2e13-6881-4e5c-9dd1-8fdd9ab993c1",
+    "modifiedBy": "crawler.gbif.org",
+    "created": "2017-09-04T07:17:35.376+00:00",
+    "modified": "2026-11-10T13:05:09.319+00:00",
+    "contacts": [
+      {
+        "key": 7672682,
+        "type": "ORIGINATOR",
+        "primary": true,
+        "userId": [],
+        "position": [],
+        "email": [],
+        "phone": [],
+        "homepage": [],
+        "organization": "Finnish Museum of Natural History",
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-10T13:05:09.282+00:00",
+        "modified": "2026-11-10T13:05:09.282+00:00"
+      },
+      {
+        "key": 7672683,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": true,
+        "userId": [],
+        "firstName": "Jari",
+        "lastName": "Valkama",
+        "position": [],
+        "email": [
+          "rengastustoimisto@helsinki.fi"
+        ],
+        "phone": [],
+        "homepage": [],
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-10T13:05:09.285+00:00",
+        "modified": "2026-11-10T13:05:09.285+00:00"
+      },
+      {
+        "key": 7672684,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": false,
+        "userId": [],
+        "position": [],
+        "email": [
+          "helpdesk@laji.fi"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "FinBIF",
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-10T13:05:09.286+00:00",
+        "modified": "2026-11-10T13:05:09.286+00:00"
+      }
+    ],
+    "endpoints": [
+      {
+        "key": 1305462,
+        "type": "EML",
+        "url": "https://gbif.laji.fi/metadata/HR.48",
+        "createdBy": "finbif",
+        "modifiedBy": "finbif",
+        "created": "2026-07-14T10:30:29.236+00:00",
+        "modified": "2026-07-14T10:30:29.236+00:00",
+        "machineTags": []
+      },
+      {
+        "key": 1305461,
+        "type": "DWC_ARCHIVE",
+        "url": "https://gbif.laji.fi/archive/HR.48",
+        "createdBy": "finbif",
+        "modifiedBy": "finbif",
+        "created": "2026-07-14T10:30:29.028+00:00",
+        "modified": "2026-07-14T10:30:29.028+00:00",
+        "machineTags": []
+      }
+    ],
+    "machineTags": [
+      {
+        "key": 10928661,
+        "namespace": "citizenScience.gbif.org",
+        "name": "status",
+        "value": "not_reviewed",
+        "createdBy": "mgrosjean",
+        "created": "2022-03-24T10:27:41.915+00:00"
+      },
+      {
+        "key": 17250024,
+        "namespace": "citizenScience.gbif.org",
+        "name": "status",
+        "value": "not_reviewed",
+        "createdBy": "mgrosjean",
+        "created": "2023-11-06T13:54:36.078+00:00"
+      },
+      {
+        "key": 2884821,
+        "namespace": "citizenScience.mgrosjean.gbif.org",
+        "name": "status",
+        "value": "not_reviewed",
+        "createdBy": "mgrosjean",
+        "created": "2019-01-21T12:55:51.768+00:00"
+      },
+      {
+        "key": 33676833,
+        "namespace": "crawler.gbif.org",
+        "name": "crawl_attempt",
+        "value": "702",
+        "createdBy": "crawler.gbif.org",
+        "created": "2026-11-24T11:23:49.935+00:00"
+      },
+      {
+        "key": 33129463,
+        "namespace": "pipelines.gbif.org",
+        "name": "allowCoordinatesFlipping",
+        "value": "true",
+        "createdBy": "MattBlissett",
+        "created": "2026-10-08T14:14:41.244+00:00"
+      }
+    ],
+    "tags": [],
+    "identifiers": [
+      {
+        "key": 471487,
+        "type": "URL",
+        "identifier": "https://gbif.laji.fi/archive/HR.48",
+        "createdBy": "crawler.gbif.org",
+        "created": "2026-07-28T17:59:55.302+00:00",
+        "primary": false
+      },
+      {
+        "key": 281730,
+        "type": "URL",
+        "identifier": "http://tun.fi/HR.48",
+        "createdBy": "finbif",
+        "created": "2022-01-21T14:14:02.318+00:00",
+        "primary": false
+      },
+      {
+        "key": 103985,
+        "type": "UUID",
+        "identifier": "292a71df-588b-48fa-9ab5-29ae868ba88c",
+        "createdBy": "crawler.gbif.org",
+        "created": "2017-09-05T10:30:42.567+00:00",
+        "primary": false
+      }
+    ],
+    "comments": [
+      {
+        "key": 28115,
+        "content": "Auto-deletion of stale records: 4 occurrence(s) flagged for deletion. 93 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-08-12T23:48:35.047+00:00",
+        "modified": "2019-08-12T23:48:35.047+00:00"
+      },
+      {
+        "key": 27984,
+        "content": "Auto-deletion of stale records: 1 occurrence(s) flagged for deletion. 90 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-07-29T23:50:28.897+00:00",
+        "modified": "2019-07-29T23:50:28.897+00:00"
+      },
+      {
+        "key": 27920,
+        "content": "Auto-deletion of stale records: 2 occurrence(s) flagged for deletion. 89 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-07-22T23:55:04.677+00:00",
+        "modified": "2019-07-22T23:55:04.677+00:00"
+      },
+      {
+        "key": 27723,
+        "content": "Auto-deletion of stale records: 47 occurrence(s) flagged for deletion. 87 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-07-09T23:48:32.148+00:00",
+        "modified": "2019-07-09T23:48:32.148+00:00"
+      },
+      {
+        "key": 27670,
+        "content": "Auto-deletion of stale records: 2 occurrence(s) flagged for deletion. 86 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-07-02T23:52:46.539+00:00",
+        "modified": "2019-07-02T23:52:46.539+00:00"
+      },
+      {
+        "key": 27617,
+        "content": "Auto-deletion of stale records: 79 occurrence(s) flagged for deletion. 85 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-06-26T23:58:58.493+00:00",
+        "modified": "2019-06-26T23:58:58.493+00:00"
+      },
+      {
+        "key": 27605,
+        "content": "Auto-deletion of stale records: 79 occurrence(s) flagged for deletion. 85 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-06-26T00:01:27.430+00:00",
+        "modified": "2019-06-26T00:01:27.430+00:00"
+      },
+      {
+        "key": 27375,
+        "content": "Auto-deletion of stale records: 6 occurrence(s) flagged for deletion. 82 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-06-03T23:57:35.632+00:00",
+        "modified": "2019-06-03T23:57:35.632+00:00"
+      },
+      {
+        "key": 27273,
+        "content": "Auto-deletion of stale records: 3 occurrence(s) flagged for deletion. 81 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-05-27T23:47:55.717+00:00",
+        "modified": "2019-05-27T23:47:55.717+00:00"
+      },
+      {
+        "key": 27189,
+        "content": "Auto-deletion of stale records: 3 occurrence(s) flagged for deletion. 80 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-05-20T23:48:20.746+00:00",
+        "modified": "2019-05-20T23:48:20.746+00:00"
+      },
+      {
+        "key": 27110,
+        "content": "Auto-deletion of stale records: 2 occurrence(s) flagged for deletion. 78 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-05-13T23:52:37.600+00:00",
+        "modified": "2019-05-13T23:52:37.600+00:00"
+      },
+      {
+        "key": 27019,
+        "content": "Auto-deletion of stale records: 9 occurrence(s) flagged for deletion. 77 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-05-06T23:48:35.456+00:00",
+        "modified": "2019-05-06T23:48:35.456+00:00"
+      },
+      {
+        "key": 26391,
+        "content": "Auto-deletion of stale records: 3 occurrence(s) flagged for deletion. 71 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-03-25T23:47:53.032+00:00",
+        "modified": "2019-03-25T23:47:53.032+00:00"
+      },
+      {
+        "key": 24830,
+        "content": "Auto-deletion of stale records: 1 occurrence(s) flagged for deletion. 70 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-03-18T23:47:45.672+00:00",
+        "modified": "2019-03-18T23:47:45.672+00:00"
+      },
+      {
+        "key": 24667,
+        "content": "Auto-deletion of stale records: 22 occurrence(s) flagged for deletion. 69 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-03-11T23:48:19.050+00:00",
+        "modified": "2019-03-11T23:48:19.050+00:00"
+      },
+      {
+        "key": 24624,
+        "content": "Auto-deletion of stale records: 33 occurrence(s) flagged for deletion. 68 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-03-07T23:51:09.979+00:00",
+        "modified": "2019-03-07T23:51:09.979+00:00"
+      },
+      {
+        "key": 24399,
+        "content": "Auto-deletion of stale records: 6 occurrence(s) flagged for deletion. 67 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-02-25T23:49:59.859+00:00",
+        "modified": "2019-02-25T23:49:59.859+00:00"
+      },
+      {
+        "key": 24329,
+        "content": "Auto-deletion of stale records: 7 occurrence(s) flagged for deletion. 66 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-02-20T06:35:21.314+00:00",
+        "modified": "2019-02-20T06:35:21.314+00:00"
+      },
+      {
+        "key": 24312,
+        "content": "Auto-deletion of stale records: 7 occurrence(s) flagged for deletion. 66 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-02-18T23:52:22.324+00:00",
+        "modified": "2019-02-18T23:52:22.324+00:00"
+      },
+      {
+        "key": 24222,
+        "content": "Auto-deletion of stale records: 2 occurrence(s) flagged for deletion. 65 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-02-11T23:50:08.664+00:00",
+        "modified": "2019-02-11T23:50:08.664+00:00"
+      },
+      {
+        "key": 24015,
+        "content": "Auto-deletion of stale records: 5 occurrence(s) flagged for deletion. 64 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-02-04T23:49:32.695+00:00",
+        "modified": "2019-02-04T23:49:32.695+00:00"
+      },
+      {
+        "key": 23933,
+        "content": "Auto-deletion of stale records: 1 occurrence(s) flagged for deletion. 63 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-01-30T00:52:03.536+00:00",
+        "modified": "2019-01-30T00:52:03.536+00:00"
+      },
+      {
+        "key": 23420,
+        "content": "Auto-deletion of stale records: 8 occurrence(s) flagged for deletion. 62 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-01-21T23:55:13.741+00:00",
+        "modified": "2019-01-21T23:55:13.741+00:00"
+      },
+      {
+        "key": 23230,
+        "content": "Auto-deletion of stale records: 13 occurrence(s) flagged for deletion. 61 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-01-15T00:49:49.150+00:00",
+        "modified": "2019-01-15T00:49:49.150+00:00"
+      },
+      {
+        "key": 22492,
+        "content": "Auto-deletion of stale records: 215 occurrence(s) flagged for deletion. 60 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-01-08T10:48:15.789+00:00",
+        "modified": "2019-01-08T10:48:15.789+00:00"
+      },
+      {
+        "key": 22230,
+        "content": "Auto-deletion of stale records: 0 occurrence(s) flagged for deletion. 59 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-01-02T13:58:44.180+00:00",
+        "modified": "2019-01-02T13:58:44.180+00:00"
+      },
+      {
+        "key": 22190,
+        "content": "Auto-deletion of stale records: 3 occurrence(s) flagged for deletion. 59 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-01-01T00:01:23.134+00:00",
+        "modified": "2019-01-01T00:01:23.134+00:00"
+      },
+      {
+        "key": 22132,
+        "content": "Auto-deletion of stale records: 5 occurrence(s) flagged for deletion. 57 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2018-12-24T23:49:57.850+00:00",
+        "modified": "2018-12-24T23:49:57.850+00:00"
+      },
+      {
+        "key": 21934,
+        "content": "Auto-deletion of stale records: 6 occurrence(s) flagged for deletion. 55 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2018-12-17T23:53:23.995+00:00",
+        "modified": "2018-12-17T23:53:23.995+00:00"
+      },
+      {
+        "key": 21933,
+        "content": "Auto-deletion of stale records: 6 occurrence(s) flagged for deletion. 55 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2018-12-17T23:53:08.469+00:00",
+        "modified": "2018-12-17T23:53:08.469+00:00"
+      },
+      {
+        "key": 21733,
+        "content": "Auto-deletion of stale records: 904 occurrence(s) flagged for deletion. 53 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2018-12-10T23:52:58.201+00:00",
+        "modified": "2018-12-10T23:52:58.201+00:00"
+      },
+      {
+        "key": 21732,
+        "content": "Auto-deletion of stale records: 904 occurrence(s) flagged for deletion. 53 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2018-12-10T23:52:48.265+00:00",
+        "modified": "2018-12-10T23:52:48.265+00:00"
+      }
+    ],
+    "bibliographicCitations": [],
+    "curatorialUnits": [],
+    "taxonomicCoverages": [
+      {
+        "coverages": [
+          {
+            "scientificName": "Animalia",
+            "rank": {
+              "verbatim": "kingdom",
+              "interpreted": "KINGDOM"
+            }
+          }
+        ]
+      }
+    ],
+    "geographicCoverages": [
+      {
+        "description": "Ringing data: Finland; encounter data: Europe, the Middle East and Africa; Valtaosa linnuista on rengastettu Suomessa. Löytö- ja kontrollihavaintoja on kertynyt laajalti lintujen muuttoreittien varrelta Euroopasta, Afrikasta ja Lähi-idästä.",
+        "boundingBox": {
+          "minLatitude": -43.0333,
+          "maxLatitude": 79.0,
+          "minLongitude": -97.15,
+          "maxLongitude": 153.7,
+          "globalCoverage": false
+        }
+      }
+    ],
+    "temporalCoverages": [
+      {
+        "@type": "range",
+        "start": "1899-12-25T00:00:00.000+00:00",
+        "end": "2026-12-31T00:00:00.000+00:00"
+      }
+    ],
+    "keywordCollections": [
+      {
+        "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml",
+        "keywords": [
+          "Occurrence"
+        ]
+      },
+      {
+        "thesaurus": "GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml",
+        "keywords": [
+          "Observation"
+        ]
+      }
+    ],
+    "samplingDescription": {
+      "studyExtent": "",
+      "sampling": "",
+      "methodSteps": []
+    },
+    "countryCoverage": [],
+    "collections": [],
+    "dataDescriptions": [],
+    "dataLanguage": "fin",
+    "pubDate": "2026-11-08T00:00:00.000+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "dwca": {
+      "coreType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+      "extensions": [],
+      "modified": "2026-11-24T11:25:31.201+00:00"
+    },
+    "approximateCounts": {
+      "occurrenceCount": 15966782
+    }
+  }
+}

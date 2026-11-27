@@ -1,0 +1,68 @@
+[
+  {
+    "phase": 20,
+    "entries": 11,
+    "verified": 11,
+    "failures": []
+  },
+  {
+    "phase": 21,
+    "entries": 12,
+    "verified": 12,
+    "failures": []
+  },
+  {
+    "phase": 22,
+    "entries": 21,
+    "verified": 21,
+    "failures": []
+  },
+  {
+    "phase": 24,
+    "entries": 23,
+    "verified": 23,
+    "failures": []
+  },
+  {
+    "phase": 25,
+    "entries": 4,
+    "verified": 4,
+    "failures": []
+  },
+  {
+    "phase": 26,
+    "entries": 5,
+    "verified": 5,
+    "failures": []
+  },
+  {
+    "phase": 27,
+    "entries": 4,
+    "verified": 4,
+    "failures": []
+  },
+  {
+    "phase": 28,
+    "entries": 5,
+    "verified": 5,
+    "failures": []
+  },
+  {
+    "phase": 29,
+    "entries": 7,
+    "verified": 7,
+    "failures": []
+  },
+  {
+    "phase": 30,
+    "entries": 71,
+    "verified": 71,
+    "failures": []
+  },
+  {
+    "phase": 31,
+    "entries": 12,
+    "verified": 12,
+    "failures": []
+  }
+]

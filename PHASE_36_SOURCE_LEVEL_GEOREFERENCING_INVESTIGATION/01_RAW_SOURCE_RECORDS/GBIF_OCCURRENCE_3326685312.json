@@ -1,0 +1,299 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/3326685312",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:18.311777+00:00",
+  "data": {
+    "key": 3326685312,
+    "datasetKey": "f534f8bf-b84c-4412-bfee-536c000528c6",
+    "publishingOrgKey": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "installationKey": "2a3f6a56-7591-4f05-8c4c-a1bb77aa4ea6",
+    "hostingOrganizationKey": "6c4a0bb0-2a4d-11d8-aa2d-b8a03c50a862",
+    "publishingCountry": "ES",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-29T09:29:58.028+00:00",
+    "lastParsed": "2026-11-05T15:42:54.409+00:00",
+    "crawlId": 119,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "abietinum",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Körb.) Keissl.",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Calicium abietinum Pers. var. minutum (Körb.) Keissl.",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "1",
+          "http://rs.tdwg.org/dwc/terms/infraspecificEpithet": "minutum",
+          "http://rs.tdwg.org/dwc/terms/genus": "Calicium",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "65100E18-3A3D-4E95-9D7C-A16332F02243",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Varietas",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Stored under name"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "abietinum",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Körb.) Keissl.",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Calicium abietinum Pers. var. minutum (Körb.) Keissl.",
+          "http://rs.tdwg.org/dwc/terms/infraspecificEpithet": "minutum",
+          "http://rs.tdwg.org/dwc/terms/genus": "Calicium",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "84F5D483-5A28-45B3-8491-0C15075A642A",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Varietas",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Single label"
+        }
+      ],
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpg",
+          "http://purl.org/dc/terms/identifier": "http://www.ibb.csic.es/herbari/JPEG/Werner/BC977645.jpg",
+          "http://purl.org/dc/terms/title": "Calicium abietinum Pers. var. minutum (Körb.) Keissl. - BC977645",
+          "http://purl.org/dc/terms/rightsHolder": "© Institut Botànic de Barcelona (IBB, CSIC-Ajuntament de Barcelona)",
+          "http://purl.org/dc/terms/creator": "Diana Muñiz",
+          "http://purl.org/dc/terms/created": "10/06/2020",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "PJRW",
+          "name": "Calicium abietinum Pers.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Pers.",
+          "genericName": "Calicium",
+          "specificEpithet": "abietinum",
+          "formattedName": "<i>Calicium</i> <i>abietinum</i> Pers."
+        },
+        "acceptedUsage": {
+          "key": "PJRW",
+          "name": "Calicium abietinum Pers.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Pers.",
+          "genericName": "Calicium",
+          "specificEpithet": "abietinum",
+          "formattedName": "<i>Calicium</i> <i>abietinum</i> Pers."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "F",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "SM",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "DM",
+            "name": "Lecanoromycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "62222",
+            "name": "Caliciales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "7JX",
+            "name": "Caliciaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "62J86",
+            "name": "Calicium",
+            "rank": "GENUS"
+          },
+          {
+            "key": "PJRW",
+            "name": "Calicium abietinum",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2609263",
+          "name": "Calicium abietinum Pers.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Pers.",
+          "genericName": "Calicium",
+          "specificEpithet": "abietinum",
+          "formattedName": "<i>Calicium</i> <i>abietinum</i> Pers."
+        },
+        "acceptedUsage": {
+          "key": "2609263",
+          "name": "Calicium abietinum Pers.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Pers.",
+          "genericName": "Calicium",
+          "specificEpithet": "abietinum",
+          "formattedName": "<i>Calicium</i> <i>abietinum</i> Pers."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "5",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "95",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "180",
+            "name": "Lecanoromycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "10861608",
+            "name": "Caliciales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "4115",
+            "name": "Caliciaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2592559",
+            "name": "Calicium",
+            "rank": "GENUS"
+          },
+          {
+            "key": "2609263",
+            "name": "Calicium abietinum",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      }
+    },
+    "taxonKey": 2609263,
+    "kingdomKey": 5,
+    "phylumKey": 95,
+    "classKey": 180,
+    "orderKey": 10861608,
+    "familyKey": 4115,
+    "genusKey": 2592559,
+    "speciesKey": 2609263,
+    "acceptedTaxonKey": 2609263,
+    "scientificName": "Calicium abietinum Pers.",
+    "scientificNameAuthorship": "Pers.",
+    "acceptedScientificName": "Calicium abietinum Pers.",
+    "kingdom": "Fungi",
+    "phylum": "Ascomycota",
+    "order": "Caliciales",
+    "family": "Caliciaceae",
+    "genus": "Calicium",
+    "species": "Calicium abietinum",
+    "genericName": "Calicium",
+    "specificEpithet": "abietinum",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.8423,
+    "decimalLongitude": 35.9865,
+    "coordinateUncertaintyInMeters": 8000.0,
+    "elevation": 1150.0,
+    "elevationAccuracy": 0.0,
+    "continent": "ASIA",
+    "stateProvince": "Al lādhiqīyah",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.11_1",
+        "name": "Lattakia"
+      },
+      "level2": {
+        "gid": "SYR.11.3_1",
+        "name": "Latakia"
+      }
+    },
+    "year": 1938,
+    "month": 9,
+    "day": 4,
+    "eventDate": "1938-09-04",
+    "startDayOfYear": 247,
+    "endDayOfYear": 247,
+    "issues": [
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_MATCH_HIGHERRANK",
+      "MULTIMEDIA_DATE_INVALID",
+      "INSTITUTION_MATCH_NONE"
+    ],
+    "modified": "2020-06-10T11:17:58.000+00:00",
+    "lastInterpreted": "2026-11-05T15:42:54.409+00:00",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "88D16D5E-1C5B-46A0-8684-030DB84EF58C"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpg",
+        "title": "Calicium abietinum Pers. var. minutum (Körb.) Keissl. - BC977645",
+        "creator": "Diana Muñiz",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "© Institut Botànic de Barcelona (IBB, CSIC-Ajuntament de Barcelona)",
+        "identifier": "http://www.ibb.csic.es/herbari/JPEG/Werner/BC977645.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetID": "doi:10.15470/gufuyr",
+    "datasetName": "Institut Botanic de Barcelona (IBB-CSIC-ICUB), BC-Lichen-Werner",
+    "recordedBy": "R.G. Werner",
+    "preparations": "Herbarium specimen",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Lecanoromycetes",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "88D16D5E-1C5B-46A0-8684-030DB84EF58C",
+    "habitat": "sur Quecus",
+    "institutionID": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "verbatimEventDate": "04/09/1938",
+    "http://unknown.org/crawl_attempt": "148",
+    "locality": "Alaouites, Monts Ansariéh, environs de Slenfé",
+    "collectionCode": "BC-Lichen-Werner",
+    "gbifID": "3326685312",
+    "occurrenceID": "88D16D5E-1C5B-46A0-8684-030DB84EF58C",
+    "type": "Collection",
+    "catalogNumber": "BC-Lichen-Werner-977645",
+    "institutionCode": "BC",
+    "fieldNotes": "Lichenes libano-syriaci",
+    "identificationRemarks": "Stored under name"
+  }
+}

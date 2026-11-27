@@ -1,0 +1,64 @@
+{
+  "phase": 46,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "upstream_phase45_manifest_entries": 23,
+  "upstream_phase45_verified": 23,
+  "upstream_phase45_hash_or_size_failures": 0,
+  "target_catalog_numbers": 6,
+  "MCZbase_search_records_retrieved": 6,
+  "all_six_exact_guid_matches": true,
+  "all_six_taxon_genus_level_Monomorium": true,
+  "all_six_verbatim_locality_match": true,
+  "all_six_coordinate_uncertainty_m": 462859,
+  "all_six_collection_date_blank": true,
+  "all_six_media_fields_blank_in_specimen_search": true,
+  "direct_GUID_HTML_statuses": [
+    {
+      "catalog_number": "843621",
+      "direct_guid_http_status": 403
+    },
+    {
+      "catalog_number": "843622",
+      "direct_guid_http_status": 403
+    },
+    {
+      "catalog_number": "843623",
+      "direct_guid_http_status": 403
+    },
+    {
+      "catalog_number": "843624",
+      "direct_guid_http_status": 403
+    },
+    {
+      "catalog_number": "843625",
+      "direct_guid_http_status": 403
+    },
+    {
+      "catalog_number": "843626",
+      "direct_guid_http_status": 403
+    }
+  ],
+  "media_search_API_probe": {
+    "attempted_queries": 3,
+    "successful_responses": 0,
+    "timeouts": 3,
+    "scope": "only tested against specimen 843621; not exhaustive"
+  },
+  "original_label_images_acquired": 0,
+  "archive_DwC_A_downloaded": false,
+  "catalogue_record_level_locality_recovered": true,
+  "candidate_coordinates_or_links_changed": false,
+  "site_priorities_changed": false,
+  "field_authorizations_changed": false,
+  "limitations": [
+    "MCZbase records are catalogue evidence, not inspection of physical specimens or original labels.",
+    "The possible locality interpretation is explicitly tentative and must not be promoted to a confirmed georeference.",
+    "The 462859 m uncertainty is retained; 35N,38E is not a precise site coordinate.",
+    "Collection date is blank; BEGAN_DATE and ENDED_DATE are not specimen collection dates.",
+    "No media field is populated in the six specimen-search results; media existence was not exhaustively disproved.",
+    "No original label images were obtained; 135-c taxon identity remains genus-level Monomorium."
+  ],
+  "phase46_manifest_entries": 44,
+  "phase46_manifest_failures": 0,
+  "upstream_failures": []
+}

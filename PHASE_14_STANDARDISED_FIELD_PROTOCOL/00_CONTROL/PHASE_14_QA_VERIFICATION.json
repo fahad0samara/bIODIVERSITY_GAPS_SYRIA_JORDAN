@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "phase13_manifest_entries": 11,
+  "phase13_manifest_all_match": true,
+  "candidate_records": 57,
+  "primary_candidates": 30,
+  "reserve_candidates": 27,
+  "geometry_review_flags": 16,
+  "field_templates": 4,
+  "taxonomic_modules": 6,
+  "checks": {
+    "primary_count_30": true,
+    "all_candidates_pending_review": true,
+    "no_site_authorised": true,
+    "phase13_integrity": true
+  }
+}

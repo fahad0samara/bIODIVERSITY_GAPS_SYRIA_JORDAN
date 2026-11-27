@@ -1,0 +1,35 @@
+{
+  "phase": 39,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "upstream_manifest_count": 10,
+  "upstream_files_declared": 736,
+  "upstream_hash_failures": 0,
+  "mcz_gbif_records": 27,
+  "mcz_direct_catalogue_status_counts": {
+    "403": 17,
+    "NOT_CHECKED_IN_PHASE37_17_URL_SAMPLE": 10
+  },
+  "mcz_evidence_classes": {
+    "BAHR_ATAIBE_HISTORICAL_TOPONYM_VERY_LARGE_UNCERTAINTY": 17,
+    "GEOLOCATE_LOW_PRECISION_UNDER_REVIEW": 2,
+    "DAMASCUS_REGION_GEORREFERENCE_WITH_UNCERTAINTY": 8
+  },
+  "mcz_bahr_ataibe_records": 17,
+  "mcz_damascus_or_low_precision_records": 10,
+  "mcz_low_score_under_review": 2,
+  "rbins_specimen_records": 17,
+  "rbins_exact_catalogue_matches": 17,
+  "rbins_associated_gbif_ids": 34,
+  "rbins_no_publisher_coordinates": 17,
+  "ntnu_archive_crosswalk_records": 100,
+  "ntnu_100km_uncertainty_preserved": true,
+  "candidate_sites_reviewed": 57,
+  "sites_with_legacy_links": 2,
+  "unreturned_ids_preserved": 4,
+  "coordinate_changes": 0,
+  "candidate_reassignments": 0,
+  "priority_changes": 0,
+  "field_approvals": 0,
+  "correction_to_phase38": "Phase37's 17 HTTP 403 results apply only to 17 explicitly checked MCZ catalogue URLs. Phase39 assigns 403 only to those catalogue numbers; the other 10 are labelled NOT_CHECKED_IN_PHASE37_17_URL_SAMPLE. GBIF record metadata remains distinct from direct Harvard catalogue verification.",
+  "interpretation": "27 MCZ records carry GBIF source metadata and georeferencing fields. 17 Bahr Ataibe entries have 462859m uncertainty. Damascus locality records have varied georeferences; low-score/under-review remarks are preserved. RBINS 17 catalogue matches have no publisher coordinates and map to 34 GBIF IDs. NTNU 100 archive rows retain 100km uncertainty."
+}

@@ -1,0 +1,31 @@
+{
+  "phase": 37,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "checks": {
+    "phase36_manifest_all_hashes_valid": true,
+    "ntnu_99_catalogue_numbers_matched": true,
+    "ntnu_publisher_archive_99_records_crosswalked": true,
+    "ntnu_coordinates_match_gbif": true,
+    "rbins_17_backend_records_returned": true,
+    "rbins_17_catalogue_numbers_exactly_matched": true,
+    "harvard_403_limitation_recorded": true,
+    "no_coordinates_corrected": true,
+    "no_candidate_reassignment": true,
+    "no_site_priority_changes": true,
+    "no_field_authorisation_inferred": true,
+    "ntnu_bird_record_matched_to_publisher_archive": true,
+    "ntnu_bird_mgrs_reference_decoded": true,
+    "ntnu_bird_uncertainty_preserved_100km": true,
+    "historical_bahr_ataibe_literature_lead_documented": true,
+    "harvard_literature_not_misrepresented_as_mcz_catalogue_verification": true
+  },
+  "counts": {
+    "phase36_upstream_manifest_files": 466,
+    "ntnu_dwc_archive_bytes": 23127495,
+    "ntnu_gbif_records_crosswalked": 99,
+    "rbins_catalogue_uuids_checked": 17,
+    "harvard_record_urls_blocked_403": 17,
+    "ntnu_bird_archive_bytes": 2960196,
+    "ntnu_bird_catalogue_records_matched": 1
+  }
+}

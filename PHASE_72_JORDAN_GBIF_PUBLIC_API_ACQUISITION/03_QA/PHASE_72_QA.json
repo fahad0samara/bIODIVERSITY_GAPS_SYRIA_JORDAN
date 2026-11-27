@@ -1,0 +1,44 @@
+{
+  "phase": 72,
+  "status": "PASS_WITH_API_SNAPSHOT_LIMITATIONS",
+  "checks": {
+    "all_rows_retrieved": true,
+    "unique_ids_equal_rows": true,
+    "no_duplicate_ids": true,
+    "no_wrong_country_code": true,
+    "no_invalid_coordinates": true,
+    "no_count_drift": true,
+    "all_pages_registered": true
+  },
+  "summary": {
+    "phase": 72,
+    "status": "ACQUISITION_COMPLETE_WITH_API_SNAPSHOT_LIMITATIONS",
+    "api_endpoint": "https://api.gbif.org/v1/occurrence/search",
+    "query": {
+      "country": "JO",
+      "hasCoordinate": "true"
+    },
+    "initial_count": 193490,
+    "final_count": 193490,
+    "records_retrieved": 193490,
+    "dataset_facet_count": 268,
+    "partition_count": 315,
+    "page_count": 915,
+    "page_files": 915,
+    "unique_gbif_ids": 193490,
+    "duplicate_id_rows": 0,
+    "missing_id_rows": 0,
+    "wrong_country_rows": 0,
+    "invalid_coordinate_rows": 0,
+    "count_drift_during_retrieval": false,
+    "page_size": 300,
+    "workers": 16,
+    "raw_page_directory": "PHASE_72_JORDAN_GBIF_PUBLIC_API_ACQUISITION\\01_API_RAW\\PAGES_BY_DATASET",
+    "csv_gzip": {
+      "path": "PHASE_72_JORDAN_GBIF_PUBLIC_API_ACQUISITION\\02_NORMALISED\\GBIF_JORDAN_COORDINATE_RECORDS_PARTITIONED.csv.gz",
+      "size_bytes": 9478409,
+      "sha256": "73217e6392609cedf9cc53e8834ed61e85b4449aab6ea3af74efe06aa8b020dc"
+    },
+    "interpretation": "Public GBIF occurrence-search API snapshot, not a registered bulk download and no GBIF download DOI. Individual datasetKey partitions were used, with year facets only where a dataset exceeded the 100,000 search-offset limit. Counts are time-bounded."
+  }
+}

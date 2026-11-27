@@ -1,0 +1,302 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/6185877799",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:48.362864+00:00",
+  "data": {
+    "key": 6185877799,
+    "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+    "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "datasetCategory": [
+      "CitizenScience"
+    ],
+    "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+    "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "publishingCountry": "US",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-19T00:42:59.795+00:00",
+    "lastParsed": "2026-11-19T21:40:11.461+00:00",
+    "crawlId": 615,
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/630905269/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/630905269",
+          "http://purl.org/dc/terms/rightsHolder": "Ali Ali",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "630905269",
+          "http://purl.org/dc/terms/creator": "Ali Ali",
+          "http://purl.org/dc/terms/created": "2026-03-29T11:26:07Z",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "8H5DX",
+          "name": "Mediodactylus orientalis (Stepánek, 1937)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Stepánek, 1937)",
+          "genericName": "Mediodactylus",
+          "specificEpithet": "orientalis",
+          "formattedName": "<i>Mediodactylus</i> <i>orientalis</i> (Stepánek, 1937)"
+        },
+        "acceptedUsage": {
+          "key": "8H5DX",
+          "name": "Mediodactylus orientalis (Stepánek, 1937)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Stepánek, 1937)",
+          "genericName": "Mediodactylus",
+          "specificEpithet": "orientalis",
+          "formattedName": "<i>Mediodactylus</i> <i>orientalis</i> (Stepánek, 1937)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CH2",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "8V4V3",
+            "name": "Vertebrata",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "8V4V5",
+            "name": "Gnathostomata",
+            "rank": "INFRAPHYLUM"
+          },
+          {
+            "key": "8VVWB",
+            "name": "Osteichthyes",
+            "rank": "PARVPHYLUM"
+          },
+          {
+            "key": "9CK8W",
+            "name": "Tetrapoda",
+            "rank": "MEGACLASS"
+          },
+          {
+            "key": "RP",
+            "name": "Reptilia",
+            "rank": "CLASS"
+          },
+          {
+            "key": "45C",
+            "name": "Squamata",
+            "rank": "ORDER"
+          },
+          {
+            "key": "87BW6",
+            "name": "Gekkota",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "6247T",
+            "name": "Gekkonidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "5MHK",
+            "name": "Mediodactylus",
+            "rank": "GENUS"
+          },
+          {
+            "key": "8H5DX",
+            "name": "Mediodactylus orientalis",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "11153404",
+          "name": "Mediodactylus orientalis (Stepánek, 1937)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Stepánek, 1937)",
+          "genericName": "Mediodactylus",
+          "specificEpithet": "orientalis",
+          "formattedName": "<i>Mediodactylus</i> <i>orientalis</i> (Stepánek, 1937)"
+        },
+        "acceptedUsage": {
+          "key": "11153404",
+          "name": "Mediodactylus orientalis (Stepánek, 1937)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Stepánek, 1937)",
+          "genericName": "Mediodactylus",
+          "specificEpithet": "orientalis",
+          "formattedName": "<i>Mediodactylus</i> <i>orientalis</i> (Stepánek, 1937)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "44",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "11592253",
+            "name": "Squamata",
+            "rank": "CLASS"
+          },
+          {
+            "key": "5666",
+            "name": "Gekkonidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2445438",
+            "name": "Mediodactylus",
+            "rank": "GENUS"
+          },
+          {
+            "key": "11153404",
+            "name": "Mediodactylus orientalis",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 11153404,
+    "kingdomKey": 1,
+    "phylumKey": 44,
+    "classKey": 11592253,
+    "familyKey": 5666,
+    "genusKey": 2445438,
+    "speciesKey": 11153404,
+    "acceptedTaxonKey": 11153404,
+    "scientificName": "Mediodactylus orientalis (Stepánek, 1937)",
+    "scientificNameAuthorship": "(Stepánek, 1937)",
+    "acceptedScientificName": "Mediodactylus orientalis (Stepánek, 1937)",
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Gekkonidae",
+    "genus": "Mediodactylus",
+    "species": "Mediodactylus orientalis",
+    "genericName": "Mediodactylus",
+    "specificEpithet": "orientalis",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "2026-03-30T12:26:48",
+    "decimalLatitude": 34.913535,
+    "decimalLongitude": 36.111926,
+    "coordinateUncertaintyInMeters": 28762.0,
+    "continent": "ASIA",
+    "stateProvince": "Tartus",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.14_1",
+        "name": "Tartus"
+      },
+      "level2": {
+        "gid": "SYR.14.3_1",
+        "name": "Duraykish"
+      }
+    },
+    "year": 2026,
+    "month": 3,
+    "day": 29,
+    "eventDate": "2026-03-29T14:26:07",
+    "startDayOfYear": 88,
+    "endDayOfYear": 88,
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_ID_NOT_FOUND"
+    ],
+    "modified": "2026-04-01T11:14:57.000+00:00",
+    "lastInterpreted": "2026-11-19T21:40:11.461+00:00",
+    "references": "https://www.inaturalist.org/observations/346135271",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "346135271"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/630905269",
+        "created": "2026-03-29T11:26:07.000+00:00",
+        "creator": "Ali Ali",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ali Ali",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/630905269/original.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetName": "iNaturalist research-grade observations",
+    "recordedBy": "Ali Ali",
+    "identifiedBy": "Ali Ali",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Squamata",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "rightsHolder": "Ali Ali",
+    "identifier": "346135271",
+    "informationWithheld": "Coordinate uncertainty increased to 28762m at the request of the observer",
+    "http://unknown.org/nick": "ali__ali",
+    "verbatimEventDate": "2026-03-29 14:26:07",
+    "http://unknown.org/crawl_attempt": "616",
+    "http://unknown.org/status": "not_reviewed",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Observations",
+    "verbatimLocality": "Syria",
+    "gbifID": "6185877799",
+    "occurrenceID": "https://www.inaturalist.org/observations/346135271",
+    "taxonID": "738119",
+    "http://unknown.org/captive_cultivated": "wild",
+    "catalogNumber": "346135271",
+    "institutionCode": "iNaturalist",
+    "eventTime": "14:26:07+03:00",
+    "identificationID": "781187785"
+  }
+}

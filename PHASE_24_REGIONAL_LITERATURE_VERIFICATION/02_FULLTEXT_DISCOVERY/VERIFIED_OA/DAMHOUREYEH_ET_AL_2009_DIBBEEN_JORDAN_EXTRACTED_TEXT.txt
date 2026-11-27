@@ -1,0 +1,789 @@
+169
+© Museum für Tierkunde Dresden, ISSN 1864-5755, 11.12.2009
+59 (2) 2009
+169 – 177
+Vertebrate Zoology
+Introduction
+In the past, several taxonomic studies identiﬁ ed the 
+herpetofauna of Jordan (WERNER, 1971; DISI, 1991; 
+DISI, 1996; DISI et al., 1999, 2001, 2004; MODRY et al., 
+1999; DISI & AMR, 1998; RIFAI et al., 2003, SHWAYAT 
+et al., 2009), however, these studies focused on the 
+reptiles taxonomy, distribution and zoogeographic af-
+ﬁ nities.
+ 
+Within the Mediterranean region, WARBURG (1978) 
+studied the diversity of reptiles and amphibians in 
+eight Mediterranean regions. He reported a total of 24 
+species of reptiles and amphibians. In Jordan, other 
+studies focused on reptilian diversity in arid regions. 
+DISI et al. (1999) conducted a study on the reptilian di-
+versity in the eastern desert of Jordan, and recorded 42 
+species. Also, ABU BAKER et al. (2004) reported on the 
+herpetofauna of Wadi Ramm, southern Jordan, with a 
+total of 34 species. Most species recorded from these 
+areas are Saharo-Arabian or relicts of the Irano-Tura-
+nean ecozones. In Petra area, DISI & HATOUGH-BOURAN 
+(1999) listed 42 species of reptiles and one amphibian. 
+These species showed various afﬁ nities to the known 
+biogeographical regions of Jordan.
+ 
+Elsewhere, several studies compared between dif-
+ferent sampling techniques for amphibian and reptiles. 
+CROSSWHITE et al. (1999) compared several drift fence 
+arrays, double-ended funnel traps and time-constrained 
+searching for capturing reptiles and amphibians in 
+upland forests of the Ouachita Mountains, Arkansas. 
+Anurans, salamanders, and squamates were appraised 
+for heterogeneity of susceptibility to capture among 
+different methods (CROSSWHITE et al., 1999). PARRIS 
+(1999) presented a comprehensive review on amphibi-
+an surveys methods used in forests and woodlands. He 
+pointed out the bias in some results due to sampling 
+technique employed. RYAN et al. (2002) found that 
+sampling methods (cover boards, drift fence technique 
+etc) used in the terrestrial habitats were not equally ef-
+fective, and resulted in collecting different subsets of 
+the total herpetofauna in a managed forest landscape. 
+JENKINS et al. (2003) evaluated the effectiveness of ter-
+restrial funnel traps and pitfall traps for capturing am-
+phibians and reptiles in the northeastern United States. 
+DONNELLY et al. (2005) found that the use of standard 
+sampling methods (sweeping and walking at random) 
+Reptiles and Amphibians in Dibbeen Nature Reserve, Jordan
+ 
+SAID A. DAMHOUREYEH 1, MAYAS A. QARQAZ 2, MOHAMMAD ABU BAKER 2, 
+ 
+NASHAT HIMDAN 2, EHAB EID 2 & ZUHAIR S. AMR 3
+ 
+1 
+Department of Biology, The University of Jordan, Amman, Jordan 
+ 
+2 
+The Royal Society for Conservation of Nature, Amman, Jordan 
+ 
+3 
+Department of Biology, Jordan University of Science & Technology, Irbid, P. O. Box 3030, Jordan
+ 
+ 
+amrz(at)just.edu.jo 
+ 
+Received on September 8, 2009, accepted on October 21, 2009.
+ 
+Published online at www.vertebrate-zoology.de on December 11, 2009.
+> 
+Abstract
+Twenty-one species of reptiles and amphibians belonging to nine families were recorded in this survey. These species 
+included one amphibian, one tortoise, 12 lizards, and seven snakes. The present study is the ﬁ rst attempt to compare between 
+opportunistic and systematic survey methods in Jordan for reptiles and amphibians. The opportunistic survey is the method 
+of choice when conducting a survey to assess the presence or absence of reptilian species regardless of their abundance. On 
+the other hand, the systematic survey proved to be an excellent method to evaluate the abundance of species, expressed in the 
+total number of observations. Ophisops elegans was by far the most frequently observed species and accounted for 28.94 % 
+and 61.03 % of all observations when employing opportunistic and systematic surveys respectively. Additionally, this lizard 
+was found in all types of habitats studied within the reserve. 
+> 
+Key words 
+Reptiles, Jordan, conservation, survey methods, diversity.
+ DAMHOUREYEH et al.: Reptiles and Amphibians in Dibbeen Nature Reserve, Jordan 
+170
+employed differed signiﬁ cantly in detecting amphib-
+ian and reptile species at Iwokrama Forest, central 
+Guyana.  
+ 
+This study, however, is the ﬁ rst attempt to inves-
+tigate the spatial distribution and diversity of the rep-
+tiles and amphibian within the boundaries of Dibbeen 
+Nature Reserve (DNR) and to compare between sys-
+tematic and opportunistic surveys. 
+The Study Area
+Location
+Dibbeen forest extends over 60 km2 of mountain-
+ous terrain (North-West coordinates 32°15’49’’ N, 
+35°46’31’’ E, South-East coordinates 32°12’35’’ N, 
+35°51’06’’ E), with elevation varies between 570 to 
+1050 m asl), and dominated by pine and oak trees 
+(Fig. 1). The Dibbeen Nature Reserve (DNR) repre-
+sents the core area of this forest and covers an area 
+of 8 km 2. The study area lies within a region of rug-
+ged mountains and deep wadis which expose a broad 
+range of geologic strata. Additionally, a predominate-
+ly east-west fault system exists with minor northwest 
+and northeast oriented systems as well. Most of the 
+deep-cut, steep-walled wadis present are fault control-
+led and along with steep mountainsides, offer exposed 
+rock ranging from the early to late cretaceous periods. 
+The local climate of Dibbeen forest is characterized 
+by humid, cold winters with an average temperature 
+of 9.6 °C reaching a minimum of 5 °C. Summers are 
+with an average temperature of 27 °C and a maximum 
+temperature of 35–40 °C. The average rainfall in the 
+area is around 400 millimetres per year. Snow fall oc-
+curs in some years (AMR et al., 2006).
+  
+DNR consists of three main stand types, distrib-
+uted according to altitude. In the lower elevations, 
+Aleppo pine (Pinus halepensis) is dominant and there 
+are some pure stands with large native trees, repre-
+sented by the area of the public park. In the middle 
+elevations, a pine-oak (Pinus halepensis and Quercus 
+calliprinos) association is dominant and extends over 
+the majority of the area. In the upper elevations, the 
+oak is the dominant species with small stands of de-
+ciduous oak (Quercus infectoria) on the uppermost 
+slopes. Other trees present in the forest include ar-
+butus (Arbutus andrachne), pistachio (Pistachia pa-
+laestina) and wild olive (Olea europa). The ground 
+ﬂ ora is exceptionally rich and includes several orchid 
+species. This is an especially noteworthy feature of 
+the wadis around the reserve’s perimeter. The soil is 
+predominantly Terra rosa.
+Fig. 1. Habitat of Dibbeen Nature Reserve showing mixed pine and oak trees.
+ 171
+Vertebrate Zoology ■ 59 (2) 2009
+Material and methods
+Study area design
+The reserve map was divided into 500 × 500 meter 
+major grid with a 100 × 100 minor ones, using the 
+Geography Information System (Arc GIS Software). 
+A total of 77 major grids were on the map of the re-
+serve area. The map then was divided into three ma-
+jor blocks: A, B, and C, where block C represents the 
+largest area in the reserve. Grids with less than 50 % 
+plant coverage were excluded from the blocks. Twen-
+ty grids were selected randomly that covers the three 
+blocks (Fig. 2). 
+ 
+A total of 4 grids were studied in block A. This 
+block is covered mainly with pine trees and few oak 
+cover on its western borders, with one block of open 
+area. Block A is not under heavy use and remains iso-
+lated from weekend activities and the least affected 
+from wood cutting and grazing. Block B represents 
+the heart of the reserve with pine cover. Most of tour-
+ist activities are restricted to this area especially during 
+weekends. Also, wood cutting and grazing are consid-
+ered at their minimum. Six grids were systematically 
+studied within this block. Block C is the largest, and 
+has pine and oak covers. 10 grids were extensively 
+surveyed in this block. The wood cutting and grazing 
+activities are evident within this area, however, pic-
+nicking is low. 
+Systematic day route
+The study was planned to be complete in 20 days, one 
+selected grid for each day, it began on the 14th of April 
+2005 until the 12 of May 2005. Team consists of 3 
+persons was moving in a sweeping route side to side 
+by leaving a constant distance of 10 m between them. 
+The sweeping pace was set in order to cover the larg-
+est area possible in the selected grid. The systematic 
+survey was conducted at 6:00–8:00, 12:00–13:00 and 
+18:00–20:00hrs. A total of six hours were spent in 
+each grid.
+ 
+All specimens identiﬁ ed were transferred to the 
+data sheets with their time of recording. Other notes 
+were recorded in the selected grid such as the human 
+activities and the GPS coordinates. 
+Opportunistic survey
+Method used was foot sweeping, by walking through-
+out randomly selected areas in the forest and recording 
+all specimens found with their time of recording on the 
+data sheets. The opportunistic survey was conducted 
+at 6:00–8:00, 12:00–13:00 and18:00–20:00hrs. A total 
+of six hours were spent in each grid with three persons 
+conducting the survey.
+Fig. 2. Map of Dibbeen Nature Reserve showing the vegetation classiﬁ cation and selected grids. 
+ DAMHOUREYEH et al.: Reptiles and Amphibians in Dibbeen Nature Reserve, Jordan 
+172
+Opportunistic night route
+This method was done using two routes:
+Foot route: Movement began after 8:00pm; Torches 
+(hand and head) were used during the movement to 
+locate the nocturnal species in the forest. A total of 48 
+hours of effort among 4 persons was spent (12 hours 
+each person).  
+Car route: This method involves simply moving 
+by vehicles slowly (10–20km/hr) along a road while 
+watching carefully for reptiles. If any reptile species 
+was spotted, light was focused on it for identiﬁ cation. 
+36 hours was used to undertake car rout.
+Statistical treatment
+Chai square and regression tests were used to ana-
+lyze results obtained by systematic and opportunistic 
+surveys to compare between the number of recorded 
+species and the number of observations resulted from 
+both methods.  
+Results
+A total of 21 species of reptiles and amphibians were 
+recorded during this survey (Table 1). A single am-
+phibian (Bufo viridis), one tortoise (Testudo graeca), 
+12 lizards representing four families (Gekkonidae, 
+Chamaeleonidae, Lacertidae and Scincidae), and sev-
+en snakes including two families (Colubridae and Vi-
+peridae) were observed. Figure 3 and 4 shows some of 
+species found in the reserve.
+ 
+Species encountered during this study in DNR are 
+mostly Mediterranean species (e.g. Lacerta media, 
+L. laevis, Ablepharus rueppellii, Cyrtopodion kot-
+schyi, Testudo graeca, Coluber nummifer and Vipera 
+palaestinae). Few exhibits wide range of distribution 
+(Ptyodactylus puiseuxi, Hemidactylus turcicus and 
+Ophisops elegans) extending to the Irano-Turanean 
+ecozone. Reptiles that are strictly associated with oak 
+forests include L. media, L. laevis and A. rueppellii. 
+ 
+We recorded the highest number of total observa-
+tions of reptiles in block C (44.8 %), with a total of 15 
+species. This block is covered by pine trees with few 
+open grassy areas. The lowest was observed in block B 
+with 5 species (Table 2). Only 8 species were recorded 
+in block  A.  Five species were shared among the three 
+blocks (Laudakia stellio, Lacerta laevis, Ablepharus 
+rueppellii, Ophisops elegans and Coluber jugularis). 
+Laudakia stellio was more common in block C, since 
+rocky outcrops are more abundant than in the other two 
+blocks, however, both Lacerta laevis and Ablepharus 
+rueppellii were more or less equally observed in the 
+three blocks especially in humid leaf litter under oak 
+trees. 
+ 
+The Green Toad, Bufo viridis, was found in Block 
+C, close to the only permanent water spring in the re-
+serve. Also, the Mediterranean Spur-thighed Tortoise 
+was observed in both Block A and C, since both areas 
+are not utilized extensively by visitors. 
+ 
+Based on our observations, three different habitats 
+were found to be preferable by different species; those 
+are:
+· 
+Pure oak vegetation cover which was found to be 
+ 
+preferred by species such as Cyrtopodion kotschyi, 
+ 
+Chamaeleo chamaeleon, Ablepharus rueppellii, 
+ 
+and Vipera palaestinae.
+· 
+Mixed forest vegetation cover which was found to 
+ 
+be preferred by species such as Hemidactylus tur-
+ 
+cicus, Ptyodactylus puiseuxi, Testudo graeca, La-
+ 
+certa media, Coluber jugularis, and Coluber 
+ 
+nummifer.
+· 
+Pine forest vegetation with grassy area and 
+ 
+rocky outcrops included Eumeces schneiderii and 
+ 
+Ptyodactylus guttatus. 
+· 
+Water springs habitat inhabited by Bufo viridis, and 
+ 
+Mabuya vittata.
+ 
+The opportunistic survey resulted in 70 observa-
+tions for 18 species (Table 1). On the other hand, we 
+recorded 16 species with 308 observations during the 
+systematic day route survey. Both night rout (car and 
+by foot) recorded 4 observation for 2 nocturnal spe-
+cies (Table 1).  The opportunistic survey includes two 
+arboreal species (Chamaeleo chamaeleon and Cyr-
+topodion kotschyi), that were not observed during the 
+systematic survey. Also, 3 terrestrial reptiles, Mabuya 
+vittata, Coluber rubriceps and Eirenis rothi were 
+observed. Mabuya vittata was observed three times, 
+while C. rubriceps and E. rothi were observed only 
+once.
+ 
+There were overall signiﬁ cant differences between 
+the systematic and opportunistic surveys, regarding the 
+number of observations and the number of observed 
+species and regardless the activity time of the species 
+observed (p = 0.000 and p < 0.003) respectively. 
+ 
+Ophisops elegans was by far the most observed 
+species in day-time surveying methods. It accounted 
+for 61.03 % and 28.94 % employing systematic and 
+opportunistic surveys respectively. Additionally, 
+this lizard was found in all types of habitats studied 
+within the reserve (table 1 and 2). Similarly, system-
+atic survey yielded higher number of observations for 
+Laudakia stellio (4.2 %), Lacerta laevis (12.01 %) and 
+ 173
+Vertebrate Zoology ■ 59 (2) 2009
+Ablepharus rueppellii (12.66 %), however, at lower 
+frequency compared to the other surveying methods 
+(Table 1). Both opportunistic car night and foot night 
+routes recorded only nocturnal species including Bufo 
+viridis and Hemidactylus turcicus.
+Discussion
+ 
+Most species recorded in the present study show 
+Mediterranean afﬁ nities (e.g. L. media, L. laevis, 
+A. rueppellii, C. kotschyi, T. graeca, C. nummifer and 
+V. palaestinae). Reptiles that are strictly associated 
+with oak forests include L. media, L. laevis, A. ruep-
+pellii. Our records are in agreement with WARBURG 
+(1978), where he recorded the same typical lizards and 
+skinks of the Mediterranean.
+ 
+Reptiles inhabiting desert regions of Jordan are 
+more diversiﬁ ed than those in the Mediterranean re-
+gion. DISI et al. (1998) and ABU BAKER et al. (2004) 
+recorded 42 and 34 species of reptiles from the eastern 
+desert of Jordan and Wadi Ramm respectively. Species 
+composition of these reptiles are very much different 
+from those in the Mediterranean ecozone, including 
+desert adapted species known in arid regions of the 
+Middle East (Acanthodactylus sp., Uromastyx aegyp-
+tius microlepis etc.).   
+ 
+The present study is the ﬁ rst attempt in Jordan to 
+compare between opportunistic and systematic survey 
+methods. Our results show clearly that each method 
+has its use when employed in studying reptilian com-
+munities. It is suggested here that the opportunistic 
+survey is the method of choice when conducting a 
+survey to assess the presence or absence of reptilian 
+species regardless their abundance. The opportunis-
+tic survey resulted in recording a signiﬁ cantly higher 
+number of species when compared to the systematic 
+survey; however, it yielded much lower number of ob-
+servations.  For preparation of inventory lists of reptile 
+species in a particular nature reserve or a habitat, it is 
+suggested to adopt the opportunistic survey method. 
+Despite the wealth of herpetological studies in the 
+Middle East (See DISI et al., 2001) not a single study 
+addressed this issue.  
+ 
+All previous studies recommend incorporating sev-
+eral trapping methods to study the biodiversity of rep-
+tiles and amphibians in order to generate a complete 
+assemblage of the herpetofauna in a certain area. CORN 
+& BURY (1990) stated that no single technique is sufﬁ -
+cient for a community study, and a combination of pit-
+Tab. 1. Species recorded and number of observations using different methods of sampling.
+Species
+Systematic day survey
+Opportunistic day 
+survey
+Opportunistic night 
+survey
+No. of 
+observations
+%
+No. of 
+observations
+%
+No. of 
+observations
+%
+Bufo viridis
+1
+0.33
+0
+0
+3
+75
+Testudo graeca 
+4
+1.29
+1
+1.4
+0
+0
+Hemidactylus turcicus 
+1
+0.33
+1
+1.4
+1
+25
+Ptyodactylus guttatus 
+2
+0.46
+3
+4.3
+0
+0
+Ptyodactylus puiseuxi
+1
+0.33
+0
+0
+0
+0
+Cyrtopodion kotschyi 
+0
+0
+2
+2.8
+0
+0
+Laudakia stellio 
+13
+4.22
+4
+5.6
+0
+0
+Chamaeleo chamaeleon 
+0
+0
+2
+2.8
+0
+0
+Lacerta laevis
+37
+12.01
+6
+8.6
+0
+0
+Lacerta media 
+7
+2.27
+1
+1.4
+0
+0
+Ophisops elegans 
+188
+61.03
+25
+35.7
+0
+0
+Ablepharus rueppellii 
+39
+12.66
+13
+18.6
+0
+0
+Eumeces schneiderii 
+7
+2.27
+1
+1.4
+0
+0
+Mabuya vittata 
+0
+0
+3
+4.3
+0
+0
+Coluber jugularis 
+3
+0.99
+2
+2.8
+0
+0
+Coluber nummifer 
+2
+0.46
+2
+2.8
+0
+0
+Coluber rubriceps 
+0
+0
+1
+1.4
+0
+0
+Eirenis rothi 
+0
+0
+1
+1.4
+0
+0
+Malpolon monspessulanus
+1
+0.33
+1
+1.4
+0
+0
+Rhynchocalamus melanocephalus 
+1
+0.33
+1
+1.4
+0
+0
+Vipera palaestinae 
+1
+0.33
+0
+0
+0
+0
+Total number
+308
+100
+70
+100
+4
+100
+ DAMHOUREYEH et al.: Reptiles and Amphibians in Dibbeen Nature Reserve, Jordan 
+174
+fall trapping and hand collecting is the most effective 
+approach. On the other hand, DONNELLY et al. (2005) 
+found out that visual encounter surveys and opportun-
+istic collecting yielded the largest number of species in 
+Iwokrama. Similarly, CROSSWHITE et al. (1999) showed 
+that time-constrained searching was overall the most 
+efﬁ cient. 
+ 
+RYAN et al. (2002) concluded that the survey tech-
+niques used in the terrestrial habitats were not equal-
+ly effective in that they resulted in the collection of 
+different subsets of the total herpetofauna. The drift 
+fence technique revealed the presence of more spe-
+cies and individuals in every habitat and was the only 
+one to detect species dissimilarity among habitats. 
+Nonetheless, coverboards contributed to measures of 
+abundance and revealed species not detected by other 
+techniques. They suggest that a combination of census 
+techniques be used when surveying and monitoring 
+herpetofaunal communities in order to maximize the 
+detection of species. 
+Fig. 3. Reptiles from Dibbeen Nature Reserve. A. Lacerta media. B. Ophisops elegans. C. Lacerta laevis. D. Mabuya vit-
+tata. E. Ablepharus rueppellii. F. Cyrtopodion kotschyi.  
+ 175
+Vertebrate Zoology ■ 59 (2) 2009
+ 
+Among studied terrestrial habitats (recent clear-
+cut, pine plantation, and mixed pine–hardwood forest), 
+RYAN et al. (2002) found that the total herpetofaunal 
+communities were dissimilar, although neither faunal 
+constituent group alone (amphibians and squamate 
+reptiles) varied signiﬁ cantly with regard to habitat. In-
+deed, structural complexity of the habitat signiﬁ cantly 
+increases population density and number of species in 
+assemblages (KOHN & LEVITEN, 1976). 
+ 
+Despite wood cutting and grazing activities in 
+block C, 15 species and a total of 138 observations 
+were recorded. It seems that human activities (camp-
+ing and picnicking) have an impact on reptilian com-
+munities, since this block is the least frequented area 
+by visitors and have the highest number of species re-
+corded and observed. In contrast, Block B yielded the 
+lowest number of recorded species (5). This is due to 
+the dominance of pine trees, since several species are 
+more associated with oak forests.
+ 
+Cyrtopodion kotschyi was associated with oak 
+Fig. 4. Reptiles from Dibbeen Nature Reserve. A. Laudakia stellio.  B. Chamaeleo chamaeleon. C. Malpolon monspes-
+sulanus. D. Vipera palaestinae. E. Coluber rubriceps. F. Rhynchocalamus melanocephalus.
+ DAMHOUREYEH et al.: Reptiles and Amphibians in Dibbeen Nature Reserve, Jordan 
+176
+trees more than pine. We observed all records for this 
+species on oak trees. This species was also observed in 
+other oak forests in Jordan (Zobia and Beerain) (Per-
+sonal observations). Ophisops elegans was the most 
+abundant species during the study period. This is a 
+rather common species inhabiting a wide variety of 
+habitats in Jordan (DISI & AMR, 1998). Similar obser-
+vations were recorded in Syria (AMR et al., 2007). Lac-
+erta laevis and Ablepharus rueppellii were the second 
+most common species in DNR. This is in part due to 
+the location of this reserve, where it is located within 
+the Mediterranean ecozone. Both species are forest 
+dwelling species (DISI & AMR, 1998). 
+ 
+Further studies should address the dial activity, 
+reproductive status and feeding behavior of some se-
+lected and key species in DNR. It is recommended 
+to employ other sampling methods such as open and 
+closed drift fences and evaluate their results with cur-
+rently used methods by wildlife biologist in Jordan.
+Acknowledgments
+Survey team is very grateful to our colleagues in the Conser-
+vation Division and speciﬁ cally in the research and survey 
+section who, as usual, helped and supported us in the ﬁ eld 
+and ofﬁ ce, namely: Mohammed Yousef: Head of conserva-
+tion section, Enas Sakkejjha: Section Head, Maher Qishawi: 
+Flora Research Team Leader, Khaldoun Al-Omari: Bird Re-
+search Team Leader, Natalia Boulad: GIS and Database Of-
+ﬁ cer.
+References 
+ABU BAKER, M., QARQAZ, M., RIFAI, L., HAMIDAN, N., AL 
+OMARI, K., MODRY, D. & AMR, Z. (2004): Results of 
+herpetofaunal inventory of Wadi Ramm Protected Area, 
+with notes on some relict species. – Russian Journal of 
+Herpetology, 11: 1–5
+AMR, Z., EID, E., QARQAZ, M.A. & ABU BAKER, M. (2006): 
+The status and distribution of the Persian Squirrel, Sciu-
+rus anomalus, in Dibbeen Nature Reserve. – Zoolo-
+gische Abhandlungen (Dresden), 55: 9–17.
+AMR, Z. S., SHEHAB, A. & ABU BAKER, M. (2007): Recent ob-
+servations on the herpetofauna of Syria with notes on 
+trade in reptiles. – Herpetozoa, 20: 21–26.
+CORN, P. S. & BURY, R. P. (1990): Sampling methods for 
+terrestrial amphibians and reptiles. – General Technical 
+Report. PNW-GTR-256. Portland, OR: U.S. Depart-
+ment of Agriculture, Forest Service, Paciﬁ c Northwest 
+Re search Station. 34 pp.
+CROSSWHITE, D. L., FOX, S. F. & THILL, R. E. (1999): Com-
+parison of methods for monitoring reptiles and amphib-
+ians in upland forests of the Ouachita Mountains. – 
+Proceedings of Oklahoma Academy of Sciences, 79: 
+45–50.
+DISI, A. M. (1991):  A contribution to the herpetofauna of 
+Jordan. 4. Lizards of Jordan. – Zoology in the Middle 
+East, 5: 25–35. 
+DISI, A. M. (1996):  A contribution to the knowledge of 
+Tab. 2. Species recorded during the systematic day route.
+Species 
+No. of Observations during the systematic day transect
+Block A
+Block B
+Block C
+Bufo viridis
+0
+0
+1
+Testudo graeca
+1
+0
+3
+Hemidactylus turcicus
+0
+0
+1
+Ptyodactylus guttatus
+0
+0
+2
+Ptyodactylus puiseuxi
+0
+0
+1
+Laudakia stellio
+2
+1
+10
+Lacerta laevis
+11
+15
+11
+Lacerta media
+5
+0
+2
+Ophisops elegans
+30
+75
+83
+Ablepharus rueppellii
+15
+12
+12
+Eumeces schneiderii
+0
+0
+7
+Coluber jugularis
+1
+1
+1
+Coluber nummifer
+0
+0
+2
+Malpolon monspessulanus
+1
+0
+0
+Rhynchocalamus melanocephalus
+0
+0
+1
+Vipera palaestinae
+0
+0
+1
+Total Number
+66
+104
+138
+ 177
+Vertebrate Zoology ■ 59 (2) 2009
+Acanthodactylus tilburyi Arnold, 1986 (Reptilia: Lacer-
+tidae) from the Hashemite Kingdom of Jordan. – Ca-
+sopis Národního muzea, Rada prirodovedná, Praha; 168: 
+121–124. 
+PARRIS, K. M. (1999): Review: amphibian surveys in forests 
+and woodlands. – Contemporary Herpetology, 1999: 
+1–14.
+RIFAI, L., MODRÝ, D., NECAS, P. & AMR, Z. S. (2003): The 
+occurrence of Acanthodactylus hardyi Haas, 1957 in the 
+Hashemite Kingdom of Jordan and notes on its ecol-
+ogy. – Zoology in the Middle East, 28: 33–38.
+RYAN, T. J., PHILIPPI, T., LEIDEN, Y. A., DORCAS, M. E., WIG-
+LEY, B. T. & GIBBONS, J. W. (2002): Monitoring herpeto-
+fauna in a managed forest landscape: effects of habitat 
+types and census techniques. – Forest Ecology and Man-
+agement, 167: 83–90.
+SHWAYAT, S. N., DISI, A. M. & AMR, Z. S. (2009): Snakes of 
+the genus Eirenis in Jordan. – Vertebrate Zoology, 59: 
+87–98.
+WARBURG, M. R. (1978): Diversity of the herpetofauna in 
+the Mediterranean region on northern Israel. – Journal 
+of Arid Environments, 1: 253–259.
+Werner, Y. (1971): Lizards and snakes from Transjordan, 
+recently acquired by the British Museum (Natural His-
+tory). – Bulletin of the British Museum of Natural His-
+tory, 21: 213–256+6 plates.
+the herpetofauna of Jordan. VI. The Jordanian herpeto-
+fauna as a zoogeographic indicator. – Herpetozoa, 9: 
+71–81. 
+DISI, A. M., MODRY, D., BUNIAN, F., AL-ORAN, R. & AMR, 
+Z.S. (1999):  Amphibians and reptiles of the Badia re-
+gion of Jordan. – Herpetozoa, 12(3-4): 135–146. 
+DISI, A. M. & AMR, Z. S. (1998): Distribution and ecology 
+of lizards in Jordan (Reptilia: Sauria). – Faun. Abh. Mus. 
+Tierkd. Dresden, 21 (Suppl. In: FRITZ, U., F. J. OBST & 
+B. ANDREAS (eds.): Contribution to a “Herpetologia ara-
+bica”, Dresden; Nr. 6: 43–66. 
+DISI, A. M. & HATOUGH-BOURAN, A. (1999): Biodiversity 
+of the terrestrial vertebrate fauna of Petra (Jordan). – 
+Časopis Národního Muzeo, Řada Přírodovědecká, 168: 
+83–98.
+DISI, A. M.; MODRY, D.; NECAS, P. & RIFAI, L. (2001): Am-
+phibians and reptiles of the Hashemite Kingdom of Jor-
+dan. – Edition Chimaira, Frankfurt, 408 pp.
+DISI, A. M., AMR, Z. S. & MARTENS, H. (2004): On a collec-
+tion of amphibians and reptiles made by J. Klapperich in 
+Jordan. – Herpetozoa, 16: 141–150.
+DONNELLY, M. A., CHEN, M. H. & WATKINS, G. G. (2005): 
+Sampling amphibians and reptiles in the Iwokrama For-
+est ecosystem. – Proceedings of the Academy of Natural 
+Sciences of Philadelphia, 154: 55–69.
+JENKINS, C. L., MCGARIGAL, K. & GAMBLE, L. R. (2003): Com-
+parative effectiveness of two trapping techniques for 
+surveying the abundance and diversity of reptiles and 
+amphibians along drift fence arrays. – Herpetological 
+Review, 34: 39–42.
+KOHN, A. J. & LEVITEN, P. J. (1976): Effects of habitat com-
+plexity on population density and species richness in 
+tropical intertidal predatory gastropod assemblages. – 
+Oecologia, 25: 199–210.
+MODRY, D., AL-ORAN, R. M., AMR, Z. S. & NECAS, P. (1999): 
+A new record of the Tilbury’s Spiny-footed Lizard, 
+ DAMHOUREYEH et al.: Reptiles and Amphibians in Dibbeen Nature Reserve, Jordan 
+178

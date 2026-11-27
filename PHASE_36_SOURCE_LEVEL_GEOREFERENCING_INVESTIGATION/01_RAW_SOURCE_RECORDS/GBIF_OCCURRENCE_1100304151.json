@@ -1,0 +1,261 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/1100304151",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:24.705683+00:00",
+  "data": {
+    "key": 1100304151,
+    "datasetKey": "dce8feb0-6c89-11de-8225-b8a03c50a862",
+    "publishingOrgKey": "770c30d2-c2a8-4bb2-8056-6167297cddae",
+    "networkKeys": [
+      "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+    ],
+    "installationKey": "19893c10-381e-4534-9bb8-6c37d03ad29e",
+    "hostingOrganizationKey": "3c5e4331-7f2f-4a8d-aa56-81ece7014fc8",
+    "publishingCountry": "AU",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-10T13:01:05.726+00:00",
+    "lastParsed": "2026-11-10T13:39:25.707+00:00",
+    "crawlId": 665,
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/identifier": "https://images.ala.org.au/image/proxyImageThumbnailLarge?imageId=0e00355b-a17e-4599-a92e-372232b56b20",
+          "http://rs.tdwg.org/dwc/terms/occurrenceID": "7559706d-5f5c-444d-9459-a852ce8924c2",
+          "http://purl.org/dc/terms/creator": "Tamara Yap"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "BXWVS",
+          "name": "Culex Linnaeus, 1758",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Linnaeus, 1758",
+          "formattedName": "<i>Culex</i> Linnaeus, 1758"
+        },
+        "acceptedUsage": {
+          "key": "BXWVS",
+          "name": "Culex Linnaeus, 1758",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Linnaeus, 1758",
+          "formattedName": "<i>Culex</i> Linnaeus, 1758"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "D2P",
+            "name": "Diptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "8SG",
+            "name": "Culicidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "87CGC",
+            "name": "Culicinae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "87CS6",
+            "name": "Culicini",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "BXWVS",
+            "name": "Culex",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "1497010",
+          "name": "Culex Linnaeus, 1758",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Linnaeus, 1758",
+          "formattedName": "<i>Culex</i> Linnaeus, 1758"
+        },
+        "acceptedUsage": {
+          "key": "1497010",
+          "name": "Culex Linnaeus, 1758",
+          "rank": "GENUS",
+          "code": "ZOOLOGICAL",
+          "authorship": "Linnaeus, 1758",
+          "formattedName": "<i>Culex</i> Linnaeus, 1758"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "811",
+            "name": "Diptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "3346",
+            "name": "Culicidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "1497010",
+            "name": "Culex",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 1497010,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 811,
+    "familyKey": 3346,
+    "genusKey": 1497010,
+    "acceptedTaxonKey": 1497010,
+    "scientificName": "Culex Linnaeus, 1758",
+    "scientificNameAuthorship": "Linnaeus, 1758",
+    "acceptedScientificName": "Culex Linnaeus, 1758",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Diptera",
+    "family": "Culicidae",
+    "genus": "Culex",
+    "taxonRank": "GENUS",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.516666,
+    "decimalLongitude": 36.316666,
+    "coordinateUncertaintyInMeters": 10000.0,
+    "continent": "ASIA",
+    "stateProvince": "Damascus Governorate",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.5_1",
+        "name": "Damascus"
+      },
+      "level2": {
+        "gid": "SYR.5.1_1",
+        "name": "Damascus"
+      }
+    },
+    "year": 1919,
+    "month": 7,
+    "day": 8,
+    "eventDate": "1919-07-08",
+    "startDayOfYear": 189,
+    "endDayOfYear": 189,
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_CONCEPT_ID_NOT_FOUND",
+      "AMBIGUOUS_COLLECTION",
+      "INSTITUTION_MATCH_FUZZY"
+    ],
+    "modified": "2025-08-18T00:00:00.000+00:00",
+    "lastInterpreted": "2026-11-10T13:39:25.707+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "7559706d-5f5c-444d-9459-a852ce8924c2"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "creator": "Tamara Yap",
+        "identifier": "https://images.ala.org.au/image/proxyImageThumbnailLarge?imageId=0e00355b-a17e-4599-a92e-372232b56b20"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "9cfe8cbf-35ff-4d93-b932-cb05d91b7922",
+    "isInCluster": false,
+    "otherCatalogNumbers": "ecatalogue.irn:1606361,urn:catalog:AM:Entomology:K.341240",
+    "recordedBy": "P.J. Barraud",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "OCEANIA",
+    "identifier": "7559706d-5f5c-444d-9459-a852ce8924c2",
+    "eventID": "urn:australianmuseum.net.au:Events:1206598",
+    "acceptedNameUsage": "Culex (Culex) vagans Wiedemann, 1828",
+    "http://unknown.org/crawl_attempt": "665",
+    "http://unknown.org/taxonRankID": "6000",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Entomology",
+    "gbifID": "1100304151",
+    "occurrenceID": "7559706d-5f5c-444d-9459-a852ce8924c2",
+    "catalogNumber": "K.341240",
+    "locationRemarks": "Asia, Syria, Damascus Governorate, Damascus (33° 31' N, 36° 19' E) 08/07/1919 - 08/07/1919, Barraud, P J(Collector), Field Collected - Terrestrial",
+    "institutionCode": "AM",
+    "taxonConceptID": "https://biodiversity.org.au/afd/taxa/b76397b8-755c-4895-b3b9-eac2c82da74d",
+    "nameAccordingTo": "Wiedemann, 1828"
+  }
+}

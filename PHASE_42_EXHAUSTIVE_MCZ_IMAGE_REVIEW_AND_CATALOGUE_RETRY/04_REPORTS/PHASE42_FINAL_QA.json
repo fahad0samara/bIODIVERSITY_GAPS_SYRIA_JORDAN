@@ -1,0 +1,31 @@
+{
+  "phase": 42,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "phase41_records": 27,
+  "phase41_downloaded_images": 18,
+  "contact_sheets_reviewed": 3,
+  "media_adjudication_rows": 19,
+  "phase41_upstream_manifest_entries": 30,
+  "phase41_upstream_manifest_failures": 0,
+  "catalogue_543980_retry_http": 200,
+  "catalogue_543980_media_count": 1,
+  "catalogue_543980_image_download_confirmed": true,
+  "bahr_ataibe_135c_label_resolved": false,
+  "coordinates_changed": 0,
+  "candidate_reassignments": 0,
+  "priority_changes": 0,
+  "field_approvals": 0,
+  "limitations": [
+    "The 543977-543987 staging-board images were reviewed at contact-sheet scale; their small locality labels remain unreadable at that scale.",
+    "No media exposed for MCZ Ent 843621-843626.",
+    "The 543980 coordinate retains 462859 m uncertainty; the label supports a toponym and sub-number, not a precise location.",
+    "The distinct catalogue references 235-b and 135-c are not reconciled."
+  ],
+  "output_manifest_entries": 28,
+  "output_manifest_hash_failures": 0,
+  "output_manifest_verified": true,
+  "catalogue_543980_image_full_resolution_reviewed": true,
+  "catalogue_543980_direct_label_text": "Bahr Ataibe; 235-b",
+  "catalogue_543980_label_evidence": "DIRECT_IMAGE_CONFIRMED_FOR_CATALOGUE_543980_ONLY",
+  "key_limitation": "Direct label confirms 235-b for MCZ Ent 543980; it does not resolve or equate the separate 135-c records 843621â€“843626."
+}

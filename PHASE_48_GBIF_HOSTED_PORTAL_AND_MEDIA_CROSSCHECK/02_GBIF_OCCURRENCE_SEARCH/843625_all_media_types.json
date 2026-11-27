@@ -1,0 +1,17 @@
+{
+  "catalog_number": "843625",
+  "query": "all_media_types",
+  "status": 200,
+  "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843625&limit=100",
+  "count": 1,
+  "results": [
+    {
+      "key": 6181874828,
+      "catalogNumber": "843625",
+      "scientificName": "Monomorium Mayr, 1855",
+      "media": [],
+      "references": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843625",
+      "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3"
+    }
+  ]
+}

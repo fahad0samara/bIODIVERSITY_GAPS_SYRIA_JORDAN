@@ -1,0 +1,541 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="962cceea-f762-11e1-a439-00145eb45e9a"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/2gfyxk</alternateIdentifier>
+        <alternateIdentifier>https://colecciones.gbif.es/public/show/co163</alternateIdentifier>
+        <alternateIdentifier>https://ipt.gbif.es/resource?r=mgc_cormof</alternateIdentifier>
+        <alternateIdentifier>http://ipt.gbif.es/resource?r=mgc_cormof</alternateIdentifier>
+        <alternateIdentifier>http://www.gbif.es/ipt/resource?r=mgc_cormof</alternateIdentifier>
+        <alternateIdentifier>http://datos.gbif.es/collectory/public/show/co163</alternateIdentifier>
+        <alternateIdentifier>962cceea-f762-11e1-a439-00145eb45e9a</alternateIdentifier>
+        <alternateIdentifier>8105</alternateIdentifier>
+        <title>MGC Herbarium of University of Malaga (Spain): MGC-Cormof dataset</title>
+        <creator>
+            <individualName>
+                <salutation>Ph.D.</salutation>
+                <givenName>José</givenName>
+                <surName>García Sánchez</surName>
+            </individualName>
+            <organizationName>University of Málaga</organizationName>
+            <positionName>Herbarium Curator</positionName>
+            <address>
+                <deliveryPoint>Servicios Centrales de Apoyo a la Investigación - SCAI. Bulevar Louis Pasteur, 33. Campus de Teatinos</deliveryPoint>
+                <city>Málaga</city>
+                <administrativeArea>Málaga</administrativeArea>
+                <postalCode>29071</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <phone>+34 952137414</phone>
+            <electronicMailAddress>herbariomgc@uma.es</electronicMailAddress>
+            <onlineUrl>http://www.mgc.uma.es/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-0431-5478</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <salutation>Ph.D.</salutation>
+                <givenName>José</givenName>
+                <surName>García Sánchez</surName>
+            </individualName>
+            <organizationName>University of Málaga</organizationName>
+            <positionName>Herbarium Curator</positionName>
+            <address>
+                <deliveryPoint>Servicios Centrales de Apoyo a la Investigación (SCAI). Bulevar Louis Pasteur, 33. Campus de Teatinos</deliveryPoint>
+                <city>Málaga</city>
+                <administrativeArea>Málaga</administrativeArea>
+                <postalCode>29071</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <phone>+34 952131912</phone>
+            <electronicMailAddress>herbariomgc@uma.es</electronicMailAddress>
+            <onlineUrl>http://www.mgc.uma.es/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-0431-5478</userId>
+        </metadataProvider>
+        <pubDate>
+                2025-10-07
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            <para><emphasis>El Herbario de la Universidad de Málaga (Herbario MGC)</emphasis> está constituido por cuatro colecciones biológicas activas de pliegos de herbario. La colección de plantas vasculares (<emphasis>MGC-Cormof</emphasis>) constituye la colección principal del herbario. Su base de datos tiene como objetivo la <emphasis>digitalización</emphasis> y <emphasis>publicación</emphasis> de los datos asociados a los más de <emphasis>95.000 ejemplares</emphasis> depositados actualmente, de los cuales el <emphasis>97,8%</emphasis> están identificados a nivel de especie.</para><para>Desde 2011, la Unidad de Herbario depende de los <emphasis>Servicios Centrales de Apoyo a la Investigación (SCAI)</emphasis> de la Universidad de Málaga, que son responsables de su gestión y de sus bases de datos. La colección crece de forma continua, con una media anual de unas <emphasis>2.500 incorporaciones</emphasis>.</para><para>El <emphasis>99%</emphasis> de la colección está digitalizada mediante el programa <emphasis>Elysia v3.0</emphasis> (Pando et al., 2025), por lo que prácticamente todos los especímenes son accesibles a través de la red GBIF (<ulink url="http://www.gbif.org/dataset/962cceea-f762-11e1-a439-00145eb45e9a"><citetitle>http://www.gbif.org/dataset/962cceea-f762-11e1-a439-00145eb45e9a</citetitle></ulink>). </para><para>En la actualidad, <emphasis>MGC-Cormof</emphasis> incluye <emphasis>247 familias</emphasis> y <emphasis>8.274 taxones</emphasis>, distribuidos en angiospermas (92,28%), helechos y afines (6,46%) y gimnospermas (1,27%). Las familias y géneros más representados son <emphasis>Compositae</emphasis>, <emphasis>Gramineae</emphasis>, <emphasis>Leguminosae</emphasis>, <emphasis>Labiatae</emphasis>, <emphasis>Caryophyllaceae</emphasis>, <emphasis>Teucrium</emphasis>, <emphasis>Silene</emphasis>, <emphasis>Asplenium</emphasis>, <emphasis>Linaria</emphasis> y <emphasis>Quercus</emphasis>.</para><para>La mayoría de los especímenes proceden del <emphasis>Mediterráneo occidental</emphasis>, fundamentalmente del <emphasis>sur de España</emphasis> (96% de los ejemplares, de los cuales el 85,5% corresponden a Andalucía) y del <emphasis>norte de Marruecos</emphasis> (2%). Aproximadamente, el 72,2% de las muestras cuentan con <emphasis>coordenadas geográficas</emphasis>.</para><para>La identificación ha sido realizada mayoritariamente por personal del <emphasis>Departamento de Biología Vegetal</emphasis> de la Universidad de Málaga, estando un 36% de los ejemplares revisados por <emphasis>especialistas en taxonomía</emphasis>. La base de datos MGC-Cormof ha superado controles de calidad mediante <emphasis>DarwinTest v3.3</emphasis> (Pando et al., 2022) y verificaciones <emphasis>ad hoc</emphasis>, cumpliendo con los estándares <emphasis>Darwin Core</emphasis> exigidos por GBIF.</para><para>Los datos de las colecciones del Herbario MGC son relevantes para estudios de <emphasis>conservación, taxonomía, flora, cartografía, fenología y palinología</emphasis>, entre otros. El Herbario MGC es uno de los herbarios de referencia para <emphasis>Flora iberica</emphasis> (Castroviejo, 1986–2021), <emphasis>Flora Vascular de Andalucía Oriental</emphasis> (Blanca et al., 2009), <emphasis>Flora
+Briofitica Iberica</emphasis> (Guerra 2006-) y <emphasis>Flora Phycologica Iberica</emphasis> (Gómez-Garreta
+2000-). Además, la revista <ulink url="https://www.abm.uma.es"><citetitle>Acta Botanica Malacitana</citetitle></ulink> (Acta Botanica Malacitana, 1975–) publica regularmente artículos basados en datos de la colección.</para><para>&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;</para><para>The <emphasis>Herbarium of the University of Málaga (Herbarium MGC)</emphasis> is composed of four active biological collections of herbarium sheets. The vascular plant collection (<emphasis>MGC-Cormof</emphasis>) constitutes the main collection of the herbarium. Its database aims to <emphasis>digitize</emphasis> and <emphasis>publish</emphasis> the data associated with the more than <emphasis>95,000 specimens</emphasis> currently deposited, of which 97.8% are identified to species level.</para><para>Since 2011, the Herbarium Unit has been under the responsibility of the <emphasis>Central Research Support Services (SCAI)</emphasis> of the University of Málaga, which oversee its management and databases. The collection continues to grow steadily, with an annual average of around <emphasis>2,500 new accessions</emphasis>.</para><para>Ninety-nine percent of the collection has been digitized using the software <emphasis>Elysia v3.0</emphasis> (Pando et al., 2025), which makes virtually all specimens accessible through the GBIF network (<ulink url="http://www.gbif.org/dataset/962cceea-f762-11e1-a439-00145eb45e9a"><citetitle>http://www.gbif.org/dataset/962cceea-f762-11e1-a439-00145eb45e9a</citetitle></ulink>). Currently, MGC-Cormof includes <emphasis>246 families</emphasis> and <emphasis>8,786 taxa</emphasis>, distributed among angiosperms (92.28%), ferns and allies (6.46%), and gymnosperms (1.27%). The most represented families and genera are <emphasis>Compositae</emphasis>, <emphasis>Gramineae</emphasis>, <emphasis>Leguminosae</emphasis>, <emphasis>Labiatae</emphasis>, <emphasis>Caryophyllaceae</emphasis>, <emphasis>Teucrium</emphasis>, <emphasis>Silene</emphasis>, <emphasis>Asplenium</emphasis>, <emphasis>Linaria</emphasis>, and <emphasis>Quercus</emphasis>.</para><para>Most specimens come from the <emphasis>western Mediterranean</emphasis>, mainly from <emphasis>southern Spain</emphasis> (96% of the specimens, of which 85.5% correspond to Andalusia) and <emphasis>northern Morocco</emphasis> (2%). Approximately 72.2% of the samples are <emphasis>georeferenced</emphasis>.</para><para>Identifications have been carried out mainly by staff of the <emphasis>Department of Plant Biology</emphasis> at the University of Málaga, with 36% of the specimens revised by <emphasis>taxonomic specialists</emphasis>. The MGC-Cormof database has passed quality controls using <emphasis>DarwinTest v3.3</emphasis> (Pando et al., 2022) and <emphasis>ad hoc</emphasis> verifications, complying with the <emphasis>Darwin Core</emphasis> standards required by GBIF.</para><para>The data from MGC Herbarium collections are relevant for studies on <emphasis>conservation, taxonomy, flora, mapping, phenology, and palynology</emphasis>, among others. Herbarium MGC is one of the reference herbaria for <emphasis>Flora iberica</emphasis> (Castroviejo, 1986–2021), <emphasis>Flora Vascular de Andalucía Oriental</emphasis> (Blanca et al., 2009), <emphasis>Flora Briofitica Iberica</emphasis>  (Guerra 2006-) and <emphasis>Flora Phycologica Iberica</emphasis> (Gómez-Garreta 2000-). In addition, the journal <ulink url="https://www.abm.uma.es"><citetitle>Acta Botanica Malacitana</citetitle></ulink> (Acta Botanica Malacitana, 1975–) regularly publishes articles based on data from the collection.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>MGC; MGC Herbarium; University of Malaga; SCAI; Plantae; Cormophyta; Spermatophyta; Pteridophyta; Compositae; Leguminosae; Gramineae; Labiatae; Caryophyllaceae; Cruciferae; Scrophulariaceae; Cistaceae; Umbelliferae; Liliaceae; Western Mediterranean Region; Spain; Southern Spain; Southern Iberian Peninsula; Iberian Peninsula; Andalusia (Spain); Malaga province (Spain); Northern Morocco</keyword>
+            <keywordThesaurus>Cormophyta</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">http://www.mgc.uma.es</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.gbif.es/archive.do?r=mgc_cormof</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Most of the data refer to the Western Mediterranean Region, mainly Southern Spain (96% of the specimens from Spain, of which 85.5% are from Andalusia) and Northern Morocco (2%). Andalusia consists of eight provinces, with Málaga being the most important (61% of the specimens), followed by Granada (8.3%) and Cádiz (7.1%). In addition, 19.6% of the data refer to other parts of Spain, and 4% to 53 countries in Europe, Africa, and South America.
+
+The MGC-Cormof collection includes a large number of plants from all the main Protected Areas of Málaga province, including Natural Parks (Sierra de las Nieves, Sierras de Tejeda, Almijara y Alhama, and Montes de Málaga) and Natural Areas (Los Reales de Sierra Bermeja, Torcal de Antequera, and Desfiladero de los Gaitanes). It also contains specimens from other Protected Areas in southern Spain, some of which are Natural Parks shared with Málaga (e.g., Los Alcornocales, Sierra de Grazalema) and the Protected Landscape “Corredor Verde del Guadiamar” (Green Corridor).
+
+Furthermore, many plants considered agricultural weeds, as well as specimens collected from roadsides, urban areas, and ornamental plants (1,400 sheets) from public parks and gardens in the city of Málaga, are represented. 
+
+Seventy-two percent of the specimens are georeferenced. Almost all of them were originally recorded using the MGRS coordinate system and later converted into geographic coordinates before being uploaded to the GBIF portal through the Elysia v3.0 software (Pando et al., 2025). The accuracy of the MGRS grid coordinates ranges from 1 m² to 10 km², while the accuracy of the geographic coordinates ranges from 1 to 7,071 m².</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-83.43</westBoundingCoordinate>
+                    <eastBoundingCoordinate>116.05</eastBoundingCoordinate>
+                    <northBoundingCoordinate>51.7</northBoundingCoordinate>
+                    <southBoundingCoordinate>-34</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1837-09-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2024-05-16
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>The MGC-Cormof collection comprises 94,288 sheets grouped into 246 families, 1,663 genera, 6,642 species, and 8,786 taxa (including infraspecific categories). Most specimens are angiosperms (92.28%), followed by ferns and fern allies (6.46%) and gymnosperms (1.27%).
+
+The most represented families, in order of abundance, are Compositae (10.6%), Gramineae (9.5%), Leguminosae (9.4%), Labiatae (6.9%), Caryophyllaceae (4.9%), Cruciferae (3.9%), Scrophulariaceae (3.6%), Cistaceae (3.0%), Umbelliferae (2.6%), and Liliaceae (2.1%).
+
+The leading genera, in order of abundance, are Teucrium (2.2%), Silene (1.6%), Asplenium (1.3%), Linaria (1.2%), Quercus (1.1%), Helianthemum (1.08%), Centaurea (1.06%), Galium (1.03%), Trifolium (1.02%), and Cistus (0.97%).
+
+Importantly, the collection includes a wide representation of plants from several Protected Areas in southern Spain (Cabezudo et al., 2005; Pérez Latorre et al., 1998, 1999, 2002), endemic species (Blanca et al., 2009; Salvo et al., 1983), threatened species (Blanca et al., 1999, 2000, 2009; Cabezudo et al., 2005; Salvo et al., 1983), invasive species (Dana et al., 2005), as well as ornamental plants and numerous arvensis species.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Subkingdom</taxonRankName>
+                    <taxonRankValue>Tracheophyta or Cormophyta</taxonRankValue>
+                    <commonName>Tracheophytes, Cormophytes, Vascular Plants</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Compositae</taxonRankValue>
+                    <commonName>Sunflowers</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Leguminosae</taxonRankValue>
+                    <commonName>Legumes</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Gramineae</taxonRankValue>
+                    <commonName>True Grasses</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Labiatae</taxonRankValue>
+                    <commonName>Mints</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Caryophyllaceae</taxonRankValue>
+                    <commonName>Pinks</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cruciferae</taxonRankValue>
+                    <commonName>Crucifers or Mustard</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Scrophulariaceae</taxonRankValue>
+                    <commonName>Figworts</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Cistaceae</taxonRankValue>
+                    <commonName>Rock Roses</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Umbelliferae</taxonRankValue>
+                    <commonName>Parsley or Carrot family</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Liliaceae</taxonRankValue>
+                    <commonName>Lyli family</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Teucrium</taxonRankValue>
+                    <commonName>Germander</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Silene</taxonRankValue>
+                    <commonName>Campion</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Asplenium</taxonRankValue>
+                    <commonName>Petako Rauriki</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Linaria</taxonRankValue>
+                    <commonName>Spurred Snapdragon</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Quercus</taxonRankValue>
+                    <commonName>Oak</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Centaurea</taxonRankValue>
+                    <commonName>Knapweed</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Helianthemum</taxonRankValue>
+                    <commonName>Rock Rose</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Cistus</taxonRankValue>
+                    <commonName>Rock Rose</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Trifolium</taxonRankValue>
+                    <commonName>Clover</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Genus</taxonRankName>
+                    <taxonRankValue>Galium</taxonRankValue>
+                    <commonName>Bedstraw</commonName>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                    <commonName>Plants</commonName>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>annually</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>José</givenName>
+                <surName>García Sánchez</surName>
+            </individualName>
+            <organizationName>University of Málaga</organizationName>
+            <positionName>Herbarium Curator</positionName>
+            <address>
+                <deliveryPoint>Servicios Centrales de Apoyo a la Investigación - SCAI. Bulevar Louis Pasteur, 33. Campus de Teatinos</deliveryPoint>
+                <city>Málaga</city>
+                <administrativeArea>Málaga</administrativeArea>
+                <postalCode>29071</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <phone>+34 952137414</phone>
+            <electronicMailAddress>herbariomgc@uma.es</electronicMailAddress>
+            <onlineUrl>http://www.mgc.uma.es/</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-0431-5478</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Pressing and drying. Plant material is pressed and dried before incorporation into the herbarium.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Digitisation. The specimen information recorded in the field notebook is entered into the local collection database using ELYSIA.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Labelling and sheet preparation. Labels are printed on sheets using a plotter, containing the following information: taxonomy, country, province, county, locality, georeference, date, ecology, collectors, and determinations.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Mounting. Specimens are mounted on the printed sheets (double A2 standard-size, 42 × 59.4 cm, folded in half), which fully cover and protect the specimens.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Disinfestation. To eliminate any insects, sheets are frozen at −20 °C for 72 hours. In addition, the herbarium room is periodically fumigated.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>Storage. Specimens are stored in compact shelving cabinets and organised into three main taxonomic groups: pteridophytes, gymnosperms, and angiosperms. Within each group, specimens are arranged alphabetically by family, genus, and species.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>Most plants come from southern Spain (Andalusia), with Malaga province being the most widely represented area. The aim of the collection is to cover the greatest possible diversity of plant species from this territory. In addition, the collection includes specimens from northern Morocco, various regions of Spain, and several countries in Europe, Africa, and South America.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Most specimens in the collection were gathered by researchers from the Botany Area of the Department of Plant Biology at the University of Malaga, as well as by members of the herbarium staff. A smaller portion of the collection comes from exchanges or donations provided by other research centres or individual researchers.</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>Every specimen in the MGC-Cormof collection has been identified by researchers from the Botany Area of the Department of Plant Biology at the University of Malaga. In addition, 40% of the specimens have subsequently been taxonomically revised as part of regional or national floristic studies or taxonomic revisions. Any taxonomic update is incorporated into the database and made available through this dataset in GBIF.
+Before being uploaded to the GBIF Portal, the dataset is analysed for digitisation errors. This validation is performed using the DarwinTest v3.3 tool (Pando et al., 2022), together with ad hoc verifications conducted through MS Access queries. These checks are designed to detect errors in taxonomy, dates, geospatial information, collectors, identifiers, and other fields.
+As part of this process, all specimen records attributed to “J. Lara Ruiz” were removed from the dataset, as his herbarium vouchers contain uncertain information.</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+            <project >
+                <title>Digitalización y Gestión de las Bases de Datos del Herbario MGC de la Universidad de Málaga</title>
+                <personnel>
+                    <individualName>
+                    <salutation>Ph.D.</salutation>
+                    <givenName>Baltasar</givenName>
+                    <surName>Cabezudo Artero</surName>
+                    </individualName>
+                    <role>PRINCIPAL_INVESTIGATOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <salutation>Ph.D.</salutation>
+                    <givenName>José</givenName>
+                    <surName>García Sánchez</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0002-0431-5478</userId>
+                    <role>CURATOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <salutation>Ph.D.</salutation>
+                    <givenName>José</givenName>
+                    <surName>García Sánchez</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0002-0431-5478</userId>
+                    <role>METADATA_AUTHOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <salutation>Ph.D.</salutation>
+                    <givenName>José</givenName>
+                    <surName>García Sánchez</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0002-0431-5478</userId>
+                    <role>EDITOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <salutation>Ph.D.</salutation>
+                    <givenName>José</givenName>
+                    <surName>García Sánchez</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0002-0431-5478</userId>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <salutation>Ph.D.</salutation>
+                    <givenName>José</givenName>
+                    <surName>García Sánchez</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0002-0431-5478</userId>
+                    <role>PUBLISHER</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <salutation>Ph.D.</salutation>
+                    <givenName>José</givenName>
+                    <surName>García Sánchez</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0002-0431-5478</userId>
+                    <role>PROGRAMMER</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <salutation>Ph.D.</salutation>
+                    <givenName>José</givenName>
+                    <surName>García Sánchez</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0002-0431-5478</userId>
+                    <role>REVIEWER</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para>Scientific research project: &quot;Informatización del Herbario de la Universidad de Málaga (MGC)&quot;. Reference: CLEG2004-21156-E Fund: Ministerio de Educación y Ciencia (Spain). Length: 2006 January - 2009 September.</para>
+                </funding>
+                <relatedProject >
+                    <title>Scientific research project: &quot;Realización de una prestación de servicios para el mantenimiento e inclusión de pliegos del proyecto Flora de Andalucía Oriental en el Herbario público de la Universidad de Málaga&quot;. Reference: 8.06/03.3353 Fund: Junta de Andalucía Length: 2010 February - 2011 February.</title>
+                    <personnel>
+                        <individualName>
+                            <salutation>Ph.D.</salutation>
+                            <givenName>Baltasar</givenName>
+                            <surName>Cabezudo Artero.</surName>
+                        </individualName>
+                        <role>PRINCIPAL_INVESTIGATOR</role>
+                    </personnel>
+                </relatedProject>
+                <relatedProject >
+                    <title>Scientific research project: &quot;Digitalización y Gestión de las Bases de Datos del Herbario MGC de la Universidad de Málaga&quot;. Reference: 8.06/03.3353 Fund: Ministerio de Ciencia e Innovación (Spain). Subprograma Personal Técnico de Apoyo Length: 2012 January - 2014 December.</title>
+                    <personnel>
+                        <individualName>
+                            <givenName>José</givenName>
+                            <surName>García Sánchez</surName>
+                        </individualName>
+            <userId directory="https://orcid.org/">0000-0002-0431-5478</userId>
+                        <role>CURATOR</role>
+                    </personnel>
+                </relatedProject>
+                <relatedProject >
+                    <title>Scientific research project: LifeWatch ERIC EnBiC2-Lab – Flora Team. Reference: LIFEWATCH‑2019‑UMA‑01. Fund: Ministerio de Ciencia e Innovación (Spain) / Universidad de Málaga / FEDER. Program: LifeWatch ERIC, ERDF2020. Length: 2019 January – 2024 February.</title>
+                    <personnel>
+                        <individualName>
+                            <givenName>José</givenName>
+                            <surName>García Sánchez</surName>
+                        </individualName>
+            <userId directory="https://orcid.org/">0000-0002-0431-5478</userId>
+                        <role>AUTHOR</role>
+                    </personnel>
+                </relatedProject>
+                <relatedProject >
+                    <title>Temporary staff for assistance in fieldworks, contracted through Junta de Andalucía (Spain) research group: Biodiversidad, Conservación y Recursos Vegetales; Group code: RNM-115.</title>
+                    <personnel>
+                        <individualName>
+                            <salutation>Mr.</salutation>
+                            <givenName>David</givenName>
+                            <surName>Navas Fernández</surName>
+                        </individualName>
+                        <role>CURATOR</role>
+                    </personnel>
+                    <personnel>
+                        <individualName>
+                            <givenName>José</givenName>
+                            <surName>García Sánchez</surName>
+                        </individualName>
+            <userId directory="https://orcid.org/">0000-0002-0431-5478</userId>
+                        <role>CURATOR</role>
+                    </personnel>
+                </relatedProject>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:25Z</dateStamp>
+                <citation>García Sánchez J (2025). MGC Herbarium of University of Malaga (Spain): MGC-Cormof dataset. University of Malaga. Occurrence dataset https://doi.org/10.15468/2gfyxk accessed via GBIF.org on 2026-11-26.</citation>
+                <bibliography>
+                <citation>&gt;&gt;&gt;&gt;&gt;PUBLICATIONS FROM THIS DATASET&lt;&lt;&lt;&lt;&lt;</citation>
+                <citation identifier="https://doi.org/10.3897/phytokeys.26.5396">García-Sánchez, J., &amp; Cabezudo, B. (2013). Herbarium of the University of Malaga (Spain): Vascular Plants Collection. PhytoKeys, 26, 7–19.</citation>
+                <citation>García-Sánchez, J., &amp; Cabezudo, B. (2014). El herbario MGC de la Universidad de Málaga. Boletín de la Asociación de Herbarios Ibero-Macaronésicos (AHIM), 16, 20–26.</citation>
+                <citation>&gt;&gt;&gt;&gt;&gt;REFERENCES CITED WITHIN THE METADATA&lt;&lt;&lt;&lt;&lt;</citation>
+                <citation>Blanca, G., Cabezudo, B., Cueto, M., Fernández López, C., &amp; Morales Torres, C. (Eds.). (2009). Flora vascular de Andalucía Oriental (4 vols.). Consejería de Medio Ambiente. Junta de Andalucía. Sevilla, Spain.</citation>
+                <citation>Acta Botanica Malacitana. (1975–). Vol. 1–50. Universidad de Málaga. ISSN 0210-9506. ISSN-e 2340-5074. https://www.abm.uma.es</citation>
+                <citation>Castroviejo, S. (Coord. gen.). (1986–2021). Flora iberica: Plantas vasculares de la Península Ibérica e Islas Baleares (Vols. 1–21). Real Jardín Botánico, CSIC.</citation>
+                <citation>Gómez-Garreta, A. (Coord.) (2000-). Flora phycologica iberica. Servicio de Publicaciones, Universidad de Murcia.</citation>
+                <citation>Guerra, J., Cros, R. M. (Coord.) (2006-) Flora Briofítica Ibérica. Sociedad Española de Briología. Murcia, España</citation>
+                <citation>Pando, F., Lujano, M., &amp; Cezón, K. (2025). Elysia (3.0): una aplicación para la gestión completa de colecciones biológicas. GBIF.ES - CSIC. Ministerio de Ciencia e Innovación. Consultado en septiembre de 2025.</citation>
+                <citation>Pando, F., Lujano, M., &amp; Cezón, K. (2022). Darwin Test (3.3): una aplicación para la validación y chequeo de los datos en formato Darwin Core. GBIF.ES. Real Jardín Botánico (CSIC). Ministerio de Ciencia e Innovación. Consultado en marzo de 2022.</citation>
+                <citation>&gt;&gt;&gt;&gt;&gt;REFERENCES USED TO IDENTIFY DATASET SPECIMENS&lt;&lt;&lt;&lt;&lt;</citation>
+                <citation>Blanca, G., Cabezudo, B., Cueto, M., Fernández López, C., &amp; Morales Torres, C. (Eds.). (2009). Flora vascular de Andalucía Oriental (4 vols.). Consejería de Medio Ambiente. Junta de Andalucía. Sevilla, Spain.</citation>
+                <citation>Castroviejo, S. (Coord. gen.). (1986–2021). Flora iberica: Plantas vasculares de la Península Ibérica e Islas Baleares (Vols. 1–21). Real Jardín Botánico, CSIC.</citation>
+                <citation>Tutin, T. G. (1980). Flora Europaea (Vols. 1–5). Cambridge University Press.</citation>
+                <citation>Valdés, B., Talavera, S., &amp; Galiano, E. F. (Eds.). (1987). Flora Vascular de Andalucía Occidental (3 vols.). Ketres. Barcelona, Spain.</citation>
+                <citation>&gt;&gt;&gt;&gt;&gt;SOME PUBLICATIONS BASED ON THIS DATASET&lt;&lt;&lt;&lt;&lt;</citation>
+                <citation>Bañares, A., Blanca, G., Güemes, J., Moreno, J. C., &amp; Ortiz, S. (Eds.). (2003). Atlas y Libro Rojo de la flora vascular amenazada de España. Ministerio de Medio Ambiente. Madrid, Spain.</citation>
+                <citation>Blanca, G., Cabezudo, B., Hernández-Bermejo, J. E., Herrera, C. M., Molero Mesa, J., Muñoz, J., &amp; Valdés, B. (1999). Libro rojo de la flora silvestre amenazada de Andalucía. I. Especies en peligro de extinción. Junta de Andalucía. Sevilla, Spain.</citation>
+                <citation>Blanca, G., Cabezudo, B., Hernández-Bermejo, J. E., Herrera, C. M., Muñoz, J., &amp; Valdés, B. (2000). Libro rojo de la flora silvestre amenazada de Andalucía, II: Especies vulnerables. Consejería de Medio Ambiente. Junta de Andalucía. Sevilla, Spain.</citation>
+                <citation>Blanca, G., Cabezudo, B., Cueto, M., Fernández López, C., &amp; Morales Torres, C. (Eds.). (2009). Flora vascular de Andalucía Oriental (4 vols.). Consejería de Medio Ambiente. Junta de Andalucía. Sevilla, Spain.</citation>
+                <citation>Blanca, G., Cabezudo, B., Cueto, M., Morales Torres, C., &amp; Salazar, C. (2011). Claves de la Flora Vascular de Andalucía Oriental. Servicio de Publicaciones de las Universidades de Almería, Granada, Jaén y Málaga. Universidad de Granada.</citation>
+                <citation identifier="https://doi.org/10.24310/abm.v30i0.7184">Cabezudo, B., Pérez Latorre, A., Navas Fernández, D., Gavira, O., &amp; Caballero, G. (2005). Contribución al conocimiento de la flora del Parque Natural de las Sierras Tejeda, Almijara y Alhama (Málaga-Granada, España). Acta Botanica Malacitana, 30, 55–110.</citation>
+                <citation>Cabezudo, B., Talavera, S., Blanca, G., Salazar, C., Cueto, M., Valdés, B., Hernández Bermejo, J. E., Herrera, C. M., Rodríguez Hiraldo, C., &amp; Navas, D. (2005). Lista roja de la flora vascular de Andalucía. Consejería de Medio Ambiente. Junta de Andalucía. Sevilla, Spain.</citation>
+                <citation identifier="https://doi.org/10.24310/abm.v39i1.2573">Casimiro-Soriguer Solanas, F., Pérez-Latorre, A. V., &amp; Cabezudo, B. (2014). Flora y vegetación de un espacio periurbano singular: el Monte San Antón (Málaga, España). Acta Botanica Malacitana, 39(1), 179–205.</citation>
+                <citation identifier="https://doi.org/10.24310/abm.v44i0.6400">Casimiro-Soriguer Solanas, F., Pérez Latorre, A. V., &amp; Cabezudo, B. (2019). Novedades para la flora vascular del Espacio Natural Sierra de las Nieves (Málaga, España). Acta Botanica Malacitana, 44, 117–124</citation>
+                <citation identifier="https://doi.org/10.24310/abm.v45i.975">Casimiro-Soriguer Solanas, F., Pérez Latorre, A. V., &amp; Cabezudo, B. (2020). La pteridoflora (helechos y licófitos) del Espacio Natural Sierra de las Nieves (Málaga, España). Acta Botanica Malacitana, 45, 81–93</citation>
+                <citation identifier="https://doi.org/10.24310/abm.v46i.12191">Casimiro-Soriguer Solanas, F., Pérez Latorre, A. V., &amp; Cabezudo, B. (2021). Aportaciones a la flora vascular del Espacio Natural Sierra de las Nieves (Málaga, España) II. Acta Botanica Malacitana, 46, 113–115.</citation>
+                <citation identifier="https://hdl.handle.net/10630/28416">Casimiro-Soriguer Solanas, F. (2023). Estudio de la flora vascular del Espacio Natural (Parque Nacional y Parque Natural) Sierra de las Nieves (Málaga, España) [Tesis doctoral, Universidad de Málaga]. UMA Editorial.</citation>
+                <citation>Castroviejo, S. (Coord. gen.). (1986–2021). Flora iberica: Plantas vasculares de la Península Ibérica e Islas Baleares (Vols. 1–21). Real Jardín Botánico, CSIC.</citation>
+                <citation>Dana, E. D., Sanz-Elorza, M., Vivas, S., &amp; Sobrino, E. (2005). Especies vegetales invasoras en Andalucía. Dirección General de la Red de Espacios Naturales Protegidos y Servicios Ambientales. Consejería de Medio Ambiente. Junta de Andalucía.</citation>
+                <citation identifier="https://doi.org/10.24310/abm.v21i0.8674 ">Devesa, J. A. (1996). Revisión del género Stipa L. y Nassella Desv. (Poaceae) en la Península Ibérica e Islas Baleares. Acta Botanica Malacitana, 21, 125–189.</citation>
+                <citation>Díaz de la Guardia, C., &amp; Blanca, G. (1987). Revisión del género Scorzonera L. (Compositae. Lactuceae) en la Península Ibérica. Anales del Jardín Botánico de Madrid, 43, 271–354.</citation>
+                <citation identifier="https://doi.org/10.24310/abm.v28i0.7263 ">Guerra, J., Cano, M. J., Pérez Latorre, A. V., Ros, R. M., &amp; Cabezudo, B. (2003). Flora brio-pteridofítica de los bosques lauroides de Rhododendron ponticum L. del Parque Natural de los Alcornocales (Cádiz-Málaga, España). Acta Botanica Malacitana, 28, 19–3 6.</citation>
+                <citation>Moreno, J. C. (Coord.) (2010). Lista Roja 2008 de la flora vascular española. Ministerio de Medio Ambiente. Madrid, Spain.</citation>
+                <citation identifier="https://doi.org/10.24310/abm.v17i.9021 ">Muñoz, A. F. (1992). Revisión del género Trifolium sect. Trifolium en la Península Ibérica e Islas Baleares. Acta Botanica Malacitana, 17, 79–118.</citation>
+                <citation identifier="https://doi.org/10.24310/abm.v20i.8849 ">Navarro, T. (1995). Revisión del género Teucrium L. Sección Polium (Mill.) Schreb. (Lamiaceae) en la Península Ibérica y Baleares. Acta Botanica Malacitana, 20, 173–265.</citation>
+                <citation>Ortega, A., &amp; Devesa, J. A. (1993). Revisión del género Scrophularia L. (Scrophulariaceae) en la Península Ibérica e Islas Baleares. Ruizia, 11, 5–157.</citation>
+                <citation identifier="https://doi.org/10.24310/abm.v24i0.8523 ">Pérez Latorre, A. V., Galán de Mera, A., Navas, P., Navas, D., Gil, Y., &amp; Cabezudo, B. (1999). Datos sobre la flora y vegetación del Parque Natural de Los Alcornocales (Cádiz-Málaga, España). Acta Botanica Malacitana, 24, 133–184.</citation>
+                <citation identifier="https://doi.org/10.24310/abm.v23i0.8557 ">Pérez Latorre, A. V., Navas, P., Navas, D., Gil, Y., &amp; Cabezudo, B. (1998). Datos sobre la flora y vegetación de la Serranía de Ronda (Málaga, España). Acta Botanica Malacitana, 23, 149–191.</citation>
+                <citation identifier="https://doi.org/10.24310/abm.v27i0.7326 ">Pérez Latorre, A. V., Navas, P., Navas, D., Gil, Y., &amp; Cabezudo, B. (2002). Datos sobre la flora y vegetación de la cuenca del río Guadiamar (Sevilla-Huelva, España). Acta Botanica Malacitana, 27, 189–228.</citation>
+                <citation identifier="https://doi.org/10.24310/abm.50.2025.20465">Pérez Latorre, A. V., Casimiro-Soriguer Solanas, F., Hidalgo Triana, N., &amp; Cabezudo, B. (2025). Vegetación del Parque Nacional Sierra de las Nieves y su entorno (Málaga, España). Acta Botanica Malacitana, 50, 20465.</citation>
+                <citation identifier="https://doi.org/10.24310/abm.v32i0.7032 ">Pujadas, A. J., Plaza, L., Sánchez, E., Triano, E., López, M., Burgarella, C., Rubiales, D., Román, B., Reyes, E., &amp; Ivorra, A. (2007). El género Orobanche L. (Orobanchaceae) en Andalucía. Acta Botanica Malacitana, 32, 91–126.</citation>
+                <citation>Romero, A. T., Blanca, G., &amp; Morales, C. (1988). Revisión del género Agrostis L. (Poaceae) en la Península Ibérica. Ruizia, 7, 1–160.</citation>
+                <citation identifier="https://doi.org/10.24310/abm.v35i0.2889 ">Romero-Zarco, C. (2010). El género Juncus L. (Juncaceae) en Andalucía (España): datos sobre la distribución regional de sus especies. Acta Botanica Malacitana, 35, 57–75.</citation>
+                <citation identifier="https://doi.org/10.24310/abm.v17i.9105 ">Salvo, A. E., Márquez, A. L., Pérez, A., Nieto, J. M., &amp; Cabezudo, B. (1992). Contribución a la flora pteridofítica de Marruecos. Acta Botanica Malacitana, 17, 287–289.</citation>
+                <citation>Salvo, A. E., Nieto, J. M., Guerra, J., Conde, F., &amp; Cabezudo, B. (1983). Especies vegetales amenazadas y endémicas de la provincia de Málaga. Jábega, 44, 66–76.</citation>
+                <citation>Valdés, B., Talavera, S., &amp; Galiano, E. F. (Eds.) (1987). Flora vascular de Andalucía Occidental (3 vols.). Ketres. Barcelona, Spain.</citation>
+                </bibliography>
+                <resourceLogoUrl>https://mgc-gbif.uma.es/BBDD_MGC/images/LOGOS/logo_UMA-SCAI-MGC_3x2.png</resourceLogoUrl>
+                <collection>
+                    <parentCollectionIdentifier>NA</parentCollectionIdentifier>
+                    <collectionIdentifier>962cceea-f762-11e1-a439-00145eb45e9a</collectionIdentifier>
+                    <collectionName>MGC-Cormof</collectionName>
+                </collection>
+                <specimenPreservationMethod>DRIED_AND_PRESSED</specimenPreservationMethod>
+                <jgtiCuratorialUnit>
+                    <jgtiUnitType>Sheets</jgtiUnitType>
+                    <jgtiUnits>94,288</jgtiUnits>
+                </jgtiCuratorialUnit>
+                <jgtiCuratorialUnit>
+                    <jgtiUnitType>Species</jgtiUnitType>
+                    <jgtiUnits>6,642</jgtiUnits>
+                </jgtiCuratorialUnit>
+                <jgtiCuratorialUnit>
+                    <jgtiUnitType>Genus</jgtiUnitType>
+                    <jgtiUnits>1,663</jgtiUnits>
+                </jgtiCuratorialUnit>
+                <jgtiCuratorialUnit>
+                    <jgtiUnitType>Families</jgtiUnitType>
+                    <jgtiUnits>246</jgtiUnits>
+                </jgtiCuratorialUnit>
+                <jgtiCuratorialUnit>
+                    <jgtiUnitType>Taxa</jgtiUnitType>
+                    <jgtiUnits>8,786</jgtiUnits>
+                </jgtiCuratorialUnit>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

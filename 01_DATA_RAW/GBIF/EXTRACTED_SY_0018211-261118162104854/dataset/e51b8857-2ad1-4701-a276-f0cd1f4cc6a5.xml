@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="e51b8857-2ad1-4701-a276-f0cd1f4cc6a5"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/gwbyg8</alternateIdentifier>
+        <alternateIdentifier>e51b8857-2ad1-4701-a276-f0cd1f4cc6a5</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/iavh/resource?r=iavh-cjm</alternateIdentifier>
+        <title>Colección Oológica Cornelis Johannes Marinkelle CJM del Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</title>
+        <creator>
+            <individualName>
+                <givenName>Kevin G.</givenName>
+                <surName>Borja-Acosta</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Instituto Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Curador de datos colecciones biológicas</positionName>
+            <address>
+                <deliveryPoint>Cra 8 N 15-08</deliveryPoint>
+                <city>Villa de Leyva</city>
+                <administrativeArea>Boyacá</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3202767</phone>
+            <electronicMailAddress>kborja@humboldt.org.co</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Kevin G.</givenName>
+                <surName>Borja-Acosta</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Instituto Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Curador de datos colecciones biológicas</positionName>
+            <address>
+                <deliveryPoint>Cra 8 N 15-08</deliveryPoint>
+                <city>Villa de Leyva</city>
+                <administrativeArea>Boyacá</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3202767</phone>
+            <electronicMailAddress>kborja@humboldt.org.co</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Socorro</givenName>
+                <surName>Sierra Buitrago</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Recursos Biológicos Alexander Von Humboldt</organizationName>
+            <positionName>Auxiliar de colecciones</positionName>
+            <address>
+                <deliveryPoint>Cra 8 # 15-08</deliveryPoint>
+                <city>Villa de Leyva</city>
+                <administrativeArea>Boyacá</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3202767</phone>
+            <electronicMailAddress>msierra@humboldt.org.co</electronicMailAddress>
+            <onlineUrl>http://colecciones.humboldt.org.co/huevos/</onlineUrl>
+            <role>POINT_OF_CONTACT</role>
+        </associatedParty>
+        <pubDate>
+                2025-11-11
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            <para>La colección oológica del Instituto Alexander von Humboldt (IAvH-CJM) nació en el año 2001 cuando el médico neerlandés Cornelis J. Marinkelle, radicado en Colombia desde 1963, la donó al Instituto, motivo por el cual la colección actualmente lleva su nombre. Durante los últimos años la colección ha crecido gracias a colectas hechas por el equipo de Instituto y, más recientemente, investigadores de la Universidad ICESI. A diferencia de las otras colecciones del Instituto, la fortaleza de esta colección es que ella preserva material proveniente del mundo entero. De esta manera, en la colección hay nidadas de 4718 especies que representan 155 familias de aves y que provienen de 114 países diferentes. Este acervo la convierte en la mayor colección oológica en Latinoamérica.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Espécimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">http://i2d.humboldt.org.co/ceiba/manage/metadata-physical.do?r=iavh-cjm</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/iavh/archive.do?r=iavh-cjm</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Los objetos de colección relacionados en este metadato fueron colectados en diversos tipos de cobertura, pasando por bosques conservados hasta jardines en zonas urbanizadas; incluyendo paisajes inundables, bordes de ríos y arroyos, manglares, pantanos; hasta sabanas, praderas e incluso bordes de costa, acantilados y cavernas. Las coordenadas presentadas corresponden a los datos de las colectas en Colombia, pero la colección integra especímenes de todo el mundo, desde el sur de Suramérica y África, hasta el norte de Norteamérica y Europa, y los extremos longitudinales desde América hasta Asia, incluyendo Oceanía y varias islas en los diferentes continentes. El gradiente altitudinal reportado abarca desde 200 msnm hasta 3200 msnm en Colombia.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-80.947</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-66.094</eastBoundingCoordinate>
+                    <northBoundingCoordinate>12.297</northBoundingCoordinate>
+                    <southBoundingCoordinate>-5.354</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1872-05-02
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2022-07-10
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Se reportan en total 4718 especímenes, la cobertura taxonómica abarca en total  36 Ordenes, 155 familias, 736 géneros, 1328 especies y 917 subespecies.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Aves</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Reptilia</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para>Brindar libre acceso a la información para los investigadores y personas interesadas, con el objetivo de ser útiles en investigación científica y en promover el diálogo común entre ciencia, educación y conservación de la biodiversidad.</para></purpose>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Gustavo Adolvo</givenName>
+                <surName>Bravo Mora</surName>
+            </individualName>
+            <organizationName>Instituto de Investigación de Instituto Biológicos Alexander von Humboldt</organizationName>
+            <positionName>Curador</positionName>
+            <address>
+                <deliveryPoint>Cra 8 N 15-08</deliveryPoint>
+                <city>Villa de Leyva</city>
+                <administrativeArea>Boyacá</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <phone>3202765</phone>
+            <electronicMailAddress>gbravo@humboldt.org.co</electronicMailAddress>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>1) Transcripción de la información proveniente de los especímenes testigo en Hoja de Excel (Archivo de Migración), 2) validación de información geográfica de registros, 3) verificación de número de ejemplares por registro e identificación taxonómica hasta el nivel más detallado posible, 4) ingreso de nuevos Números de Catálogo directamente en el Archivo de Migración, 5) migración de registros desde Archivo de Migración a Specify y generación de archivo Darwin Core.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>Gran parte de los huevos de la colección IAVH-CJM provienen de procesos históricos de donaciones por parte de zoológicos e investigadores. Además, durante las expediciones de INDERENA, el grupo GEMA e investigadores asociados.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Se han realizado recolecciones mediante encuentro de los nidos por observación del comportamiento de los adultos o extracción del huevo directamente del oviducto de la hembra, durante las jornadas de capturas con redes de niebla.</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>Los ejemplares deben haber sido desocupados y preservados, guardados, cajas cubiertas de algodón.
+La información mínima asociada a los ejemplares incluye (para el caso de ejemplares provenientes de Colombia): datos completos de localidad de captura (departamento, municipio, nombre o descripción de la localidad específica, coordenadas geográficas), fecha de captura, nombres completos de los colectores e información detallada del permiso de colecta que avala la captura de los ejemplares. Información adicional (ejemplo, hora de captura, descripción del nido, método de captura, descripción del hábitat es también documentada).</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+            <project >
+                <title>Colección Oológica Cornelis Johannes Marinkelle</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Gustavo</givenName>
+                    <surName>Bravo Mora</surName>
+                    </individualName>
+                    <role>CURATOR</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para>Donación Cornelis Johannes Marinkelle</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>La cobertura geográfica abarca todos los continentes: América, Europa, África, Asia y Oceanía, incluyendo La Antarctica. En Colombia el muestreo se realizó en 23 departamentos: Amazonas,  Bolívar, Boyacá, Caldas,  Caquetá,  Casanare, Cauca,  Chocó,  Córdoba, Cundinamarca,  Guanía,  Huila,  La Guajira,  Magdalena,  Meta,  Nariño,  Norte de Santander,  Quindío,  Santander,  Tolima,  Valle del Cauca y Vichada.</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+                <designDescription>
+                    <description>
+                        <para>Ejemplares depositados en las colecciones biológicas del Instituto de Investigación de Recursos Biológicos Alexander von Humboldt.</para>
+                    </description>
+                </designDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:30Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/gwbyg8">Borja-Acosta K G (2025). Colección Oológica Cornelis Johannes Marinkelle CJM del Instituto de Investigación de Recursos Biológicos Alexander von Humboldt. Version 1.3. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt. Occurrence dataset https://doi.org/10.15472/gwbyg8 accessed via GBIF.org on 2026-11-26.</citation>
+                <bibliography>
+                <citation>Remsen, J. V., Jr., J. I. Areta, C. D. Cadena, S. Claramunt, A. Jaramillo, J. F. Pacheco, J. Pérez-Emán, M. B. Robbins, F. G. Stiles, D. F. Stotz, and K. J. Zimmer. Version [Feb 2021]. A classification of the bird species of South America. American Ornithologists&apos; Union. http://www.museum.lsu.edu/~Remsen/SACCBaseline.htm</citation>
+                <citation>Dickinson, E. C., and J. V. Remsen, Jr. (eds.).  2013.  The Howard and Moore Complete Checklist of the Birds of the World. Vol. 1. Non-passerines.  Aves Press, Eastbourne, U.K., 461 pp.</citation>
+                <citation>Dickinson, E. C., and L. Christidis (eds.).  2014.  The Howard and Moore complete checklist of the birds of the World. Vol. 2. Passerines.  Aves Press, Eastbourne, U.K., 752 pp.</citation>
+                </bibliography>
+                <physical>
+                    <objectName>Colección Oológica Cornelis Johannes Marinkelle CJM del Instituto de Investigación de REcursos Biológicos Alexander von Humboldt</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>txt</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">http://ipt.biodiversidad.co/iavh/resource.do?r=iavh-cjm</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <physical>
+                    <objectName>página web</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>html</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">http://colecciones.humboldt.org.co/huevos/</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <resourceLogoUrl>https://ipt.biodiversidad.co/iavh/logo.do?r=iavh-cjm</resourceLogoUrl>
+                <collection>
+                    <parentCollectionIdentifier>IAvH</parentCollectionIdentifier>
+                    <collectionIdentifier>IAvH-CJM</collectionIdentifier>
+                    <collectionName>Colección Oológica Cornelis Johannes Marinkelle del Instituto de Investigación de Recursos Biológicos Alexander von Humboldt</collectionName>
+                </collection>
+                <specimenPreservationMethod>DRIED</specimenPreservationMethod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

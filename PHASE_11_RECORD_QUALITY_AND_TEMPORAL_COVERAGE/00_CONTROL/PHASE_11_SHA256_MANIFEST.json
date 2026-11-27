@@ -1,0 +1,83 @@
+{
+  "created_utc": "2026-11-26T06:42:14.156199+00:00",
+  "scope": "Phase 11 GBIF record metadata quality, temporal coverage, per-hex diagnostics, maps, QA and report",
+  "files_count": 15,
+  "total_bytes": 3103269,
+  "files": [
+    {
+      "path": "PHASE_11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE\\00_CONTROL\\build_phase11_manifest.py",
+      "bytes": 1046,
+      "sha256": "03874a522b190d33a3359eac217992b4b6ce190ef415f477400d1b42682903f3"
+    },
+    {
+      "path": "PHASE_11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE\\00_CONTROL\\PHASE_11_QA_VERIFICATION.json",
+      "bytes": 1435,
+      "sha256": "0427feefade612472027b200e532369fede0c198edf7f6912eec0f1975eb46bd"
+    },
+    {
+      "path": "PHASE_11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE\\00_CONTROL\\verify_phase11.py",
+      "bytes": 2748,
+      "sha256": "2d2887e81dca679b4db4c654208d6ad20d4a52d6a4f1e192217d7f9c9fa34eef"
+    },
+    {
+      "path": "PHASE_11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE\\01_RECORD_QUALITY\\BASIS_OF_RECORD_QUALITY_COUNTS.csv",
+      "bytes": 204,
+      "sha256": "4f2f8c462b29ad0e82120cc128e70d825a9b78e29d87110655a7e3688b06bb2f"
+    },
+    {
+      "path": "PHASE_11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE\\01_RECORD_QUALITY\\COORDINATE_UNCERTAINTY_DISTRIBUTION.csv",
+      "bytes": 97,
+      "sha256": "20482958b7f2d842b0d2e6f306bbabda39e50337c94f6d47e2d54c9faeae8ed0"
+    },
+    {
+      "path": "PHASE_11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE\\01_RECORD_QUALITY\\COUNTRY_RECORD_QUALITY_SUMMARY.json",
+      "bytes": 956,
+      "sha256": "e29fd719ece1dcde03ccccf488b4c2f90c2630d54a2277cef755c84092fc8e36"
+    },
+    {
+      "path": "PHASE_11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE\\01_RECORD_QUALITY\\run_phase11_quality_temporal_audit.py",
+      "bytes": 7079,
+      "sha256": "ea5ac1ad8f5af8f2a0c6af949584b9f21742f9446261c9dbd4676a8c1d4fc5e9"
+    },
+    {
+      "path": "PHASE_11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE\\02_TEMPORAL_COVERAGE\\EVENT_YEAR_DISTRIBUTION.csv",
+      "bytes": 104,
+      "sha256": "18ecbfe5c1478ee350bfa77c5b7a4d48d85d746e26cb4a436ab420c7054b29f1"
+    },
+    {
+      "path": "PHASE_11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE\\03_HEX_DIAGNOSTICS\\build_phase11_maps.py",
+      "bytes": 2062,
+      "sha256": "ae30905ee81f1dc5da1325cb0f9ebb8b5b700591c26c621f0ad7116cd80dabf5"
+    },
+    {
+      "path": "PHASE_11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE\\03_HEX_DIAGNOSTICS\\HEX_RECORD_QUALITY_TEMPORAL_METRICS.csv",
+      "bytes": 160735,
+      "sha256": "15dbbe725807b77c7653fdfcd1ff92657018e34e13788f9cf6c4a4c45fd09a36"
+    },
+    {
+      "path": "PHASE_11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE\\03_HEX_DIAGNOSTICS\\SYRIA_COORDINATE_UNCERTAINTY_METADATA_COMPLETENESS.png",
+      "bytes": 965149,
+      "sha256": "4be9e71e0057ebf6296fd38842bb6d49d0dfdfcdbe996ca6798149f2d1e23a2b"
+    },
+    {
+      "path": "PHASE_11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE\\03_HEX_DIAGNOSTICS\\SYRIA_EVENT_YEAR_METADATA_COMPLETENESS.png",
+      "bytes": 987747,
+      "sha256": "cbc76c477303e33354547e1e0158848c99c89187cfc8a30cefdf11cdaacad5c2"
+    },
+    {
+      "path": "PHASE_11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE\\03_HEX_DIAGNOSTICS\\SYRIA_RECENT_GBIF_RECORD_SHARE.png",
+      "bytes": 966944,
+      "sha256": "bcca2f30987664cf8b0f0204ad36505238c543dc31d2507b24ea91a623a3909b"
+    },
+    {
+      "path": "PHASE_11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE\\04_REPORTS\\PHASE11_SUMMARY.json",
+      "bytes": 1665,
+      "sha256": "f0c4d313f5df133af58dbb5825f67bd3c0581643c29c3a4871f0efdd37c5590c"
+    },
+    {
+      "path": "PHASE_11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE\\PHASE_11_REPORT.md",
+      "bytes": 5298,
+      "sha256": "3e7814cfdb3e56148af482d6ba6dcac397433580b7466243a540f3cdce0f9a41"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="17447555-61b1-4cd1-8110-9438f1056505"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/wb3yav</alternateIdentifier>
+        <alternateIdentifier>313877</alternateIdentifier>
+        <alternateIdentifier>6A00FF96FFC0FFB2FFC1FFCF5A50FFB3</alternateIdentifier>
+        <title>Western Palaearctic Chelostoma bees of the subgenus Chelostoma (Megachilidae, Osmiini): biology, taxonomy and key to species</title>
+        <creator>
+            <individualName>
+                <givenName>Andreas</givenName>
+                <surName>Müller</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Gideon</givenName>
+                <surName>Pisanty</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Achik</givenName>
+                <surName>Dorchin</surName>
+            </individualName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>plazi</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Magnolia Press</organizationName>
+            <address>
+                <deliveryPoint>St. Lukes 1346</deliveryPoint>
+                <city>Auckland</city>
+                <country>NEW_ZEALAND</country>
+            </address>
+            <electronicMailAddress>magnolia@mapress.com</electronicMailAddress>
+            <onlineUrl>https://www.mapress.com/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2025-11-06
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Müller, Andreas, Pisanty, Gideon, Dorchin, Achik (2025): Western Palaearctic Chelostoma bees of the subgenus Chelostoma (Megachilidae, Osmiini): biology, taxonomy and key to species. Zootaxa 5717 (3): 329-369, DOI: 10.11646/zootaxa.5717.3.3, URL: https://doi.org/10.11646/zootaxa.5717.3.3</para><para>Abstract</para><para>Osmiine bees of the subgenus Chelostoma (Chelostoma) are restricted to the Palaearctic. Including the species newly described in the present publication, the subgenus comprises 21 species, 19 of which occur in the Western Palaearctic. Except for two pollen generalists, all species of C. (Chelostoma), whose pollen host preferences have been studied so far, are strict pollen specialists on actinomorphic flowers of a single plant genus, such as Ornithogalum (Asparagaceae) or Ranunculus (Ranunculaceae), of a single subfamily, such as Dipsacoideae (Caprifoliaceae), or of a single family, such as Asteraceae or Brassicaceae. In this study, Lamiaceae are identified as a new host plant taxon of C. (Chelostoma) used by probably three closely related species that are equipped with very long mouthparts and an elongated head, likely representing adaptations for the exploitation of the long-tubed and zygomorphic flowers of this plant family. The females of C. (Chelostoma) nest in insect burrows in dead wood or in hollow plant stems, the colonization of which is facilitated by their very slender and elongated body. They use mud to construct brood cell partitions and nest plugs, which is often reinforced by embedding tiny pebbles and sand grains in its outer surface. The taxonomic revision of C. (Chelostoma) revealed the existence of eight new species: C. dolichocephalum sp. nov. from southeastern Turkey and northern Iraq, C. kurdistanicum sp. nov. from eastern Turkey, northern Iraq and Iran, C. levantense sp. nov. from the Levant, C.meronense sp. nov. from northern Israel, C. miripalpum sp. nov. from southern central Turkey and northern Iraq, C. negevense sp. nov. from southern Israel, C. ornithogali sp. nov. from Turkey, and C. scabiosae sp. nov. from southeastern Turkey and northwestern Iran. Chelostoma dolosum (Benoist, 1935) syn. nov. is newly synonymized with C. mocsaryi Schletterer, 1899.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>nesting behaviour</keyword>
+            <keyword>oligolecty</keyword>
+            <keyword>Nepetoideae</keyword>
+            <keyword>Anthophila</keyword>
+            <keyword>Hymenoptera</keyword>
+            <keyword>polylecty</keyword>
+            <keyword>host-plant choice</keyword>
+            <keyword>Apiformes</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/6A00FF96FFC0FFB2FFC1FFCF5A50FFB3</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/6A00FF96FFC0FFB2FFC1FFCF5A50FFB3.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:58Z</dateStamp>
+                <citation>Müller A, Pisanty G, Dorchin A, plazi (2025). Western Palaearctic Chelostoma bees of the subgenus Chelostoma (Megachilidae, Osmiini): biology, taxonomy and key to species. Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.15468/wb3yav accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

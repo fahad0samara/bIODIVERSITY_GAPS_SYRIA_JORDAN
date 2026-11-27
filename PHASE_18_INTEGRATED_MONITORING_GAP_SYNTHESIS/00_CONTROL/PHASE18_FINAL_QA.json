@@ -1,0 +1,18 @@
+{
+  "phase": 18,
+  "manifest_entries": 10,
+  "manifest_hash_failures": [],
+  "integrated_csv_rows": 57,
+  "unique_candidates": 57,
+  "spatial_features": 57,
+  "spatial_unique_candidates": 57,
+  "all_satellite_matched": true,
+  "all_field_not_approved": true,
+  "maps": {
+    "PHASE18_GBIF_GAP_FLAG.png": 77978,
+    "PHASE18_NDVI_SCREENING.png": 79581,
+    "PHASE18_SPECTRAL_VALID_PIXEL_COVERAGE.png": 79422
+  },
+  "upstream_integrity_recorded": true,
+  "pass": true
+}

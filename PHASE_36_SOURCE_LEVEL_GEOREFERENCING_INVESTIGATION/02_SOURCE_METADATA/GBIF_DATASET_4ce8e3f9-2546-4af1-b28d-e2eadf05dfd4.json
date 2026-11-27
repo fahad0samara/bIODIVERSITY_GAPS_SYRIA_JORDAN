@@ -1,0 +1,436 @@
+{
+  "url": "https://api.gbif.org/v1/dataset/4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:38.194721+00:00",
+  "data": {
+    "key": "4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+    "installationKey": "19893c10-381e-4534-9bb8-6c37d03ad29e",
+    "publishingOrganizationKey": "215fad6d-884d-4127-9635-fad209824cdf",
+    "doi": "10.15468/rhzrxw",
+    "external": false,
+    "numConstituents": 0,
+    "type": "OCCURRENCE",
+    "title": "National Herbarium of Victoria (MEL) AVH data",
+    "description": "<p>Data for the Australasian Virtual Herbarium (AVH) from the National Herbarium of Victoria (MEL)</p>",
+    "language": "eng",
+    "homepage": "https://collections.ala.org.au/public/show/dr376",
+    "logoUrl": "https://collections.ala.org.au/data/dataResource/avh_logo_green_transparent.png",
+    "citation": {
+      "text": "Klazenga N (2026). National Herbarium of Victoria (MEL) AVH data. Royal Botanic Gardens Victoria. Occurrence dataset https://doi.org/10.15468/rhzrxw accessed via GBIF.org on 2026-11-26.",
+      "citationProvidedBySource": false
+    },
+    "contactsCitation": [
+      {
+        "key": 7687628,
+        "abbreviatedName": "Klazenga N",
+        "firstName": "Niels",
+        "lastName": "Klazenga",
+        "roles": [
+          "METADATA_AUTHOR",
+          "ORIGINATOR"
+        ],
+        "userId": []
+      }
+    ],
+    "lockedForAutoUpdate": false,
+    "createdBy": "trobertson",
+    "modifiedBy": "crawler.gbif.org",
+    "created": "2014-07-22T10:40:53.253+00:00",
+    "modified": "2026-11-20T01:41:47.333+00:00",
+    "contacts": [
+      {
+        "key": 7687628,
+        "type": "ORIGINATOR",
+        "primary": true,
+        "userId": [],
+        "firstName": "Niels",
+        "lastName": "Klazenga",
+        "position": [
+          "editor"
+        ],
+        "email": [
+          "niels.klazenga@rbg.vic.gov.au"
+        ],
+        "phone": [],
+        "homepage": [
+          "https://ipt.rbg.vic.gov.au/ipt"
+        ],
+        "organization": "Australia's Virtual Herbarium",
+        "address": [
+          "Birdwood Avenue"
+        ],
+        "city": "Melbourne",
+        "province": "Victoria",
+        "country": "AU",
+        "postalCode": "3004",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-20T01:41:47.311+00:00",
+        "modified": "2026-11-20T01:41:47.311+00:00"
+      },
+      {
+        "key": 7687629,
+        "type": "METADATA_AUTHOR",
+        "primary": true,
+        "userId": [],
+        "firstName": "Niels",
+        "lastName": "Klazenga",
+        "position": [
+          "editor"
+        ],
+        "email": [
+          "niels.klazenga@rbg.vic.gov.au"
+        ],
+        "phone": [],
+        "homepage": [
+          "https://ipt.rbg.vic.gov.au/ipt"
+        ],
+        "organization": "Australia's Virtual Herbarium",
+        "address": [
+          "Birdwood Avenue"
+        ],
+        "city": "Melbourne",
+        "province": "Victoria",
+        "country": "AU",
+        "postalCode": "3004",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-20T01:41:47.313+00:00",
+        "modified": "2026-11-20T01:41:47.313+00:00"
+      },
+      {
+        "key": 7687630,
+        "type": "DISTRIBUTOR",
+        "primary": false,
+        "userId": [],
+        "position": [],
+        "email": [
+          "info@ala.org.au"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "Atlas of Living Australia",
+        "address": [
+          "CSIRO Ecosystems Services"
+        ],
+        "city": "Canberra",
+        "province": "ACT",
+        "country": "AU",
+        "postalCode": "2601",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-20T01:41:47.314+00:00",
+        "modified": "2026-11-20T01:41:47.314+00:00"
+      },
+      {
+        "key": 7687631,
+        "type": "ORIGINATOR",
+        "primary": false,
+        "userId": [],
+        "position": [],
+        "email": [
+          "rbg@rbg.vic.gov.au"
+        ],
+        "phone": [
+          "(03) 9252 2300"
+        ],
+        "homepage": [
+          "http://www.rbg.vic.gov.au/science/herbarium-and-resources"
+        ],
+        "organization": "National Herbarium of Victoria",
+        "address": [
+          "Birdwood Avenue"
+        ],
+        "city": "Melbourne",
+        "province": "Victoria",
+        "country": "AU",
+        "postalCode": "3004",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-20T01:41:47.315+00:00",
+        "modified": "2026-11-20T01:41:47.315+00:00"
+      },
+      {
+        "key": 7687632,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": true,
+        "userId": [],
+        "firstName": "Niels",
+        "lastName": "Klazenga",
+        "position": [
+          "editor"
+        ],
+        "email": [
+          "niels.klazenga@rbg.vic.gov.au"
+        ],
+        "phone": [],
+        "homepage": [],
+        "address": [
+          "Birdwood Avenue"
+        ],
+        "city": "Melbourne",
+        "province": "Victoria",
+        "country": "AU",
+        "postalCode": "3004",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-20T01:41:47.315+00:00",
+        "modified": "2026-11-20T01:41:47.315+00:00"
+      }
+    ],
+    "endpoints": [
+      {
+        "key": 869541,
+        "type": "DWC_ARCHIVE",
+        "url": "https://dwca-exports.ala.org.au/dr376.zip",
+        "createdBy": "dmartin",
+        "modifiedBy": "dmartin",
+        "created": "2023-06-21T12:06:43.846+00:00",
+        "modified": "2023-06-21T12:06:43.846+00:00",
+        "machineTags": []
+      }
+    ],
+    "machineTags": [
+      {
+        "key": 33659915,
+        "namespace": "crawler.gbif.org",
+        "name": "crawl_attempt",
+        "value": "691",
+        "createdBy": "crawler.gbif.org",
+        "created": "2026-11-20T01:40:40.182+00:00"
+      },
+      {
+        "key": 33130646,
+        "namespace": "pipelines.gbif.org",
+        "name": "allowCoordinatesFlipping",
+        "value": "true",
+        "createdBy": "MattBlissett",
+        "created": "2026-10-08T14:19:10.398+00:00"
+      }
+    ],
+    "tags": [],
+    "identifiers": [
+      {
+        "key": 146482,
+        "type": "UUID",
+        "identifier": "60147dbf-f098-3cc3-9b85-e7c198193460",
+        "createdBy": "crawler.gbif.org",
+        "created": "2018-11-16T03:11:40.519+00:00",
+        "primary": false
+      },
+      {
+        "key": 110130,
+        "type": "URL",
+        "identifier": "https://collections.ala.org.au/public/show/dr376",
+        "createdBy": "crawler.gbif.org",
+        "created": "2018-01-27T15:29:33.454+00:00",
+        "primary": false
+      },
+      {
+        "key": 105759,
+        "type": "URL",
+        "identifier": "http://collections.ala.org.au/public/show/dr376",
+        "createdBy": "crawler.gbif.org",
+        "created": "2017-10-08T07:48:24.147+00:00",
+        "primary": false
+      },
+      {
+        "key": 105758,
+        "type": "UUID",
+        "identifier": "4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+        "createdBy": "crawler.gbif.org",
+        "created": "2017-10-08T07:48:24.145+00:00",
+        "primary": false
+      },
+      {
+        "key": 24571,
+        "type": "LSID",
+        "identifier": "urn:lsid:biocol.org:col:15596",
+        "createdBy": "crawler.gbif.org",
+        "created": "2015-03-10T08:55:51.683+00:00",
+        "primary": false
+      },
+      {
+        "key": 24570,
+        "type": "UUID",
+        "identifier": "57f201e3-6562-37ec-94d8-bf9b12293f12",
+        "createdBy": "crawler.gbif.org",
+        "created": "2015-03-10T08:55:51.681+00:00",
+        "primary": false
+      }
+    ],
+    "comments": [
+      {
+        "key": 29052,
+        "content": "Auto-deletion of stale records: 5461936 occurrence(s) flagged for deletion. 139 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-10-30T21:04:55.338+00:00",
+        "modified": "2019-10-30T21:04:55.338+00:00"
+      },
+      {
+        "key": 24180,
+        "content": "Auto-deletion of stale records: 2749092 occurrence(s) flagged for deletion. 110 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-02-08T01:38:58.085+00:00",
+        "modified": "2019-02-08T01:38:58.085+00:00"
+      },
+      {
+        "key": 23830,
+        "content": "Auto-deletion of stale records: 782166 occurrence(s) flagged for deletion. 108 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-01-24T23:52:26.986+00:00",
+        "modified": "2019-01-24T23:52:26.986+00:00"
+      },
+      {
+        "key": 17510,
+        "content": "Auto-deletion of stale records: 2019440 occurrence(s) flagged for deletion. 72 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2018-04-23T13:54:03.125+00:00",
+        "modified": "2018-04-23T13:54:03.125+00:00"
+      },
+      {
+        "key": 17446,
+        "content": "Auto-deletion of stale records: 20515 occurrence(s) flagged for deletion. 71 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2018-04-16T13:48:54.915+00:00",
+        "modified": "2018-04-16T13:48:54.915+00:00"
+      },
+      {
+        "key": 17396,
+        "content": "Auto-deletion of stale records: 846622 occurrence(s) flagged for deletion. 70 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2018-04-10T14:01:37.931+00:00",
+        "modified": "2018-04-10T14:01:37.931+00:00"
+      },
+      {
+        "key": 17389,
+        "content": "Auto-deletion of stale records: 846622 occurrence(s) flagged for deletion. 70 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2018-04-09T13:57:14.075+00:00",
+        "modified": "2018-04-09T13:57:14.075+00:00"
+      },
+      {
+        "key": 17316,
+        "content": "Auto-deletion of stale records: 266131 occurrence(s) flagged for deletion. 69 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2018-04-02T13:49:14.723+00:00",
+        "modified": "2018-04-02T13:49:14.723+00:00"
+      },
+      {
+        "key": 15853,
+        "content": "Auto-deletion of stale records: 1 occurrence(s) flagged for deletion. 59 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2017-12-08T09:55:32.365+00:00",
+        "modified": "2017-12-08T09:55:32.365+00:00"
+      },
+      {
+        "key": 15825,
+        "content": "Auto-deletion of stale records: 1 occurrence(s) flagged for deletion. 59 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2017-12-08T09:23:09.571+00:00",
+        "modified": "2017-12-08T09:23:09.571+00:00"
+      },
+      {
+        "key": 5629,
+        "content": "Import script set license to CC_BY_4_0",
+        "createdBy": "License Import script",
+        "modifiedBy": "License Import script",
+        "created": "2016-08-18T12:36:25.225+00:00",
+        "modified": "2016-08-18T12:36:25.225+00:00"
+      },
+      {
+        "key": 256,
+        "content": "Temporarily deleted due to data corruption. ALA has a bug in the publishing software that needs fixing before we can index their data.",
+        "createdBy": "jlegind",
+        "modifiedBy": "jlegind",
+        "created": "2014-08-18T09:02:42.801+00:00",
+        "modified": "2014-08-18T09:02:42.801+00:00"
+      }
+    ],
+    "bibliographicCitations": [],
+    "curatorialUnits": [],
+    "taxonomicCoverages": [
+      {
+        "description": "Flora",
+        "coverages": [
+          {
+            "scientificName": "plantae",
+            "rank": {
+              "verbatim": "kingdom",
+              "interpreted": "KINGDOM"
+            }
+          },
+          {
+            "scientificName": "fungi",
+            "rank": {
+              "verbatim": "kingdom",
+              "interpreted": "KINGDOM"
+            }
+          },
+          {
+            "scientificName": "chromista",
+            "rank": {
+              "verbatim": "kingdom",
+              "interpreted": "KINGDOM"
+            }
+          },
+          {
+            "scientificName": "protozoa",
+            "rank": {
+              "verbatim": "kingdom",
+              "interpreted": "KINGDOM"
+            }
+          },
+          {
+            "scientificName": "bacteria",
+            "rank": {
+              "verbatim": "kingdom",
+              "interpreted": "KINGDOM"
+            }
+          }
+        ]
+      }
+    ],
+    "geographicCoverages": [
+      {
+        "description": "The data set contains records of herbarium specimens from all over the world, but with a focus on Australia.",
+        "boundingBox": {
+          "minLatitude": -90.0,
+          "maxLatitude": 90.0,
+          "minLongitude": -180.0,
+          "maxLongitude": 180.0,
+          "globalCoverage": true
+        }
+      }
+    ],
+    "temporalCoverages": [],
+    "keywordCollections": [],
+    "countryCoverage": [],
+    "collections": [],
+    "dataDescriptions": [],
+    "dataLanguage": "eng",
+    "purpose": "<para/>",
+    "pubDate": "2026-11-11T00:00:00.000+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "dwca": {
+      "coreType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+      "extensions": [
+        "http://rs.gbif.org/terms/1.0/Multimedia"
+      ],
+      "modified": "2026-11-20T01:41:47.245+00:00"
+    },
+    "approximateCounts": {
+      "occurrenceCount": 1118914
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "created_utc": "2026-11-26T06:04:50.572770+00:00",
+  "input_records": 78047,
+  "records_assigned_to_hexes": 78047,
+  "records_unassigned": 0,
+  "hex_cells_intersecting_syria": 2289,
+  "hex_cells_with_records": 1237,
+  "hex_cells_without_records": 1052,
+  "grid_definition": "10 km across-flats hexagons; EPSG:6933; clipped to Natural Earth Syria Admin 0 polygon",
+  "total_records_in_cells": 78047,
+  "maximum_records_in_cell": 2643,
+  "median_records_nonempty_cell": 11.0,
+  "top_10_cells_record_share_pct": 19.523,
+  "map": "04_MAPS\\SYRIA_GBIF_10KM_HEX_RECORD_COVERAGE.png",
+  "gpkg": "SYRIA_GBIF_10KM_HEX_COVERAGE.gpkg",
+  "csv": "SYRIA_GBIF_10KM_HEX_COVERAGE.csv",
+  "interpretation": "Exploratory observation-coverage surface only. It is not a biodiversity-richness surface and is not corrected for accessibility, effort, dataset/source bias, taxonomic bias, or coordinate uncertainty."
+}

@@ -1,0 +1,31 @@
+[1] Amano, T., Lamming, J.D.L. & Sutherland, W.J. (2016). Spatial Gaps in Global Biodiversity Information and the Role of Citizen Science. BioScience, 66(5), 393–400. https://doi.org/10.1093/biosci/biw022
+
+[2] Meyer, C., Weigelt, P. & Kreft, H. (2016). Multidimensional biases, gaps and uncertainties in global plant occurrence information. Ecology Letters, 19(8), 992–1006. https://doi.org/10.1111/ele.12624
+
+[3] Isaac, N.J.B. et al. (2021). Sampling biases shape our view of the natural world. Ecography, 44(9), 1259–1269. https://doi.org/10.1111/ecog.05926
+
+[4] Zizka, A. et al. (2019). CoordinateCleaner: Standardized cleaning of occurrence records from biological collection databases. Methods in Ecology and Evolution, 10(5), 744–751. https://doi.org/10.1111/2041-210X.13152
+
+[5] Troudet, J. et al. (2017). Taxonomic bias in biodiversity data and societal preferences. Scientific Reports, 7, 9132. https://doi.org/10.1038/s41598-017-09084-6
+
+[6] Bowler, D.E. et al. (2025). Treating gaps and biases in biodiversity data as a missing data problem. Biological Reviews, 100(1), 50–67. https://doi.org/10.1111/brv.13127
+
+[7] Cosentino, F. & Maiorano, L. (2021). Is geographic sampling bias representative of environmental space? Ecological Informatics, 64, 101369. https://doi.org/10.1016/j.ecoinf.2021.101369
+
+[8] GBIF Secretariat. Data quality recommendations for occurrence and sampling-event datasets. https://techdocs.gbif.org/en/data-publishing/data-quality-recommendations
+
+[9] GBIF.org (2026). Syria occurrence download 0018211-261118162104854. https://doi.org/10.15468/dl.db66ec
+
+[10] ESA WorldCover Consortium (2021). ESA WorldCover 2021 v200. https://doi.org/10.5281/zenodo.7254221
+
+[11] European Space Agency (2021). Copernicus DEM GLO-30. https://doi.org/10.5270/ESA-c5d3d65
+
+[12] Natural Earth. Admin 0 – Countries, 1:10m, v5.1.1. https://www.naturalearthdata.com/
+
+[13] Zair, W., Maxted, N., Brehm, J.M. et al. (2021). Ex situ and in situ conservation gap analysis of crop wild relative diversity in the Fertile Crescent of the Middle East. Genetic Resources and Crop Evolution, 68, 693–709. https://doi.org/10.1007/s10722-020-01017-z
+
+[14] Taifour, H., Dexter, K.G., Al-Bakri, J., Miller, A. & Neale, S. (2022). A State-of-the-Art Vegetation Map for Jordan: A New Tool for Conservation in a Biodiverse Country. Conservation, 2(1), 174–194. https://doi.org/10.3390/conservation2010012
+
+[15] Aidek, A.E., Saad, A., Jablonski, D., Esterbauer, H. & Fritz, U. (2024). Turtles and tortoises of Syria: Diversity, distribution, and conservation. Zootaxa, 5506(2), 151–193. https://doi.org/10.11646/zootaxa.5506.2.1
+
+[16] Barzoki, Z.E. & Chase, J. (2026). Water availability and land-use shape the diversity of Odonata in the Middle East. Insect Conservation and Diversity, 19(3), 621–633. https://doi.org/10.1111/icad.70058

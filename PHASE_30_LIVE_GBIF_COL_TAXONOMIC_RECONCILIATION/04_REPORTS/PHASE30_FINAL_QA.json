@@ -1,0 +1,66 @@
+{
+  "phase": 30,
+  "qa_completed_utc": "2026-11-26T10:39:28.804335+00:00",
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "checks": {
+    "source_rows_30": true,
+    "unique_taxa_29": true,
+    "api_results_58": true,
+    "raw_json_58": true,
+    "review_rows_8": true,
+    "output_hashes_clean": true,
+    "upstream_hashes_clean": true,
+    "upstream_manifest_count_9": true,
+    "api_failures_zero": true
+  },
+  "output_manifest_entries_verified": 71,
+  "output_hash_failures": [],
+  "upstream_audits": [
+    {
+      "phase": 20,
+      "manifest_entries": 11,
+      "failures": []
+    },
+    {
+      "phase": 21,
+      "manifest_entries": 12,
+      "failures": []
+    },
+    {
+      "phase": 22,
+      "manifest_entries": 21,
+      "failures": []
+    },
+    {
+      "phase": 24,
+      "manifest_entries": 23,
+      "failures": []
+    },
+    {
+      "phase": 25,
+      "manifest_entries": 4,
+      "failures": []
+    },
+    {
+      "phase": 26,
+      "manifest_entries": 5,
+      "failures": []
+    },
+    {
+      "phase": 27,
+      "manifest_entries": 4,
+      "failures": []
+    },
+    {
+      "phase": 28,
+      "manifest_entries": 5,
+      "failures": []
+    },
+    {
+      "phase": 29,
+      "manifest_entries": 7,
+      "failures": []
+    }
+  ],
+  "upstream_manifest_entries_verified": 92
+}

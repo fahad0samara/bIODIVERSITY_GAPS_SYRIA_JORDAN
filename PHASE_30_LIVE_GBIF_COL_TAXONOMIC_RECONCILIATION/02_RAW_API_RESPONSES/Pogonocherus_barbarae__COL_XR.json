@@ -1,0 +1,238 @@
+{
+  "name": "Pogonocherus barbarae",
+  "checklist": "COL_XR",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Pogonocherus+barbarae&checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:37:49.649553+00:00",
+  "response": {
+    "usage": {
+      "key": "4KVKS",
+      "name": "Pogonocherus barbarae Rapuzzi & Sama, 2012",
+      "canonicalName": "Pogonocherus barbarae",
+      "authorship": "Rapuzzi & Sama, 2012",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Pogonocherus",
+      "specificEpithet": "barbarae",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Pogonocherus</i> <i>barbarae</i> Rapuzzi & Sama, 2012"
+    },
+    "classification": [
+      {
+        "key": "CS5HF",
+        "name": "Eukaryota",
+        "rank": "DOMAIN"
+      },
+      {
+        "key": "N",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "RT",
+        "name": "Arthropoda",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "L2655",
+        "name": "Hexapoda",
+        "rank": "SUBPHYLUM"
+      },
+      {
+        "key": "H6",
+        "name": "Insecta",
+        "rank": "CLASS"
+      },
+      {
+        "key": "C2L",
+        "name": "Coleoptera",
+        "rank": "ORDER"
+      },
+      {
+        "key": "DDHNW",
+        "name": "Polyphaga",
+        "rank": "SUBORDER"
+      },
+      {
+        "key": "KZYT4",
+        "name": "Cucujiformia",
+        "rank": "SERIES_ZOOLOGY"
+      },
+      {
+        "key": "KV5BH",
+        "name": "Chrysomeloidea",
+        "rank": "SUPERFAMILY"
+      },
+      {
+        "key": "BJ5MR",
+        "name": "Cerambycidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "BM4GZ",
+        "name": "Lamiinae",
+        "rank": "SUBFAMILY"
+      },
+      {
+        "key": "BM4HR",
+        "name": "Pogonocherini",
+        "rank": "TRIBE"
+      },
+      {
+        "key": "BJ6Q6",
+        "name": "Pogonocherus",
+        "rank": "GENUS"
+      },
+      {
+        "key": "4KVKS",
+        "name": "Pogonocherus barbarae",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 97,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; nextMatch=0",
+      "timeTaken": 10,
+      "alternatives": [
+        {
+          "usage": {
+            "key": "BRL2P",
+            "name": "Pogonocherus (Pogonocherus) barbarae Rapuzzi & Sama, 2012",
+            "canonicalName": "Pogonocherus barbarae",
+            "authorship": "Rapuzzi & Sama, 2012",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Pogonocherus",
+            "infragenericEpithet": "Pogonocherus",
+            "specificEpithet": "barbarae",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Pogonocherus</i> (<i>Pogonocherus</i>) <i>barbarae</i> Rapuzzi & Sama, 2012"
+          },
+          "acceptedUsage": {
+            "key": "4KVKS",
+            "name": "Pogonocherus barbarae Rapuzzi & Sama, 2012",
+            "canonicalName": "Pogonocherus barbarae",
+            "authorship": "Rapuzzi & Sama, 2012",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Pogonocherus",
+            "specificEpithet": "barbarae",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Pogonocherus</i> <i>barbarae</i> Rapuzzi & Sama, 2012"
+          },
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "RT",
+              "name": "Arthropoda",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "L2655",
+              "name": "Hexapoda",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "H6",
+              "name": "Insecta",
+              "rank": "CLASS"
+            },
+            {
+              "key": "C2L",
+              "name": "Coleoptera",
+              "rank": "ORDER"
+            },
+            {
+              "key": "DDHNW",
+              "name": "Polyphaga",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "KZYT4",
+              "name": "Cucujiformia",
+              "rank": "SERIES_ZOOLOGY"
+            },
+            {
+              "key": "KV5BH",
+              "name": "Chrysomeloidea",
+              "rank": "SUPERFAMILY"
+            },
+            {
+              "key": "BJ5MR",
+              "name": "Cerambycidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "BM4GZ",
+              "name": "Lamiinae",
+              "rank": "SUBFAMILY"
+            },
+            {
+              "key": "BM4HR",
+              "name": "Pogonocherini",
+              "rank": "TRIBE"
+            },
+            {
+              "key": "BJ6Q6",
+              "name": "Pogonocherus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "4KVKS",
+              "name": "Pogonocherus barbarae",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "EXACT",
+            "confidence": 97,
+            "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=0; score=114",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true,
+          "left": 398132,
+          "right": 398132
+        }
+      ],
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 10,
+        "nameParse": 0,
+        "luceneMatch": 10
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "NOT_EVALUATED",
+        "statusCode": "NE"
+      }
+    ],
+    "synonym": false,
+    "left": 398132,
+    "right": 398132
+  }
+}

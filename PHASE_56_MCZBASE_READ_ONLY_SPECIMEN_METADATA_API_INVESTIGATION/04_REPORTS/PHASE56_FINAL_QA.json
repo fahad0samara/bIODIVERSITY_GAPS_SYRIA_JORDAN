@@ -1,0 +1,93 @@
+{
+  "phase": 56,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "checks": {
+    "six_target_MCZbase_locality_calls_http_200": true,
+    "six_target_MCZbase_media_calls_http_200": true,
+    "all_six_target_records_share_locality_id_1193178": true,
+    "all_six_target_records_share_event_id_1590239": true,
+    "event_1590239_specimen_count_is_six": true,
+    "target_verbatim_date_absent": true,
+    "target_structured_verbatim_field_number_absent": true,
+    "target_structured_collector_is_agent_24172_Keith_Christianson": true,
+    "target_verbatim_collector_text_is_Christiansen": true,
+    "Keith_and_Kenneth_agent_records_kept_separate": true,
+    "all_six_target_media_counts_zero": true,
+    "georeference_explicitly_unable_to_be_located": true,
+    "coordinate_uncertainty_462859m_preserved": true,
+    "235b_codes_separated_by_taxon_event_and_agent": true,
+    "235f_date_not_transferred_to_135c": true,
+    "first_pass_wrong_internal_id_responses_quarantined": true,
+    "correct_additional_internal_ids_use_autocomplete_id_field": true,
+    "upstream_manifests_pass": true,
+    "keith_agent_search_returns_18_formicidae_records": true,
+    "kenneth_agent_search_returns_82_formicidae_records": true,
+    "all_required_event_queries_returned_data": true,
+    "no_previous_phase_modified": true,
+    "no_external_contact_sent": true,
+    "no_coordinate_or_candidate_or_priority_or_authorisation_changes": true
+  },
+  "target_media_counts": [
+    {
+      "catalog_number": "843621",
+      "source": "MCZbase public getMediaCounts",
+      "status": 200,
+      "shows": 0,
+      "ledger": 0,
+      "documents": 0
+    },
+    {
+      "catalog_number": "843622",
+      "source": "MCZbase public getMediaCounts",
+      "status": 200,
+      "shows": 0,
+      "ledger": 0,
+      "documents": 0
+    },
+    {
+      "catalog_number": "843623",
+      "source": "MCZbase public getMediaCounts",
+      "status": 200,
+      "shows": 0,
+      "ledger": 0,
+      "documents": 0
+    },
+    {
+      "catalog_number": "843624",
+      "source": "MCZbase public getMediaCounts",
+      "status": 200,
+      "shows": 0,
+      "ledger": 0,
+      "documents": 0
+    },
+    {
+      "catalog_number": "843625",
+      "source": "MCZbase public getMediaCounts",
+      "status": 200,
+      "shows": 0,
+      "ledger": 0,
+      "documents": 0
+    },
+    {
+      "catalog_number": "843626",
+      "source": "MCZbase public getMediaCounts",
+      "status": 200,
+      "shows": 0,
+      "ledger": 0,
+      "documents": 0
+    }
+  ],
+  "upstream_manifest_files_audited": 292,
+  "upstream_manifest_failures": 0,
+  "phase56_manifest_entries_expected": 314,
+  "phase56_manifest_failures_expected": 0,
+  "limitations": [
+    "The MCZbase GUID/RDF route returned a cookie challenge (HTTP 403); no RDF payload was acquired.",
+    "Generic getLocalities and getCollectingEvents methods returned Database Access; getCollectingEvents_queryExecute was publicly callable.",
+    "The 135-c collecting date remains absent. The 1700-01-01 to 2013-12-31 interval is not a usable date.",
+    "The structured collector name Keith Christianson and the verbatim spelling Christiansen do not resolve to a full historical identity. MCZbase also has a separate Kenneth A. Christiansen agent record.",
+    "The 235-b code occurs in distinct MCZ record groups and is not a unique series identifier.",
+    "The 235-c published record and 235-f MCZ record match in date/locality/collector initials but remain separate taxa and records.",
+    "A complete media-count sweep for all eleven Tetramorium records 543977-543987 was not completed; only MCZ Ent 543980 was checked in this phase."
+  ]
+}

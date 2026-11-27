@@ -1,0 +1,413 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Monomorium Syria' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 1 - 10 of 24741</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Monomorium%20Syria&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Monomorium%20Syria&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Monomorium%20Syria&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Monomorium%20Syria&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Monomorium%20Syria&page=2475'>2475</a></li>
+      <li class='next'><a href='/fts/search?query=Monomorium%20Syria&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 1 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14331958?n=292' target='_blank'>Harvard University. Museum of Comparative Zoology. Bulletin of the Museum of Comparative Zoology at Harvard College. v.60 (1916).  292</a></h3>
+        <!-- Score 14.826652526855469 -->
+        <div class='result_context' style='clear:both'><b>Monomorium</b> solomonis Linne subsp. suhopacum F. Smith var. 
+Phoenicia ^jinery. y 9 cf. — Akaba, Arabia; Petra, Palestine. 
+
+22. <b>Monomorium</b> hicolor Emery subsp. nitidiventre Emery, y 9 . — 
+Cairo, Egypt. 
+
+
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 2 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14331958?n=293' target='_blank'>Harvard University. Museum of Comparative Zoology. Bulletin of the Museum of Comparative Zoology at Harvard College. v.60 (1916).  293</a></h3>
+        <!-- Score 13.163386344909668 -->
+        <div class='result_context' style='clear:both'>. — Wady Feran and 
+Wady Gazelle, Sinai Peninsula; Petra, Palestine. 
+
+24. <b>Monomorium</b> {Holcomyrmex) dentigerum Roger. ^ . — Petra, 
+Palestine. 
+
+25. <b>Monomorium</b> {Holcomyrmex) dentigerum Roger var. haal, var. nov. 
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 3 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14753845?n=49' target='_blank'>University of Kansas. The University of Kansas science bulletin. v.52 (1980-1985).  49</a></h3>
+        <!-- Score 9.749509811401367 -->
+        <div class='result_context' style='clear:both'><b>Monomorium</b> talbotae New Species 
+
+Holotype female and allotype male. — 
+MICHIGAN: Livingston Co.; E. S. 
+
+
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 4 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:37260727?n=267' target='_blank'>Fascicule 2 (Nos 7 à 14). page 247. 267</a></h3>
+        <!-- Score 9.585967063903809 -->
+        <div class='result_context' style='clear:both'>
+Fig. 15. <b>Monomorium</b> (Xeromyrmex) monardi n. sp. Tête de face. 
+Fig. 16. <b>Monomorium</b> (Xeromyrmex) monardi n. sp. Thorax et pédoncule 
+de profil. Fig. 17. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 5 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14753959?n=96' target='_blank'>University of Kansas. The University of Kansas science bulletin. v.53 (1985-1989).  96</a></h3>
+        <!-- Score 9.545557022094727 -->
+        <div class='result_context' style='clear:both'><b>Monomorium</b> ergatogyna Wheeler 
+
+Figures 1-5, and 58-80 
+
+<b>Monomorium</b> minutum: Brues, 1903: 148 (misi- 
+dentification); Wheeler, 1910: 386 (misiden- 
+tification). 
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 6 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14753959?n=86' target='_blank'>University of Kansas. The University of Kansas science bulletin. v.53 (1985-1989).  86</a></h3>
+        <!-- Score 9.474639892578125 -->
+        <div class='result_context' style='clear:both'>Male: Antennal scape cylindrical, never sur- 
+passing occiput. 
+
+<b>Monomorium</b> (<b>Monomorium</b>) minimum 
+species group 
+
+<b>Monomorium</b> species related to AI. minututn Mayr, 
+
+Emery, 1921: 171 (in part). 
+Aionomorium minututn group, Ettershank, 1966: 
+
+83 (in part). 
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 7 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14753959?n=78' target='_blank'>University of Kansas. The University of Kansas science bulletin. v.53 (1985-1989).  78</a></h3>
+        <!-- Score 9.381261825561523 -->
+        <div class='result_context' style='clear:both'><b>Monomorium</b> mayrianum has 5 
+
+
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 8 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14753959?n=76' target='_blank'>University of Kansas. The University of Kansas science bulletin. v.53 (1985-1989).  76</a></h3>
+        <!-- Score 9.337983131408691 -->
+        <div class='result_context' style='clear:both'>General Biology 
+
+Little biological information has been 
+recorded for most species of <b>Monomorium</b> 
+
+
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 9 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14333962?n=92' target='_blank'>Harvard University. Museum of Comparative Zoology. Bulletin of the Museum of Comparative Zoology at Harvard College. v.63 (1919-1920).  92</a></h3>
+        <!-- Score 9.258415222167969 -->
+        <div class='result_context' style='clear:both'>Several workers from Kuehing (John Hewitt). 
+
+95. <b>MoNOMORiUM</b> LATiNODE Mayr. 
+
+<b>Monomorium</b> latinode Mayr, Ann. Mus. civ. Genova, 1872, 2, p. 152, ^ ; 
+Emery, ibid., 1887, ser. 2, 5, p. 459, y . 
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 10 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14753959?n=122' target='_blank'>University of Kansas. The University of Kansas science bulletin. v.53 (1985-1989).  122</a></h3>
+        <!-- Score 9.183769226074219 -->
+        <div class='result_context' style='clear:both'>Work- 
+ers of M. marjoriae may be separated from 
+workers of these other species since they 
+possess a propodeum with the basal face 
+length 2X the declivitous face length. 
+
+
+
+<b>Monomorium</b> talbotae DuBois 
+
+Figures 155-163 
+
+<b>Monomorium</b> sp.: Talbot, 1975: 245; Talbot, 
+
+1979: 88; DuBois, 1980: 626. 
+<b>Monomorium</b> talbotae DuBois, 1981a: 31-34. 
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Monomorium%20Syria&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Monomorium%20Syria&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Monomorium%20Syria&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Monomorium%20Syria&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Monomorium%20Syria&page=2475'>2475</a></li>
+      <li class='next'><a href='/fts/search?query=Monomorium%20Syria&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

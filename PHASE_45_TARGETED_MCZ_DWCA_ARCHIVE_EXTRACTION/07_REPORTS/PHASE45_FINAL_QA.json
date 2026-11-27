@@ -1,0 +1,23 @@
+{
+  "phase": 45,
+  "execution_utc": "2026-11-26T12:37:39.154610+00:00",
+  "status": "BLOCKED_EXTERNAL_SOURCE_ACCESS",
+  "target_records": 6,
+  "GBIF_live_occurrence_records_retrieved": 6,
+  "GBIF_records_with_media": 0,
+  "iDigBio_search_hits": 0,
+  "iDigBio_API_response": "HTTP_410_GONE for all six exact record searches",
+  "MCZ_IPT_EML": "CONNECT_TIMEOUT",
+  "MCZ_IPT_DWCA_archive_HEAD": "CONNECT_TIMEOUT",
+  "DWCA_archive_downloaded": false,
+  "DWCA_tables_extracted": 0,
+  "original_label_images_acquired": 0,
+  "Phase44_manifest_entries": 11,
+  "Phase44_manifest_verified": 11,
+  "Phase44_manifest_failures": 0,
+  "coordinates_changed": 0,
+  "candidate_links_changed": 0,
+  "priority_changes": 0,
+  "field_authorizations": 0,
+  "interpretation": "Live GBIF records were confirmed, but MCZ IPT host could not be reached from the user's device. HTTP 410 from legacy iDigBio endpoint is not proof that source records or images are absent."
+}

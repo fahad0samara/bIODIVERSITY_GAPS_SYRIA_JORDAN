@@ -1,0 +1,218 @@
+{
+  "name": "Varanus griseus",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Varanus+griseus&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:38:04.553803+00:00",
+  "response": {
+    "usage": {
+      "key": "9628941",
+      "name": "Varanus griseus (Daudin, 1803)",
+      "canonicalName": "Varanus griseus",
+      "authorship": "(Daudin, 1803)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Varanus",
+      "specificEpithet": "griseus",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Varanus</i> <i>griseus</i> (Daudin, 1803)"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "44",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "11592253",
+        "name": "Squamata",
+        "rank": "CLASS"
+      },
+      {
+        "key": "5023",
+        "name": "Varanidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "2470872",
+        "name": "Varanus",
+        "rank": "GENUS"
+      },
+      {
+        "key": "9628941",
+        "name": "Varanus griseus",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; nextMatch=5",
+      "timeTaken": 3,
+      "alternatives": [
+        {
+          "usage": {
+            "key": "9106026",
+            "name": "Varanus tristis Schlegel, 1839",
+            "canonicalName": "Varanus tristis",
+            "authorship": "Schlegel, 1839",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Varanus",
+            "specificEpithet": "tristis",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Varanus</i> <i>tristis</i> Schlegel, 1839"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "5023",
+              "name": "Varanidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2470872",
+              "name": "Varanus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "9106026",
+              "name": "Varanus tristis",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 10,
+            "note": "Similarity: name=5; authorship=0; classification=-2; rank=6; status=1; score=10",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "LEAST_CONCERN",
+              "statusCode": "LC",
+              "sourceId": "83779050"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "8482091",
+            "name": "Varanus priscus (Owen, 1859)",
+            "canonicalName": "Varanus priscus",
+            "authorship": "(Owen, 1859)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Varanus",
+            "specificEpithet": "priscus",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Varanus</i> <i>priscus</i> (Owen, 1859)"
+          },
+          "acceptedUsage": {
+            "key": "4820704",
+            "name": "Megalania prisca (Owen, 1859)",
+            "canonicalName": "Megalania prisca",
+            "authorship": "(Owen, 1859)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Megalania",
+            "specificEpithet": "prisca",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Megalania</i> <i>prisca</i> (Owen, 1859)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11592253",
+              "name": "Squamata",
+              "rank": "CLASS"
+            },
+            {
+              "key": "5023",
+              "name": "Varanidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2470872",
+              "name": "Varanus",
+              "rank": "GENUS"
+            },
+            {
+              "key": "4820704",
+              "name": "Megalania prisca",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 9,
+            "note": "Similarity: name=5; authorship=0; classification=-2; rank=6; status=0; score=9",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true
+        }
+      ],
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 3,
+        "nameParse": 0,
+        "luceneMatch": 3
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "LEAST_CONCERN",
+        "statusCode": "LC",
+        "sourceId": "62252"
+      }
+    ],
+    "synonym": false
+  }
+}

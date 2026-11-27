@@ -1,0 +1,311 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/4988754660",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:15.193749+00:00",
+  "data": {
+    "key": 4988754660,
+    "datasetKey": "c6a2ecf7-f9d2-4443-91b6-199f00aa01a2",
+    "publishingOrgKey": "a8144f37-5ff7-4137-9400-94b5b2ea4ec4",
+    "networkKeys": [
+      "17abcf75-2f1e-46dd-bf75-a5b21dd02655",
+      "379a0de5-f377-4661-9a30-33dd844e7b9a"
+    ],
+    "installationKey": "f54ed5ce-9755-46c8-b6e7-67bc3a46ed5b",
+    "hostingOrganizationKey": "a8144f37-5ff7-4137-9400-94b5b2ea4ec4",
+    "publishingCountry": "NO",
+    "protocol": "EML",
+    "lastCrawled": "2026-11-25T12:06:59.758+00:00",
+    "lastParsed": "2026-11-25T12:07:39.446+00:00",
+    "crawlId": 2496,
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/publisher": "NTNU University Museum",
+          "http://purl.org/dc/terms/identifier": "https://natron.vm.ntnu.no/DataDocumentation/Collection/Fugl__systematisk_samling/Etiopiske/4729.JPG",
+          "http://purl.org/dc/terms/title": "Neophron percnopterus (Åtselgribb)",
+          "http://purl.org/dc/terms/creator": "NTNU University Museum / Per Gätzschmann",
+          "http://rs.tdwg.org/dwc/terms/datasetID": "61edc433-4e4b-4ed1-9a86-dd408e783a99",
+          "http://purl.org/dc/terms/license": "CC-BY 4.0",
+          "http://purl.org/dc/terms/type": "StillImage",
+          "http://purl.org/dc/terms/contributor": "NTNU University Museum"
+        },
+        {
+          "http://purl.org/dc/terms/publisher": "NTNU University Museum",
+          "http://purl.org/dc/terms/identifier": "https://natron.vm.ntnu.no/DataDocumentation/Collection/Fugl__systematisk_samling/Etiopiske/4729.jpg",
+          "http://purl.org/dc/terms/title": "Neophron percnopterus",
+          "http://purl.org/dc/terms/creator": "NTNU University Museum / Frengen, Otto",
+          "http://rs.tdwg.org/dwc/terms/datasetID": "61edc433-4e4b-4ed1-9a86-dd408e783a99",
+          "http://purl.org/dc/terms/license": "CC-BY 4.0",
+          "http://purl.org/dc/terms/type": "StillImage",
+          "http://purl.org/dc/terms/contributor": "NTNU University Museum"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "individualCount": 1,
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "73W3F",
+          "name": "Neophron percnopterus (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Neophron",
+          "specificEpithet": "percnopterus",
+          "formattedName": "<i>Neophron</i> <i>percnopterus</i> (Linnaeus, 1758)"
+        },
+        "acceptedUsage": {
+          "key": "73W3F",
+          "name": "Neophron percnopterus (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Neophron",
+          "specificEpithet": "percnopterus",
+          "formattedName": "<i>Neophron</i> <i>percnopterus</i> (Linnaeus, 1758)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CH2",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "8V4V3",
+            "name": "Vertebrata",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "8V4V5",
+            "name": "Gnathostomata",
+            "rank": "INFRAPHYLUM"
+          },
+          {
+            "key": "8VVWB",
+            "name": "Osteichthyes",
+            "rank": "PARVPHYLUM"
+          },
+          {
+            "key": "9CK8W",
+            "name": "Tetrapoda",
+            "rank": "MEGACLASS"
+          },
+          {
+            "key": "V2",
+            "name": "Aves",
+            "rank": "CLASS"
+          },
+          {
+            "key": "MB",
+            "name": "Accipitriformes",
+            "rank": "ORDER"
+          },
+          {
+            "key": "5W6",
+            "name": "Accipitridae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "63DM6",
+            "name": "Neophron",
+            "rank": "GENUS"
+          },
+          {
+            "key": "73W3F",
+            "name": "Neophron percnopterus",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "EN",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2480696",
+          "name": "Neophron percnopterus (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Neophron",
+          "specificEpithet": "percnopterus",
+          "formattedName": "<i>Neophron</i> <i>percnopterus</i> (Linnaeus, 1758)"
+        },
+        "acceptedUsage": {
+          "key": "2480696",
+          "name": "Neophron percnopterus (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Neophron",
+          "specificEpithet": "percnopterus",
+          "formattedName": "<i>Neophron</i> <i>percnopterus</i> (Linnaeus, 1758)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "44",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "212",
+            "name": "Aves",
+            "rank": "CLASS"
+          },
+          {
+            "key": "7191147",
+            "name": "Accipitriformes",
+            "rank": "ORDER"
+          },
+          {
+            "key": "2877",
+            "name": "Accipitridae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2480695",
+            "name": "Neophron",
+            "rank": "GENUS"
+          },
+          {
+            "key": "2480696",
+            "name": "Neophron percnopterus",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "EN",
+        "issues": []
+      }
+    },
+    "taxonKey": 2480696,
+    "kingdomKey": 1,
+    "phylumKey": 44,
+    "classKey": 212,
+    "orderKey": 7191147,
+    "familyKey": 2877,
+    "genusKey": 2480695,
+    "speciesKey": 2480696,
+    "acceptedTaxonKey": 2480696,
+    "scientificName": "Neophron percnopterus (Linnaeus, 1758)",
+    "scientificNameAuthorship": "(Linnaeus, 1758)",
+    "acceptedScientificName": "Neophron percnopterus (Linnaeus, 1758)",
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "order": "Accipitriformes",
+    "family": "Accipitridae",
+    "genus": "Neophron",
+    "species": "Neophron percnopterus",
+    "genericName": "Neophron",
+    "specificEpithet": "percnopterus",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "EN",
+    "decimalLatitude": 34.999992,
+    "decimalLongitude": 37.999992,
+    "coordinateUncertaintyInMeters": 100000.0,
+    "continent": "ASIA",
+    "stateProvince": "Hamah",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.8_1",
+        "name": "Hamah"
+      },
+      "level2": {
+        "gid": "SYR.8.5_1",
+        "name": "Salamiyah"
+      }
+    },
+    "distanceFromCentroidInMeters": 1.149367598648968,
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "INSTITUTION_MATCH_FUZZY",
+      "COLLECTION_MATCH_FUZZY"
+    ],
+    "modified": "2023-03-10T09:56:49.935+00:00",
+    "lastInterpreted": "2026-11-25T12:07:39.446+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "organismQuantityType": "individualCount",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "urn:uuid:0ce3f444-1c90-44b6-8c08-00d60dbd9e38"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "title": "Neophron percnopterus (Åtselgribb)",
+        "creator": "NTNU University Museum / Per Gätzschmann",
+        "contributor": "NTNU University Museum",
+        "publisher": "NTNU University Museum",
+        "license": "http://creativecommons.org/licenses/by/4.0/",
+        "identifier": "https://natron.vm.ntnu.no/DataDocumentation/Collection/Fugl__systematisk_samling/Etiopiske/4729.JPG"
+      },
+      {
+        "type": "StillImage",
+        "title": "Neophron percnopterus",
+        "creator": "NTNU University Museum / Frengen, Otto",
+        "contributor": "NTNU University Museum",
+        "publisher": "NTNU University Museum",
+        "license": "http://creativecommons.org/licenses/by/4.0/",
+        "identifier": "https://natron.vm.ntnu.no/DataDocumentation/Collection/Fugl__systematisk_samling/Etiopiske/4729.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "aa1e5367-c95e-493f-88cc-a34ccfbf4b36",
+    "collectionKey": "33014c06-52c9-4111-aab7-37fd305db838",
+    "isInCluster": false,
+    "datasetID": "61edc433-4e4b-4ed1-9a86-dd408e783a99",
+    "datasetName": "Utenlandsk samling",
+    "identifiedBy": "Thingstad, Per Gustav",
+    "preparations": "Montert",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Aves",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "urn:uuid:0ce3f444-1c90-44b6-8c08-00d60dbd9e38",
+    "eventID": "urn:uuid:ae5648f8-d95d-4d94-a0e9-a07f898a3935",
+    "http://unknown.org/crawl_attempt": "2496",
+    "locality": "Syria",
+    "county": "Salamiyah",
+    "fieldNumber": "locality: Syria | cartographicCoordinates: 37SDU0874673499",
+    "collectionCode": "BI",
+    "gbifID": "4988754660",
+    "occurrenceID": "urn:uuid:0ce3f444-1c90-44b6-8c08-00d60dbd9e38",
+    "catalogNumber": "BIRD-DRY-4729",
+    "institutionCode": "NTNU-VM",
+    "previousIdentifications": "Neophron percnopterus (Ådselgribb)",
+    "occurrenceRemarks": "Lok.: Syria. Skap:21. Mag.:B Udatert. Ådselgribb (Ådselfugl)",
+    "accessRights": "CC-BY 4.0",
+    "collectionID": "05697fb0-bbe6-4f13-b2ac-a00732a66abd"
+  }
+}

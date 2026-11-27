@@ -1,0 +1,3 @@
+agent_id,mczbase_name,aka,collection_scope,formicidae_records_in_query,linked_target_135c,other_relevant_records,identity_relation
+24172,Keith Christianson,[none recorded],Mala (50); Ent (19),18,True,Monomorium 235-b (3); Monomorium 235-f (1); other 1952-1953 Levant Monomorium series,SEPARATE_MCZBASE_AGENT_RECORD; EQUIVALENCE_TO_KENNETH_UNRESOLVED
+53750,Kenneth A. Christiansen,Dr Kenneth Christiansen,Mala (4); Ent (130); Ich (1); IZ (40),82,False,Tetramorium caespitum event at Bahr Ataibe (11 records); Lasius records/localities consistent with Wilson 1955,SEPARATE_MCZBASE_AGENT_RECORD; EQUIVALENCE_TO_KEITH_UNRESOLVED

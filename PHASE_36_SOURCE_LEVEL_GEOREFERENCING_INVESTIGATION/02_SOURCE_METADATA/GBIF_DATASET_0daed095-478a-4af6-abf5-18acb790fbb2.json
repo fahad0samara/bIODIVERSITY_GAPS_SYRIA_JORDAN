@@ -1,0 +1,501 @@
+{
+  "url": "https://api.gbif.org/v1/dataset/0daed095-478a-4af6-abf5-18acb790fbb2",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:33.100648+00:00",
+  "data": {
+    "key": "0daed095-478a-4af6-abf5-18acb790fbb2",
+    "installationKey": "a957a663-2f17-415f-b1c8-5cf6398df8ed",
+    "publishingOrganizationKey": "8edbbde0-055e-11d8-b850-b8a03c50a862",
+    "doi": "10.15468/uwudf9",
+    "version": "35.107",
+    "external": false,
+    "numConstituents": 0,
+    "type": "OCCURRENCE",
+    "subtype": "SPECIMEN",
+    "title": "MVZ Mammal Collection (Arctos)",
+    "description": "<p>The MVZ mammal collection is the fourth largest in the United States and the second largest such collection associated with a U.S. academic institution. It contains over 228,000 skin, skull, skeleton and fluid-preserved specimens. Over 33,700 are also represented by frozen or fluid preserved tissues. The collection includes 364 type specimens, making it the fourth largest collection of such specimens in the US. Karyotype (chromosome) preparations are available for ca. 4,000 rodent specimens. These consist of slides of chromosome preparations and, in some cases, black and white photos and/or 35 mm negatives of chromosome spreads. The mammal collection also houses large series of lab-raised specimens from research by Francis B. Sumner, Richard D. Sage, and William Z. Lidicker.</p>",
+    "language": "eng",
+    "homepage": "http://mvz.berkeley.edu/Mammal_Collection.html",
+    "citation": {
+      "text": "Conroy C (2026). MVZ Mammal Collection (Arctos). Version 35.107. Museum of Vertebrate Zoology. Occurrence dataset https://doi.org/10.15468/uwudf9 accessed via GBIF.org on 2026-11-26.",
+      "citationProvidedBySource": false
+    },
+    "contactsCitation": [
+      {
+        "key": 7661411,
+        "abbreviatedName": "Conroy C",
+        "firstName": "Chris",
+        "lastName": "Conroy",
+        "roles": [
+          "METADATA_AUTHOR",
+          "ORIGINATOR"
+        ],
+        "userId": []
+      }
+    ],
+    "lockedForAutoUpdate": false,
+    "createdBy": "registry-migration.gbif.org",
+    "modifiedBy": "crawler.gbif.org",
+    "created": "2013-04-13T01:32:29.000+00:00",
+    "modified": "2026-10-28T07:08:55.333+00:00",
+    "contacts": [
+      {
+        "key": 7661411,
+        "type": "ORIGINATOR",
+        "primary": true,
+        "userId": [],
+        "firstName": "Chris",
+        "lastName": "Conroy",
+        "position": [
+          "Staff Curator of Mammals"
+        ],
+        "email": [
+          "ondatra@berkeley.edu"
+        ],
+        "phone": [
+          "(510) 643-7709"
+        ],
+        "homepage": [
+          "http://mvz.berkeley.edu"
+        ],
+        "organization": "Museum of Vertebrate Zoology, UC Berkeley",
+        "address": [
+          "3101 Valley Life Science Building"
+        ],
+        "city": "Berkeley",
+        "province": "CA",
+        "country": "US",
+        "postalCode": "94720-3160",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-10-28T07:08:55.294+00:00",
+        "modified": "2026-10-28T07:08:55.294+00:00"
+      },
+      {
+        "key": 7661412,
+        "type": "METADATA_AUTHOR",
+        "primary": true,
+        "userId": [],
+        "firstName": "Chris",
+        "lastName": "Conroy",
+        "position": [
+          "Staff Curator of Mammals"
+        ],
+        "email": [
+          "ondatra@berkeley.edu"
+        ],
+        "phone": [
+          "(510) 643-7709"
+        ],
+        "homepage": [
+          "http://mvz.berkeley.edu"
+        ],
+        "organization": "Museum of Vertebrate Zoology, UC Berkeley",
+        "address": [
+          "3101 Valley Life Science Building"
+        ],
+        "city": "Berkeley",
+        "province": "CA",
+        "country": "US",
+        "postalCode": "94720-3160",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-10-28T07:08:55.298+00:00",
+        "modified": "2026-10-28T07:08:55.298+00:00"
+      },
+      {
+        "key": 7661413,
+        "type": "PROGRAMMER",
+        "primary": false,
+        "userId": [],
+        "firstName": "David",
+        "lastName": "Bloom",
+        "position": [
+          "VertNet Coordinator"
+        ],
+        "email": [
+          "dbloom@vertnet.org"
+        ],
+        "phone": [],
+        "homepage": [],
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-10-28T07:08:55.299+00:00",
+        "modified": "2026-10-28T07:08:55.299+00:00"
+      },
+      {
+        "key": 7661414,
+        "type": "PROGRAMMER",
+        "primary": false,
+        "userId": [],
+        "firstName": "Dusty",
+        "lastName": "McDonald",
+        "position": [
+          "Arctos Database Programmer"
+        ],
+        "email": [
+          "dustymc@gmail.com"
+        ],
+        "phone": [],
+        "homepage": [
+          "http://arctos.database.museum"
+        ],
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-10-28T07:08:55.301+00:00",
+        "modified": "2026-10-28T07:08:55.301+00:00"
+      },
+      {
+        "key": 7661415,
+        "type": "POINT_OF_CONTACT",
+        "primary": false,
+        "userId": [],
+        "firstName": "Eileen",
+        "lastName": "Lacey",
+        "position": [
+          "Faculty Curator of Mammals"
+        ],
+        "email": [
+          "ealacey@berkeley.edu"
+        ],
+        "phone": [
+          "(510) 643-0284"
+        ],
+        "homepage": [
+          "http://mvz.berkeley.edu"
+        ],
+        "organization": "Museum of Vertebrate Zoology at UC Berkeley",
+        "address": [
+          "3101 Valley Life Sciences Building"
+        ],
+        "city": "Berkeley",
+        "province": "CA",
+        "country": "US",
+        "postalCode": "94720-3160",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-10-28T07:08:55.302+00:00",
+        "modified": "2026-10-28T07:08:55.302+00:00"
+      },
+      {
+        "key": 7661416,
+        "type": "POINT_OF_CONTACT",
+        "primary": false,
+        "userId": [],
+        "firstName": "James",
+        "lastName": "Patton",
+        "position": [
+          "Emeritus Faculty Curator of Mammals"
+        ],
+        "email": [
+          "patton@berkeley.edu"
+        ],
+        "phone": [
+          "(510) 643-7712"
+        ],
+        "homepage": [
+          "http://mvz.berkeley.edu"
+        ],
+        "organization": "Museum of Vertebrate Zoology at UC Berkeley",
+        "address": [
+          "3101 Valley Life Sciences Building"
+        ],
+        "city": "Berkeley",
+        "province": "CA",
+        "country": "US",
+        "postalCode": "94720-3160",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-10-28T07:08:55.304+00:00",
+        "modified": "2026-10-28T07:08:55.304+00:00"
+      },
+      {
+        "key": 7661417,
+        "type": "POINT_OF_CONTACT",
+        "primary": false,
+        "userId": [],
+        "firstName": "Michael",
+        "lastName": "Nachman",
+        "position": [
+          "Director and Faculty Curator of Mammals"
+        ],
+        "email": [
+          "mnachman@berkeley.edu"
+        ],
+        "phone": [
+          "(510) 642-1792"
+        ],
+        "homepage": [],
+        "organization": "Museum of Vertebrate Zoology, UC Berkeley",
+        "address": [
+          "3101 Valley Life Sciences Building"
+        ],
+        "city": "Berkeley",
+        "province": "CA",
+        "country": "US",
+        "postalCode": "94720-3160",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-10-28T07:08:55.305+00:00",
+        "modified": "2026-10-28T07:08:55.305+00:00"
+      },
+      {
+        "key": 7661418,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": true,
+        "userId": [],
+        "firstName": "Chris",
+        "lastName": "Conroy",
+        "position": [
+          "Staff Curator of Mammals"
+        ],
+        "email": [
+          "ondatra@berkeley.edu"
+        ],
+        "phone": [
+          "(510) 643-7709"
+        ],
+        "homepage": [
+          "http://mvz.berkeley.edu"
+        ],
+        "organization": "Museum of Vertebrate Zoology, UC Berkeley",
+        "address": [
+          "3101 Valley Life Science Building"
+        ],
+        "city": "Berkeley",
+        "province": "CA",
+        "country": "US",
+        "postalCode": "94720-3160",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-10-28T07:08:55.306+00:00",
+        "modified": "2026-10-28T07:08:55.306+00:00"
+      }
+    ],
+    "endpoints": [
+      {
+        "key": 1334941,
+        "type": "DWC_ARCHIVE",
+        "url": "https://ipt.vertnet.org/archive.do?r=mvz_mammal",
+        "createdBy": "8edbbde0-055e-11d8-b850-b8a03c50a862",
+        "modifiedBy": "8edbbde0-055e-11d8-b850-b8a03c50a862",
+        "created": "2026-10-28T00:33:43.660+00:00",
+        "modified": "2026-10-28T00:33:43.660+00:00",
+        "machineTags": []
+      },
+      {
+        "key": 1334940,
+        "type": "EML",
+        "url": "https://ipt.vertnet.org/eml.do?r=mvz_mammal",
+        "createdBy": "8edbbde0-055e-11d8-b850-b8a03c50a862",
+        "modifiedBy": "8edbbde0-055e-11d8-b850-b8a03c50a862",
+        "created": "2026-10-28T00:33:43.546+00:00",
+        "modified": "2026-10-28T00:33:43.546+00:00",
+        "machineTags": []
+      }
+    ],
+    "machineTags": [
+      {
+        "key": 33709436,
+        "namespace": "crawler.gbif.org",
+        "name": "crawl_attempt",
+        "value": "547",
+        "createdBy": "crawler.gbif.org",
+        "created": "2026-11-25T23:54:09.312+00:00"
+      },
+      {
+        "key": 33129508,
+        "namespace": "pipelines.gbif.org",
+        "name": "allowCoordinatesFlipping",
+        "value": "true",
+        "createdBy": "MattBlissett",
+        "created": "2026-10-08T14:14:51.248+00:00"
+      }
+    ],
+    "tags": [],
+    "identifiers": [
+      {
+        "key": 363464,
+        "type": "URL",
+        "identifier": "https://ipt.vertnet.org/resource?r=mvz_mammal",
+        "createdBy": "crawler.gbif.org",
+        "created": "2024-04-09T18:26:26.112+00:00",
+        "primary": false
+      },
+      {
+        "key": 98577,
+        "type": "URL",
+        "identifier": "http://ipt.vertnet.org:8080/ipt/resource?r=mvz_mammal",
+        "createdBy": "crawler.gbif.org",
+        "created": "2017-04-05T01:31:38.488+00:00",
+        "primary": false
+      },
+      {
+        "key": 23911,
+        "type": "URL",
+        "identifier": "http://ipt.vertnet.org:8080/ipt/resource.do?r=mvz_mammal",
+        "createdBy": "crawler.gbif.org",
+        "created": "2015-02-20T04:59:06.111+00:00",
+        "primary": false
+      },
+      {
+        "key": 23910,
+        "type": "UUID",
+        "identifier": "0daed095-478a-4af6-abf5-18acb790fbb2",
+        "createdBy": "crawler.gbif.org",
+        "created": "2015-02-20T04:59:06.109+00:00",
+        "primary": false
+      },
+      {
+        "key": 13234,
+        "type": "GBIF_PORTAL",
+        "identifier": "14802",
+        "createdBy": "registry-migration.gbif.org",
+        "created": "2013-04-16T08:25:40.000+00:00",
+        "primary": false
+      }
+    ],
+    "comments": [
+      {
+        "key": 28636,
+        "content": "Auto-deletion of stale records: 2331 occurrence(s) flagged for deletion. 169 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-09-23T23:56:00.137+00:00",
+        "modified": "2019-09-23T23:56:00.137+00:00"
+      },
+      {
+        "key": 27705,
+        "content": "Auto-deletion of stale records: 1 occurrence(s) flagged for deletion. 160 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-07-06T23:49:57.262+00:00",
+        "modified": "2019-07-06T23:49:57.262+00:00"
+      },
+      {
+        "key": 26642,
+        "content": "Auto-deletion of stale records: 1 occurrence(s) flagged for deletion. 142 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-04-10T09:32:14.151+00:00",
+        "modified": "2019-04-10T09:32:14.151+00:00"
+      },
+      {
+        "key": 24524,
+        "content": "Auto-deletion of stale records: 1712 occurrence(s) flagged for deletion. 137 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-02-28T23:54:57.176+00:00",
+        "modified": "2019-02-28T23:54:57.176+00:00"
+      },
+      {
+        "key": 23918,
+        "content": "Auto-deletion of stale records: 1701 occurrence(s) flagged for deletion. 132 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-01-30T00:43:53.148+00:00",
+        "modified": "2019-01-30T00:43:53.148+00:00"
+      },
+      {
+        "key": 22165,
+        "content": "Auto-deletion of stale records: 19024 occurrence(s) flagged for deletion. 126 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2018-12-30T23:52:32.674+00:00",
+        "modified": "2018-12-30T23:52:32.674+00:00"
+      },
+      {
+        "key": 15238,
+        "content": "Auto-deletion of stale records: 2 occurrence(s) flagged for deletion. 69 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2017-09-07T07:42:16.588+00:00",
+        "modified": "2017-09-07T07:42:16.588+00:00"
+      },
+      {
+        "key": 5711,
+        "content": "Import script set license to CC0_1_0",
+        "createdBy": "License Import script",
+        "modifiedBy": "License Import script",
+        "created": "2016-08-18T12:36:25.225+00:00",
+        "modified": "2016-08-18T12:36:25.225+00:00"
+      }
+    ],
+    "bibliographicCitations": [],
+    "curatorialUnits": [],
+    "taxonomicCoverages": [
+      {
+        "description": "The MVZ mammal collection is taxonomically synoptic. It includes representatives of 25 of the 26 currently recognized orders of mammals, nearly 60% of mammalian families, and more than 50% of mammalian genera. Rodents and bats are especially well-represented, with large series of individuals for multiple taxa.",
+        "coverages": [
+          {
+            "scientificName": "Mammalia",
+            "rank": {
+              "verbatim": "class",
+              "interpreted": "CLASS"
+            }
+          }
+        ]
+      }
+    ],
+    "geographicCoverages": [
+      {
+        "description": "The MVZ mammal collection is global, with an emphasis on western North America and specifically the continental US, Alaska, western Canada, and northwestern Mexico. Also present are large and significant collections from Central America, South America, Southeast Asia, and Australasia.",
+        "boundingBox": {
+          "minLatitude": -90.0,
+          "maxLatitude": 90.0,
+          "minLongitude": -180.0,
+          "maxLongitude": 180.0,
+          "globalCoverage": true
+        }
+      }
+    ],
+    "temporalCoverages": [
+      {
+        "@type": "verbatim",
+        "period": "1858 to present",
+        "type": "LIVING_TIME_PERIOD"
+      }
+    ],
+    "keywordCollections": [
+      {
+        "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml",
+        "keywords": [
+          "Occurrence"
+        ]
+      },
+      {
+        "thesaurus": "GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml",
+        "keywords": [
+          "Specimen"
+        ]
+      },
+      {
+        "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml",
+        "keywords": [
+          "Occurrence"
+        ]
+      }
+    ],
+    "countryCoverage": [],
+    "collections": [],
+    "dataDescriptions": [],
+    "dataLanguage": "eng",
+    "additionalInfo": "http://vertnet.org/resources/norms.html",
+    "pubDate": "2026-10-28T00:00:00.000+00:00",
+    "maintenanceUpdateFrequency": "UNKOWN",
+    "maintenanceDescription": "",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "dwca": {
+      "coreType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+      "extensions": [
+        "http://rs.tdwg.org/ac/terms/Multimedia"
+      ],
+      "modified": "2026-10-28T07:08:55.223+00:00"
+    },
+    "approximateCounts": {
+      "occurrenceCount": 246764
+    }
+  }
+}

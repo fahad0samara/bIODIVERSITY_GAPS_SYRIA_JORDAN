@@ -1,0 +1,58 @@
+{
+  "created_utc": "2026-11-26T06:42:04.093531+00:00",
+  "record_total": 78047,
+  "hexagons": 2289,
+  "hex_record_total": 78047,
+  "uncertainty_missing": 65879,
+  "event_year_missing": 22108,
+  "protocol_missing": 77058,
+  "maps_verified": [
+    "SYRIA_COORDINATE_UNCERTAINTY_METADATA_COMPLETENESS.png",
+    "SYRIA_EVENT_YEAR_METADATA_COMPLETENESS.png",
+    "SYRIA_RECENT_GBIF_RECORD_SHARE.png"
+  ],
+  "prior_phase_integrity": [
+    {
+      "phase": "PHASE_02_GBIF_SYRIA_VALIDATION",
+      "manifest_files": 29,
+      "issues": []
+    },
+    {
+      "phase": "PHASE_03_SYRIA_RECORD_PROFILE",
+      "manifest_files": 24,
+      "issues": []
+    },
+    {
+      "phase": "PHASE_05_SOURCE_BIAS_STRATIFICATION",
+      "manifest_files": 6,
+      "issues": []
+    },
+    {
+      "phase": "PHASE_06_ACCESSIBILITY_ENVIRONMENT",
+      "manifest_files": 22,
+      "issues": []
+    },
+    {
+      "phase": "PHASE_07_LANDCOVER_TERRAIN",
+      "manifest_files": 29,
+      "issues": []
+    },
+    {
+      "phase": "PHASE_08_SPATIAL_BIAS_MODELLING",
+      "manifest_files": 11,
+      "issues": []
+    },
+    {
+      "phase": "PHASE_09_SOURCE_AND_SPATIAL_EFFECTS",
+      "manifest_files": 12,
+      "issues": []
+    },
+    {
+      "phase": "PHASE_10_ENVIRONMENTAL_REPRESENTATION_GAPS",
+      "manifest_files": 15,
+      "issues": []
+    }
+  ],
+  "prior_phases_intact": true,
+  "overall": "PASS"
+}

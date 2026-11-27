@@ -1,0 +1,313 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/6480498406",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:38.262582+00:00",
+  "data": {
+    "key": 6480498406,
+    "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+    "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "datasetCategory": [
+      "CitizenScience"
+    ],
+    "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+    "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "publishingCountry": "US",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-19T00:42:59.795+00:00",
+    "lastParsed": "2026-11-19T20:41:52.032+00:00",
+    "crawlId": 615,
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/484459045/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/484459045",
+          "http://purl.org/dc/terms/rightsHolder": "Neil Dursley",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "484459045",
+          "http://purl.org/dc/terms/creator": "Neil Dursley",
+          "http://purl.org/dc/terms/created": "2025-04-09T07:51:30Z",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "DBTY",
+          "name": "Anacridium aegyptium (Linnaeus, 1764)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1764)",
+          "genericName": "Anacridium",
+          "specificEpithet": "aegyptium",
+          "formattedName": "<i>Anacridium</i> <i>aegyptium</i> (Linnaeus, 1764)"
+        },
+        "acceptedUsage": {
+          "key": "DBTY",
+          "name": "Anacridium aegyptium (Linnaeus, 1764)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1764)",
+          "genericName": "Anacridium",
+          "specificEpithet": "aegyptium",
+          "formattedName": "<i>Anacridium</i> <i>aegyptium</i> (Linnaeus, 1764)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "CJBKK",
+            "name": "Orthoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "8NKFL",
+            "name": "Caelifera",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "8NKFS",
+            "name": "Acrididea",
+            "rank": "INFRAORDER"
+          },
+          {
+            "key": "8NKG2",
+            "name": "Acridoidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "8NKGT",
+            "name": "Acrididae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "8NKTT",
+            "name": "Cyrtacanthacridinae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "8PS3M",
+            "name": "Cyrtacanthacridini",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "8NM2C",
+            "name": "Anacridium",
+            "rank": "GENUS"
+          },
+          {
+            "key": "DBTY",
+            "name": "Anacridium aegyptium",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "1702101",
+          "name": "Anacridium aegyptium (Linnaeus, 1764)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1764)",
+          "genericName": "Anacridium",
+          "specificEpithet": "aegyptium",
+          "formattedName": "<i>Anacridium</i> <i>aegyptium</i> (Linnaeus, 1764)"
+        },
+        "acceptedUsage": {
+          "key": "1702101",
+          "name": "Anacridium aegyptium (Linnaeus, 1764)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1764)",
+          "genericName": "Anacridium",
+          "specificEpithet": "aegyptium",
+          "formattedName": "<i>Anacridium</i> <i>aegyptium</i> (Linnaeus, 1764)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1458",
+            "name": "Orthoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "9394",
+            "name": "Acrididae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "1702100",
+            "name": "Anacridium",
+            "rank": "GENUS"
+          },
+          {
+            "key": "1702101",
+            "name": "Anacridium aegyptium",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 1702101,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 1458,
+    "familyKey": 9394,
+    "genusKey": 1702100,
+    "speciesKey": 1702101,
+    "acceptedTaxonKey": 1702101,
+    "scientificName": "Anacridium aegyptium (Linnaeus, 1764)",
+    "scientificNameAuthorship": "(Linnaeus, 1764)",
+    "acceptedScientificName": "Anacridium aegyptium (Linnaeus, 1764)",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Orthoptera",
+    "family": "Acrididae",
+    "genus": "Anacridium",
+    "species": "Anacridium aegyptium",
+    "genericName": "Anacridium",
+    "specificEpithet": "aegyptium",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "2025-04-09T08:01:44",
+    "decimalLatitude": 33.51522,
+    "decimalLongitude": 36.278947,
+    "coordinateUncertaintyInMeters": 4557.0,
+    "continent": "ASIA",
+    "stateProvince": "Rif Dimashq",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "year": 2025,
+    "month": 4,
+    "day": 9,
+    "eventDate": "2025-04-09T10:51:30",
+    "startDayOfYear": 99,
+    "endDayOfYear": 99,
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_ID_NOT_FOUND"
+    ],
+    "modified": "2026-08-03T13:18:54.000+00:00",
+    "lastInterpreted": "2026-11-19T20:41:52.032+00:00",
+    "references": "https://www.inaturalist.org/observations/269418843",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "269418843"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/484459045",
+        "created": "2025-04-09T07:51:30.000+00:00",
+        "creator": "Neil Dursley",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Neil Dursley",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/484459045/original.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetName": "iNaturalist research-grade observations",
+    "recordedBy": "Neil Dursley",
+    "identifiedBy": "Neil Dursley",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "rightsHolder": "Neil Dursley",
+    "identifier": "269418843",
+    "http://unknown.org/nick": "nedursley",
+    "verbatimEventDate": "2025-04-09 10:51:30+03:00",
+    "http://unknown.org/crawl_attempt": "616",
+    "http://unknown.org/status": "not_reviewed",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Observations",
+    "verbatimLocality": "AlMahdi Ibn Barakeh Street, Damascus, Damascus, SY",
+    "gbifID": "6480498406",
+    "occurrenceID": "https://www.inaturalist.org/observations/269418843",
+    "taxonID": "132892",
+    "http://unknown.org/captive_cultivated": "wild",
+    "catalogNumber": "269418843",
+    "institutionCode": "iNaturalist",
+    "eventTime": "10:51:30+03:00",
+    "identificationID": "610703745"
+  }
+}

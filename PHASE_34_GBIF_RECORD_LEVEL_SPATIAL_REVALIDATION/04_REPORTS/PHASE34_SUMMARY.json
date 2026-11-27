@@ -1,0 +1,66 @@
+{
+  "phase": 34,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "retrieved_utc": "2026-11-26T11:07:20.206010+00:00",
+  "input_phase20_unique_gbif_ids": 8495,
+  "api_batches": 85,
+  "api_batches_successful": 85,
+  "api_batches_failed": 0,
+  "live_records_returned_unique": 8491,
+  "requested_ids_not_returned": 4,
+  "unexpected_ids": 0,
+  "valid_coordinate_records": 8491,
+  "candidate_polygon_count": 57,
+  "candidate_geometry_crs": "EPSG:6933",
+  "point_polygon_status_counts": {
+    "EXACT_PHASE20_MATCH": 8491
+  },
+  "uncertainty_status_counts": {
+    "UNCERTAINTY_NOT_SUPPLIED": 7285,
+    "UNCERTAINTY_RADIUS_WITHIN_OR_TOUCHES_ONE_CANDIDATE": 810,
+    "UNCERTAINTY_RADIUS_TOUCHES_MULTIPLE_CANDIDATES": 343,
+    "UNCERTAINTY_IMPLAUSIBLY_LARGE_GT_100KM": 53
+  },
+  "country_scope_flag_counts": {
+    "COUNTRY_CODE_SY": 8491
+  },
+  "phase20_vs_phase34_assignment_differences": 0,
+  "upstream_manifest_audit": [
+    {
+      "phase": 13,
+      "entries": 11,
+      "verified": 11,
+      "failures": []
+    },
+    {
+      "phase": 18,
+      "entries": 10,
+      "verified": 10,
+      "failures": []
+    },
+    {
+      "phase": 20,
+      "entries": 11,
+      "verified": 11,
+      "failures": []
+    },
+    {
+      "phase": 32,
+      "entries": 9,
+      "verified": 9,
+      "failures": []
+    },
+    {
+      "phase": 33,
+      "entries": 11,
+      "verified": 11,
+      "failures": []
+    }
+  ],
+  "interpretation": "Published GBIF coordinates tested against same Phase13 geometry used by Phase20; not proof of correct georeferencing, identification, source locality, or current occupancy.",
+  "uncertainty_caveat": "Buffer intersection indicates possible spatial ambiguity only.",
+  "country_scope_caveat": "countryCode is publisher metadata; flags are not corrections.",
+  "field_authorisation": "No field permission inferred.",
+  "direct_single_record_fallback_recovered": 2,
+  "direct_single_record_404": 4
+}

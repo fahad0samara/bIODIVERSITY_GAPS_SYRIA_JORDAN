@@ -1,0 +1,310 @@
+{
+  "url": "https://api.gbif.org/v1/dataset/c6a2ecf7-f9d2-4443-91b6-199f00aa01a2",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:45.556996+00:00",
+  "data": {
+    "key": "c6a2ecf7-f9d2-4443-91b6-199f00aa01a2",
+    "installationKey": "f54ed5ce-9755-46c8-b6e7-67bc3a46ed5b",
+    "publishingOrganizationKey": "a8144f37-5ff7-4137-9400-94b5b2ea4ec4",
+    "doi": "10.15468/62ieau",
+    "version": "1.1931",
+    "external": false,
+    "numConstituents": 0,
+    "type": "OCCURRENCE",
+    "subtype": "SPECIMEN",
+    "title": "Bird collection NTNU University Museum",
+    "description": "<p>The bird collection at the NTNU University Museum goes back to approximately 1800. It consists mainly of objects from the norwegian mainland, but also has a small historic collection of birds collected between 1860 and 1910 from all over the world (app. 450 objects). This historic collection includes many species which today are endangered, threatened or distinct. \n\nThe collection consists mainly of mounted objects, but there are also some skeletons, skulls and objects preserved on ethanol. From the latest years there are also preserved tissue samples of almost all new objects. These samples are stored at -80 degrees C. \n\nThe geographic coverage of the objects in this collection is mainly Norwegian mainland. Within Norway mainland the majority of objects collected origins from central Norway.</p>",
+    "language": "eng",
+    "logoUrl": "https://gbif.vm.ntnu.no/ipt/logo.do?r=bird_collection_ntnu_vm",
+    "citation": {
+      "text": "Hårsaker K (2026). Bird collection NTNU University Museum. Version 1.1931. Norwegian University of Science and Technology. Occurrence dataset https://doi.org/10.15468/62ieau accessed via GBIF.org on 2026-11-26.",
+      "citationProvidedBySource": false
+    },
+    "contactsCitation": [
+      {
+        "key": 7692619,
+        "abbreviatedName": "Hårsaker K",
+        "firstName": "Karstein",
+        "lastName": "Hårsaker",
+        "roles": [
+          "METADATA_AUTHOR",
+          "ORIGINATOR"
+        ],
+        "userId": [
+          "https://orcid.org/0000-0002-2490-2848"
+        ]
+      }
+    ],
+    "lockedForAutoUpdate": false,
+    "createdBy": "a8144f37-5ff7-4137-9400-94b5b2ea4ec4",
+    "modifiedBy": "crawler.gbif.org",
+    "created": "2018-02-19T08:33:33.937+00:00",
+    "modified": "2026-11-25T12:07:00.993+00:00",
+    "contacts": [
+      {
+        "key": 7692619,
+        "type": "ORIGINATOR",
+        "primary": true,
+        "userId": [
+          "https://orcid.org/0000-0002-2490-2848"
+        ],
+        "firstName": "Karstein",
+        "lastName": "Hårsaker",
+        "position": [
+          "Collection manager"
+        ],
+        "email": [
+          "karstein.harsaker@ntnu.no"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "NTNU University Museum",
+        "address": [
+          "NTNU University Museum"
+        ],
+        "city": "Trondheim",
+        "country": "NO",
+        "postalCode": "NO-7491",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-25T12:07:00.970+00:00",
+        "modified": "2026-11-25T12:07:00.970+00:00"
+      },
+      {
+        "key": 7692620,
+        "type": "METADATA_AUTHOR",
+        "primary": true,
+        "userId": [
+          "https://orcid.org/0000-0002-2490-2848"
+        ],
+        "firstName": "Karstein",
+        "lastName": "Hårsaker",
+        "position": [
+          "Collection manager"
+        ],
+        "email": [
+          "karstein.harsaker@ntnu.no"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "NTNU University museum",
+        "address": [],
+        "city": "Trondheim",
+        "country": "NO",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-25T12:07:00.973+00:00",
+        "modified": "2026-11-25T12:07:00.973+00:00"
+      },
+      {
+        "key": 7692621,
+        "type": "USER",
+        "primary": false,
+        "userId": [],
+        "firstName": "Karstein",
+        "lastName": "Hårsaker",
+        "position": [],
+        "email": [
+          "karstein.harsaker@ntnu.no"
+        ],
+        "phone": [],
+        "homepage": [],
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-25T12:07:00.974+00:00",
+        "modified": "2026-11-25T12:07:00.974+00:00"
+      },
+      {
+        "key": 7692622,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": true,
+        "userId": [
+          "https://orcid.org/0000-0002-2490-2848"
+        ],
+        "firstName": "Karstein",
+        "lastName": "Hårsaker",
+        "position": [
+          "Collection manager"
+        ],
+        "email": [
+          "karstein.harsaker@ntnu.no"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "NTNU University Museum",
+        "address": [
+          "NTNU University Museum"
+        ],
+        "city": "Trondheim",
+        "country": "NO",
+        "postalCode": "NO-7491",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-25T12:07:00.975+00:00",
+        "modified": "2026-11-25T12:07:00.975+00:00"
+      },
+      {
+        "key": 7692623,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": false,
+        "userId": [
+          "https://orcid.org/0000-0002-5188-7305"
+        ],
+        "firstName": "Torkild",
+        "lastName": "Bakken",
+        "position": [
+          "Senior Curator"
+        ],
+        "email": [
+          "torkild.bakken@ntnu.no"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "NTNU University Museum",
+        "address": [
+          "NTNU University Museum"
+        ],
+        "city": "Trondheim",
+        "country": "NO",
+        "postalCode": "NO-7491",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-25T12:07:00.977+00:00",
+        "modified": "2026-11-25T12:07:00.977+00:00"
+      }
+    ],
+    "endpoints": [
+      {
+        "key": 1343694,
+        "type": "DWC_ARCHIVE",
+        "url": "https://gbif.vm.ntnu.no/archive.do?r=bird_collection_ntnu_vm",
+        "createdBy": "a8144f37-5ff7-4137-9400-94b5b2ea4ec4",
+        "modifiedBy": "a8144f37-5ff7-4137-9400-94b5b2ea4ec4",
+        "created": "2026-11-25T12:05:25.649+00:00",
+        "modified": "2026-11-25T12:05:25.649+00:00",
+        "machineTags": []
+      },
+      {
+        "key": 1343693,
+        "type": "EML",
+        "url": "https://gbif.vm.ntnu.no/eml.do?r=bird_collection_ntnu_vm",
+        "createdBy": "a8144f37-5ff7-4137-9400-94b5b2ea4ec4",
+        "modifiedBy": "a8144f37-5ff7-4137-9400-94b5b2ea4ec4",
+        "created": "2026-11-25T12:05:25.598+00:00",
+        "modified": "2026-11-25T12:05:25.598+00:00",
+        "machineTags": []
+      }
+    ],
+    "machineTags": [
+      {
+        "key": 33693098,
+        "namespace": "crawler.gbif.org",
+        "name": "crawl_attempt",
+        "value": "2496",
+        "createdBy": "crawler.gbif.org",
+        "created": "2026-11-25T12:06:59.758+00:00"
+      }
+    ],
+    "tags": [],
+    "identifiers": [
+      {
+        "key": 336420,
+        "type": "URL",
+        "identifier": "https://gbif.vm.ntnu.no/resource?r=bird_collection_ntnu_vm",
+        "createdBy": "crawler.gbif.org",
+        "created": "2023-02-25T00:03:21.228+00:00",
+        "primary": false
+      },
+      {
+        "key": 179241,
+        "type": "URL",
+        "identifier": "http://vm-ipt.it.ntnu.no:8080/resource?r=bird_collection_ntnu_vm",
+        "createdBy": "crawler.gbif.org",
+        "created": "2019-08-20T06:45:04.714+00:00",
+        "primary": false
+      },
+      {
+        "key": 112146,
+        "type": "URL",
+        "identifier": "https://gbif.vm.ntnu.no/ipt/resource?r=bird_collection_ntnu_vm",
+        "createdBy": "crawler.gbif.org",
+        "created": "2018-03-16T06:57:45.326+00:00",
+        "primary": false
+      },
+      {
+        "key": 112145,
+        "type": "UUID",
+        "identifier": "c6a2ecf7-f9d2-4443-91b6-199f00aa01a2",
+        "createdBy": "crawler.gbif.org",
+        "created": "2018-03-16T06:57:45.324+00:00",
+        "primary": false
+      },
+      {
+        "key": 110768,
+        "type": "URL",
+        "identifier": "http://gbif.vm.ntnu.no/ipt/resource?r=bird_collection_ntnu_vm",
+        "createdBy": "crawler.gbif.org",
+        "created": "2018-02-19T08:34:35.245+00:00",
+        "primary": false
+      }
+    ],
+    "comments": [],
+    "bibliographicCitations": [],
+    "curatorialUnits": [],
+    "taxonomicCoverages": [],
+    "geographicCoverages": [
+      {
+        "description": "The geographic coverage of the objects in this collection is mainly Norwegian mainland. Within Norway mainland the majority of objects collected origins from central Norway.  There is also a small historic collection of birds collected between 1860 and 1910 from all over the world (app. 450 objects).",
+        "boundingBox": {
+          "minLatitude": -90.0,
+          "maxLatitude": 90.0,
+          "minLongitude": -180.0,
+          "maxLongitude": 180.0,
+          "globalCoverage": true
+        }
+      }
+    ],
+    "temporalCoverages": [],
+    "keywordCollections": [
+      {
+        "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml",
+        "keywords": [
+          "Occurrence"
+        ]
+      },
+      {
+        "thesaurus": "GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml",
+        "keywords": [
+          "Specimen"
+        ]
+      },
+      {
+        "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml",
+        "keywords": [
+          "Occurrence"
+        ]
+      }
+    ],
+    "countryCoverage": [],
+    "collections": [],
+    "dataDescriptions": [],
+    "dataLanguage": "eng",
+    "pubDate": "2026-11-25T00:00:00.000+00:00",
+    "maintenanceUpdateFrequency": "DAILY",
+    "maintenanceDescription": "",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "dwca": {
+      "coreType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+      "extensions": [
+        "http://rs.tdwg.org/dwc/terms/MeasurementOrFact",
+        "http://rs.gbif.org/terms/1.0/Multimedia",
+        "http://data.ggbn.org/schemas/ggbn/terms/MaterialSample"
+      ],
+      "modified": "2026-11-25T12:07:00.901+00:00"
+    },
+    "approximateCounts": {
+      "occurrenceCount": 9701
+    }
+  }
+}

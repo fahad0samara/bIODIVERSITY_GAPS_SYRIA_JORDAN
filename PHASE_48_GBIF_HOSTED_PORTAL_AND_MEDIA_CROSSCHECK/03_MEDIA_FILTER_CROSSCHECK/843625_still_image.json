@@ -1,0 +1,8 @@
+{
+  "catalog_number": "843625",
+  "query": "still_image",
+  "status": 200,
+  "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843625&limit=100&mediaType=StillImage",
+  "count": 0,
+  "results": []
+}

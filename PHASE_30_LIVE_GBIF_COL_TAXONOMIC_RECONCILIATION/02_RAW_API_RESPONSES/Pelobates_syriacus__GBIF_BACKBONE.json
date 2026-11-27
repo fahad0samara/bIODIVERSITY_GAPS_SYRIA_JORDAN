@@ -1,0 +1,82 @@
+{
+  "name": "Pelobates syriacus",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Pelobates+syriacus&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:38:18.891738+00:00",
+  "response": {
+    "usage": {
+      "key": "2430566",
+      "name": "Pelobates syriacus Boettger, 1889",
+      "canonicalName": "Pelobates syriacus",
+      "authorship": "Boettger, 1889",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Pelobates",
+      "specificEpithet": "syriacus",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Pelobates</i> <i>syriacus</i> Boettger, 1889"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "44",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "131",
+        "name": "Amphibia",
+        "rank": "CLASS"
+      },
+      {
+        "key": "952",
+        "name": "Anura",
+        "rank": "ORDER"
+      },
+      {
+        "key": "6743",
+        "name": "Pelobatidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "2430563",
+        "name": "Pelobates",
+        "rank": "GENUS"
+      },
+      {
+        "key": "2430566",
+        "name": "Pelobates syriacus",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; singleMatch=5",
+      "timeTaken": 8,
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 8,
+        "nameParse": 0,
+        "luceneMatch": 8
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "LEAST_CONCERN",
+        "statusCode": "LC",
+        "sourceId": "172313717"
+      }
+    ],
+    "synonym": false
+  }
+}

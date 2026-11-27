@@ -1,0 +1,314 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='843625' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 1 - 5 of 5</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <!-- only 1 page of results (or none), no page links -->
+    <p>&nbsp;</p>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 1 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:HLS.LIBR:102325292?n=18' target='_blank'>Cecil F. Poole Papers, 1939-1997. US Suprene Court Disposition. LAW MMC 300 Box 2, Folder 14, Harvard Law School Library, Historical &amp; Special Collections.  18</a></h3>
+        <!-- Score 9.295816421508789 -->
+        <div class='result_context' style='clear:both'>Barr ts , 83-7504, SEB
+Pierce County Alarcon, 83-7505
+Ferguson
+CERTIORARI DENIED
+85-78 Alaskaiyv.. U.S; Wright, <b>84-3625</b> PAR PRS oh:
+Tang,
+Thompson
+85-5034 Appoloney v. Wallace, Saal, 5.6 105
+Wasi Hug, 84-1254
+Skopil
+$5=53'66 Jones v. CA Tang, 84-6484 S185
+Institution Pregerson,
+for Men Poole
+85-5405 Ames v. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 2 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.AC:1161059?n=518' target='_blank'>1873-74. RAILROAD MANUAL  OF THE  UNITED STATES.  1873-74. page 421. 518</a></h3>
+        <!-- Score 7.084847927093506 -->
+        <div class='result_context' style='clear:both'>Jan. 31, 1868 131 362,803 $570,180 $946,405 $499,494 $446,911 
+" " 1869 l-,2 465,338 667.821 1,204,777 693.852 510,925 
+" " 1870 132 506,842 <b>843,625</b> 1.705,033 873,082 831,951 
+Oct. " 1871 132 578,084 1,008,798 1,731,012 946,862 784,150 
+" " 1872 132 779,959 1,320,289 2,191,489 1,257,183 934,856 
+Financial Statement. — October 31, 1872. — Capital stock authorized, $5,000,000 ; 
+paid in, $2,256,400; funded debt, $3,939,000; and floating debt, $886,202.80— t0tal 
+stock, bonds and debt, $7,081,602.80. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 3 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HLS.LIBR:41347269?n=1127' target='_blank'>Past Conferences: U.S. Tax Court, Washington, D.C., Nov. 25, 1986. 1127</a></h3>
+        <!-- Score 7.061587333679199 -->
+        <div class='result_context' style='clear:both'>﻿•from such sales totaled $754,240 (8 x $31,780),,
+THOMAS Hr SHRIVER, PETITIONER
+85 T„ CNo,, i
+END OF DOCUMENT
+Citation	Rank(R)	Page(P)	Database	Mode
+784 FT, 2d 1.523	R 2 OF' 30	P 1 OF 18	CTA	T
+54 U.S.L.W. 2501
+Nos,, <b>84.3625</b>, 84..3626,,
+United States Court o-f Appeals,
+El event,h Ci rcui t „
+March 25,	5.986,-
+Rehearing Fin Banc Granted and Opinion Vacated May 27,	1906,,
+Dennis l<„ l...arry, Donald H„ Part 1 ngton,, Pensacola, Fla», for
+p I a i n t i f -f s.a p p e 11 a n t s,,
+Thomas E„ Scott, Joseph W„ Womack, R„ Benjamin Reid, Miami, R a., Robert P„
+Baines, Joe J„ Harrel I , Pensacola, F'l a«, for defendants....appellees,,
+Appeals from the United States District Court for the Northern District of
+F'l or i da „
+Before F'AY and JOHNSON, Circuit Judges, and HOFFMAN CFM&}, Senior
+D i s 11" i c t J u d q e»
+FM® Honorable Walter E„ Hoffman, Senior U„S,- District Judge for the
+Eastern District of Virginia, sitting by designation,,
+Barbara Ann Rainey and Donald Bruce R'nowl ton died on July '13,	1982 in a fiery
+plane crash at Middleton Field, Alabama,, Their spouses, John Charles Rainey
+C0PR„	(C5 WEST 5 986 NO CLAIM TO 0EI6„ U„8„ GOVT,, WORKS
+784 F„2d 3523	R 2 OF 30	P 2 OF 18	CTA	P
+("Rainey") and Rondi M,. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 4 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.AC:1161645?n=341' target='_blank'>1878. RAILROAD MANUAL  OF THE  UNITED STATES,  1878. STATE OF PENNSYLVANIA. page 261. 341</a></h3>
+        <!-- Score 6.420515060424805 -->
+        <div class='result_context' style='clear:both'>Bonds - Co Z^Z' 
+Dec. 31, '69, 132 32 449 465,338 667,821 $1,204,777 $510,925 $2,169,550 $3,955,000 $7,913,532 
+" '70 188 851,282 508,342 <b>843.625</b> 1,705,033 831,951 2,256,300 3,963,0001 8,316,617 
+Oct. 31, '71l 132 40 1,095 578,084 1,008,798 1,731,012 784,150 2,256,350 3,961,000j 9,747,216 
+" '72 182 48 1,389 779,959 1,320,289 2,191,489 934,356 2,256,400 3,939,000! </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 5 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.AC:1161066?n=316' target='_blank'>1877-78. RAILROAD MANUAL  OF THE  UNITED STATES,  1877-78. page 210. 316</a></h3>
+        <!-- Score 6.229750633239746 -->
+        <div class='result_context' style='clear:both'>De " 3l ''TO .IS ill fS'Sf Zk%l $ \'fZZ *»?«2.169,550 $3,955,000 $7,913,532 
+„, ,i, i„X,iiZZ 508,342 <b>843,625</b> 1,700,083 831,951 2 256 300 3 q63 000 8 SIR 617 
+0C^ Sl ' 71 lllf J'S 578084 W™ B i' 731 . 012 TO! 150 2 16,350 3961000 ' * 
+31 *£*U , & ™' 959 1320 ' 289 2'192 ' 191 ' 489 93 4 356 2 256,400 3 939 00010 653 4 1 
+200 73 2,008 861,239 1,778,638 2,628,471 784,020 2 256 400 3 924 000 12 332 317 
+„ ZZZIt S°Z 3 3,002 881178 1794 965 2 479,177 849 456 2 256 400 17 461 000 24 636 755 
+ZZZZI fZZZz 7457 458 ' 081 694858 2054995 2 399 638 984 642 236 MO 22 785 900 i 837684 
+Oct. 31, '76 260J74 2,018 1,455,012 791,159 WSSI 2,438,264 1,0^,096 IjegsM Ss»so 5,96_'„26 
+Abstract of kinds of freight moved for eight years, in tons : 
+Year * C ° a] " 0il * ""ore" 4 Lumber - M t a u n res aC " Articles. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <!-- only 1 page of results (or none), no page links -->
+    <p>&nbsp;</p>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

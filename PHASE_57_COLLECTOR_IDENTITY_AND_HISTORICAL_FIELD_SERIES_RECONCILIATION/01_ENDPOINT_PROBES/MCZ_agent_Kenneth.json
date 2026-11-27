@@ -1,0 +1,8 @@
+{
+  "label": "MCZ agent Kenneth",
+  "url": "https://mczbase.mcz.harvard.edu/agents/Agent.cfm?agent_id=53750",
+  "status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "bytes": 53066,
+  "preview": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n\n\t\n\t<script async src=\"https://www.googletagmanager.com/gtag/js?id=UA-11397952-1\"></script>\n\t<script>\n\t\twindow.dataLayer = window.dataLayer || [];\n\t\tfunction gtag(){dataLayer.push(arguments);}\n\t\tgtag('js', new Date());\n\t\tgtag('config', 'UA-11397952-1');\n\t</script>\n\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\n<meta name=\"description\" content=\"MCZbase, the database of the natural science collections of the Museum of Comparative Zoology, Harvard University. \">\n\n<meta name=\"keywords\" content=\"museum, collection, management, system \">\n<meta name=\"author\" content=\"Museum of Comparative Zoology, Harvard University\">\n<link rel=\"SHORTCUT ICON\" href=\"/shared/images/favicon.ico\">\n\n<title>Agent Details | MCZbase</title>\n\n\n\n<link rel=\"stylesheet\" href=\"/lib/bootstrap/bootstrap-4.6.2-dist/css/bootstrap.min.css\">\n<link rel=\"stylesheet\" href=\"/lib/JQWidgets/jqwidgets_ver20.0.0/jqwidgets/styles/jqx.base.css\">\n<l"
+}

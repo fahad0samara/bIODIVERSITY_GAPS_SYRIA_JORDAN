@@ -1,0 +1,636 @@
+{
+  "url": "https://api.gbif.org/v1/dataset/1bec5de3-758c-4ed2-ab13-1597601ad07a",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:34.605216+00:00",
+  "data": {
+    "key": "1bec5de3-758c-4ed2-ab13-1597601ad07a",
+    "installationKey": "c4e83f8a-f24c-4573-a197-f085ca242917",
+    "publishingOrganizationKey": "a8144f37-5ff7-4137-9400-94b5b2ea4ec4",
+    "doi": "10.15468/fsreqb",
+    "version": "1.2223",
+    "external": false,
+    "numConstituents": 0,
+    "type": "OCCURRENCE",
+    "title": "Terrestrial and limnic invertebrates systematic collection, NTNU University Museum",
+    "description": "<p>The terrestrial and liminic invertebrates systematic collection at the NTNU University Museum dates back to activities initiated by Bishop Johan Ernst Gunnerus in the 1760&#39;s and objects from Bjarne Lysholm’s collection of Coleoptera from around 1880-1939. The bulk of the collection dates from the 1960&#39;s and up to today and includes the Lepidoptera collection of Carl Fredrik Lühr and Runar Krogen, the Coleoptera collections of Karl Erik Zachariassen and Dagfinn Refseth. A recent acquisition of approximately 160 000 identified specimens came from Frode Ødegaard’s collection previously hosted at the Norwegian Institute for Nature Research.\n\nToday&#39;s collection covers most of the major groups of invertebrates with Lepidoptera, Coleoptera, Diptera and Hymenoptera as the largest parts of the collections (approximately 40 %, 20 %, 10 % and 7 % respectively in 2017). Some groups are overrepresented compared to others. This reflects the taxonomic expertise among the staff since the first regular employee in the 1840&#39;s and donations of private collections.\n\nThe collection includes objects from all other continents except the Antarctica. Examples from other parts of the world are chironomids from America, Africa, Europe and Asia, a historic circumpolar collection of Coleoptera.  Coleoptera from Central America, Australia, southern Europe, Africa and Papua New Guinea. There are also Lepidoptera from Malawi and terrestrial molluscs from Madeira, Cuba and some other countries.</p>",
+    "language": "eng",
+    "logoUrl": "https://gbif.vm.ntnu.no/ipt/logo.do?r=terr_limn_inv_systematic_collection",
+    "citation": {
+      "text": "Hårsaker K, Aspaas A M, Ekrem T, Stur E, Ødegaard F, Kjærstad G, Finstad A G (2026). Terrestrial and limnic invertebrates systematic collection, NTNU University Museum. Version 1.2223. Norwegian University of Science and Technology. Occurrence dataset https://doi.org/10.15468/fsreqb accessed via GBIF.org on 2026-11-26.",
+      "citationProvidedBySource": false
+    },
+    "contactsCitation": [
+      {
+        "key": 7692545,
+        "abbreviatedName": "Hårsaker K",
+        "firstName": "Karstein",
+        "lastName": "Hårsaker",
+        "roles": [
+          "METADATA_AUTHOR",
+          "ORIGINATOR"
+        ],
+        "userId": [
+          "https://orcid.org/0000-0002-2490-2848"
+        ]
+      },
+      {
+        "key": 7692546,
+        "abbreviatedName": "Aspaas A M",
+        "firstName": "Aina Mærk",
+        "lastName": "Aspaas",
+        "roles": [
+          "ORIGINATOR"
+        ],
+        "userId": []
+      },
+      {
+        "key": 7692547,
+        "abbreviatedName": "Ekrem T",
+        "firstName": "Torbjørn",
+        "lastName": "Ekrem",
+        "roles": [
+          "ORIGINATOR"
+        ],
+        "userId": [
+          "https://orcid.org/0000-0003-3469-9211"
+        ]
+      },
+      {
+        "key": 7692548,
+        "abbreviatedName": "Stur E",
+        "firstName": "Elisabeth",
+        "lastName": "Stur",
+        "roles": [
+          "ORIGINATOR"
+        ],
+        "userId": [
+          "https://orcid.org/0000-0001-7796-8026"
+        ]
+      },
+      {
+        "key": 7692549,
+        "abbreviatedName": "Ødegaard F",
+        "firstName": "Frode",
+        "lastName": "Ødegaard",
+        "roles": [
+          "ORIGINATOR"
+        ],
+        "userId": [
+          "https://orcid.org/0000-0002-7686-8610"
+        ]
+      },
+      {
+        "key": 7692550,
+        "abbreviatedName": "Kjærstad G",
+        "firstName": "Gaute",
+        "lastName": "Kjærstad",
+        "roles": [
+          "ORIGINATOR"
+        ],
+        "userId": [
+          "https://orcid.org/0000-0001-8900-219X"
+        ]
+      },
+      {
+        "key": 7692551,
+        "abbreviatedName": "Finstad A G",
+        "firstName": "Anders G.",
+        "lastName": "Finstad",
+        "roles": [
+          "METADATA_AUTHOR"
+        ],
+        "userId": []
+      }
+    ],
+    "lockedForAutoUpdate": false,
+    "createdBy": "a8144f37-5ff7-4137-9400-94b5b2ea4ec4",
+    "modifiedBy": "crawler.gbif.org",
+    "created": "2018-02-19T08:31:20.059+00:00",
+    "modified": "2026-11-25T12:03:25.803+00:00",
+    "contacts": [
+      {
+        "key": 7692545,
+        "type": "ORIGINATOR",
+        "primary": true,
+        "userId": [
+          "https://orcid.org/0000-0002-2490-2848"
+        ],
+        "firstName": "Karstein",
+        "lastName": "Hårsaker",
+        "position": [
+          "Collection manager"
+        ],
+        "email": [
+          "karstein.harsaker@ntnu.no"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "NTNU University Museum",
+        "address": [],
+        "city": "Trondheim",
+        "country": "NO",
+        "postalCode": "NO-7491",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-25T12:03:25.776+00:00",
+        "modified": "2026-11-25T12:03:25.776+00:00"
+      },
+      {
+        "key": 7692546,
+        "type": "ORIGINATOR",
+        "primary": false,
+        "userId": [],
+        "firstName": "Aina Mærk",
+        "lastName": "Aspaas",
+        "position": [
+          "Collection worker"
+        ],
+        "email": [
+          "aina.aspaas@ntnu.no"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "NTNU University Museum",
+        "address": [],
+        "city": "Trondheim",
+        "country": "NO",
+        "postalCode": "NO-7491",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-25T12:03:25.778+00:00",
+        "modified": "2026-11-25T12:03:25.778+00:00"
+      },
+      {
+        "key": 7692547,
+        "type": "ORIGINATOR",
+        "primary": false,
+        "userId": [
+          "https://orcid.org/0000-0003-3469-9211"
+        ],
+        "firstName": "Torbjørn",
+        "lastName": "Ekrem",
+        "position": [
+          "Professor"
+        ],
+        "email": [
+          "torbjorn.ekrem@ntnu.no"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "NTNU University Museum",
+        "address": [],
+        "city": "Trondheim",
+        "country": "NO",
+        "postalCode": "NO-7491",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-25T12:03:25.779+00:00",
+        "modified": "2026-11-25T12:03:25.779+00:00"
+      },
+      {
+        "key": 7692548,
+        "type": "ORIGINATOR",
+        "primary": false,
+        "userId": [
+          "https://orcid.org/0000-0001-7796-8026"
+        ],
+        "firstName": "Elisabeth",
+        "lastName": "Stur",
+        "position": [
+          "Researcher"
+        ],
+        "email": [
+          "elisabeth.stur@ntnu.no"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "NTNU University Museum",
+        "address": [],
+        "city": "Trondheim",
+        "country": "NO",
+        "postalCode": "NO-7491",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-25T12:03:25.780+00:00",
+        "modified": "2026-11-25T12:03:25.780+00:00"
+      },
+      {
+        "key": 7692549,
+        "type": "ORIGINATOR",
+        "primary": false,
+        "userId": [
+          "https://orcid.org/0000-0002-7686-8610"
+        ],
+        "firstName": "Frode",
+        "lastName": "Ødegaard",
+        "position": [
+          "Associate professor"
+        ],
+        "email": [
+          "frode.odegaard@ntnu.no"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "NTNU University Museum",
+        "address": [],
+        "city": "Trondheim",
+        "country": "NO",
+        "postalCode": "NO-7491",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-25T12:03:25.781+00:00",
+        "modified": "2026-11-25T12:03:25.781+00:00"
+      },
+      {
+        "key": 7692550,
+        "type": "ORIGINATOR",
+        "primary": false,
+        "userId": [
+          "https://orcid.org/0000-0001-8900-219X"
+        ],
+        "firstName": "Gaute",
+        "lastName": "Kjærstad",
+        "position": [
+          "Researcher"
+        ],
+        "email": [
+          "gaute.kjarstad@ntnu.no"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "NTNU University Museum",
+        "address": [],
+        "city": "Trondheim",
+        "country": "NO",
+        "postalCode": "NO-7491",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-25T12:03:25.782+00:00",
+        "modified": "2026-11-25T12:03:25.782+00:00"
+      },
+      {
+        "key": 7692551,
+        "type": "METADATA_AUTHOR",
+        "primary": true,
+        "userId": [],
+        "firstName": "Anders G.",
+        "lastName": "Finstad",
+        "position": [
+          "Professor"
+        ],
+        "email": [
+          "anders.finstad@ntnu.no"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "NTNU University Museum",
+        "address": [],
+        "country": "NO",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-25T12:03:25.783+00:00",
+        "modified": "2026-11-25T12:03:25.783+00:00"
+      },
+      {
+        "key": 7692552,
+        "type": "METADATA_AUTHOR",
+        "primary": false,
+        "userId": [],
+        "firstName": "Karstein",
+        "lastName": "Hårsaker",
+        "position": [
+          "Collection manager"
+        ],
+        "email": [
+          "karstein.harsaker@ntnu.no"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "NTNU University Museum",
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-25T12:03:25.784+00:00",
+        "modified": "2026-11-25T12:03:25.784+00:00"
+      },
+      {
+        "key": 7692553,
+        "type": "USER",
+        "primary": false,
+        "userId": [],
+        "firstName": "Anders Gravbrøt",
+        "lastName": "Finstad",
+        "position": [],
+        "email": [
+          "anders.finstad@ntnu.no"
+        ],
+        "phone": [],
+        "homepage": [],
+        "address": [],
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-25T12:03:25.785+00:00",
+        "modified": "2026-11-25T12:03:25.785+00:00"
+      },
+      {
+        "key": 7692554,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": true,
+        "userId": [],
+        "firstName": "Torbjørn",
+        "lastName": "Ekrem",
+        "position": [
+          "Professor"
+        ],
+        "email": [
+          "torbjorn.ekrem@ntnu.no"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "NTNU University Museum",
+        "address": [],
+        "country": "NO",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-25T12:03:25.786+00:00",
+        "modified": "2026-11-25T12:03:25.786+00:00"
+      },
+      {
+        "key": 7692555,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": false,
+        "userId": [],
+        "firstName": "Karstein",
+        "lastName": "Hårsaker",
+        "position": [
+          "Collection manager"
+        ],
+        "email": [
+          "karstein.harsaker@ntnu.no"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "NTNU University Museum",
+        "address": [],
+        "country": "NO",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2026-11-25T12:03:25.787+00:00",
+        "modified": "2026-11-25T12:03:25.787+00:00"
+      }
+    ],
+    "endpoints": [
+      {
+        "key": 1343676,
+        "type": "DWC_ARCHIVE",
+        "url": "https://ipt.gbif.no/archive.do?r=trh_terrestrial_limnic_invertebrates",
+        "createdBy": "a8144f37-5ff7-4137-9400-94b5b2ea4ec4",
+        "modifiedBy": "a8144f37-5ff7-4137-9400-94b5b2ea4ec4",
+        "created": "2026-11-25T12:02:20.792+00:00",
+        "modified": "2026-11-25T12:02:20.792+00:00",
+        "machineTags": []
+      },
+      {
+        "key": 1343675,
+        "type": "EML",
+        "url": "https://ipt.gbif.no/eml.do?r=trh_terrestrial_limnic_invertebrates",
+        "createdBy": "a8144f37-5ff7-4137-9400-94b5b2ea4ec4",
+        "modifiedBy": "a8144f37-5ff7-4137-9400-94b5b2ea4ec4",
+        "created": "2026-11-25T12:02:20.729+00:00",
+        "modified": "2026-11-25T12:02:20.729+00:00",
+        "machineTags": []
+      }
+    ],
+    "machineTags": [
+      {
+        "key": 33692850,
+        "namespace": "crawler.gbif.org",
+        "name": "crawl_attempt",
+        "value": "2376",
+        "createdBy": "crawler.gbif.org",
+        "created": "2026-11-25T12:03:20.916+00:00"
+      },
+      {
+        "key": 33131260,
+        "namespace": "pipelines.gbif.org",
+        "name": "allowCoordinatesFlipping",
+        "value": "true",
+        "createdBy": "MattBlissett",
+        "created": "2026-10-08T14:21:34.775+00:00"
+      }
+    ],
+    "tags": [],
+    "identifiers": [
+      {
+        "key": 365682,
+        "type": "URL",
+        "identifier": "https://ipt.gbif.no/resource?r=trh_terrestrial_limnic_invertebrates",
+        "createdBy": "crawler.gbif.org",
+        "created": "2024-05-15T11:51:11.127+00:00",
+        "primary": false
+      },
+      {
+        "key": 336382,
+        "type": "URL",
+        "identifier": "https://gbif.vm.ntnu.no/resource?r=terr_limn_inv_systematic_collection",
+        "createdBy": "crawler.gbif.org",
+        "created": "2023-02-24T11:13:44.600+00:00",
+        "primary": false
+      },
+      {
+        "key": 179239,
+        "type": "URL",
+        "identifier": "http://vm-ipt.it.ntnu.no:8080/resource?r=terr_limn_inv_systematic_collection",
+        "createdBy": "crawler.gbif.org",
+        "created": "2019-08-20T06:44:20.624+00:00",
+        "primary": false
+      },
+      {
+        "key": 110795,
+        "type": "UUID",
+        "identifier": "1bec5de3-758c-4ed2-ab13-1597601ad07a",
+        "createdBy": "crawler.gbif.org",
+        "created": "2018-02-20T08:43:07.736+00:00",
+        "primary": false
+      },
+      {
+        "key": 110763,
+        "type": "URL",
+        "identifier": "https://gbif.vm.ntnu.no/ipt/resource?r=terr_limn_inv_systematic_collection",
+        "createdBy": "crawler.gbif.org",
+        "created": "2018-02-19T08:32:25.421+00:00",
+        "primary": false
+      }
+    ],
+    "comments": [
+      {
+        "key": 24763,
+        "content": "Auto-deletion of stale records: 1 occurrence(s) flagged for deletion. 255 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-03-15T23:54:43.148+00:00",
+        "modified": "2019-03-15T23:54:43.148+00:00"
+      },
+      {
+        "key": 17161,
+        "content": "Auto-deletion of stale records: 150 occurrence(s) flagged for deletion. 14 was identified as the last normal crawl attempt.",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2018-03-24T14:50:49.457+00:00",
+        "modified": "2018-03-24T14:50:49.457+00:00"
+      }
+    ],
+    "bibliographicCitations": [],
+    "curatorialUnits": [],
+    "taxonomicCoverages": [
+      {
+        "description": "All major terrestrial and limnic invertebrate groups., All major terrestrial and limnic invertebrate groups.",
+        "coverages": [
+          {
+            "scientificName": "Lepidoptera",
+            "rank": {
+              "verbatim": "order",
+              "interpreted": "ORDER"
+            }
+          },
+          {
+            "scientificName": "Coleoptera",
+            "rank": {
+              "verbatim": "order",
+              "interpreted": "ORDER"
+            }
+          },
+          {
+            "scientificName": "Diptera",
+            "rank": {
+              "verbatim": "order",
+              "interpreted": "ORDER"
+            }
+          },
+          {
+            "scientificName": "Hymenoptera",
+            "rank": {
+              "verbatim": "order",
+              "interpreted": "ORDER"
+            }
+          },
+          {
+            "scientificName": "Arachnida",
+            "rank": {
+              "verbatim": "class",
+              "interpreted": "CLASS"
+            }
+          },
+          {
+            "scientificName": "Crustacea",
+            "rank": {
+              "verbatim": "class",
+              "interpreted": "CLASS"
+            }
+          },
+          {
+            "scientificName": "Collembola",
+            "rank": {
+              "verbatim": "order",
+              "interpreted": "ORDER"
+            }
+          },
+          {
+            "scientificName": "Odonata",
+            "rank": {
+              "verbatim": "order",
+              "interpreted": "ORDER"
+            }
+          },
+          {
+            "scientificName": "Hemiptera",
+            "rank": {
+              "verbatim": "order",
+              "interpreted": "ORDER"
+            }
+          },
+          {
+            "scientificName": "Ephemeroptera",
+            "rank": {
+              "verbatim": "order",
+              "interpreted": "ORDER"
+            }
+          },
+          {
+            "scientificName": "Plecoptera",
+            "rank": {
+              "verbatim": "order",
+              "interpreted": "ORDER"
+            }
+          },
+          {
+            "scientificName": "Trichoptera",
+            "rank": {
+              "verbatim": "order",
+              "interpreted": "ORDER"
+            }
+          },
+          {
+            "scientificName": "Mollusca",
+            "rank": {
+              "verbatim": "phylum",
+              "interpreted": "PHYLUM"
+            }
+          }
+        ]
+      }
+    ],
+    "geographicCoverages": [
+      {
+        "description": "Worldwide",
+        "boundingBox": {
+          "minLatitude": -90.0,
+          "maxLatitude": 90.0,
+          "minLongitude": -180.0,
+          "maxLongitude": 180.0,
+          "globalCoverage": true
+        }
+      }
+    ],
+    "temporalCoverages": [
+      {
+        "@type": "range",
+        "start": "1770-01-01T00:00:00.000+00:00",
+        "end": "2020-01-01T00:00:00.000+00:00"
+      }
+    ],
+    "keywordCollections": [
+      {
+        "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml",
+        "keywords": [
+          "Occurrence"
+        ]
+      },
+      {
+        "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml",
+        "keywords": [
+          "Occurrence"
+        ]
+      }
+    ],
+    "samplingDescription": {
+      "methodSteps": []
+    },
+    "countryCoverage": [],
+    "collections": [],
+    "dataDescriptions": [],
+    "dataLanguage": "eng",
+    "pubDate": "2026-11-25T00:00:00.000+00:00",
+    "maintenanceUpdateFrequency": "DAILY",
+    "maintenanceDescription": "",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "dwca": {
+      "coreType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+      "extensions": [],
+      "modified": "2026-11-25T12:03:25.734+00:00"
+    },
+    "approximateCounts": {
+      "occurrenceCount": 263132
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "phase": 13,
+  "status": "PILOT_DESIGN_CANDIDATES_NOT_FIELD_APPROVED",
+  "hexagons": 2289,
+  "analytical_subset_records": 78047,
+  "environmental_strata": 23,
+  "primary_candidates": 30,
+  "reserve_candidates": 27,
+  "method": "One candidate per environmental stratum, remaining allocation proportional to stratum cell counts; deterministic maximin spacing within strata.",
+  "seed": 13026,
+  "primary_allocation_by_stratum": {
+    "Bare/sparse vegetation | Q1 lowest": 2,
+    "Bare/sparse vegetation | Q2 lower-middle": 2,
+    "Bare/sparse vegetation | Q3 upper-middle": 2,
+    "Bare/sparse vegetation | Q4 highest": 2,
+    "Built-up | Q1 lowest": 1,
+    "Built-up | Q2 lower-middle": 1,
+    "Built-up | Q3 upper-middle": 1,
+    "Built-up | Q4 highest": 1,
+    "Cropland | Q1 lowest": 2,
+    "Cropland | Q2 lower-middle": 2,
+    "Cropland | Q3 upper-middle": 2,
+    "Cropland | Q4 highest": 1,
+    "Grassland | Q1 lowest": 1,
+    "Grassland | Q2 lower-middle": 1,
+    "Grassland | Q3 upper-middle": 1,
+    "Grassland | Q4 highest": 1,
+    "Permanent water | Q1 lowest": 1,
+    "Shrubland | Q4 highest": 1,
+    "Tree cover | Q1 lowest": 1,
+    "Tree cover | Q2 lower-middle": 1,
+    "Tree cover | Q3 upper-middle": 1,
+    "Tree cover | Q4 highest": 1,
+    "[NO_DATA] | No elevation data": 1
+  },
+  "upstream_integrity_before": {
+    "09_SOURCE_AND_SPATIAL_EFFECTS": {
+      "files": 12,
+      "verified": 12,
+      "all_match": true
+    },
+    "10_ENVIRONMENTAL_REPRESENTATION_GAPS": {
+      "files": 15,
+      "verified": 15,
+      "all_match": true
+    },
+    "11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE": {
+      "files": 15,
+      "verified": 15,
+      "all_match": true
+    }
+  },
+  "upstream_integrity_after": {
+    "09_SOURCE_AND_SPATIAL_EFFECTS": {
+      "files": 12,
+      "verified": 12,
+      "all_match": true
+    },
+    "10_ENVIRONMENTAL_REPRESENTATION_GAPS": {
+      "files": 15,
+      "verified": 15,
+      "all_match": true
+    },
+    "11_RECORD_QUALITY_AND_TEMPORAL_COVERAGE": {
+      "files": 15,
+      "verified": 15,
+      "all_match": true
+    }
+  },
+  "caveats": [
+    "Candidates are not ecological priorities or approved field sites.",
+    "Centroids are planning coordinates only; verify exact points, access, permissions and safety.",
+    "No GBIF records do not prove species absence.",
+    "Documented species counts are not unbiased richness or abundance.",
+    "Syria-only; Jordan pending.",
+    "Target taxa, methods, effort, seasons, replication and budget remain to be agreed."
+  ]
+}

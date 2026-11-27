@@ -1,0 +1,284 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/5758894861",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:50.642358+00:00",
+  "data": {
+    "key": 5758894861,
+    "datasetKey": "5ec402f8-fc72-41e0-bc29-8451d920db3c",
+    "publishingOrgKey": "be281c7f-7c79-4152-886d-306804ad4d8c",
+    "installationKey": "17a83780-3060-4851-9d6f-029d5fcb81c9",
+    "hostingOrganizationKey": "fbca90e3-8aed-48b1-84e3-369afbd000ce",
+    "publishingCountry": "IE",
+    "protocol": "EML",
+    "lastCrawled": "2026-11-25T20:44:38.411+00:00",
+    "lastParsed": "2026-11-25T20:46:06.511+00:00",
+    "crawlId": 120,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Ranunculus calthifolius Jord.",
+          "http://rs.tdwg.org/dwc/terms/family": "Ranunculaceae",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "current",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "0F9F3F6A-7B73-4A1A-B9FB-2F4A6E0B9D95"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "VRNPL",
+          "name": "Ranunculus calthifolius Jord.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Jord.",
+          "genericName": "Ranunculus",
+          "specificEpithet": "calthifolius",
+          "formattedName": "<i>Ranunculus</i> <i>calthifolius</i> Jord."
+        },
+        "acceptedUsage": {
+          "key": "6HWFM",
+          "name": "Ficaria grandiflora Robert",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Robert",
+          "genericName": "Ficaria",
+          "specificEpithet": "grandiflora",
+          "formattedName": "<i>Ficaria</i> <i>grandiflora</i> Robert"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "3XS",
+            "name": "Ranunculales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "FJR",
+            "name": "Ranunculaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "K95",
+            "name": "Ranunculoideae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "KVRN6",
+            "name": "Ranunculeae",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "4JY8",
+            "name": "Ficaria",
+            "rank": "GENUS"
+          },
+          {
+            "key": "6HWFM",
+            "name": "Ficaria grandiflora",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "SCIENTIFIC_NAME_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "8050562",
+          "name": "Ranunculus calthifolius (Guss.) Jord.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Guss.) Jord.",
+          "genericName": "Ranunculus",
+          "specificEpithet": "calthifolius",
+          "formattedName": "<i>Ranunculus</i> <i>calthifolius</i> (Guss.) Jord."
+        },
+        "acceptedUsage": {
+          "key": "5616112",
+          "name": "Ficaria grandiflora Robert",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Robert",
+          "genericName": "Ficaria",
+          "specificEpithet": "grandiflora",
+          "formattedName": "<i>Ficaria</i> <i>grandiflora</i> Robert"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "399",
+            "name": "Ranunculales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "2410",
+            "name": "Ranunculaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3234342",
+            "name": "Ficaria",
+            "rank": "GENUS"
+          },
+          {
+            "key": "5616112",
+            "name": "Ficaria grandiflora",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "SCIENTIFIC_NAME_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 8050562,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 399,
+    "familyKey": 2410,
+    "genusKey": 3234342,
+    "speciesKey": 5616112,
+    "acceptedTaxonKey": 5616112,
+    "scientificName": "Ranunculus calthifolius (Guss.) Jord.",
+    "scientificNameAuthorship": "(Guss.) Jord.",
+    "acceptedScientificName": "Ficaria grandiflora Robert",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Ranunculales",
+    "family": "Ranunculaceae",
+    "genus": "Ficaria",
+    "species": "Ficaria grandiflora",
+    "genericName": "Ranunculus",
+    "specificEpithet": "calthifolius",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "SYNONYM",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.51307,
+    "decimalLongitude": 36.30958,
+    "coordinateUncertaintyInMeters": 23160.0,
+    "continent": "ASIA",
+    "stateProvince": "Damascus Governorate",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "higherGeography": "Asia|Middle East|Syria",
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "RECORDED_DATE_INVALID",
+      "SCIENTIFIC_NAME_ID_NOT_FOUND"
+    ],
+    "modified": "2026-10-31T14:29:59.000+00:00",
+    "lastInterpreted": "2026-11-25T20:46:06.511+00:00",
+    "references": "https://data.tcdherbarium.org/TCD50716",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "13807601-1668-4F3F-BA5B-F1D59B0CC756"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "identifier": "https://iiif.tcdherbarium.org/TCD50716.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "fe0e0214-7806-44f6-b9da-c2d3212dcf71",
+    "collectionKey": "6c9e21de-37d9-4f86-b326-e237637cf936",
+    "isInCluster": false,
+    "recordedBy": "Gaillardot, C.",
+    "preparations": "Herbarium Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "associatedOccurrences": "on the same sheet: https://data.tcdherbarium.org/TCD50715",
+    "identifier": "13807601-1668-4F3F-BA5B-F1D59B0CC756",
+    "recordNumber": "869.c.",
+    "eventID": "C9A9DDF0-2023-4DDC-BF44-750594CFE0CF",
+    "habitat": "Mezze Febr [middle February]",
+    "institutionID": "https://scientific-collections.gbif.org/institution/fe0e0214-7806-44f6-b9da-c2d3212dcf71",
+    "scientificNameID": "https://list.worldfloraonline.org/wfo-0000461657",
+    "nomenclaturalCode": "ICN",
+    "http://unknown.org/crawl_attempt": "120",
+    "georeferenceProtocol": "Georeferenced from the locality description",
+    "locality": "Damascus",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "gbifID": "5758894861",
+    "occurrenceID": "13807601-1668-4F3F-BA5B-F1D59B0CC756",
+    "type": "PhysicalObject",
+    "catalogNumber": "TCD50716",
+    "locationRemarks": "Prope urtem Damascum [near city of Damascus]",
+    "institutionCode": "TCD",
+    "locationID": "C30B808D-AF4E-458A-A08E-E6507519663F",
+    "namePublishedIn": "Observ. Pl. Nouv. 6: 2 (1847)",
+    "ownerInstitutionCode": "TCD",
+    "collectionID": "https://scientific-collections.gbif.org/collection/6c9e21de-37d9-4f86-b326-e237637cf936",
+    "identificationID": "0F9F3F6A-7B73-4A1A-B9FB-2F4A6E0B9D95"
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "name": "Hyla savignyi",
+  "checklist": "COL_XR",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Hyla+savignyi&checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:37:50.564294+00:00",
+  "response": {
+    "usage": {
+      "key": "6MLVF",
+      "name": "Hyla savignyi Audouin, 1827",
+      "canonicalName": "Hyla savignyi",
+      "authorship": "Audouin, 1827",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Hyla",
+      "specificEpithet": "savignyi",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Hyla</i> <i>savignyi</i> Audouin, 1827"
+    },
+    "classification": [
+      {
+        "key": "CS5HF",
+        "name": "Eukaryota",
+        "rank": "DOMAIN"
+      },
+      {
+        "key": "N",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "CH2",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "8V4V3",
+        "name": "Vertebrata",
+        "rank": "SUBPHYLUM"
+      },
+      {
+        "key": "8V4V5",
+        "name": "Gnathostomata",
+        "rank": "INFRAPHYLUM"
+      },
+      {
+        "key": "8VVWB",
+        "name": "Osteichthyes",
+        "rank": "PARVPHYLUM"
+      },
+      {
+        "key": "9CK8W",
+        "name": "Tetrapoda",
+        "rank": "MEGACLASS"
+      },
+      {
+        "key": "PH",
+        "name": "Amphibia",
+        "rank": "CLASS"
+      },
+      {
+        "key": "PW",
+        "name": "Anura",
+        "rank": "ORDER"
+      },
+      {
+        "key": "B9H",
+        "name": "Hylidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "4ZYM",
+        "name": "Hyla",
+        "rank": "GENUS"
+      },
+      {
+        "key": "6MLVF",
+        "name": "Hyla savignyi",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; nextMatch=5",
+      "timeTaken": 2,
+      "alternatives": [
+        {
+          "usage": {
+            "key": "6MM7M",
+            "name": "Hyla salvini Boulenger, 1882",
+            "canonicalName": "Hyla salvini",
+            "authorship": "Boulenger, 1882",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Hyla",
+            "specificEpithet": "salvini",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Hyla</i> <i>salvini</i> Boulenger, 1882"
+          },
+          "acceptedUsage": {
+            "key": "6Z3W8",
+            "name": "Smilisca sordida (Peters, 1863)",
+            "canonicalName": "Smilisca sordida",
+            "authorship": "(Peters, 1863)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Smilisca",
+            "specificEpithet": "sordida",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Smilisca</i> <i>sordida</i> (Peters, 1863)"
+          },
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "9CK8W",
+              "name": "Tetrapoda",
+              "rank": "MEGACLASS"
+            },
+            {
+              "key": "PH",
+              "name": "Amphibia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "PW",
+              "name": "Anura",
+              "rank": "ORDER"
+            },
+            {
+              "key": "B9H",
+              "name": "Hylidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "7J62",
+              "name": "Smilisca",
+              "rank": "GENUS"
+            },
+            {
+              "key": "6Z3W8",
+              "name": "Smilisca sordida",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 9,
+            "note": "Similarity: name=5; authorship=0; classification=-2; rank=6; status=0; score=9",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true,
+          "left": 2320342,
+          "right": 2320343
+        }
+      ],
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 3,
+        "nameParse": 1,
+        "luceneMatch": 2
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "LEAST_CONCERN",
+        "statusCode": "LC",
+        "sourceId": "78928690"
+      }
+    ],
+    "synonym": false,
+    "left": 2319781,
+    "right": 2319783
+  }
+}

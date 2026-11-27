@@ -1,0 +1,12 @@
+{
+  "catalog_number": "843621",
+  "query_index": 4,
+  "query_type": "mq",
+  "query": {
+    "ac:associatedSpecimenReference": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843621"
+  },
+  "status": 410,
+  "url": "https://search.idigbio.org/v2/search/media/?mq=%7B%22ac%3AassociatedSpecimenReference%22%3A%22http%3A%2F%2Fmczbase.mcz.harvard.edu%2Fguid%2FMCZ%3AEnt%3A843621%22%7D&limit=50",
+  "json": null,
+  "body_preview": "The legacy iDigBio API has been retired. Data remains available through https://idigbio.gbif.us and the GBIF API. \r\n"
+}

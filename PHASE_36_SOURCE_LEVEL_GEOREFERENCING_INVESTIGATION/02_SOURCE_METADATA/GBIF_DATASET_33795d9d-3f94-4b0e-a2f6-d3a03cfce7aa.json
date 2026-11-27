@@ -1,0 +1,376 @@
+{
+  "url": "https://api.gbif.org/v1/dataset/33795d9d-3f94-4b0e-a2f6-d3a03cfce7aa",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:36.709509+00:00",
+  "data": {
+    "key": "33795d9d-3f94-4b0e-a2f6-d3a03cfce7aa",
+    "installationKey": "c4e83f8a-f24c-4573-a197-f085ca242917",
+    "publishingOrganizationKey": "a3c228d0-3110-11db-abb8-b8a03c50a862",
+    "doi": "10.15468/ulk1iz",
+    "version": "1.10",
+    "external": false,
+    "numConstituents": 0,
+    "type": "OCCURRENCE",
+    "title": "Bioversity Collecting Mission Database",
+    "description": "<p>Access to original passport data of more than 220,000 crop landrace and wild relative samples collected around the world during Bioversity International supported missions. 27% of samples are crop wild relatives. About 150,000 samples are currently geo-referenced.</p>\n<p>See http://bioversity.github.io/geosite/index.html</p>",
+    "language": "eng",
+    "homepage": "http://bioversity.github.io/geosite/index.html",
+    "logoUrl": "https://ipt.gbif.no/logo.do?r=bcd",
+    "citation": {
+      "text": "Gaisberger H, Endresen D (2019). Bioversity Collecting Mission Database. Version 1.10. Bioversity International. Occurrence dataset https://doi.org/10.15468/ulk1iz accessed via GBIF.org on 2026-11-26.",
+      "citationProvidedBySource": false
+    },
+    "contactsCitation": [
+      {
+        "key": 1905226,
+        "abbreviatedName": "Gaisberger H",
+        "firstName": "Hannes",
+        "lastName": "Gaisberger",
+        "roles": [
+          "ORIGINATOR"
+        ],
+        "userId": []
+      },
+      {
+        "key": 1905227,
+        "abbreviatedName": "Endresen D",
+        "firstName": "Dag",
+        "lastName": "Endresen",
+        "roles": [
+          "METADATA_AUTHOR"
+        ],
+        "userId": [
+          "http://orcid.org/0000-0002-2352-5497"
+        ]
+      }
+    ],
+    "lockedForAutoUpdate": false,
+    "createdBy": "a3c228d0-3110-11db-abb8-b8a03c50a862",
+    "modifiedBy": "crawler.gbif.org",
+    "created": "2017-06-09T10:44:06.099+00:00",
+    "modified": "2019-12-04T10:53:33.074+00:00",
+    "contacts": [
+      {
+        "key": 1905226,
+        "type": "ORIGINATOR",
+        "primary": true,
+        "userId": [],
+        "firstName": "Hannes",
+        "lastName": "Gaisberger",
+        "position": [
+          "GIS Specialist"
+        ],
+        "email": [
+          "h.gaisberger@cgiar.org"
+        ],
+        "phone": [],
+        "homepage": [
+          "http://www.bioversityinternational.org/about-us/who-we-are/staff-bios/single-details-bios/gaisberger-hannes/"
+        ],
+        "organization": "Bioversity International",
+        "address": [
+          "Via dei Tre Denari, 472/a"
+        ],
+        "city": "Maccarese",
+        "country": "IT",
+        "postalCode": "00054",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-12-04T10:53:32.975+00:00",
+        "modified": "2019-12-04T10:53:32.975+00:00"
+      },
+      {
+        "key": 1905227,
+        "type": "METADATA_AUTHOR",
+        "primary": true,
+        "userId": [
+          "http://orcid.org/0000-0002-2352-5497"
+        ],
+        "firstName": "Dag",
+        "lastName": "Endresen",
+        "position": [
+          "GBIF Node Manager"
+        ],
+        "email": [
+          "dag.endresen@nhm.uio.no"
+        ],
+        "phone": [],
+        "homepage": [
+          "http://www.gbif.no"
+        ],
+        "organization": "GBIF Norway",
+        "address": [
+          "Sars gate 1"
+        ],
+        "city": "Oslo",
+        "country": "NO",
+        "postalCode": "0318",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-12-04T10:53:32.977+00:00",
+        "modified": "2019-12-04T10:53:32.977+00:00"
+      },
+      {
+        "key": 1905228,
+        "type": "POINT_OF_CONTACT",
+        "primary": false,
+        "userId": [
+          "http://orcid.org/0000-0003-2703-9805"
+        ],
+        "firstName": "Imke",
+        "lastName": "Thormann",
+        "position": [
+          "Scientist, Plant Genetic Resources Conservation and Use"
+        ],
+        "email": [
+          "i.thormann@cgiar.org"
+        ],
+        "phone": [],
+        "homepage": [
+          "http://www.bioversityinternational.org/about-us/who-we-are/staff-bios/single-details-bios/thormann-imke/"
+        ],
+        "organization": "Bioversity International",
+        "address": [
+          "Via dei Tre Denari 472/a"
+        ],
+        "city": "Maccarese",
+        "country": "IT",
+        "postalCode": "00054",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-12-04T10:53:32.980+00:00",
+        "modified": "2019-12-04T10:53:32.980+00:00"
+      },
+      {
+        "key": 1905229,
+        "type": "AUTHOR",
+        "primary": false,
+        "userId": [],
+        "firstName": "Hannes",
+        "lastName": "Gaisberger",
+        "position": [
+          "GIS Specialist"
+        ],
+        "email": [
+          "h.gaisberger@cgiar.org"
+        ],
+        "phone": [],
+        "homepage": [
+          "http://www.bioversityinternational.org/about-us/who-we-are/staff-bios/single-details-bios/gaisberger-hannes/"
+        ],
+        "organization": "Bioversity International",
+        "address": [
+          "Via dei Tre Denari 472/"
+        ],
+        "city": "Maccarese",
+        "country": "IT",
+        "postalCode": "00054",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-12-04T10:53:32.984+00:00",
+        "modified": "2019-12-04T10:53:32.984+00:00"
+      },
+      {
+        "key": 1905230,
+        "type": "USER",
+        "primary": false,
+        "userId": [
+          "http://orcid.org/0000-0002-6020-5919"
+        ],
+        "firstName": "Elizabeth",
+        "lastName": "Arnaud",
+        "position": [
+          "Scientist"
+        ],
+        "email": [
+          "e.arnaud@cgiar.org"
+        ],
+        "phone": [],
+        "homepage": [
+          "http://www.bioversityinternational.org/about-us/who-we-are/staff-bios/single-details-bios/arnaud-elizabeth/"
+        ],
+        "organization": "Bioversity International",
+        "address": [],
+        "city": "Montpellier",
+        "country": "FR",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-12-04T10:53:33.005+00:00",
+        "modified": "2019-12-04T10:53:33.005+00:00"
+      },
+      {
+        "key": 1905231,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": true,
+        "userId": [
+          "http://orcid.org/0000-0003-2703-9805"
+        ],
+        "firstName": "Imke",
+        "lastName": "Thormann",
+        "position": [
+          "Scientist, Plant Genetic Resources Conservation and Use"
+        ],
+        "email": [
+          "i.thormann@cgiar.org"
+        ],
+        "phone": [],
+        "homepage": [
+          "http://www.bioversityinternational.org/about-us/who-we-are/staff-bios/single-details-bios/thormann-imke/"
+        ],
+        "organization": "Bioversity International",
+        "address": [
+          "Via dei Tre Denari, 472/a"
+        ],
+        "city": "Maccarese",
+        "country": "IT",
+        "postalCode": "00054",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2019-12-04T10:53:33.018+00:00",
+        "modified": "2019-12-04T10:53:33.018+00:00"
+      }
+    ],
+    "endpoints": [
+      {
+        "key": 449501,
+        "type": "DWC_ARCHIVE",
+        "url": "https://ipt.gbif.no/archive.do?r=bcd",
+        "createdBy": "a3c228d0-3110-11db-abb8-b8a03c50a862",
+        "modifiedBy": "a3c228d0-3110-11db-abb8-b8a03c50a862",
+        "created": "2019-12-04T10:52:29.766+00:00",
+        "modified": "2019-12-04T10:52:29.766+00:00",
+        "machineTags": []
+      },
+      {
+        "key": 449500,
+        "type": "EML",
+        "url": "https://ipt.gbif.no/eml.do?r=bcd",
+        "createdBy": "a3c228d0-3110-11db-abb8-b8a03c50a862",
+        "modifiedBy": "a3c228d0-3110-11db-abb8-b8a03c50a862",
+        "created": "2019-12-04T10:52:29.694+00:00",
+        "modified": "2019-12-04T10:52:29.694+00:00",
+        "machineTags": []
+      }
+    ],
+    "machineTags": [
+      {
+        "key": 33704829,
+        "namespace": "crawler.gbif.org",
+        "name": "crawl_attempt",
+        "value": "432",
+        "createdBy": "crawler.gbif.org",
+        "created": "2026-11-25T20:11:40.065+00:00"
+      },
+      {
+        "key": 33130478,
+        "namespace": "pipelines.gbif.org",
+        "name": "allowCoordinatesFlipping",
+        "value": "true",
+        "createdBy": "MattBlissett",
+        "created": "2026-10-08T14:18:24.086+00:00"
+      }
+    ],
+    "tags": [],
+    "identifiers": [
+      {
+        "key": 202942,
+        "type": "URL",
+        "identifier": "https://ipt.gbif.no/resource?r=bcd",
+        "createdBy": "crawler.gbif.org",
+        "created": "2019-12-04T10:53:33.041+00:00",
+        "primary": false
+      },
+      {
+        "key": 103669,
+        "type": "UUID",
+        "identifier": "33795d9d-3f94-4b0e-a2f6-d3a03cfce7aa",
+        "createdBy": "crawler.gbif.org",
+        "created": "2017-08-29T01:57:11.811+00:00",
+        "primary": false
+      },
+      {
+        "key": 101417,
+        "type": "URL",
+        "identifier": "https://data.gbif.no/ipt/resource?r=bcd",
+        "createdBy": "crawler.gbif.org",
+        "created": "2017-06-09T10:45:11.666+00:00",
+        "primary": false
+      },
+      {
+        "key": 101416,
+        "type": "URL",
+        "identifier": "https://github.com/bioversity/geosite",
+        "createdBy": "crawler.gbif.org",
+        "created": "2017-06-09T10:45:11.664+00:00",
+        "primary": false
+      },
+      {
+        "key": 101415,
+        "type": "URL",
+        "identifier": "http://bioversity.github.io/geosite/index.html",
+        "createdBy": "crawler.gbif.org",
+        "created": "2017-06-09T10:45:11.661+00:00",
+        "primary": false
+      }
+    ],
+    "comments": [],
+    "bibliographicCitations": [
+      {
+        "text": "Thormann I., Gaisberger H., Mattei F., Snook L., Arnaud E. (2012). Digitization and online availability of original collecting mission data to improve data quality and enhance the conservation and use of plant genetic resources. Genet Resour Crop Evol 59:635–644.",
+        "identifier": "http://doi.org/10.1007/s10722-012-9804-z",
+        "citationProvidedBySource": false
+      },
+      {
+        "text": "Thormann I., Fiorino E., Halewood M., Engels J.M.M. (2015). Plant genetic resources collections and associated information as baseline resource for genetic diversity studies – an assessment of the IBPGR supported collections. Genet Resour Crop Evol 62(8):1279–1293.",
+        "identifier": "http://doi.org/10.1007/s10722-015-0231-9",
+        "citationProvidedBySource": false
+      }
+    ],
+    "curatorialUnits": [],
+    "taxonomicCoverages": [],
+    "geographicCoverages": [],
+    "temporalCoverages": [
+      {
+        "@type": "range",
+        "start": "1974-01-01T00:00:00.000+00:00",
+        "end": "2012-12-31T00:00:00.000+00:00"
+      }
+    ],
+    "keywordCollections": [
+      {
+        "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml",
+        "keywords": [
+          "landraces",
+          "crop wild relatives",
+          "Germplasm collecting missions",
+          "original passport data"
+        ]
+      }
+    ],
+    "countryCoverage": [],
+    "collections": [],
+    "dataDescriptions": [
+      {
+        "name": "Biodiversity Collecting Mission Database (Fusion Table)",
+        "charset": "UTF-8",
+        "url": "https://fusiontables.google.com/DataSource?docid=1sfPdnErQ8ZubgZaHEa7FrYmsp63VELha6JERUj8#rows:id=1",
+        "format": "Web page"
+      }
+    ],
+    "dataLanguage": "eng",
+    "pubDate": "2019-12-04T00:00:00.000+00:00",
+    "maintenanceUpdateFrequency": "AS_NEEDED",
+    "maintenanceDescription": "",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "dwca": {
+      "coreType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+      "extensions": [
+        "http://purl.org/germplasm/germplasmTerm#GermplasmAccession"
+      ],
+      "modified": "2026-11-25T20:11:44.743+00:00"
+    },
+    "approximateCounts": {
+      "occurrenceCount": 158252
+    }
+  }
+}

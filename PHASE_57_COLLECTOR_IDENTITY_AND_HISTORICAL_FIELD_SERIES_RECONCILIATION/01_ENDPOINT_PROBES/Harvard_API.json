@@ -1,0 +1,8 @@
+{
+  "label": "Harvard API",
+  "url": "https://api.lib.harvard.edu/v2/items?query=Christiansen&limit=10",
+  "status": 400,
+  "content_type": "application/xml",
+  "bytes": 839,
+  "preview": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><error xmlns:oai_dc=\"http://www.openarchives.org/OAI/2.0/oai_dc/\" xmlns:marc=\"http://www.loc.gov/MARC21/slim\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xs=\"http://www.w3.org/2001/XMLSchema\" xmlns:HarvardDRS=\"http://hul.harvard.edu/ois/xml/ns/HarvardDRS\" xmlns=\"http://api.lib.harvard.edu/v2/item\" xmlns:sets=\"http://hul.harvard.edu/ois/xml/ns/sets\" xmlns:mods=\"http://www.loc.gov/mods/v3\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:librarycloud=\"http://hul.harvard.edu/ois/xml/ns/librarycloud\"><status>400</status><message>Incorrect query syntax:Error from server at http://libsearch8elb-prod.lib.harvard.edu:18280/solr/librarycloud-1.2: undefined field query</message><moreInfo>https://wiki.harvard.edu/confluence/display/LibraryStaffDoc/LibraryCloud</moreInfo></error>"
+}

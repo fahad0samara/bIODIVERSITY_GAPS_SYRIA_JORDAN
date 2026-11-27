@@ -1,0 +1,15 @@
+{
+  "phase": 76,
+  "status": "ENVIRONMENTAL_REPRESENTATION_COMPLETE_WITH_REMOTE_TILE_LIMITATIONS",
+  "grid_cells": 1136,
+  "worldcover_valid_cells": 1136,
+  "dem_cells_with_data": 1136,
+  "joint_strata_count": 18,
+  "raster_alignment_pass": true,
+  "covariate_csv_exists": true,
+  "covariate_gpkg_exists": true,
+  "maps_exist": true,
+  "worldcover_tile_urls_ok": 9,
+  "dem_tile_urls_ok": 29,
+  "pass": true
+}

@@ -1,0 +1,33 @@
+Continent:
+North America
+Country:
+Mexico
+State/Province:
+Chihuahua
+dwc:highergeographyID:
+http://vocab.getty.edu/tgn/7005581
+Specimens with same Higher Geography
+Specimens from the same Locality
+Specimens from the same Collecting Event
+Specific Locality:
+Pachaco
+Verbatim Locality:
+Mexico, Chihuahua, Pachaco
+Georeference:
+30.0863990°, -108.34797°
+(Error radius: 3036m)
+By:
+Jeremy Kisala
+on 2020-04-17 (Source: GEOLocate)
+Datum:
+WGS84
+Coordinates Entered As:
+decimal degrees
+Collecting Source:
+wild caught
+Collected On:
+1905-07-27
+Verbatim Date:
+27 Jul 1905
+Collector:
+Wilmot W. Brown, Jr.

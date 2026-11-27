@@ -1,0 +1,83 @@
+{
+  "created_utc": "2026-11-26T06:39:16.853255+00:00",
+  "scope": "Phase 10 environmental representation gap tables, spatial GeoPackage, maps, QA and report",
+  "files_count": 15,
+  "total_bytes": 5404389,
+  "files": [
+    {
+      "path": "PHASE_10_ENVIRONMENTAL_REPRESENTATION_GAPS\\00_CONTROL\\build_phase10_manifest.py",
+      "bytes": 1034,
+      "sha256": "1f48db94d8e34a8b95989382de3a9deb63683389a94bd2de53d27c0f6fa2f140"
+    },
+    {
+      "path": "PHASE_10_ENVIRONMENTAL_REPRESENTATION_GAPS\\00_CONTROL\\PHASE_10_QA_VERIFICATION.json",
+      "bytes": 1169,
+      "sha256": "ec7439e9a38a24bf0015226f7ed8152d6494c98c1c6b76a01c24b969306dc610"
+    },
+    {
+      "path": "PHASE_10_ENVIRONMENTAL_REPRESENTATION_GAPS\\00_CONTROL\\verify_phase10.py",
+      "bytes": 2538,
+      "sha256": "299c15617acf70cd9a7adcc0a7d7ccdf448b95e14211b9801d20a1384c9e5152"
+    },
+    {
+      "path": "PHASE_10_ENVIRONMENTAL_REPRESENTATION_GAPS\\01_ENVIRONMENTAL_STRATA\\ELEVATION_STRATUM_COVERAGE.csv",
+      "bytes": 1016,
+      "sha256": "e68f99cb4e3b84e511725ff128c774efca0f8237f117c7389f4b2c488ab7432d"
+    },
+    {
+      "path": "PHASE_10_ENVIRONMENTAL_REPRESENTATION_GAPS\\01_ENVIRONMENTAL_STRATA\\HEX_ENVIRONMENTAL_REPRESENTATION_GAPS.csv",
+      "bytes": 1027104,
+      "sha256": "e209e4e5282b779ad5789df176d19122fffcdfd564c3693e80917d328dc94975"
+    },
+    {
+      "path": "PHASE_10_ENVIRONMENTAL_REPRESENTATION_GAPS\\01_ENVIRONMENTAL_STRATA\\JOINT_LANDCOVER_ELEVATION_COVERAGE.csv",
+      "bytes": 3980,
+      "sha256": "6abea35c9f07513c6387b61e8cf5f20dd993260b83b3243f7e39de75e667d180"
+    },
+    {
+      "path": "PHASE_10_ENVIRONMENTAL_REPRESENTATION_GAPS\\01_ENVIRONMENTAL_STRATA\\LANDCOVER_STRATUM_COVERAGE.csv",
+      "bytes": 1435,
+      "sha256": "6d309df38ccc1faccd1eb27a2970959e5193a60ca8babfd9c8a212a54f0ca152"
+    },
+    {
+      "path": "PHASE_10_ENVIRONMENTAL_REPRESENTATION_GAPS\\02_GAP_METRICS\\build_environmental_representation_gaps.py",
+      "bytes": 4194,
+      "sha256": "8f83a5c6b77026ec59574881634f868915b2afc0db5c4426608c0d78f3ec7e38"
+    },
+    {
+      "path": "PHASE_10_ENVIRONMENTAL_REPRESENTATION_GAPS\\02_GAP_METRICS\\SYRIA_ENVIRONMENTAL_REPRESENTATION_GAPS.gpkg",
+      "bytes": 1343488,
+      "sha256": "9bdc9025c8579df4c820978b999c9fc14b0f30fdc42d2359d3c29617c5fd338a"
+    },
+    {
+      "path": "PHASE_10_ENVIRONMENTAL_REPRESENTATION_GAPS\\03_MAPS\\build_phase10_maps.py",
+      "bytes": 2426,
+      "sha256": "70a942932ac5b393e23f8d283e0fac99a05cd9fc8ce432cbce34379e9935acb7"
+    },
+    {
+      "path": "PHASE_10_ENVIRONMENTAL_REPRESENTATION_GAPS\\03_MAPS\\SYRIA_ELEVATION_STRATUM_AREA_COVERAGE.png",
+      "bytes": 901804,
+      "sha256": "5553905c0ad5bf3be52ff012c9f3b3cac6f6f5db12214132c5e25a754076d2f0"
+    },
+    {
+      "path": "PHASE_10_ENVIRONMENTAL_REPRESENTATION_GAPS\\03_MAPS\\SYRIA_GBIF_RECORD_FOOTPRINT_BINARY.png",
+      "bytes": 1147853,
+      "sha256": "35e110f2c86d9a49aa6431bd74a915b63d8b9632c8dbac11deec7672e73fca51"
+    },
+    {
+      "path": "PHASE_10_ENVIRONMENTAL_REPRESENTATION_GAPS\\03_MAPS\\SYRIA_LANDCOVER_STRATUM_AREA_COVERAGE.png",
+      "bytes": 939852,
+      "sha256": "fab021b6c4ce04170f92128a6011122b95c22274b19d9a748b63451803dfbd39"
+    },
+    {
+      "path": "PHASE_10_ENVIRONMENTAL_REPRESENTATION_GAPS\\04_REPORTS\\PHASE10_SUMMARY.json",
+      "bytes": 21343,
+      "sha256": "34b3a96122471a9a141138cf88cba44c6a758d7851a452bccb0a782f63c8c327"
+    },
+    {
+      "path": "PHASE_10_ENVIRONMENTAL_REPRESENTATION_GAPS\\PHASE_10_REPORT.md",
+      "bytes": 5153,
+      "sha256": "188d265f2079d49a3db4a7b844953456e75f90eec42dd36a6474dffb75e01960"
+    }
+  ]
+}

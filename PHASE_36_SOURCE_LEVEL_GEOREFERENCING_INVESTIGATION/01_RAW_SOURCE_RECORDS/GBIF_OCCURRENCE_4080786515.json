@@ -1,0 +1,307 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/4080786515",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:45.554217+00:00",
+  "data": {
+    "key": 4080786515,
+    "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+    "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "datasetCategory": [
+      "CitizenScience"
+    ],
+    "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+    "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "publishingCountry": "US",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-19T00:42:59.795+00:00",
+    "lastParsed": "2026-11-19T21:09:53.791+00:00",
+    "crawlId": 615,
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/266577759/original.jpeg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/266577759",
+          "http://purl.org/dc/terms/rightsHolder": "Ali Ali",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "266577759",
+          "http://purl.org/dc/terms/creator": "Ali Ali",
+          "http://purl.org/dc/terms/created": "2023-04-10T16:37:30-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "55JSJ",
+          "name": "Testudo graeca Linnaeus, 1758",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Linnaeus, 1758",
+          "genericName": "Testudo",
+          "specificEpithet": "graeca",
+          "formattedName": "<i>Testudo</i> <i>graeca</i> Linnaeus, 1758"
+        },
+        "acceptedUsage": {
+          "key": "55JSJ",
+          "name": "Testudo graeca Linnaeus, 1758",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Linnaeus, 1758",
+          "genericName": "Testudo",
+          "specificEpithet": "graeca",
+          "formattedName": "<i>Testudo</i> <i>graeca</i> Linnaeus, 1758"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CH2",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "8V4V3",
+            "name": "Vertebrata",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "8V4V5",
+            "name": "Gnathostomata",
+            "rank": "INFRAPHYLUM"
+          },
+          {
+            "key": "8VVWB",
+            "name": "Osteichthyes",
+            "rank": "PARVPHYLUM"
+          },
+          {
+            "key": "9CK8W",
+            "name": "Tetrapoda",
+            "rank": "MEGACLASS"
+          },
+          {
+            "key": "RP",
+            "name": "Reptilia",
+            "rank": "CLASS"
+          },
+          {
+            "key": "477",
+            "name": "Testudines",
+            "rank": "ORDER"
+          },
+          {
+            "key": "87BW5",
+            "name": "Cryptodira",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "87BWY",
+            "name": "Testudinoidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "626NZ",
+            "name": "Testudinidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "646YY",
+            "name": "Testudo",
+            "rank": "GENUS"
+          },
+          {
+            "key": "55JSJ",
+            "name": "Testudo graeca",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "VU",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2441461",
+          "name": "Testudo graeca Linnaeus, 1758",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Linnaeus, 1758",
+          "genericName": "Testudo",
+          "specificEpithet": "graeca",
+          "formattedName": "<i>Testudo</i> <i>graeca</i> Linnaeus, 1758"
+        },
+        "acceptedUsage": {
+          "key": "2441461",
+          "name": "Testudo graeca Linnaeus, 1758",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Linnaeus, 1758",
+          "genericName": "Testudo",
+          "specificEpithet": "graeca",
+          "formattedName": "<i>Testudo</i> <i>graeca</i> Linnaeus, 1758"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "44",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "11418114",
+            "name": "Testudines",
+            "rank": "CLASS"
+          },
+          {
+            "key": "9618",
+            "name": "Testudinidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2441658",
+            "name": "Testudo",
+            "rank": "GENUS"
+          },
+          {
+            "key": "2441461",
+            "name": "Testudo graeca",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "VU",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 2441461,
+    "kingdomKey": 1,
+    "phylumKey": 44,
+    "classKey": 11418114,
+    "familyKey": 9618,
+    "genusKey": 2441658,
+    "speciesKey": 2441461,
+    "acceptedTaxonKey": 2441461,
+    "scientificName": "Testudo graeca Linnaeus, 1758",
+    "scientificNameAuthorship": "Linnaeus, 1758",
+    "acceptedScientificName": "Testudo graeca Linnaeus, 1758",
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Testudinidae",
+    "genus": "Testudo",
+    "species": "Testudo graeca",
+    "genericName": "Testudo",
+    "specificEpithet": "graeca",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "VU",
+    "dateIdentified": "2023-04-10T16:13:16",
+    "decimalLatitude": 34.927102,
+    "decimalLongitude": 36.154445,
+    "coordinateUncertaintyInMeters": 28762.0,
+    "continent": "ASIA",
+    "stateProvince": "Tartus",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.14_1",
+        "name": "Tartus"
+      },
+      "level2": {
+        "gid": "SYR.14.3_1",
+        "name": "Duraykish"
+      }
+    },
+    "year": 2023,
+    "month": 4,
+    "day": 10,
+    "eventDate": "2023-04-10T16:37:30",
+    "startDayOfYear": 100,
+    "endDayOfYear": 100,
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_ID_NOT_FOUND"
+    ],
+    "modified": "2026-01-18T10:38:17.000+00:00",
+    "lastInterpreted": "2026-11-19T21:09:53.791+00:00",
+    "references": "https://www.inaturalist.org/observations/154288407",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "154288407"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/266577759",
+        "created": "2023-04-10T23:37:30.000+00:00",
+        "creator": "Ali Ali",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ali Ali",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/266577759/original.jpeg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetName": "iNaturalist research-grade observations",
+    "recordedBy": "Ali Ali",
+    "identifiedBy": "Ali Ali",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Testudines",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "rightsHolder": "Ali Ali",
+    "identifier": "154288407",
+    "informationWithheld": "Coordinate uncertainty increased to 28762m to protect threatened taxon",
+    "http://unknown.org/nick": "ali__ali",
+    "verbatimEventDate": "2023-04-10 16:37:30",
+    "http://unknown.org/crawl_attempt": "616",
+    "http://unknown.org/status": "not_reviewed",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Observations",
+    "verbatimLocality": "Syria",
+    "gbifID": "4080786515",
+    "occurrenceID": "https://www.inaturalist.org/observations/154288407",
+    "taxonID": "40023",
+    "http://unknown.org/captive_cultivated": "wild",
+    "catalogNumber": "154288407",
+    "institutionCode": "iNaturalist",
+    "eventTime": "16:37:30+03:00",
+    "identificationID": "348807569"
+  }
+}

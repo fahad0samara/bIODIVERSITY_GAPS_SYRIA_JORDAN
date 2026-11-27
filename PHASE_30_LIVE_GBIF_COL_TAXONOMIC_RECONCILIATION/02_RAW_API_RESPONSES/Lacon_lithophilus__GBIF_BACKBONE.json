@@ -1,0 +1,82 @@
+{
+  "name": "Lacon lithophilus",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Lacon+lithophilus&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:38:14.591927+00:00",
+  "response": {
+    "usage": {
+      "key": "6977107",
+      "name": "Lacon lithophilus (Candèze, 1857)",
+      "canonicalName": "Lacon lithophilus",
+      "authorship": "(Candèze, 1857)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Lacon",
+      "specificEpithet": "lithophilus",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Lacon</i> <i>lithophilus</i> (Candèze, 1857)"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "54",
+        "name": "Arthropoda",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "216",
+        "name": "Insecta",
+        "rank": "CLASS"
+      },
+      {
+        "key": "1470",
+        "name": "Coleoptera",
+        "rank": "ORDER"
+      },
+      {
+        "key": "7825",
+        "name": "Elateridae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "1162067",
+        "name": "Lacon",
+        "rank": "GENUS"
+      },
+      {
+        "key": "6977107",
+        "name": "Lacon lithophilus",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; singleMatch=5",
+      "timeTaken": 7,
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 7,
+        "nameParse": 0,
+        "luceneMatch": 7
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "DATA_DEFICIENT",
+        "statusCode": "DD",
+        "sourceId": "47263362"
+      }
+    ],
+    "synonym": false
+  }
+}

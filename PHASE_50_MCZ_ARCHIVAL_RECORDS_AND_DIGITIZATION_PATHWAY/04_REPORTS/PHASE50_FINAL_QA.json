@@ -1,0 +1,37 @@
+{
+  "phase": 50,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "official_pages_tested": 5,
+  "direct_http_200": 0,
+  "direct_http_403": 5,
+  "local_source_capture_limitation": "The five official MCZ pages returned HTTP 403 from the workstation. Their indexed public content was independently available in web search and is cited in the phase report; the local saved HTML files contain only the access-denial responses.",
+  "institutional_evidence": {
+    "collection_management_policy": "The MCZ policy (revised 2026-02-23) states that MCZ holdings include specimen-related photographs, field notes, correspondence and archival records; the Ernst Mayr Library holds MCZ archives including departmental records, curatorial correspondence, field notes, journals, photographs, slides, drawings and proofs. Departmental transaction records are generally held by the relevant collection.",
+    "analog_records": "The policy states analog records such as ledger books, print photographs and labels are retained as long as they remain pertinent to the collection.",
+    "record_responsibility": "Departmental specimen cataloguing, location tracking and research loans are handled by individual departments; Collections Operations covers museum-wide database management, digitization initiatives, metadata standards and registration.",
+    "entomology_collection": "The official entomology collection page reports >7.5 million specimens, ~1 million ants, and >83,500 images across >16,701 species; those aggregate statistics do not imply images exist for the six target specimens.",
+    "contacts": {
+      "entomology": "mcz_entomology@fas.harvard.edu",
+      "collections_operations": "mcz_collections_operations@oeb.harvard.edu",
+      "general": "mcz@fas.harvard.edu"
+    }
+  },
+  "target_records": [
+    "MCZ:Ent:843621",
+    "MCZ:Ent:843622",
+    "MCZ:Ent:843623",
+    "MCZ:Ent:843624",
+    "MCZ:Ent:843625",
+    "MCZ:Ent:843626"
+  ],
+  "request_targets": [
+    "Original label image(s), including reverse/secondary labels if available, for each of the six catalogue numbers.",
+    "Any associated historical register, ledger, accession/transaction record, field notebook entry, correspondence or digitization queue reference.",
+    "Original collection date, collector, verbatim locality and collection-event/series identifier, without inferring them from adjacent catalogue numbers.",
+    "Any documented relationship (or explicit lack of relationship) between 135-c, 235-b and 235-c; do not assume catalogue-number sequence establishes series identity.",
+    "If no digital image exists, confirmation whether physical labels or associated analog records remain in the collection or archive and whether a staff-mediated scan is possible."
+  ],
+  "authorization_state": "NO_CONTACT_SENT; no email or data request submitted. User authorization is required before contacting external institution.",
+  "no_scientific_or_spatial_changes": true,
+  "previous_phases_modified": false
+}

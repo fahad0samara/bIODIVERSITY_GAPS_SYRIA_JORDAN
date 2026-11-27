@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="ff0f69d3-e111-4c61-95c5-f43a03d3cbfc"  system="http://gbif.org" scope="system"
+xml:lang="es">
+    <dataset>
+        <alternateIdentifier>10.15472/wlnpoc</alternateIdentifier>
+        <alternateIdentifier>ff0f69d3-e111-4c61-95c5-f43a03d3cbfc</alternateIdentifier>
+        <alternateIdentifier>https://ipt.biodiversidad.co/sib/resource?r=agrosavia_biofertilizantes</alternateIdentifier>
+        <title>Colección de Microorganismos con Interés Biofertilizante (CMIB)</title>
+        <creator>
+            <individualName>
+                <givenName>Paola Jimena</givenName>
+                <surName>Criollo Campos</surName>
+            </individualName>
+            <organizationName>Corporación Colombiana de Investigación Agropecuaria - AGROSAVIA</organizationName>
+            <positionName>Investigador Master</positionName>
+            <address>
+                <deliveryPoint>Km 14</deliveryPoint>
+                <city>Mosquera</city>
+                <administrativeArea>Cundinamarca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>pcriollo@agrosavia.co</electronicMailAddress>
+            <userId directory="http://orcid.org/">0000-0002-8623-2536</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ruth Rebeca</givenName>
+                <surName>Bonilla Buitrago</surName>
+            </individualName>
+            <organizationName>Corporación Colombiana de Investigación Agropecuaria - AGROSAVIA</organizationName>
+            <positionName>Investigadora Ph.D. Senior</positionName>
+            <address>
+                <deliveryPoint>Km 14</deliveryPoint>
+                <city>Mosquera</city>
+                <administrativeArea>Cundinamarca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>rbonilla@agrosavia.co</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Margarita</givenName>
+                <surName>Ramírez</surName>
+            </individualName>
+            <organizationName>Corporación Colombiana de Investigación Agropecuaria - AGROSAVIA</organizationName>
+            <positionName>Investigadora Ph.D.</positionName>
+            <address>
+                <deliveryPoint>Km 14</deliveryPoint>
+                <city>Mosquera</city>
+                <administrativeArea>Cundinamarca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>mmramirez@agrosavia.co</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Urley Adrian</givenName>
+                <surName>Pérez Moncada</surName>
+            </individualName>
+            <organizationName>Corporación Colombiana de Investigación Agropecuaria - AGROSAVIA</organizationName>
+            <positionName>Investigador Máster</positionName>
+            <address>
+                <deliveryPoint>Km 14</deliveryPoint>
+                <city>Mosquera</city>
+                <administrativeArea>Cundinamarca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>uperez@agrosavia.co</electronicMailAddress>
+            <userId directory="http://orcid.org/">0000-0002-3069-3237</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>German Andrés</givenName>
+                <surName>Estrada Bonilla</surName>
+            </individualName>
+            <organizationName>Corporación Colombiana de Investigación Agropecuaria - AGROSAVIA</organizationName>
+            <positionName>Investigador PhD asociado</positionName>
+            <address>
+                <deliveryPoint>Km 14</deliveryPoint>
+                <city>Mosquera</city>
+                <administrativeArea>Cundinamarca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>gaestrada@agrosavia.co</electronicMailAddress>
+            <onlineUrl>https://www.agrosavia.co/</onlineUrl>
+            <userId directory="http://orcid.org/">0000-0001-8742-5957</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Daniel Fernando</givenName>
+                <surName>Rojas Tapias</surName>
+            </individualName>
+            <organizationName>Corporación Colombiana de Investigación Agropecuaria - AGROSAVIA</organizationName>
+            <positionName>Investigador PhD</positionName>
+            <address>
+                <deliveryPoint>Km 14</deliveryPoint>
+                <city>Mosquera</city>
+                <administrativeArea>Cundinamarca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>dfrojas@agrosavia.co</electronicMailAddress>
+            <onlineUrl>https://www.agrosavia.co/</onlineUrl>
+            <userId directory="http://orcid.org/">0000-0002-4051-7907</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>German Andrés</givenName>
+                <surName>Estrada Bonilla</surName>
+            </individualName>
+            <organizationName>Corporación Colombiana de Investigación Agropecuaria - AGROSAVIA</organizationName>
+            <positionName>Investigador PhD asociado</positionName>
+            <address>
+                <deliveryPoint>Km 14</deliveryPoint>
+                <city>Mosquera</city>
+                <administrativeArea>Cundinamarca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>gaestrada@agrosavia.co</electronicMailAddress>
+            <onlineUrl>https://www.agrosavia.co/</onlineUrl>
+            <userId directory="http://orcid.org/">0000-0001-8742-5957</userId>
+        </metadataProvider>
+        <pubDate>
+                2022-11-25
+        </pubDate>
+        <language>SPANISH</language>
+        <abstract>
+            <para>La Corporación Colombiana de Investigación Agropecuaria - Agrosavia cuenta con la Colección de Microorganismos con Interés Biofertilizante (CMIB), una colección de bacterias y hongos formadores de micorrizas arbusculares con la capacidad para estimular el desarrollo y crecimiento vegetal. La CMIB consta de una gran colección de rizobios o microorganismos que establecen una relación simbiótica con leguminosas que da lugar la formación de una estructura especializada llamada nódulo con la capacidaad de fijar nitrógeno atmosférico. Adicionalmente, cuenta con microorganismos endófitos y epífitos que a través de diversos mecanismos pueden mejorar el crecimiento de las plantas en condiciones adecuadas o adversas. Las accesiones de la CMIB tienen diversos orígenes y está constatemente siendo fortalecida mediante el trabajo de diversos proyectos de investigación de Agrosavia. Esta es una colección de referencia para la academia e investigación .</para>
+<para>A la fecha, la colección mantiene y conserva 354  accesiones bacterianas y 25 accesiones de hongos formadores de micorrizas arbusculares (HFMA) colectados de diferentes departamentos de Colombia, además cuenta con cepas de referencia donadas por instituciones internacionales que ayudan a los estudios y caracterizaciones realizadas a los microorganismos. Además, el recurso se compone de bacterias dentro de los filos Proteobacteria (clases alfa-, beta-, y gamma-proteobacteria) y Firmicutes (principalmente familia Bacillaceae), y de hongos HFMA (principalmente Glomeromycota).</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Hongos Formadores de Micorrizas Arbusculares</keyword>
+            <keyword>Biofertilización</keyword>
+            <keyword>Microorganismo</keyword>
+            <keyword>Fijación Biológica de N</keyword>
+            <keyword>Rizobios</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.biodiversidad.co/sib/archive.do?r=agrosavia_biofertilizantes</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Las accesiones de la CMIB fueron colectadas en 16 departamentos del país: Magdalena, Cesar, Sucre, Córdoba, Antioquía, Santander, Caldas, Boyacá, Cundinamarca, Tolima, Valle del Cuca, Cauca, Huila, Nariño, Guaviare y Meta a partir de 1971. Otras fueron adquiridas mediante donaciones de diferentes centros de investigación a nivel mundial, como la Universidad de Wisconsin-Madison, la Universidad de Malaya, la Empresa Brasileira de Pesquisa Agropecuaria (Embrapa), la Secretaria de Agricultura &amp; Suelos y el Ipea (Brasil), el Departamento de Agricultura de los Estados Unidos, la Universidad de Sídney, la Universidad Estatal de Carolina del Norte y el Instituto Nacional de Tecnología Agropecuaria de Argentina, y un gran número de accesiones son provenientes del Centro Internacional de Agricultura Tropical (CIAT).</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1971-05-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2019-09-30
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>La Colección se compone de bacterias y hongos, las bacterias pertenece a los filos Proteobacteria (clases alfa-, beta-, y gamma-proteobacteria) y Firmicutes (principalmente familia Bacillaceae).</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Bacteria</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Actinobacteria</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Actinobacteriota</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Firmicutes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Proteobacteria</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Los hongos son formadores de micorrizas arbusculares (principalmente Glomeromycota).</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Fungi</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Glomeromycota</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para>Estos datos se consolidaron con el propósito de actualizar las cepas presentes en el CMIB de Agrosavia, contribuir a la descripción de nuestra biodiversidad microbiológica, y describir microorganismos con potencial en bioeconomía.</para></purpose>
+        <maintenance>
+            <description>
+                <para>Cada vez que se requiera ya que esta relacionado con la cantidad de microorganismos que ingresen a la colección.</para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>German Andrés</givenName>
+                <surName>Estrada Bonilla</surName>
+            </individualName>
+            <organizationName>Corporación Colombiana de Investigación Agropecuaria - AGROSAVIA</organizationName>
+            <positionName>Investigador PhD asociado</positionName>
+            <address>
+                <deliveryPoint>Km 14</deliveryPoint>
+                <city>Mosquera</city>
+                <administrativeArea>Cundinamarca</administrativeArea>
+                <country>COLOMBIA</country>
+            </address>
+            <electronicMailAddress>gaestrada@agrosavia.co</electronicMailAddress>
+            <onlineUrl>https://www.agrosavia.co/</onlineUrl>
+            <userId directory="http://orcid.org/">0000-0001-8742-5957</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Lo CMIB contiene microorganismos asociados a la rizósfera, el rizoplano y la endósfera de diversas especies de plantas. En términos generales, el protocolo de aislamiento involucra los siguientes pasos:
+
+1) Muestras de suelo o tejido vegetal son colectadas y conservadas a 4ºC hasta que se procese.
+
+2) Las muestras de tejido o suelo son desinfectadas y posteriormente homogenizadas en PBS estéril y las diluciones son preparadas.
+
+3) Las suspensiones homogenizadas son sembradas sobre medios de cultivo selectivos o semiselectivos e incubadas a la temperatura apropiada.
+
+4) Las colonias que se obtienen se purifican y se caracterizan morfológicamente.
+
+5) Los aislados se identifican molecularmente mediante análisis de la secuencia 16S rRNA.</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>La caracterización de las accesiones bacterianas depositadas en la colección CMIB consistió en la capacidad biológica de fijación de nitrógeno y disposición de diferentes elementos y compuestos. La metodología se describe a continuación:
+
+Solubilización de fósforo:
+ 
+La determinación del fósforo liberado por las cepas se lleva a cabo en el me dio liquido srs (composición en g/L: KH2 PO4 : 0.2; K2 HPO4 : 0.8; MgSO4 * 7H2O : 0.2; CaSO4 : 0.1; MoO3 : 0.001; sacarosa : 5; FeSO4 * 7H2O : 0.04, y azul de bromotimol: 0.5) (Sundara Rao &amp; Sinha, 1963), suplementado con fosfato tricálcico - Ca3(PO4 )2 -  al 5 % (p/v). Los ensayos son realizados por triplicado. Los inóculos son ajustados en solución de NaCl (0,85% [p/v]) DO600 = 0.500 (aproximadamente 108 células/mL). Luego, se inocula 1 mL de la suspensión bacteriana en 10 mL del medio srs en erlenmeyer de 50 mL. La incubación se lleva a cabo a 30 ± 2 °C por 12 días con agitación constante a 120 rpm (Estrada et al., 2013). Al final de este periodo, el fósforo soluble se cuantifica con el método de azul de fosfomolibdeno, usando una absorbancia de 712 nm (Murphy &amp; Riley, 1962; Watanabe &amp; Olsen, 1965). Previamente, se realiza una curva estándar con concentraciones conocidas de 0, 4, 8, 10, 15, 20, 100 y 150 mg/L de K2 HPO4.
+
+Producción de indoles totales:
+
+La producción de indoles es determinada a partir de la fermentación líquida en el medio de cultivo YMA suplementado con triptófano (100 ug/mL); se toma 1 mL de cultivo y se centrifuga a 16000 xg durante 6 minutos; posteriormente, se reaccionan 100 µL del sobrenadante con 100 µL del reactivo de Salkowski en placas Elisa. La reacción se incuba por 30 minutos a temperatura ambiente y en completa oscuridad. Todas las muestras se realizan por triplicado. Una vez pasado el tiempo de reacción, se determina la absorbancia en un espectrofotómetro a 550 nm. Con los datos de absorbancia, se obtiene el promedio de las réplicas y se reemplazan los datos en la ecuación de la recta de la curva patrón, para determinar la producción de indoles totales (Carreño-Lopez et al., 2000; Glickmann &amp; Dessaux, 1995). Previamente, se realiza una curva estándar utilizando concentraciones conocidas de 0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 120, 140, 160, 180 y 200 mg/L de ácido 3 indolacético.
+
+Fijación biológica de nitrógeno:
+
+Se evalúa la capacidad de las accesiones bacterianas para fijar N, mediante la nodulación de plantas trampa pertenecientes a fríjol caupí (Vigna unguiculata). Esta planta es seleccionada por ser la hospedera de un amplio rango de rizobios (Broughton, 2003). Las semillas de V. unguiculata son pregerminadas en sustrato estéril de vermiculita + arena (2:1) durante 48 horas; posteriormente, las semillas germinadas se siembran en bolsas plásticas con capacidad de 2 kg, que contienen el mismo sustrato estéril. Las accesiones bacterianas se multiplican en caldo yma durante el tiempo requerido para cada microorganismo (concentración: ± 108 ufc/mL, y se inoculan 5 mL de cada inóculo a las semillas. El experimento es realizado bajo condiciones semicontroladas, en invernadero, durante 60 días. Posteriormente, se realiza un muestreo para verificar nodulación en las 3 repeticiones establecidas. Seguidamente, se realiza la prueba de ARA (acetylene reduction assay) a las raíces noduladas siguiendo la metodología reportada por Grove y Malajczuk (1987). Las raíces noduladas se introducen en frascos herméticamente cerrados con un volumen de 280 mL, a los cuales se le sustituye el 10 % (v/v) de la atmósfera (28 mL) con acetileno, y se incuban durante una hora a 32°C. La concentración de etileno se cuantifica inyectando 1 mL de la atmósfera del frasco en un cromatógrafo de gases (Agilent Technologies GC-FID 7890ª), columna HayeSep N (20 pies, 1/8 pulgada, 2 mm), flujo N2 20 mL/min (gas arrastre).</para>
+                </description>
+            </methodStep>
+            <methodStep>
+                <description>
+                    <para>El aislamiento y la identificación de las accesiones de hongos formadores de micorrizas arbusculares (HFMA) consistió: 
+
+Para el aislamiento y la cuantificación de HFMA, se utiliza el método de flotación en un gradiente de sacarosa, en el cual las esporas quedan suspendidas en la interfaz del gradiente después de la centrifugación. Adicionalmente, se utiliza polisorbato, un agente que ayuda a disgregar partículas de materia orgánica para liberar las esporas que se encuentran atrapadas en este gradiente. Este método permite realizar la observación y conteo de esporas de HFMA, y para esto se necesita que el suelo que se va a procesar se haya secado a temperatura ambiente. Las esporas son extraídas a partir de 10 g de suelo y se pasan por tamices de 500, 250 y 38 µm, con el fin de separar la materia orgánica. Luego, las muestras son centrifugadas a 4000 xg durante 5 minutos en 15 mL de solución de sacarosa al 70 % (p/v). Posteriormente, se saca la interfaz formada y se deposita en el tamiz de 38 µm para retirar los restos de la solución de sacarosa, para finalmente depositarla en una caja de Petri para su posterior observación en estereoscopio (Gerdemann &amp; Nicolson, 1963).</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>Las accesiones de la CMIB fueron colectadas en 16 departamentos del país: Magdalena, Cesar, Sucre, Córdoba, Antioquía, Santander, Caldas, Boyacá, Cundinamarca, Tolima, Valle del Cuca, Cauca, Huila, Nariño, Guaviare y Meta a partir de 1976. Otras fueron adquiridas mediante donaciones de diferentes centros de investigación a nivel mundial, como la Universidad de Wisconsin-Madison, la Universidad de Malaya, la Empresa Brasileira de Pesquisa Agropecuaria (Embrapa), la Secretaria de Agricultura &amp; Suelos y el Ipea (Brasil), el Departamento de Agricultura de los Estados Unidos, la Universidad de Sídney, la Universidad Estatal de Carolina del Norte y el Instituto Nacional de Tecnología Agropecuaria de Argentina, y un gran número de accesiones son provenientes del Centro Internacional de Agricultura Tropical (CIAT).</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>La colección CMIB contiene microorganismos asociados a la rizósfera, el rizoplano y la endósfera de diversas especies de plantas. El protocolo de aislamiento de las muestras consistió en una recolección de muestras de suelo, homogenización, incubación, caracterización morfológica y identificación molecular. Adémás se describen las metodologías para la caracterización de las bacterias y hongos que se depositan en la colección (Solubilización de fósforo, Producción de indoles totales, Fijación biológiva de nitrógeno, metódo de flotación).</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>En el proceso de estructuración y validación de los datos, se realizó el control de la calidad de la información. A continuación, se enumeran los procesos asociados a esta actividad: 1. Revisión de la información documentada asociada a los datos biológicos; 2. Estructuración de los datos en el estándar Darwin Core (DwC) según elementos, definiciones y vocabularios controlados; 3. Validación y limpieza de la información consignada en el DwC, 3.1. Corrección de errores de tipeo, para esta tarea se usó OpenRefine, adicionalmente se identificaron datos erróneos haciendo uso del Validador de datos - GBIF.</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:52Z</dateStamp>
+                <citation identifier="https://doi.org/10.15472/wlnpoc">Criollo Campos P J, Bonilla Buitrago R R, Ramírez M, Pérez Moncada U A, Estrada Bonilla G A, Rojas Tapias D F (2022). Colección de Microorganismos con Interés Biofertilizante (CMIB). Version 1.1. Corporación Colombiana de Investigación Agropecuaria - AGROSAVIA. Occurrence dataset https://doi.org/10.15472/wlnpoc accessed via GBIF.org on 2026-11-26.</citation>
+                <bibliography>
+                <citation identifier="https://doi.org/10.1128/JB.185.10.2975-2979.2003">Broughton, W. J. (2003). Roses by other names: Taxonomy of the Rhizobiaceae. Journal of Bacteriology, 185(10), 2.975-2.979.</citation>
+                <citation identifier="https://doi.org/10.1007/ s004380000340">Carreño-Lopez, R., Campos-Reales, N., Elmerich, C., &amp; Baca, B. E. (2000). Physiological evidence for differently regulated tryptophan-dependent pathways for indole-3-acetic acid synthesis in Azospirillum brasilense. Molecular Genetics and Genomics, 264(4), 521-530.</citation>
+                <citation identifier="https://doi.org/10.1007/ s11104-012-1550-7">Estrada, G. A., Divan Baldani, V. L., De Oliveira, D. M., Urquiaga, S., &amp; Baldani, J. I. (2013). Selection of phosphate-solubilizing diazotrophic Herbaspirillum and Burkholderia strains and their effect on rice crop yield and nutrient uptake. Plant and Soil, 369(1-2), 115-129.</citation>
+                <citation identifier="https://doi.org/10.1016/s0007-1536(63)80079-0">Gerdemann, J. W., &amp; Nicolson, T. H. (1963). Spores of mycorrhizal Endogone species extracted from soil by wet sieving and decanting. Transactions of the British Mycological Society, 46(2), 235- 244.</citation>
+                <citation identifier="https://doi.org/10.1128/aem.61.2.793-796.1995">Glickmann, E., &amp; Dessaux, Y. (1995). A critical examination of the specificity of the salkowski reagent for indolic compounds produced by phytopathogenic bacteria. Applied and Environmental Microbiology, 61(2), 793-796.</citation>
+                <citation identifier="https://doi.org/10.1111/j.1469-8137.1987.tb04795">Grove, T., &amp; Malajczuk, N. (1987). Nitrogen fixation (acetylene reduction) by forest legumes: Sensitivity to pre-harvest and assay conditions. New Phytologist, 106(1), 115-127.</citation>
+                <citation identifier="https://doi.org/10.1016/ S0003-2670(00)88444-5">Murphy, J., &amp; Riley, J. P. (1962). A modified single solution method for the determination of phosphate in natural waters. Analytica Chimica Acta, 27, 31-36.</citation>
+                <citation>Sundara Rao, W. V. B., &amp; Sinha, M. K. (1963). Phosphate dissolving micro-organisms in the soil and rhizosphere. Indian Journal of Agricultural Science, (33), 272-278.</citation>
+                <citation identifier="https://doi.org/10.2136/sssaj1965.03615995002900060025x">Watanabe, F. S., &amp; Olsen, S. R. (1965). Test of an ascorbic acid method for determining phosphorus in water and NaHCO3 extracts from soil. Soil Science Society of America Journal, 29(6), 677-678.</citation>
+                </bibliography>
+                <resourceLogoUrl>https://raw.githubusercontent.com/SIB-Colombia/logos/main/socio-SiB-agrosavia.png</resourceLogoUrl>
+                <collection>
+                    <parentCollectionIdentifier>Registro Nacional de Colecciones Biológicas: 129</parentCollectionIdentifier>
+                    <collectionIdentifier>Registro Nacional de Colecciones Biológicas: 129</collectionIdentifier>
+                    <collectionName>Colección de Microorganismos con Interés Biofertilizante</collectionName>
+                </collection>
+                <specimenPreservationMethod>FREEZE_DRIED</specimenPreservationMethod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

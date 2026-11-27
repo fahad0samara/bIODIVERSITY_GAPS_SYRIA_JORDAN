@@ -1,0 +1,289 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/6235061051",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:32.601230+00:00",
+  "data": {
+    "key": 6235061051,
+    "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+    "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "datasetCategory": [
+      "CitizenScience"
+    ],
+    "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+    "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "publishingCountry": "US",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-19T00:42:59.795+00:00",
+    "lastParsed": "2026-11-19T20:39:59.517+00:00",
+    "crawlId": 615,
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/647857025/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/647857025",
+          "http://purl.org/dc/terms/rightsHolder": "Ali Ali",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "647857025",
+          "http://purl.org/dc/terms/creator": "Ali Ali",
+          "http://purl.org/dc/terms/created": "2026-04-27T12:50:07-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "46SKR",
+          "name": "Neoscona adianta (Walckenaer, 1802)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Walckenaer, 1802)",
+          "genericName": "Neoscona",
+          "specificEpithet": "adianta",
+          "formattedName": "<i>Neoscona</i> <i>adianta</i> (Walckenaer, 1802)"
+        },
+        "acceptedUsage": {
+          "key": "46SKR",
+          "name": "Neoscona adianta (Walckenaer, 1802)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Walckenaer, 1802)",
+          "genericName": "Neoscona",
+          "specificEpithet": "adianta",
+          "formattedName": "<i>Neoscona</i> <i>adianta</i> (Walckenaer, 1802)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "KZWYC",
+            "name": "Chelicerata",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "CCQKT",
+            "name": "Arachnida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "RN",
+            "name": "Araneae",
+            "rank": "ORDER"
+          },
+          {
+            "key": "CTR7N",
+            "name": "Araneidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "CVCN4",
+            "name": "Neoscona",
+            "rank": "GENUS"
+          },
+          {
+            "key": "46SKR",
+            "name": "Neoscona adianta",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2158851",
+          "name": "Neoscona adianta (Walckenaer, 1802)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Walckenaer, 1802)",
+          "genericName": "Neoscona",
+          "specificEpithet": "adianta",
+          "formattedName": "<i>Neoscona</i> <i>adianta</i> (Walckenaer, 1802)"
+        },
+        "acceptedUsage": {
+          "key": "2158851",
+          "name": "Neoscona adianta (Walckenaer, 1802)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Walckenaer, 1802)",
+          "genericName": "Neoscona",
+          "specificEpithet": "adianta",
+          "formattedName": "<i>Neoscona</i> <i>adianta</i> (Walckenaer, 1802)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "367",
+            "name": "Arachnida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1496",
+            "name": "Araneae",
+            "rank": "ORDER"
+          },
+          {
+            "key": "7359",
+            "name": "Araneidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2158815",
+            "name": "Neoscona",
+            "rank": "GENUS"
+          },
+          {
+            "key": "2158851",
+            "name": "Neoscona adianta",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 2158851,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 367,
+    "orderKey": 1496,
+    "familyKey": 7359,
+    "genusKey": 2158815,
+    "speciesKey": 2158851,
+    "acceptedTaxonKey": 2158851,
+    "scientificName": "Neoscona adianta (Walckenaer, 1802)",
+    "scientificNameAuthorship": "(Walckenaer, 1802)",
+    "acceptedScientificName": "Neoscona adianta (Walckenaer, 1802)",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Araneae",
+    "family": "Araneidae",
+    "genus": "Neoscona",
+    "species": "Neoscona adianta",
+    "genericName": "Neoscona",
+    "specificEpithet": "adianta",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "2026-04-27T10:11:00",
+    "decimalLatitude": 34.907612,
+    "decimalLongitude": 36.166276,
+    "coordinateUncertaintyInMeters": 28762.0,
+    "continent": "ASIA",
+    "stateProvince": "Tartus",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.14_1",
+        "name": "Tartus"
+      },
+      "level2": {
+        "gid": "SYR.14.3_1",
+        "name": "Duraykish"
+      }
+    },
+    "year": 2026,
+    "month": 4,
+    "day": 27,
+    "eventDate": "2026-04-27T12:50:07",
+    "startDayOfYear": 117,
+    "endDayOfYear": 117,
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_ID_NOT_FOUND"
+    ],
+    "modified": "2026-04-27T16:47:59.000+00:00",
+    "lastInterpreted": "2026-11-19T20:39:59.517+00:00",
+    "references": "https://www.inaturalist.org/observations/355193217",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "355193217"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/647857025",
+        "created": "2026-04-27T19:50:07.000+00:00",
+        "creator": "Ali Ali",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ali Ali",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/647857025/original.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetName": "iNaturalist research-grade observations",
+    "recordedBy": "Ali Ali",
+    "identifiedBy": "Ali Ali",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Arachnida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "rightsHolder": "Ali Ali",
+    "identifier": "355193217",
+    "informationWithheld": "Coordinate uncertainty increased to 28762m at the request of the observer",
+    "http://unknown.org/nick": "ali__ali",
+    "verbatimEventDate": "2026-04-27 12:50:07",
+    "http://unknown.org/crawl_attempt": "616",
+    "http://unknown.org/status": "not_reviewed",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Observations",
+    "verbatimLocality": "Syria",
+    "gbifID": "6235061051",
+    "occurrenceID": "https://www.inaturalist.org/observations/355193217",
+    "taxonID": "326354",
+    "http://unknown.org/captive_cultivated": "wild",
+    "catalogNumber": "355193217",
+    "institutionCode": "iNaturalist",
+    "eventTime": "12:50:07+03:00",
+    "identificationID": "798659864"
+  }
+}

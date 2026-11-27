@@ -1,0 +1,17 @@
+{
+  "phase20_occurrence_link_rows": 8495,
+  "unique_gbif_ids": 8495,
+  "gbif_ids_linked_to_multiple_candidate_polygons": 0,
+  "rows_with_missing_year": 3186,
+  "rows_with_missing_coordinate_uncertainty": 7285,
+  "rows_with_taxonomic_issue": 2103,
+  "rows_not_species_or_subspecies_rank": 695,
+  "rows_with_missing_dataset_name": 6281,
+  "rows_with_generic_or_missing_basis_of_record": 3064,
+  "rows_marked_multi_candidate_boundary": 0,
+  "distinct_candidate_sites_with_gbif_links": 38,
+  "phase24_claims": 15,
+  "phase29_taxon_site_links": 32,
+  "phase32_taxa_pending_author_decision": 8,
+  "caveat": "Phase20 linked-occurrence extract does not include decimalLatitude/decimalLongitude; Phase33 cannot independently recompute the spatial intersection."
+}

@@ -1,0 +1,23 @@
+{
+  "crs": "EPSG:4326",
+  "distance_lake_to_village_km": 4.93,
+  "features": [
+    {
+      "id": "162763",
+      "name": "Buḩayrat al ‘Utaybah",
+      "feature": "intermittent lake",
+      "lat": 33.52516,
+      "lon": 36.63128,
+      "role": "gazetteer feature point / lake reference only"
+    },
+    {
+      "id": "162764",
+      "name": "‘Utaybah",
+      "feature": "populated place",
+      "lat": 33.485064,
+      "lon": 36.608595,
+      "role": "gazetteer settlement point / distinct from lake"
+    }
+  ],
+  "warning": "Neither point is a specimen coordinate. The lake point is a gazetteer point, not a surveyed shoreline centroid; the village point is a separate populated-place feature. Do not assign either point to MCZ 135-c records."
+}

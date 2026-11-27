@@ -1,0 +1,289 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/4430559737",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:42.714246+00:00",
+  "data": {
+    "key": 4430559737,
+    "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+    "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "datasetCategory": [
+      "CitizenScience"
+    ],
+    "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+    "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "publishingCountry": "US",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-19T00:42:59.795+00:00",
+    "lastParsed": "2026-11-19T21:11:41.614+00:00",
+    "crawlId": 615,
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/327728127/original.jpg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/327728127",
+          "http://purl.org/dc/terms/rightsHolder": "mikee84",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "327728127",
+          "http://purl.org/dc/terms/creator": "mikee84",
+          "http://purl.org/dc/terms/created": "1996-03-31",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "3Q27G",
+          "name": "Iris unguicularis Poir.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Poir.",
+          "genericName": "Iris",
+          "specificEpithet": "unguicularis",
+          "formattedName": "<i>Iris</i> <i>unguicularis</i> Poir."
+        },
+        "acceptedUsage": {
+          "key": "3Q27G",
+          "name": "Iris unguicularis Poir.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Poir.",
+          "genericName": "Iris",
+          "specificEpithet": "unguicularis",
+          "formattedName": "<i>Iris</i> <i>unguicularis</i> Poir."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2L",
+            "name": "Liliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "SP",
+            "name": "Asparagales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "BFJ",
+            "name": "Iridaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "8VS52",
+            "name": "Iris",
+            "rank": "GENUS"
+          },
+          {
+            "key": "3Q27G",
+            "name": "Iris unguicularis",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "5298051",
+          "name": "Iris unguicularis Poir.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Poir.",
+          "genericName": "Iris",
+          "specificEpithet": "unguicularis",
+          "formattedName": "<i>Iris</i> <i>unguicularis</i> Poir."
+        },
+        "acceptedUsage": {
+          "key": "5298051",
+          "name": "Iris unguicularis Poir.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Poir.",
+          "genericName": "Iris",
+          "specificEpithet": "unguicularis",
+          "formattedName": "<i>Iris</i> <i>unguicularis</i> Poir."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "196",
+            "name": "Liliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1169",
+            "name": "Asparagales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "7698",
+            "name": "Iridaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2748017",
+            "name": "Iris",
+            "rank": "GENUS"
+          },
+          {
+            "key": "5298051",
+            "name": "Iris unguicularis",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 5298051,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 196,
+    "orderKey": 1169,
+    "familyKey": 7698,
+    "genusKey": 2748017,
+    "speciesKey": 5298051,
+    "acceptedTaxonKey": 5298051,
+    "scientificName": "Iris unguicularis Poir.",
+    "scientificNameAuthorship": "Poir.",
+    "acceptedScientificName": "Iris unguicularis Poir.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Asparagales",
+    "family": "Iridaceae",
+    "genus": "Iris",
+    "species": "Iris unguicularis",
+    "genericName": "Iris",
+    "specificEpithet": "unguicularis",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "2023-10-14T07:09:28",
+    "decimalLatitude": 35.84678,
+    "decimalLongitude": 35.979251,
+    "coordinateUncertaintyInMeters": 6066.0,
+    "continent": "ASIA",
+    "stateProvince": "Lattakia",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.11_1",
+        "name": "Lattakia"
+      },
+      "level2": {
+        "gid": "SYR.11.3_1",
+        "name": "Latakia"
+      }
+    },
+    "year": 1996,
+    "month": 3,
+    "day": 31,
+    "eventDate": "1996-03-31",
+    "startDayOfYear": 91,
+    "endDayOfYear": 91,
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_ID_NOT_FOUND"
+    ],
+    "modified": "2023-11-06T20:55:38.000+00:00",
+    "lastInterpreted": "2026-11-19T21:11:41.614+00:00",
+    "references": "https://www.inaturalist.org/observations/187408989",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "187408989"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/327728127",
+        "created": "1996-03-31T00:00:00.000+00:00",
+        "creator": "mikee84",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "mikee84",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/327728127/original.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetName": "iNaturalist research-grade observations",
+    "recordedBy": "mikee84",
+    "identifiedBy": "Yuri Pirogov",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Liliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "rightsHolder": "mikee84",
+    "identifier": "187408989",
+    "http://unknown.org/nick": "mikee84",
+    "verbatimEventDate": "1996/03/31",
+    "http://unknown.org/crawl_attempt": "616",
+    "http://unknown.org/status": "not_reviewed",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Observations",
+    "verbatimLocality": "Latakia District, Syria",
+    "gbifID": "4430559737",
+    "occurrenceID": "https://www.inaturalist.org/observations/187408989",
+    "taxonID": "367208",
+    "http://unknown.org/captive_cultivated": "wild",
+    "catalogNumber": "187408989",
+    "institutionCode": "iNaturalist",
+    "occurrenceRemarks": "Placeholder date.",
+    "reproductiveCondition": "flowers",
+    "identificationID": "417619197"
+  }
+}

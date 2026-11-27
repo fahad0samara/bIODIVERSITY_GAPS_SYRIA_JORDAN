@@ -1,0 +1,58 @@
+{
+  "qa": {
+    "phase": 78,
+    "status": "PASS_WITH_SCOPE_LIMITATIONS",
+    "report_markdown_exists": true,
+    "report_docx_valid": true,
+    "report_pdf_exists": true,
+    "regional_atlas_exists": true,
+    "atlas_figure_count": 38,
+    "all_atlas_assets_exist": true,
+    "phase72_qa_all_checks_pass": true,
+    "phase75_qa_pass": true,
+    "phase77_qa_pass": true,
+    "field_approved_sites": 0,
+    "mcz_reply_received": false,
+    "acquisition_asymmetry_documented": true,
+    "pass": true
+  },
+  "summary": {
+    "status": "REGIONAL_DESKTOP_ASSESSMENT_COMPLETE_WITH_SCOPE_LIMITATIONS",
+    "assessment_date": "26 November 2026",
+    "syria": {
+      "records": 78047,
+      "grid_cells": 2289,
+      "cells_with_records": 1237,
+      "cells_without_records": 1052,
+      "cell_coverage_pct": 54.04,
+      "primary_candidates": 30,
+      "reserve_candidates": 27
+    },
+    "jordan": {
+      "api_initial_count": 193490,
+      "api_final_count": 193490,
+      "records_retrieved": 193490,
+      "records_inside_country": 188939,
+      "grid_cells": 1136,
+      "cells_with_records": 643,
+      "cells_without_records": 493,
+      "cell_coverage_pct": 56.602112676056336,
+      "primary_candidates": 30,
+      "reserve_candidates": 23,
+      "environmental_strata": 18
+    },
+    "acquisition_asymmetry": {
+      "syria": "Registered GBIF bulk download DOI 10.15468/dl.db66ec",
+      "jordan": "Public occurrence-search API snapshot; no GBIF download DOI"
+    },
+    "field_approved_sites": 0,
+    "mcz_reply_received": false,
+    "limitations": [
+      "Occurrence records are not abundance, true richness, occupancy or ecosystem condition.",
+      "No-record cells do not prove species absence.",
+      "Jordan API snapshot is not a registered bulk download and is time-dependent.",
+      "All candidate sites remain unapproved; safety and permissions are unknown.",
+      "Expert taxonomic/ecological review and field validation remain outstanding."
+    ]
+  }
+}

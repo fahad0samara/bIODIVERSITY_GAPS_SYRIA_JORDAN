@@ -1,0 +1,152 @@
+{
+  "name": "Lacon qatanensis",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Lacon+qatanensis&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:38:10.209468+00:00",
+  "response": {
+    "usage": {
+      "key": "10877415",
+      "name": "Lacon qatanensis Kundrata, Mertlik & Németh, 2019",
+      "canonicalName": "Lacon qatanensis",
+      "authorship": "Kundrata, Mertlik & Németh, 2019",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Lacon",
+      "specificEpithet": "qatanensis",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Lacon</i> <i>qatanensis</i> Kundrata, Mertlik & Németh, 2019"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "54",
+        "name": "Arthropoda",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "216",
+        "name": "Insecta",
+        "rank": "CLASS"
+      },
+      {
+        "key": "1470",
+        "name": "Coleoptera",
+        "rank": "ORDER"
+      },
+      {
+        "key": "7825",
+        "name": "Elateridae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "1162067",
+        "name": "Lacon",
+        "rank": "GENUS"
+      },
+      {
+        "key": "10877415",
+        "name": "Lacon qatanensis",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; nextMatch=5",
+      "timeTaken": 8,
+      "alternatives": [
+        {
+          "usage": {
+            "key": "10732592",
+            "name": "Lacon ammanensis Platia, 2010",
+            "canonicalName": "Lacon ammanensis",
+            "authorship": "Platia, 2010",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Lacon",
+            "specificEpithet": "ammanensis",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Lacon</i> <i>ammanensis</i> Platia, 2010"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "54",
+              "name": "Arthropoda",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "216",
+              "name": "Insecta",
+              "rank": "CLASS"
+            },
+            {
+              "key": "1470",
+              "name": "Coleoptera",
+              "rank": "ORDER"
+            },
+            {
+              "key": "7825",
+              "name": "Elateridae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "1162067",
+              "name": "Lacon",
+              "rank": "GENUS"
+            },
+            {
+              "key": "10732592",
+              "name": "Lacon ammanensis",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 10,
+            "note": "Similarity: name=5; authorship=0; classification=-2; rank=6; status=1; score=10",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "DATA_DEFICIENT",
+              "statusCode": "DD",
+              "sourceId": "47263271"
+            }
+          ],
+          "synonym": false
+        }
+      ],
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 8,
+        "nameParse": 1,
+        "luceneMatch": 7
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "NOT_EVALUATED",
+        "statusCode": "NE"
+      }
+    ],
+    "synonym": false
+  }
+}

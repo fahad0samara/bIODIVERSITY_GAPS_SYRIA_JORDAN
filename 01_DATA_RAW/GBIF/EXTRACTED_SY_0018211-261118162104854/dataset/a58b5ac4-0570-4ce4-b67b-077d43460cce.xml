@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="a58b5ac4-0570-4ce4-b67b-077d43460cce"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15470/6yne3u</alternateIdentifier>
+        <alternateIdentifier>a58b5ac4-0570-4ce4-b67b-077d43460cce</alternateIdentifier>
+        <alternateIdentifier>https://ipt.gbif.es/resource?r=gypsum_lichens</alternateIdentifier>
+        <title>GYPSUM LICHENS: a global data set of lichen species from gypsum ecosystems</title>
+        <creator>
+            <individualName>
+                <givenName>Sergio</givenName>
+                <surName>Muriel</surName>
+            </individualName>
+            <organizationName>Universidad Rey Juan Carlos</organizationName>
+            <positionName>PhD student</positionName>
+            <address>
+                <deliveryPoint>c/ Tulipán s/n</deliveryPoint>
+                <city>Móstoles</city>
+                <administrativeArea>Madrid</administrativeArea>
+                <postalCode>28933</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <electronicMailAddress>sergio.muriel@urjc.es</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-1398-6548</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Gregorio</givenName>
+                <surName>Aragón</surName>
+            </individualName>
+            <organizationName>Universidad Rey Juan Carlos</organizationName>
+            <positionName>Full professor</positionName>
+            <address>
+                <deliveryPoint>c/ Tulipán s/n</deliveryPoint>
+                <city>Móstoles</city>
+                <administrativeArea>Madrid</administrativeArea>
+                <postalCode>28933</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <electronicMailAddress>gregorio.aragon@urjc.es</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-3349-5153</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Isabel</givenName>
+                <surName>Martínez</surName>
+            </individualName>
+            <organizationName>Universidad Rey Juan Carlos</organizationName>
+            <positionName>Full professor</positionName>
+            <address>
+                <deliveryPoint>c/ Tulipán s/n</deliveryPoint>
+                <city>Móstoles</city>
+                <administrativeArea>Madrid</administrativeArea>
+                <postalCode>28933</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <electronicMailAddress>isabel.martinez@urjc.es</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-5924-1648</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>María</givenName>
+                <surName>Prieto</surName>
+            </individualName>
+            <organizationName>Universidad Rey Juan Carlos</organizationName>
+            <positionName>Associate professor</positionName>
+            <address>
+                <deliveryPoint>c/ Tulipán s/n</deliveryPoint>
+                <city>Móstoles</city>
+                <administrativeArea>Madrid</administrativeArea>
+                <postalCode>28933</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <electronicMailAddress>maria.prieto@urjc.es</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-1692-9821</userId>
+        </creator>
+        <pubDate>
+                2024-01-22
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            Lichens are significant components of the Biological Soil Crust (BSC) communities in gypsum ecosystems and are involved in several processes related to ecosystem functioning. Although numerous studies centered on lichen taxonomy and ecology have been performed in these habitats, global information about the lichen species from gypsum ecosystems or their distributional ranges at a global scale is missing. Thus, a global data set of lichen species growing on gypsum has been compiled. 
+
+A total of 321 studies were finally retained for the review. This data set is composed of 6114 specimen records, belonging to 336 lichen species from 26 countries throughout the World. Spain and Germany hosted the highest number of species (160 and 114 species respectively). Outside the European continent, only a few countries had a significant number of species: Morocco (46), United States (42), and Iran (37). Remarkably, countries from the southern hemisphere (i.e. Australia, Chile, Namibia, and South Africa) showed a low number of studies from gypsum lands. The number of records per country showed a similar pattern as the species number, having Spain and Germany the highest number of records (3863 and 1075 respectively).
+
+Thirty one families are present in the data set. Teloschistaceae (56 species), Verrucariaceae (38 species), and Cladoniaceae (37 species) are the most represented families showing the highest number of species. Regarding the number of records, Cladoniaceae (1267 records), Teloschistaceae (972 records), and Psoraceae (539 records) are the most abundant families. Psora decipiens (Psoraceae) and Squamarina lentigera (Cladoniaceae) are the most widespread species concerning the number of countries in which the species were present, and the most abundant regarding the total number of records.
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Arid</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Biological Soil Crust</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>BSC</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Gypsiferous</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Gypsophiles</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Gypsovags</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Saxicolous</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Terricolous</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.gbif.es/archive.do?r=gypsum_lichens</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>The data set includes revised studies of gypsum soils from the Mediterranean Basin (e.g., Spain, Italy, Morocco, Turkey), Central Europe (Germany, Poland), Middle East (Iran, Iraq), and central parts of Asia (Kazakhstan, Russia), United States, Mexico, Canada, Chile, the southern territories of Africa (Namibia, South Africa), and Australia, covering a large part of the total distribution of the gypsum soils in the World</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-119.467</westBoundingCoordinate>
+                    <eastBoundingCoordinate>99.567</eastBoundingCoordinate>
+                    <northBoundingCoordinate>53.935</northBoundingCoordinate>
+                    <southBoundingCoordinate>21.006</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1881-01-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2018-12-12
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Sergio</givenName>
+                <surName>Muriel</surName>
+            </individualName>
+            <organizationName>Universidad Rey Juan Carlos</organizationName>
+            <positionName>PhD student</positionName>
+            <address>
+                <deliveryPoint>c/ Tulipán s/n</deliveryPoint>
+                <city>Móstoles</city>
+                <administrativeArea>Madrid</administrativeArea>
+                <postalCode>28933</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <electronicMailAddress>sergio.muriel@urjc.es</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-1398-6548</userId>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Gregorio</givenName>
+                <surName>Aragón</surName>
+            </individualName>
+            <organizationName>Universidad Rey Juan Carlos</organizationName>
+            <positionName>Full professor</positionName>
+            <address>
+                <deliveryPoint>c/ Tulipán s/n</deliveryPoint>
+                <city>Móstoles</city>
+                <administrativeArea>Madrid</administrativeArea>
+                <postalCode>28933</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <electronicMailAddress>gregorio.aragon@urjc.es</electronicMailAddress>
+            <userId directory="https://orcid.org/">http://0000-0003-3349-5153</userId>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Isabel</givenName>
+                <surName>Martínez</surName>
+            </individualName>
+            <organizationName>Universidad Rey Juan Carlos</organizationName>
+            <positionName>Full professor</positionName>
+            <address>
+                <deliveryPoint>c/ Tulipán s/n</deliveryPoint>
+                <city>Móstoles</city>
+                <administrativeArea>Madrid</administrativeArea>
+                <postalCode>28933</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <electronicMailAddress>isabel.martinez@urjc.es</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-5924-1648</userId>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>María</givenName>
+                <surName>Prieto</surName>
+            </individualName>
+            <organizationName>Universidad Rey Juan Carlos</organizationName>
+            <positionName>Associate professor</positionName>
+            <address>
+                <deliveryPoint>c/ Tulipán s/n</deliveryPoint>
+                <city>Móstoles</city>
+                <administrativeArea>Madrid</administrativeArea>
+                <postalCode>28933</postalCode>
+                <country>SPAIN</country>
+            </address>
+            <electronicMailAddress>maria.prieto@urjc.es</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-1692-9821</userId>
+        </contact>
+
+            <project id="GYPWORLD">
+                <title>GYPWORLD: A Global initiative to understand gypsum ecosystem ecology</title>
+                <abstract>
+                    <para>The GYPWORLD project aims at an integrated global study of the ecology and evolution of plant and lichen life on gypsum, including eight gypsum-rich regions from four continents that differ in geological origin, climate, and flora.</para>
+                </abstract>
+                <funding>
+                    <para>European Union</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>Gypsum ecosystems are mainly located in arid and semi-arid lands around the World: Australia, Eastern and Southwest Africa, the Mediterranean Basin, some territories of South America, USA, and Mexico, and Western and Central Asia</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:39Z</dateStamp>
+                <citation identifier="https://doi.org/10.15470/6yne3u">Muriel S, Aragón G, Martínez I, Prieto M (2024). GYPSUM LICHENS: a global data set of lichen species from gypsum ecosystems. Version 1.2. Universidad Rey Juan Carlos. Occurrence dataset https://doi.org/10.15470/6yne3u accessed via GBIF.org on 2026-11-26.</citation>
+                <resourceLogoUrl>https://ipt.gbif.es/logo.do?r=gypsum_lichens</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

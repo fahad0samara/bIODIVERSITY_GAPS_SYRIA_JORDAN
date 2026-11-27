@@ -1,0 +1,30 @@
+{
+  "phase": 77,
+  "status": "DESKTOP_CANDIDATE_DESIGN_COMPLETE_NOT_FIELD_APPROVED",
+  "grid_cells_total": 1136,
+  "cells_with_complete_environmental_covariates": 1136,
+  "excluded_cells_missing_environmental_covariates": 0,
+  "environmental_strata": 18,
+  "primary_candidates": 30,
+  "reserve_candidates": 23,
+  "seed": 77026,
+  "primary_target": 30,
+  "method": "One candidate per observed land-cover × elevation stratum; remaining primary allocation proportional to eligible stratum cell counts; deterministic maximin spacing between projected centroids. Up to two spatially spread reserve cells per stratum.",
+  "field_approved_candidates": 0,
+  "permissions": "UNKNOWN",
+  "safety": "UNKNOWN",
+  "outputs": [
+    "01_SAMPLING_FRAME/JORDAN_ALL_HEXAGON_SAMPLING_FRAME.csv",
+    "01_SAMPLING_FRAME/JORDAN_ENVIRONMENTAL_STRATUM_CANDIDATE_ALLOCATION.csv",
+    "02_CANDIDATE_SITES/JORDAN_PILOT_PRIMARY_AND_RESERVE_CANDIDATES.csv",
+    "02_CANDIDATE_SITES/JORDAN_PILOT_CANDIDATE_HEXAGONS.gpkg",
+    "03_MAPS/JORDAN_PILOT_STRATIFIED_CANDIDATES.png"
+  ],
+  "limitations": [
+    "Candidates are planning locations, not ecological priorities or approved field sites.",
+    "Centroids are planning coordinates only; exact field points and habitat must be verified.",
+    "No-record cells indicate observation-coverage gaps, not species absence.",
+    "No safety, access, permit or field validation is inferred.",
+    "WorldCover/DEM strata are desktop environmental context, not habitat suitability."
+  ]
+}

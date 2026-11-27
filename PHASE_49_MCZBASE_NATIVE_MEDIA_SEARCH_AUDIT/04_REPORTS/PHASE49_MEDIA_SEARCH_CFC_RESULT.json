@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://mczbase.mcz.harvard.edu/media/component/search.cfc?method=getMedia&collection_object_id=5930562&related_cataloged_item=MCZ%3AEnt%3A843621&media_relationship_type=ANY+cataloged_item&media_type=image&returnformat=json",
+  "content_type": "text/html;charset=UTF-8",
+  "bytes": 2,
+  "json": []
+}

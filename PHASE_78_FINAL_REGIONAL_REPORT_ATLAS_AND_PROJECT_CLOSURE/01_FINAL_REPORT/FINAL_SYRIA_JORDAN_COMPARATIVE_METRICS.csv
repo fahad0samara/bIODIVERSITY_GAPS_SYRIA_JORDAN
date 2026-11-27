@@ -1,0 +1,15 @@
+﻿metric,Syria,Jordan,interpretation
+In-country coordinate records,78047,188939,Country polygon screen; API/bulk snapshot counts
+10-km hexagonal grid cells,2289,1136,EPSG:6933; clipped to Natural Earth country boundary
+Cells with >=1 record,1237,643,Binary observation footprint only
+Cells with no records,1052,493,Observation-coverage gap; not confirmed species absence
+Cells with records (%),54.04,56.602112676056336,Share of grid cells with >=1 record
+Top-four dataset share (%),53.29,81.127,Source concentration
+Top-ten dataset share (%),81.493,91.271,Source concentration
+Missing coordinate uncertainty (%),84.409,89.532,Unknown positional precision
+Missing event year (%),28.327,4.928,Temporal metadata completeness
+Missing recorder (%),56.777,20.47539152848274,Recorder metadata completeness
+Missing sampling protocol (%),98.733,96.13896548621513,Effort metadata completeness
+Environmental strata used for candidate design,23,18,Valid dominant land-cover × elevation strata used for stratified candidates
+Primary desktop candidates,30,30,Planning candidates only; not field-approved
+Reserve desktop candidates,27,23,Alternative planning cells; not field-approved

@@ -1,0 +1,11 @@
+{
+  "catalog_number": "843625",
+  "query_index": 3,
+  "rq": {
+    "coreid": "MCZ:Ent:843625"
+  },
+  "status": 410,
+  "url": "https://search.idigbio.org/v2/search/records/?rq=%7B%22coreid%22%3A%22MCZ%3AEnt%3A843625%22%7D&limit=25",
+  "json": null,
+  "body_preview": "The legacy iDigBio API has been retired. Data remains available through https://idigbio.gbif.us and the GBIF API. \r\n"
+}

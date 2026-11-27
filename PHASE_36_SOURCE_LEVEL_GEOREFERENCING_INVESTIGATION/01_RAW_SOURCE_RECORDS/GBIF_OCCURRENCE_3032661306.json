@@ -1,0 +1,289 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/3032661306",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:28.462214+00:00",
+  "data": {
+    "key": 3032661306,
+    "datasetKey": "4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+    "publishingOrgKey": "215fad6d-884d-4127-9635-fad209824cdf",
+    "networkKeys": [
+      "8e30b684-6a54-4aba-aa73-66201c2c736e"
+    ],
+    "installationKey": "19893c10-381e-4534-9bb8-6c37d03ad29e",
+    "hostingOrganizationKey": "3c5e4331-7f2f-4a8d-aa56-81ece7014fc8",
+    "publishingCountry": "AU",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-20T01:40:40.182+00:00",
+    "lastParsed": "2026-11-20T01:59:58.903+00:00",
+    "crawlId": 691,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "NPNN",
+          "name": "Buglossoides arvensis (L.) I.M.Johnst.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) I.M.Johnst.",
+          "genericName": "Buglossoides",
+          "specificEpithet": "arvensis",
+          "formattedName": "<i>Buglossoides</i> <i>arvensis</i> (L.) I.M.Johnst."
+        },
+        "acceptedUsage": {
+          "key": "NPNN",
+          "name": "Buglossoides arvensis (L.) I.M.Johnst.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) I.M.Johnst.",
+          "genericName": "Buglossoides",
+          "specificEpithet": "arvensis",
+          "formattedName": "<i>Buglossoides</i> <i>arvensis</i> (L.) I.M.Johnst."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "TW",
+            "name": "Boraginales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "622G7",
+            "name": "Boraginaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "BVBBM",
+            "name": "Boraginoideae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "KVGCN",
+            "name": "Lithospermeae",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "KVGCP",
+            "name": "Lithosperminae",
+            "rank": "SUBTRIBE"
+          },
+          {
+            "key": "3DW3",
+            "name": "Buglossoides",
+            "rank": "GENUS"
+          },
+          {
+            "key": "NPNN",
+            "name": "Buglossoides arvensis",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2925901",
+          "name": "Buglossoides arvensis (L.) I.M.Johnst.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) I.M.Johnst.",
+          "genericName": "Buglossoides",
+          "specificEpithet": "arvensis",
+          "formattedName": "<i>Buglossoides</i> <i>arvensis</i> (L.) I.M.Johnst."
+        },
+        "acceptedUsage": {
+          "key": "2925901",
+          "name": "Buglossoides arvensis (L.) I.M.Johnst.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) I.M.Johnst.",
+          "genericName": "Buglossoides",
+          "specificEpithet": "arvensis",
+          "formattedName": "<i>Buglossoides</i> <i>arvensis</i> (L.) I.M.Johnst."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "7226464",
+            "name": "Boraginales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "2498",
+            "name": "Boraginaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2925900",
+            "name": "Buglossoides",
+            "rank": "GENUS"
+          },
+          {
+            "key": "2925901",
+            "name": "Buglossoides arvensis",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 2925901,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 7226464,
+    "familyKey": 2498,
+    "genusKey": 2925900,
+    "speciesKey": 2925901,
+    "acceptedTaxonKey": 2925901,
+    "scientificName": "Buglossoides arvensis (L.) I.M.Johnst.",
+    "scientificNameAuthorship": "(L.) I.M.Johnst.",
+    "acceptedScientificName": "Buglossoides arvensis (L.) I.M.Johnst.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Boraginales",
+    "family": "Boraginaceae",
+    "genus": "Buglossoides",
+    "species": "Buglossoides arvensis",
+    "genericName": "Buglossoides",
+    "specificEpithet": "arvensis",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "2021-01-22T00:00:00",
+    "decimalLatitude": 33.516667,
+    "decimalLongitude": 36.283333,
+    "coordinatePrecision": 0.0166666667,
+    "coordinateUncertaintyInMeters": 25000.0,
+    "continent": "ASIA",
+    "stateProvince": "Dimashq",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "year": 1856,
+    "month": 5,
+    "day": 22,
+    "eventDate": "1856-05-22",
+    "startDayOfYear": 143,
+    "endDayOfYear": 143,
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_CONCEPT_ID_NOT_FOUND"
+    ],
+    "modified": "2021-01-25T08:35:38.000+00:00",
+    "lastInterpreted": "2026-11-20T01:59:58.903+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "0be04a40-c3f8-4cc7-84f0-ef4484b0cdf6"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "collectionKey": "7777d910-553a-45ac-b0e5-635261c1e992",
+    "isInCluster": false,
+    "recordedBy": "Gaillardot, C.",
+    "identifiedBy": "National Herbarium of Victoria (MEL)",
+    "preparations": "Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "OCEANIA",
+    "rightsHolder": "Royal Botanic Gardens Board",
+    "eventID": "3ec4cd9b-635b-42ad-8e44-5807fc5cacb2",
+    "institutionID": "https://scientific-collections.gbif.org/institution/70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "gbifID": "3032661306",
+    "type": "PhysicalObject",
+    "catalogNumber": "MEL 2492804A",
+    "vernacularName": "Corn Gromwell",
+    "institutionCode": "MEL",
+    "taxonConceptID": "https://id.biodiversity.org.au/node/apni/2906400",
+    "identificationRemarks": "fide: Plants of the World online accessed 20 Jan 2021.",
+    "identifier": "0be04a40-c3f8-4cc7-84f0-ef4484b0cdf6",
+    "recordNumber": "998 bis",
+    "nomenclaturalCode": "ICN",
+    "http://unknown.org/crawl_attempt": "691",
+    "http://unknown.org/taxonRankID": "7000",
+    "georeferenceProtocol": "GeoNames",
+    "verbatimSRS": "epsg:4326",
+    "locality": "Boustan Carrôb [?]. Est de Damas [=east of Damascus].",
+    "verbatimCoordinateSystem": "degrees decimal minutes",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "verbatimLocality": "Boustan Carrôb [?]. Est de Damas [=east of Damascus].",
+    "collectionCode": "MEL",
+    "occurrenceID": "0be04a40-c3f8-4cc7-84f0-ef4484b0cdf6",
+    "previousIdentifications": "Lithospermum arvense L.",
+    "locationID": "be3c73a2-ef3b-4a08-ae29-568849453bc0",
+    "http://unknown.org/species": "Buglossoides arvensis",
+    "higherClassification": "Eukarya | Plantae | Viridaeplantae | Streptophyta | Embryophyta | Tracheophyta | Spermatophytina | Angiospermae | Magnoliopsida | Boraginales | Boraginaceae | Buglossoides",
+    "collectionID": "https://scientific-collections.gbif.org/collection/7777d910-553a-45ac-b0e5-635261c1e992",
+    "identificationID": "5b4b1a43-4346-4a5c-b6aa-15a5195a2971"
+  }
+}

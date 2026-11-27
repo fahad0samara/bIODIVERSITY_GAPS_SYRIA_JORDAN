@@ -1,0 +1,34 @@
+{
+  "created_utc": "2026-11-26T06:29:46.946305+00:00",
+  "grid_cells": 2289,
+  "grid_shape_100m": [
+    5271,
+    6420
+  ],
+  "worldcover_valid_pixels_inside_hexes": 18593982,
+  "worldcover_cells_with_data": 2288,
+  "worldcover_classes_pixel_counts": {
+    "10": 370079,
+    "20": 155810,
+    "30": 3215185,
+    "40": 4890293,
+    "50": 292668,
+    "60": 9529404,
+    "70": 0,
+    "80": 136515,
+    "90": 4028,
+    "95": 0,
+    "100": 0
+  },
+  "dem_valid_pixels_inside_hexes": 18593982,
+  "dem_cells_with_data": 2288,
+  "dem_cells_without_data": 1,
+  "elevation_min_m": -66.59601593017578,
+  "elevation_max_m": 2804.552001953125,
+  "median_hex_mean_elevation_m": 446.82990201131474,
+  "median_hex_mean_slope_deg": 0.9318308857877278,
+  "worldcover_resolution_note": "10 m native COGs resampled by nearest neighbour to 100 m equal-area pixels before class proportions were computed.",
+  "dem_resolution_note": "Copernicus GLO-30 DSM resampled bilinearly to 100 m equal-area pixels; slope is an approximate 100 m derivative.",
+  "record_sum": 78047,
+  "output_gpkg": "PHASE_07_LANDCOVER_TERRAIN\\03_HEX_ENVIRONMENT\\SYRIA_FULL_GBIF_HEX_LANDCOVER_TERRAIN_COVARIATES.gpkg"
+}

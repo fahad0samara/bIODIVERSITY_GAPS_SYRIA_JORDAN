@@ -1,0 +1,77 @@
+{
+  "name": "Trapelus ruderatus",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Trapelus+ruderatus&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:37:59.761932+00:00",
+  "response": {
+    "usage": {
+      "key": "9780750",
+      "name": "Trapelus ruderatus (Olivier, 1804)",
+      "canonicalName": "Trapelus ruderatus",
+      "authorship": "(Olivier, 1804)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Trapelus",
+      "specificEpithet": "ruderatus",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Trapelus</i> <i>ruderatus</i> (Olivier, 1804)"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "44",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "11592253",
+        "name": "Squamata",
+        "rank": "CLASS"
+      },
+      {
+        "key": "9199",
+        "name": "Agamidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "7236949",
+        "name": "Trapelus",
+        "rank": "GENUS"
+      },
+      {
+        "key": "9780750",
+        "name": "Trapelus ruderatus",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; singleMatch=5",
+      "timeTaken": 8,
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 9,
+        "nameParse": 1,
+        "luceneMatch": 8
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "LEAST_CONCERN",
+        "statusCode": "LC",
+        "sourceId": "164567"
+      }
+    ],
+    "synonym": false
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "phase": 44,
+  "algorithm": "SHA-256",
+  "file_count": 11,
+  "files": [
+    {
+      "path": "00_CONTROL\\finalize_phase44.py",
+      "size_bytes": 6877,
+      "sha256": "2dfcf808b95471e4307fc74b09cde33ba53fe86b094d16b760b72307b85d0e0a"
+    },
+    {
+      "path": "00_CONTROL\\PHASE44_UPSTREAM_PHASE43_MANIFEST_AUDIT.csv",
+      "size_bytes": 1593,
+      "sha256": "d15dcfe8a0f1dd5ab3404ed75d6eb01e49167a586ff7112793cad13a8782a7c3"
+    },
+    {
+      "path": "00_CONTROL\\PHASE44_UPSTREAM_PHASE43_MANIFEST_BASELINE.json",
+      "size_bytes": 342,
+      "sha256": "27db32160e0270d144fcc443c4dafab1b3913a619ede1590b4b9967a6060b47a"
+    },
+    {
+      "path": "00_CONTROL\\run_phase44.py",
+      "size_bytes": 3652,
+      "sha256": "f9c4c4516937cc78fcd19abf1c6200420fb74c75410324723f49d134efcac3b2"
+    },
+    {
+      "path": "00_CONTROL\\test_ipt_endpoints.py",
+      "size_bytes": 510,
+      "sha256": "a7f6bf6c1330d897bc06d6ac6abcb184c41cb5e3487c9032338c13ae4f780222"
+    },
+    {
+      "path": "00_CONTROL\\test_mcz_gbif_access.py",
+      "size_bytes": 413,
+      "sha256": "323dbe9ba3a91abe0a7eeef611293acfdd76a76bc463a2665ee5a92b14dfada9"
+    },
+    {
+      "path": "03_RECORD_LEVEL_RESULTS\\PHASE44_MCZBASE_ACCESS_REGISTER.csv",
+      "size_bytes": 770,
+      "sha256": "3c0bd359991394ec73a08217157368a9c36bee2876fb1c90442a03f384c53d56"
+    },
+    {
+      "path": "03_RECORD_LEVEL_RESULTS\\PHASE44_MCZBASE_ACCESS_REGISTER.json",
+      "size_bytes": 2199,
+      "sha256": "715c62b1b428d53a51ead9e4b45de71304a7a2526359ff4d593cd04b73244b21"
+    },
+    {
+      "path": "04_MEDIA_REVIEW\\PHASE44_LABEL_AND_MEDIA_ADJUDICATION.csv",
+      "size_bytes": 1612,
+      "sha256": "4cc9e2baf971664ec385375099ebeba663a7307d24b00ef445141a8338cc4d51"
+    },
+    {
+      "path": "05_REPORTS\\PHASE44_FINAL_QA.json",
+      "size_bytes": 736,
+      "sha256": "aec2262bcde515787acae534e6c322c7d51707e0d6126fc4ca0625a7373792a7"
+    },
+    {
+      "path": "05_REPORTS\\PHASE_44_REPORT.md",
+      "size_bytes": 3265,
+      "sha256": "3f579183e1eed243f107dfb80ab15af6eb2d2c03bee969d6026d9b280eb107c2"
+    }
+  ]
+}

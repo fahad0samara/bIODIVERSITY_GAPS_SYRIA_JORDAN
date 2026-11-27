@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="6074dbc3-8d6a-47af-8888-7d5e6b59403b"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.11646/zootaxa.4162.2.8</alternateIdentifier>
+        <alternateIdentifier>38217</alternateIdentifier>
+        <alternateIdentifier>6074dbc3-8d6a-47af-8888-7d5e6b59403b</alternateIdentifier>
+        <alternateIdentifier>10.15468/nwt24u</alternateIdentifier>
+        <alternateIdentifier>79F86253-96EB-4F46-BCEF-C4C0DCDCA1DB</alternateIdentifier>
+        <alternateIdentifier>FFF6FFEFFFD0AA103D5B6A01FFD4DB65</alternateIdentifier>
+        <title>An annotated checklist of Malachiidae (Coleoptera: Cleroidea) from Iran</title>
+        <creator>
+            <individualName>
+                <givenName>Vladyslav</givenName>
+                <surName>Mirutenko</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Hassan</givenName>
+                <surName>Ghahari</surName>
+            </individualName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>plazi</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Magnolia Press</organizationName>
+            <address>
+                <deliveryPoint>St. Lukes 1346</deliveryPoint>
+                <city>Auckland</city>
+                <country>NEW_ZEALAND</country>
+            </address>
+            <electronicMailAddress>magnolia@mapress.com</electronicMailAddress>
+            <onlineUrl>https://www.mapress.com/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2016-12-31
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Mirutenko, Vladyslav, Ghahari, Hassan (2016): An annotated checklist of Malachiidae (Coleoptera: Cleroidea) from Iran. Zootaxa 4162 (2): 331-346, DOI: 10.11646/zootaxa.4162.2.8</para><para>Abstract</para><para>A checklist of Iranian Malachiidae (Coleoptera) is given in this paper. Eighty two species from 22 genera (subfamily Malachiinae) are listed in the fauna of Iran. Of these species, 31 are endemic to Iran, and one Anthocomus pupillatus Abeille de Perrin, 1890 is a new record for this country.</para><para>Key words: Malachiidae, beetles, Iran, fauna, checklist</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Malachiidae</keyword>
+            <keyword>Iran</keyword>
+            <keyword>fauna</keyword>
+            <keyword>beetles</keyword>
+            <keyword>checklist</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/FFF6FFEFFFD0AA103D5B6A01FFD4DB65</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/FFF6FFEFFFD0AA103D5B6A01FFD4DB65.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:09Z</dateStamp>
+                <citation>Mirutenko V, Ghahari H, plazi (2016). An annotated checklist of Malachiidae (Coleoptera: Cleroidea) from Iran. Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.11646/zootaxa.4162.2.8 accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

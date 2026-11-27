@@ -1,0 +1,122 @@
+{
+  "phase": 45,
+  "algorithm": "SHA-256",
+  "file_count": 23,
+  "files": [
+    {
+      "path": "00_CONTROL\\finalize_phase45.py",
+      "size_bytes": 6041,
+      "sha256": "3498e138ba47207c69cbf3c65874e916cf900709bd0637678ebc33db5056c729"
+    },
+    {
+      "path": "00_CONTROL\\PHASE45_UPSTREAM_PHASE44_AUDIT.csv",
+      "size_bytes": 2024,
+      "sha256": "ec4f927a396de3e8d24d604d60992e9e17f8832a5a4b6f7893faa9737aff3e42"
+    },
+    {
+      "path": "00_CONTROL\\probe_archive.py",
+      "size_bytes": 804,
+      "sha256": "e77c9b53d422fd66ceced059fd1aa11f6068c2a30aab28419f159bb974c640ce"
+    },
+    {
+      "path": "00_CONTROL\\query_idigbio.py",
+      "size_bytes": 1286,
+      "sha256": "5b402df970121adaaf06d41a8b0c3fbc685809ac2e77b49fdd3cf3eea865a4f9"
+    },
+    {
+      "path": "00_CONTROL\\recheck_gbif_records.py",
+      "size_bytes": 1485,
+      "sha256": "7e31cab5e673610154571f4fc8f789d1624949ea2d64f59a2f65e1354094ccb8"
+    },
+    {
+      "path": "00_CONTROL\\test_routes.py",
+      "size_bytes": 465,
+      "sha256": "2c259699f44dc574d81c370de748ff85970b04f9cf0312b2edd4908982c3316b"
+    },
+    {
+      "path": "00_CONTROL\\verify_archive_reachability.py",
+      "size_bytes": 446,
+      "sha256": "cc30cb2304f237f3d9f69ad614ba715a4cc3ded70c8cd0c19c1accc454ddc4dc"
+    },
+    {
+      "path": "03_TARGETED_CORE_RECORDS\\GBIF_6181874806.json",
+      "size_bytes": 7996,
+      "sha256": "e76e439a6d56d56eefdef64734052d7f3907cdcf7895aa230add742f95246034"
+    },
+    {
+      "path": "03_TARGETED_CORE_RECORDS\\GBIF_6181874812.json",
+      "size_bytes": 7996,
+      "sha256": "afe7a6b98d08519a27f3f6f21ed6da3eebf3cd09e8232ec6894f647cd366a6f9"
+    },
+    {
+      "path": "03_TARGETED_CORE_RECORDS\\GBIF_6181874823.json",
+      "size_bytes": 7996,
+      "sha256": "126def177d3b8109da33d07e280b70f65d5eaca01602c865cfd2ca07fdb44345"
+    },
+    {
+      "path": "03_TARGETED_CORE_RECORDS\\GBIF_6181874828.json",
+      "size_bytes": 7996,
+      "sha256": "2b68a7caa807d0f00862f65af5e171fbdfde5f2b065a9d9ce2b77183c6c0e9ae"
+    },
+    {
+      "path": "03_TARGETED_CORE_RECORDS\\GBIF_6181874865.json",
+      "size_bytes": 7996,
+      "sha256": "bd12ed07b0900ade40f65cdf00a6f5315db4b483175d3a912b2c5efed23fb20c"
+    },
+    {
+      "path": "03_TARGETED_CORE_RECORDS\\GBIF_6181874871.json",
+      "size_bytes": 7996,
+      "sha256": "0678c731d27d048b1bf15835f5e1069fd73e57d9ab4ba0418962b73ad7a10cd4"
+    },
+    {
+      "path": "03_TARGETED_CORE_RECORDS\\PHASE45_GBIF_RECORD_RECHECK.json",
+      "size_bytes": 3399,
+      "sha256": "f7f3f4e3b29c06ad421aaa473cd053dad45825111ad3aba57b63a760f0082a87"
+    },
+    {
+      "path": "04_IDENTIFICATION_EXTENSION\\IDIGBIO_843621.json",
+      "size_bytes": 137,
+      "sha256": "fe522a7ea07e8910547493cad7c747081a335a142ffc45d224733ca702698fa5"
+    },
+    {
+      "path": "04_IDENTIFICATION_EXTENSION\\IDIGBIO_843622.json",
+      "size_bytes": 137,
+      "sha256": "fe522a7ea07e8910547493cad7c747081a335a142ffc45d224733ca702698fa5"
+    },
+    {
+      "path": "04_IDENTIFICATION_EXTENSION\\IDIGBIO_843623.json",
+      "size_bytes": 137,
+      "sha256": "fe522a7ea07e8910547493cad7c747081a335a142ffc45d224733ca702698fa5"
+    },
+    {
+      "path": "04_IDENTIFICATION_EXTENSION\\IDIGBIO_843624.json",
+      "size_bytes": 137,
+      "sha256": "fe522a7ea07e8910547493cad7c747081a335a142ffc45d224733ca702698fa5"
+    },
+    {
+      "path": "04_IDENTIFICATION_EXTENSION\\IDIGBIO_843625.json",
+      "size_bytes": 137,
+      "sha256": "fe522a7ea07e8910547493cad7c747081a335a142ffc45d224733ca702698fa5"
+    },
+    {
+      "path": "04_IDENTIFICATION_EXTENSION\\IDIGBIO_843626.json",
+      "size_bytes": 137,
+      "sha256": "fe522a7ea07e8910547493cad7c747081a335a142ffc45d224733ca702698fa5"
+    },
+    {
+      "path": "04_IDENTIFICATION_EXTENSION\\PHASE45_IDIGBIO_TARGET_SEARCH.json",
+      "size_bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "07_REPORTS\\PHASE45_FINAL_QA.json",
+      "size_bytes": 967,
+      "sha256": "4ef0d570a526ce50a9cd0fdc496318061f03de3fce5a05813634f3655b8f8b4e"
+    },
+    {
+      "path": "07_REPORTS\\PHASE_45_REPORT.md",
+      "size_bytes": 2883,
+      "sha256": "c656510bc94f74359b2d881ae69c2edc2affcf2e867fc060aa40c7127630f268"
+    }
+  ]
+}

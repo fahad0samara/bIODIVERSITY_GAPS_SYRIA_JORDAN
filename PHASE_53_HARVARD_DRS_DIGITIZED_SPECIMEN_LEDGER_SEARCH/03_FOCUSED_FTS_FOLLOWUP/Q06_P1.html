@@ -1,0 +1,433 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Christiansen Syria Entomology' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 1 - 10 of 55809</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=5581'>5581</a></li>
+      <li class='next'><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 1 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:39255254?n=101' target='_blank'>Harvard Medical School. Announcement of the Medical School. 1924-1925.  101</a></h3>
+        <!-- Score 10.369043350219727 -->
+        <div class='result_context' style='clear:both'>., Assistant Professor of Tropical 
+Medicine. 
+
+Joseph C. Bequaert, Ph.D., Instructor in <b>Entomology</b>. 
+
+Walter G. 0. <b>Christiansen</b>, S.B., Instructor in Pharmacology and 
+Chemical Assistant in Tropical Medicine. 
+
+Albert A. Hornor, M.D., Assistant in Tropical Medicine. 
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 2 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:HMS.COUNT:101772110?n=70' target='_blank'>Faculty of Medicine Meeting Minutes, Vol. 9, 1920-1938. Harvard Medical School. Faculty of Medicine. Minutes, 1816-2003 (inclusive), AA1.55.2B, Box 2. Harvard Medical Library, Francis A. Countway Library of Medicine, Harvard University, Boston, Mass.  70</a></h3>
+        <!-- Score 10.247209548950195 -->
+        <div class='result_context' style='clear:both'>Instructor in <b>Entomology</b>
+(Tropical Medicine);
+from Assistant in Trop.Med.
+
+"
+
+It was
+
+VOTED to recommend to the Corporation the following ree,pointment for one year
+from February 1, 1924:
+
+Tropical Medicine
+Reappointment:
+Albert Aurelius Hornor, M.D. . </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 3 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:20052884?n=78' target='_blank'>The Canadian field-naturalist. v.85 (1971).  78</a></h3>
+        <!-- Score 9.536759376525879 -->
+        <div class='result_context' style='clear:both'>Such conditions prevailed in Zone B in 
+the Byron Bog around December 17, 1969 with 
+the temperature above freezing and open water 
+present around the bases of trees. 
+
+Literature Cited 
+
+<b>Christiansen</b>, K. G. 1964. Bionomics of Collem- 
+bola. Annual Review of <b>Entomology</b>, 9: 147-178. 
+
+Judd, W. W. 1963. Studies of the Byron Bog in 
+Southwestern Ontario XVI. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 4 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:38063137?n=345' target='_blank'>Quaestiones entomologicae. v.6 (1970).  345</a></h3>
+        <!-- Score 9.437759399414062 -->
+        <div class='result_context' style='clear:both'>COLLEMBOLA AS POLLEN FEEDERS AND FLOWER VISITORS 
+WITH OBSERVATIONS FROM THE HIGH ARCTIC 1 
+
+PETER G. KEVAN 
+Department of <b>Entomology</b> 
+University of Alberta 
+Edmonton 7, Alberta 
+
+D. KEITH McE. KEVAN 
+Department of <b>Entomology</b> 
+McGill University 
+
+Macdonald Campus Quaestiones entomologicae 
+
+Ste. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 5 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HUL.ARCH:30166022?n=402' target='_blank'>1953-1954. Museum of Comparative Zoology. page 400. 402</a></h3>
+        <!-- Score 9.425168991088867 -->
+        <div class='result_context' style='clear:both'>
+400        MUSEUM OF COMPARATIVE ZOOLOGY
+In <b>entomology</b>, Dr. Brown, with the help of Mrs. Eisner,
+has made good progress in mounting, labelling and distributing
+the tremendous and valuable backlog of unprepared ants.
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 6 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41555896?n=182' target='_blank'>Nostitz  Pauline  Gräfin Sturge  G. (George)  Mrs.  tr Hochstetter  Ferdinand von  1829-1884  ed. Travels of Doctor and Madame Helfer in Syria  Mesopotamia  Burmah and other lands. v.1. (1878).  182</a></h3>
+        <!-- Score 9.38930892944336 -->
+        <div class='result_context' style='clear:both'>1 66 <b>Syria</b> and B^dtish Burmah> 
+
+
+
+CHAPTER yi. 
+
+EXCURSION TO THE SALT LAKE EL-MALAK.^ 
+(From Dr. Heifer^ s Diary. ^ 
+
+On the 24tli of February my wife and I, Herr Klinger 
+n,nd Herr Franz Hübner, who accompanied us from 
+fellow feeling as countrymen, set out to visit the Salt 
+Lake El-Malak, which supplies a great part of <b>Syria</b> 
+with salt ; also the chain of basaltic mountains which 
+traverses the middle of the plain, and to collect orni- 
+thological, entomological, and botanical specimens for 
+the Expedition. 
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 7 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:17966233?n=15' target='_blank'>Harvard University. Museum of Comparative Zoology. Annual report of the director of the Museum of Comparative Zoology at Harvard College.. 1953/1954.  15</a></h3>
+        <!-- Score 9.300156593322754 -->
+        <div class='result_context' style='clear:both'>MUSEUM OF COMPARATIVE ZOOLOGY II 
+
+In <b>entomology</b>, Dr. Brown, with the help of Mrs. Eisner, 
+has made good progress in mounting, labelling and distributing 
+the tremendous and valuable backlog of unprepared ants. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 8 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:17966031?n=14' target='_blank'>Harvard University. Museum of Comparative Zoology. Annual report of the director of the Museum of Comparative Zoölogy to the provost of Harvard University. 1949/1950. (1950).  14</a></h3>
+        <!-- Score 9.209709167480469 -->
+        <div class='result_context' style='clear:both'>We are again indebted to a number of volunteers for their work in 
+furthering the Museum's research and curatorial tasks. They include: 
+
+<b>Entomology</b>: W. L. Brown, K. A. <b>Christiansen</b>, F. G. Werner 
+Marine Invertebrates: E. L. Bousfield 
+Molluscs: Herbert Athearn, Arthur Soper 
+
+In addition to gifts mentioned earlier, our thanks are extended to 
+the following for the donation of specimens to the collections : 
+
+Birds: O. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 9 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HUL.ARCH:30160806?n=347' target='_blank'>1949-1950. Museum of Comparative Zoology. page 345. 347</a></h3>
+        <!-- Score 9.209709167480469 -->
+        <div class='result_context' style='clear:both'>We are again indebted to a number of volunteers for their work in
+furthering the Museum's research and curatorial tasks. They include:
+<b>Entomology</b>: W. L. Brown, K.A. <b>Christiansen</b>, F. G. Werner
+Marine Invertebrates: E. L. Bousfield
+Mollusks: Herbert Athearn, Arthur Soper
+In addition to gifts mentioned earlier, our thanks are extended to
+the following for the donation of specimens to the collections:
+Birds: O. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 10 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:15775711?n=540' target='_blank'>Brigham Young University. Great Basin naturalist memoirs. 13:v.B. (1992).  540</a></h3>
+        <!-- Score 9.185665130615234 -->
+        <div class='result_context' style='clear:both'>Four new species of Scol\tidae (Coleoptera) 
+
+
+
+from Korea. Korean (oiunal oi Applied <b>Entomology</b>' 
+28: 57-60. (Lx). 
+
+. 19891). Snpplementiuy notes on the bark and ambro- 
+sia beetles of Korea. Koreiui Journal of Applied 
+<b>Entomology</b> 28: 4-9. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=5581'>5581</a></li>
+      <li class='next'><a href='/fts/search?query=Christiansen%20Syria%20Entomology&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

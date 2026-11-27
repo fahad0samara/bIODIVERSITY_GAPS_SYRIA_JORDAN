@@ -1,0 +1,27 @@
+{
+  "phase": 18,
+  "status": "INTEGRATED_SCREENING_COMPLETE_WITH_INTERPRETATION_AND_FIELD_LIMITATIONS",
+  "candidate_count": 57,
+  "primary_count": 30,
+  "reserve_count": 27,
+  "unique_cell_count": 57,
+  "all_have_satellite_chip": true,
+  "median_valid_spectral_pixel_fraction_pct": 100.0,
+  "min_valid_spectral_pixel_fraction_pct": 68.44,
+  "max_valid_spectral_pixel_fraction_pct": 100.0,
+  "median_ndvi_screening": 0.094598650932312,
+  "median_ndwi_screening": -0.2115724086761474,
+  "environmental_no_record_candidates": 19,
+  "field_approved_count": 0,
+  "permission_status": "UNKNOWN",
+  "safety_status": "UNKNOWN",
+  "composite_priority_score_created": false,
+  "habitat_suitability_model_created": false,
+  "input_hashes_before": {
+    "PHASE_13_SYRIA_PILOT_FIELD_DESIGN\\02_CANDIDATE_SITES\\SYRIA_PILOT_PRIMARY_AND_RESERVE_CANDIDATES.csv": "9823dbd040d2d52fd6a7417757616a90fba4e2871298960b22189b3f4b14c065",
+    "PHASE_17_SITE_LEVEL_SATELLITE_HABITAT_INTERPRETATION\\04_SITE_METRICS\\SITE_LEVEL_SPECTRAL_SCREENING_METRICS.csv": "fdfb0aba67dc9e0c707b6408db43a707b3f1c9da9c5386443b788f70865b856e",
+    "PHASE_12_MONITORING_DESIGN_FRAMEWORK\\01_DIMENSIONAL_METRICS\\SYRIA_HEX_MONITORING_DIMENSIONS.csv": "0481ef828aa3b2c1b8fcc33ac53c925e491d000f56747315a9b7568fc8bcd7f1",
+    "PHASE_13_SYRIA_PILOT_FIELD_DESIGN\\02_CANDIDATE_SITES\\SYRIA_PILOT_CANDIDATE_HEXAGONS.gpkg": "03a583b8e203bd3f60555b05aebb382fcda5d91efbec05c9edbec37fe21423f1"
+  },
+  "interpretation": "NDVI/NDWI are surface spectral screening indicators only; GBIF record gaps do not imply species absence; no ecological priority or field approval is assigned."
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "phase": 13,
+    "manifest": "00_CONTROL/PHASE_13_SHA256_MANIFEST.json",
+    "entries": 11,
+    "verified": 11,
+    "failures": []
+  },
+  {
+    "phase": 18,
+    "manifest": "PHASE_18_SHA256_MANIFEST.json",
+    "entries": 10,
+    "verified": 10,
+    "failures": []
+  },
+  {
+    "phase": 20,
+    "manifest": "PHASE_20_SHA256_MANIFEST.json",
+    "entries": 11,
+    "verified": 11,
+    "failures": []
+  },
+  {
+    "phase": 24,
+    "manifest": "PHASE_24_SHA256_MANIFEST.json",
+    "entries": 23,
+    "verified": 23,
+    "failures": []
+  },
+  {
+    "phase": 29,
+    "manifest": "PHASE_29_SHA256_MANIFEST.json",
+    "entries": 7,
+    "verified": 7,
+    "failures": []
+  },
+  {
+    "phase": 31,
+    "manifest": "PHASE_31_SHA256_MANIFEST.json",
+    "entries": 12,
+    "verified": 12,
+    "failures": []
+  },
+  {
+    "phase": 32,
+    "manifest": "PHASE_32_SHA256_MANIFEST.json",
+    "entries": 9,
+    "verified": 9,
+    "failures": []
+  }
+]

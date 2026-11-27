@@ -1,0 +1,394 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Ataibe Damaskus' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 1 - 10 of 457</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Ataibe%20Damaskus&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Ataibe%20Damaskus&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Ataibe%20Damaskus&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Ataibe%20Damaskus&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Ataibe%20Damaskus&page=46'>46</a></li>
+      <li class='next'><a href='/fts/search?query=Ataibe%20Damaskus&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 1 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:16948886?n=189' target='_blank'>Veröffentlichungen der Zoologischen Staatssammlung München. Bd.18 (1975-1976).  189</a></h3>
+        <!-- Score 16.598312377929688 -->
+        <div class='result_context' style='clear:both'>Ohrenigel; Long-eared 
+
+Hedgehog. 
+
+Nach den bisherigen zerstreuten Nachweisen (z. B. bei Alep, <b>Damaskus</b>, 
+Palmyra, Karyatein, Djeroud, <b>Ataibe</b>) eher in Syrien als im Berg- und 
+Waldgelande des Libanon zu erwarten. Fraglich ist die Subspecieszugeho- 
+rigkeit dieser Populationen. v. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 2 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:HLS.LIBR:106300042?n=196' target='_blank'>Henry Melvin Hart papers. Sales, circa 1927-1930. LAW MMC 101 Box 11, Folder 2, Harvard Law School Library, Historical &amp; Special Collections.  196</a></h3>
+        <!-- Score 9.698787689208984 -->
+        <div class='result_context' style='clear:both'>Sad wa |
+
+Lovee, There . a
+
+to Tiel... vn spt pnt
+
+| socoh Aecags <b>ataibed</b> . Duifl hid .
+
+ett >» dnspe Bb Le cast in LOC .
+
+freee Cl gt; &. . onid seod Loses air
+
+| Jeae Aacklo fins peed. Fregedt era,
+
+ie
+
+THER 04
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 3 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:17167661?n=154' target='_blank'>Palaeontographica. 44er.Bd. (1897-1898).  154</a></h3>
+        <!-- Score 9.293037414550781 -->
+        <div class='result_context' style='clear:both'>., egregia „ „ Belus, Jordan. 
+
+Limnaeus truncatidus Müll. sp. 1774. Saida, Ba 'albek, 
+
+<b>Damaskus</b>, Bahr el-Hüle. 
+„ palustris Müll. 1774. Syrien. 
+„ ovatus Deap. 1805. Syrien. 
+., Syriacus Mouss. 61. Ba 'albek, <b>Damaskus</b>. 
+„ colpodius Boueg. 62. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 4 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:24062296?n=125' target='_blank'>DIE DEUTSCHE JILDIRIM-ETAPPE. page 117. 125</a></h3>
+        <!-- Score 9.201221466064453 -->
+        <div class='result_context' style='clear:both'>September 1918 wurde auf den Wiesen des lieblichen Baradatales 
+vor den Toren von <b>Damaskus</b> ein Sportfest veranstaltet, 
+dessen Leitung in den Händen des Hauptmanns Papsdorff 
+(Etappenkommandant in <b>Damaskus</b>] lag. Vortreffliche Leistungen 
+wurden gezeigt. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 5 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:40260629?n=504' target='_blank'>Berendes  Julius  1873-1914. Die Pharmacie bei den alten Culturvˆlkern : Historisch-kritsche Studien.  504</a></h3>
+        <!-- Score 9.131990432739258 -->
+        <div class='result_context' style='clear:both'>168 Die Pharmacie bei den Arabern. 
+
+<b>Damaskus</b>, wo er mit den berühmtesten Gelehrten Disputationen hielt. 
+Er machte viele Eeisen, kam auch nach Jerusalem und erhielt nach 
+der Eroberung der Stadt durch Salah ecl-Din eine Stelle an der grossen 
+Moschee zu <b>Damaskus</b>. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 6 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:17167661?n=153' target='_blank'>Palaeontographica. 44er.Bd. (1897-1898).  153</a></h3>
+        <!-- Score 9.078968048095703 -->
+        <div class='result_context' style='clear:both'> 
+
+„ Anatolica Recl. var. A) Bellardi Mouss. 54. Li- 
+banon, Bekä'a, <b>Damaskus</b>, Jordanquellen, Tibe- 
+rias, Nähr Jabbok, 'Ajün Müsa. 
+
+„ Anatolica Recl. var. B) HausJcnechti Mart. 79. 
+Aleppo, Beirut, See Tiberias</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 7 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:DOAK.RESLIB:40781061?n=184' target='_blank'>Ḳuṣejr ʻAmra. 1907. v. 1. RARE-FOLIO N5873.6.J6 K87 1907. Dumbarton Oaks Research Library, Washington, D.C. p. 163. 184</a></h3>
+        <!-- Score 9.035696029663086 -->
+        <div class='result_context' style='clear:both'>September 744428, und von seinem Sohne Ibrahim wollten die meisten Provinzen nichts wissen.
+Dies benützte Merwän, trat als Anwalt der beiden in <b>Damaskus</b> eingekerkerten Söhne al-Walids II. auf, ließ ihnen huldigen und eilte in Eilmärschen auf <b>Damaskus</b> zu. Sulejmän b. Hisäm stellte sich ihm mit den Anhängern Ibrahims ent-
+gegen, wurde aber bei 'Ajn al-Garr, westlich von <b>Damaskus</b>, geschlagen und verlor die meisten Anhänger, die zu Merwän übergingen und al-Hakam b. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 8 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:2766296?n=978' target='_blank'>2. Bd. ANHANG. page 262. 978</a></h3>
+        <!-- Score 9.005049705505371 -->
+        <div class='result_context' style='clear:both'>. — Ansicht von Südosten. — Nach einer Photographie des Herrn Burchardt in <b>Damaskus</b>. 
+Fig. 859. Kasr el-Abyad. — Ansicht der Eingangspforte und des davorliegenden Türsturzes (1: Fig. 862). 
+Nach einer Photographie des Herrn Burchardt in <b>Damaskus</b>. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 9 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41381500?n=179' target='_blank'>Parchappe  Max. (Maximien)  1800-1866. Traité théorique et pratique de la folie : observations particulières et documens nécroscopiques. (1841).  179</a></h3>
+        <!-- Score 8.933563232421875 -->
+        <div class='result_context' style='clear:both'>Injection générale du cerveau, 
+
+1. 8. IX. X. XIV. 
+
+Homme. 4S. €élît><b>ataiB</b>*e. Officier retraité. 
+
+— 92 J. Pneumonie. 
+
+Exagération dans les idées; joie, contentement de soi. 
+Agitation excessive. Loquacité. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 10 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:DOAK.RESLIB:40781061?n=182' target='_blank'>Ḳuṣejr ʻAmra. 1907. v. 1. RARE-FOLIO N5873.6.J6 K87 1907. Dumbarton Oaks Research Library, Washington, D.C. p. 161. 182</a></h3>
+        <!-- Score 8.827532768249512 -->
+        <div class='result_context' style='clear:both'>Nun brachte aber er selbst auch die Syrer gegen sich auf.
+Die Großen von <b>Damaskus</b> sahen es recht ungern, daß seit al-Walid I. kein Chalif in <b>Damaskus</b> residierte. Sulejmän hielt seinen Hof in Ramie, Hisäm in Rusäfa, Jazid I. in al-Belka’ (Moab), sein Sohn al-Walid II. ebenfalls in der Wüste von al-Belka’, und es war zu erwarten, daß seine Söhne auch seinem Beispiele folgen und ebenso wenig als er in der Reichshauptstadt <b>Damaskus</b> residieren würden, während es von Jazid als sicher galt, daß er sich in <b>Damaskus</b> niederlassen und dessen Große zu seinen Räten machen würde. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Ataibe%20Damaskus&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Ataibe%20Damaskus&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Ataibe%20Damaskus&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Ataibe%20Damaskus&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Ataibe%20Damaskus&page=46'>46</a></li>
+      <li class='next'><a href='/fts/search?query=Ataibe%20Damaskus&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

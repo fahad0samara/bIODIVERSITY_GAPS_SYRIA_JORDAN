@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="a0c49a7e-e591-46ad-92b1-f58bd71de6ea"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/94t4x9</alternateIdentifier>
+        <alternateIdentifier>313836</alternateIdentifier>
+        <alternateIdentifier>FFDC1A08D45EFFCBD213E36BFFB7FFA1</alternateIdentifier>
+        <title>The new annotated checklist of the wild bees of Europe (Hymenoptera: Anthophila) - version 2025</title>
+        <creator>
+            <individualName>
+                <givenName>Guillaume</givenName>
+                <surName>Ghisbain</surName>
+            </individualName>
+            <electronicMailAddress>guillaume.ghisbain@umons.ac.be</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-2032-8081</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Paolo</givenName>
+                <surName>Rosa</surName>
+            </individualName>
+            <electronicMailAddress>paolo.rosa@umons.ac.be</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-2919-5297</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Petr</givenName>
+                <surName>Bogusch</surName>
+            </individualName>
+            <electronicMailAddress>bogusch.petr@gmail.com</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-4554-6141</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Thomas</givenName>
+                <surName>Brau</surName>
+            </individualName>
+            <electronicMailAddress>thomas.brau@student.umons.ac.be</electronicMailAddress>
+            <userId directory="https://orcid.org/">0009-0000-1182-5022</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Fré-Déric</givenName>
+                <surName>Carion</surName>
+            </individualName>
+            <electronicMailAddress>frederic.carion@student.umons.ac.be</electronicMailAddress>
+            <userId directory="https://orcid.org/">0009-0001-4944-4353</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Natasha De</givenName>
+                <surName>Manincor</surName>
+            </individualName>
+            <electronicMailAddress>natasha.demanincor@umons.ac.be</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-9696-125X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jelle</givenName>
+                <surName>Devalez</surName>
+            </individualName>
+            <electronicMailAddress>jelle.devalez@gmail.com</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-1110-0640</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Achik</givenName>
+                <surName>Dorchin</surName>
+            </individualName>
+            <electronicMailAddress>achik.dorchin@umons.ac.be</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-1151-5926</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Simone</givenName>
+                <surName>Flaminio</surName>
+            </individualName>
+            <electronicMailAddress>simone.flaminio@umons.ac.be</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-5823-1202</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Henri</givenName>
+                <surName>Greil</surName>
+            </individualName>
+            <electronicMailAddress>henri.greil@julius-kuehn.de</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-4501-1689</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Gerald</givenName>
+                <surName>Hölzler</surName>
+            </individualName>
+            <electronicMailAddress>gerald.hoelzler@univie.ac.at</electronicMailAddress>
+            <userId directory="https://orcid.org/">0009-0004-9041-7527</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sebastian</givenName>
+                <surName>Hopfenmül-Ler</surName>
+            </individualName>
+            <electronicMailAddress>sebastian.hopfenmueller@guenztal.de</electronicMailAddress>
+            <userId directory="https://orcid.org/">0009-0004-5138-6342</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Max</givenName>
+                <surName>Kasparek</surName>
+            </individualName>
+            <electronicMailAddress>kasparek@t-online.de</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-5604-6791</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Michael</givenName>
+                <surName>Kuhlmann</surName>
+            </individualName>
+            <electronicMailAddress>mkuhlmann@zoolmuseum.uni-kiel.de</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-3664-6922</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Romain Le</givenName>
+                <surName>Divelec</surName>
+            </individualName>
+            <electronicMailAddress>romain.ledivelec@umons.ac.be</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-0759-0344</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jessica</givenName>
+                <surName>Lit-Man</surName>
+            </individualName>
+            <electronicMailAddress>jessica.litman@ne.ch</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-2481-5709</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Anatole</givenName>
+                <surName>Maugendre</surName>
+            </individualName>
+            <electronicMailAddress>anatolemaugendre@gmail.com</electronicMailAddress>
+            <userId directory="https://orcid.org/">0009-0004-6332-1116</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Denis</givenName>
+                <surName>Michez</surName>
+            </individualName>
+            <electronicMailAddress>denis.michez@umons.ac.be</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-8880-1838</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Andreas</givenName>
+                <surName>Müller</surName>
+            </individualName>
+            <electronicMailAddress>andreas.mueller@naturumweltwissen.ch</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-8322-1292</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Francisco Javier</givenName>
+                <surName>Ortiz-Sánchez</surName>
+            </individualName>
+            <electronicMailAddress>fjortiz@ual.es</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-3364-3101</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Christophe</givenName>
+                <surName>Praz</surName>
+            </individualName>
+            <electronicMailAddress>christophe.praz@unine.ch</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-2649-3141</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Vladimir G.</givenName>
+                <surName>Radchenko</surName>
+            </individualName>
+            <electronicMailAddress>rvg@nas.gov.ua</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-8679-1362</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Pierre</givenName>
+                <surName>Rasmont</surName>
+            </individualName>
+            <electronicMailAddress>pierre.rasmont@umons.ac.be</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-0891-2189</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Stephan</givenName>
+                <surName>Risch</surName>
+            </individualName>
+            <electronicMailAddress>stephan.risch@t-online.de</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-1628-0345</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Stuart P. M.</givenName>
+                <surName>Roberts</surName>
+            </individualName>
+            <electronicMailAddress>spmr@msn.com</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-5473-4718</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Rémi</givenName>
+                <surName>Santerre</surName>
+            </individualName>
+            <electronicMailAddress>remi.santerre@umons.ac.be</electronicMailAddress>
+            <userId directory="https://orcid.org/">0009-0001-2128-6568</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Chris-Tian</givenName>
+                <surName>Schmid-Egger</surName>
+            </individualName>
+            <electronicMailAddress>christian@bembix.de</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-1566-8954</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Ahlam</givenName>
+                <surName>Sentil</surName>
+            </individualName>
+            <electronicMailAddress>ahlam.sentil@umons.ac.be</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-7118-428X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jakub</givenName>
+                <surName>Straka</surName>
+            </individualName>
+            <electronicMailAddress>jakub.straka@natur.cuni.cz</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-8987-1245</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Paul H.</givenName>
+                <surName>Williams</surName>
+            </individualName>
+            <electronicMailAddress>williams@nhm.ac.uk</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-6996-5682</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Thomas J.</givenName>
+                <surName>Wood</surName>
+            </individualName>
+            <electronicMailAddress>thomas.wood@naturalis.nl</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-5653-224X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Sara</givenName>
+                <surName>Reverté</surName>
+            </individualName>
+            <electronicMailAddress>sara.revertesaiz@umons.ac.be</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-2924-3394</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>plazi</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Magnolia Press</organizationName>
+            <address>
+                <deliveryPoint>St. Lukes 1346</deliveryPoint>
+                <city>Auckland</city>
+                <country>NEW_ZEALAND</country>
+            </address>
+            <electronicMailAddress>magnolia@mapress.com</electronicMailAddress>
+            <onlineUrl>https://www.mapress.com/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2025-12-19
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Ghisbain, Guillaume, Rosa, Paolo, Bogusch, Petr, Brau, Thomas, Carion, Fré-Déric, Manincor, Natasha De, Devalez, Jelle, Dorchin, Achik, Flaminio, Simone, Greil, Henri, Hölzler, Gerald, Hopfenmül-Ler, Sebastian, Kasparek, Max, Kuhlmann, Michael, Divelec, Romain Le, Lit-Man, Jessica, Maugendre, Anatole, Michez, Denis, Müller, Andreas, Ortiz-Sánchez, Francisco Javier, Praz, Christophe, Radchenko, Vladimir G., Rasmont, Pierre, Risch, Stephan, Roberts, Stuart P. M., Santerre, Rémi, Schmid-Egger, Chris-Tian, Sentil, Ahlam, Straka, Jakub, Williams, Paul H., Wood, Thomas J., Reverté, Sara (2025): The new annotated checklist of the wild bees of Europe (Hymenoptera: Anthophila) - version 2025. Zootaxa 5736 (1): 1-126, DOI: 10.11646/zootaxa.5736.1.1, URL: https://doi.org/10.11646/zootaxa.5736.1.1</para><para>Abstract</para><para>We introduce the initial modification to the most recently issued inventory of European wild bees published by Ghisbain &amp; Rosa et al. in 2023. We report new changes and taxonomic acts including: the description of a new species, Panurginus cypricus Hopfenmüller, 2025 sp. nov.; the lectotype designation of Hylaeus subtilis Förster, 1871; the upgrade or resurrection of five subspecies to species rank: Lasioglossum aeneidorsum (Alfken, 1921) stat. rev., Osmia bulgarica Friese, 1923 stat. rev., Seladonia alpina (Alfken, 1907) stat. rev., Seladonia glacialis (Ebmer, 1979) stat. nov., and Seladonia perkinsi (Blüthgen, 1926) stat. rev.; the resurrection of two species from previous synonymy: Hylaeus subtilis Förster, 1871 spec. resurr. and Protosmia mirabilis (Friese, 1899) spec. resurr.; and Hoplitis taurica (Radoszkowski, 1874) is here considered to be a nomen dubium. Finally, the following six new synonymies are proposed: Anthophora larvata Giraud, 1863 syn. nov. of Anthophora fulvipes Eversmann, 1846; Protosmia monstrosa (Pérez, 1895) syn. nov. of Protosmia tiflensis (Morawitz, 1875); the following taxa are all synonyms of Hylaeus subtilis Förster, 1871: Hylaeus nigrifacies Bramson, 1879 syn. nov., Prosopis gracilicornis var. luteifrons Strand, 1909 syn. nov., Prosopis moricella Bischoff, 1954 syn. nov., and Prosopis moricella f. atricallosa Bischoff, 1954 syn. nov. We also report 4 new species for Europe: Andrena immaculata Warncke, 1975, Anthophora bifasciata Fedchenko, 1875, Nomada felici Schwarz, 1977, and Systropha anatolica Warncke, 1977. Ancyla nitida Friese, 1902 replaces the use of the name Ancyla nigricornis Friese, 1902 in Europe. Nomada chrysopyga Morawitz, 1871 replaces the use of the name N. mauritanica Lepeletier, 1841 in Europe. The presence and identity of species belonging to the genus Schmiedeknechtia in Europe is discussed. Seven species were overlooked and are now added to the European list: Andrena pinguis Ariana, Scheuchl, Tadauchi &amp; Gusenleitner, 2009, Clavipanurgus anatolicus (Warncke, 1972), Eucera cressa (Tkalců, 1984), Eucera mavromoustakisi (Tkalců, 1984), Icteranthidium floripetum (Eversmann, 1852), Seladonia pici (Pérez, 1895) and Megachile sanguinipes Morawitz, 1875. Conversely, seven species are excluded from the European list: Halictus constantinensis Strand, 1910, Halictus rufipes (Fabricius, 1793), Hoplitis turcestanica (Dalla Torre, 1896), Hoplitis caucasicola Mu ̈ller, 2012, Lasioglossum andromeda Ebmer, 1978, Lasioglossum edessae Ebmer, 1974, and Seladonia confusa Smith, 1853. Heriades labiata Pérez, 1895 is confirmed as being described from Europe (Barcelona), and not Algeria as previously thought. We also report taxonomic changes recorded after the publication of the latest European checklist (Ghisbain &amp; Rosa et al. 2023), including: the revaluation of two genera, Acanthonomada Schwarz, 1966 and Eupavlovskia Popov, 1955; the synonymy of the subgenus Royanthidium with the genus Pseudoanthidium, which is the senior synonym; the report of the neotype designation of Tetralonia malvae (Rossi, 1790); 32 new species recently described as new to science; 12 species recently synonymized and ten subspecies upgraded to species rank; seven species recently resurrected from previous synonymy; eight species recently recorded as new for Europe; one species noticed as overlooked in the previous European checklists; six species recently removed from the European list; and other various changes such as transfer of species from one genus or subgenus to another. We provide corrections to 136 names of authors and specific epithets, years of publication, and gender agreements demonstrated to be incorrect for various reasons. Overall, the present work revises the total number of species for Europe sensu IUCN to 2,187.</para>
+        </abstract>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/FFDC1A08D45EFFCBD213E36BFFB7FFA1</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/FFDC1A08D45EFFCBD213E36BFFB7FFA1.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:43Z</dateStamp>
+                <citation>Ghisbain G, Rosa P, Bogusch P, Brau T, Carion F, Manincor N D, Devalez J, Dorchin A, Flaminio S, Greil H, Hölzler G, Hopfenmül-Ler S, Kasparek M, Kuhlmann M, Divelec R L, Lit-Man J, Maugendre A, Michez D, Müller A, Ortiz-Sánchez F J, Praz C, Radchenko V G, Rasmont P, Risch S, Roberts S P M, Santerre R, Schmid-Egger C, Sentil A, Straka J, Williams P H, Wood T J, Reverté S, plazi (2025). The new annotated checklist of the wild bees of Europe (Hymenoptera: Anthophila) - version 2025. Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.15468/94t4x9 accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

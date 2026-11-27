@@ -1,0 +1,33 @@
+{
+  "phase": 28,
+  "algorithm": "SHA-256",
+  "manifest_self_excluded": true,
+  "file_count": 5,
+  "files": [
+    {
+      "path": "00_CONTROL/run_phase28.py",
+      "bytes": 13276,
+      "sha256": "144020d3ebfb9fbd913c8c23060ec477cc5b45cdf4a3f0338d26aceafb6c6f35"
+    },
+    {
+      "path": "01_AUTHORITY_VERIFICATION/PHASE28_EXTERNAL_AUTHORITY_REGISTER.csv",
+      "bytes": 7840,
+      "sha256": "428d204f2085bf566d9f1bd2c7c698104db25b2421f6a959c9dff0a3470f7ce9"
+    },
+    {
+      "path": "02_UNRESOLVED_REVIEW/PHASE28_MANUAL_REVIEW_QUEUE.csv",
+      "bytes": 2044,
+      "sha256": "6714beb59fe525489c56019e17eec5fcd6e2ecf3de1334949a7ce1bac6cd34cd"
+    },
+    {
+      "path": "03_REPORTS/PHASE28_SUMMARY.json",
+      "bytes": 1894,
+      "sha256": "f9db4f9912772d6300c0ea23c13976455dc59cb0cddc422b37d0205648f5112f"
+    },
+    {
+      "path": "03_REPORTS/PHASE_28_REPORT.md",
+      "bytes": 1577,
+      "sha256": "b73f96d92a4c52a5194d42dc3e8c8b33de6cd1aba2c7ec75a3a1c83abd57eac2"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "created_utc": "2026-11-26T06:12:00.361085+00:00",
+  "grid_cells": 2289,
+  "unique_cell_ids": 2289,
+  "input_gbif_records": 78047,
+  "road_source_snapshot_utc": "2026-11-24T21:21:23Z",
+  "osm_roads_features_loaded": 348074,
+  "osm_road_segments_intersecting_hexes": 339141,
+  "osm_total_road_length_within_hex_grid_km": 183424.439,
+  "osm_major_road_length_within_hex_grid_km": 46050.201,
+  "cells_with_mapped_roads": 2024,
+  "cells_without_mapped_roads": 265,
+  "worldpop_raster_shape": [
+    601,
+    800
+  ],
+  "worldpop_valid_pixels_assigned_to_hexes": 261575,
+  "cells_with_worldpop_pixels": 2260,
+  "worldpop_mean_density_median_across_cells": 18.782228492865364,
+  "worldpop_mean_density_p90_across_cells": 319.12691538631935,
+  "record_count_reconciliation": true,
+  "maps": [
+    "04_MAPS\\SYRIA_GBIF_10KM_HEX_OSM_ROAD_DENSITY.png",
+    "04_MAPS\\SYRIA_GBIF_10KM_HEX_WORLDPOP_DENSITY.png"
+  ],
+  "interpretation": "Road density is mapped infrastructure availability, not verified travel time or observer effort. Population density is a modelled 2020 context layer, not sampling effort. OSM omissions are not evidence of absent roads. These covariates must be tested against source-stratified occurrence patterns before priority-gap classification."
+}

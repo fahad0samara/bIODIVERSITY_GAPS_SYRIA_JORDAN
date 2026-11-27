@@ -1,0 +1,39 @@
+{
+  "phase": 24,
+  "phase_name": "Conservation and Primary Source Verification",
+  "created_utc": "2026-11-26T08:12:06.512000+00:00",
+  "iucn_reference_rows_in_phase23": 39,
+  "unique_focal_taxa_with_iucn_doi": 24,
+  "iucn_pages_attempted": 24,
+  "iucn_pages_fetched": 24,
+  "iucn_categories_parsed": 24,
+  "iucn_parse_review": 0,
+  "iucn_species_without_doi_in_phase23_index": 16,
+  "iucn_latest_version_found_in_phase23_index_only": true,
+  "zenodo_treatment_records_attempted": 6,
+  "zenodo_records_fetched": 0,
+  "zenodo_eligible_licensed_records": 0,
+  "zenodo_http_503_count": 6,
+  "open_license_text_files_downloaded": 0,
+  "evidence_snippet_rows": 0,
+  "ecological_traits_verified": 0,
+  "upstream_manifest_entries": {
+    "20": 11,
+    "21": 12,
+    "22": 15,
+    "23": 10
+  },
+  "upstream_manifest_failures": {
+    "20": 0,
+    "21": 0,
+    "22": 0,
+    "23": 0
+  },
+  "status": "PARTIAL_IUCN_ASSESSMENT_VERIFICATION_ONLY",
+  "limitations": "IUCN categories are confirmed only for the specific DOI assessment versions fetched, not asserted to be latest global assessments. DOI discovery was limited to Phase23 indexed works. Zenodo returned HTTP 503 for all six batch record requests; no treatments were copied. No ecological trait claims or site approvals are made.",
+  "gbif_iucn_field_comparison": {
+    "MATCH": 21,
+    "MISMATCH_OR_DIFFERENT_ASSESSMENT_VERSION": 3
+  },
+  "iucn_criteria_regex_refined": true
+}

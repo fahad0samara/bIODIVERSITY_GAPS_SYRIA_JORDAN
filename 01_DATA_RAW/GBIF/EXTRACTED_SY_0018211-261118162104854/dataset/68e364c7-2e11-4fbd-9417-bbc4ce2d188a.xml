@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="68e364c7-2e11-4fbd-9417-bbc4ce2d188a"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/0mpf9u</alternateIdentifier>
+        <alternateIdentifier>http://ipt.gbif.fr/resource?r=geosciences_rennes_pal</alternateIdentifier>
+        <title>Collections paléontologiques de l&apos;Université Rennes 1</title>
+        <creator>
+            <individualName>
+                <givenName>Damien</givenName>
+                <surName>Gendry</surName>
+            </individualName>
+            <organizationName>Université Rennes 1</organizationName>
+            <positionName>Data manager</positionName>
+            <address>
+                <deliveryPoint>263 avenue Général Leclerc - Bat.5 - porte 12</deliveryPoint>
+                <city>Rennes</city>
+                <administrativeArea>Bretagne</administrativeArea>
+                <postalCode>35042</postalCode>
+                <country>FRANCE</country>
+            </address>
+            <phone>33223236305</phone>
+            <electronicMailAddress>damien.gendry@univ-rennes1.fr</electronicMailAddress>
+            <onlineUrl>https://geosciences.univ-rennes1.fr/interlocuteurs/damien-gendry</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Damien</givenName>
+                <surName>Gendry</surName>
+            </individualName>
+            <organizationName>Université Rennes 1</organizationName>
+            <positionName>Data manager</positionName>
+            <address>
+                <deliveryPoint>263 avenue Général Leclerc - Bat.5 - porte 12</deliveryPoint>
+                <city>Rennes</city>
+                <administrativeArea>Bretagne</administrativeArea>
+                <postalCode>35042</postalCode>
+                <country>FRANCE</country>
+            </address>
+            <phone>33223236305</phone>
+            <electronicMailAddress>damien.gendry@univ-rennes1.fr</electronicMailAddress>
+            <onlineUrl>https://geosciences.univ-rennes1.fr/interlocuteurs/damien-gendry</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Marion</givenName>
+                <surName>Lemaire</surName>
+            </individualName>
+            <organizationName>Université Rennes 1</organizationName>
+            <positionName>-</positionName>
+            <address>
+                <deliveryPoint>263 avenue Général Leclerc - Bat.5 - porte 12</deliveryPoint>
+                <city>Rennes</city>
+                <administrativeArea>Bretagne</administrativeArea>
+                <postalCode>35042</postalCode>
+                <country>FRANCE</country>
+            </address>
+            <phone>33223237049</phone>
+            <electronicMailAddress>marion.lemaire@univ-rennes1.fr</electronicMailAddress>
+            <onlineUrl>https://culture.univ-rennes1.fr/interlocuteurs/marion-lemaire</onlineUrl>
+            <role>AUTHOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Didier</givenName>
+                <surName>Néraudeau</surName>
+            </individualName>
+            <organizationName>Université Rennes 1</organizationName>
+            <positionName>-</positionName>
+            <address>
+                <deliveryPoint>263 avenue Général Leclerc - Bat.5 - porte 12</deliveryPoint>
+                <city>Rennes</city>
+                <administrativeArea>Bretagne</administrativeArea>
+                <postalCode>35042</postalCode>
+                <country>FRANCE</country>
+            </address>
+            <phone>33223236596</phone>
+            <electronicMailAddress>didier.neraudeau@univ-rennes1.fr</electronicMailAddress>
+            <onlineUrl>https://geosciences.univ-rennes1.fr/interlocuteurs/damien-gendry</onlineUrl>
+            <role>AUTHOR</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <surName>GBIF France</surName>
+            </individualName>
+            <organizationName>GBIF France</organizationName>
+            <positionName>IT support</positionName>
+            <address>
+                <deliveryPoint>MNHN Géologie CP48, 43 rue Buffon</deliveryPoint>
+                <city>Paris</city>
+                <postalCode>75005</postalCode>
+                <country>FRANCE</country>
+            </address>
+            <electronicMailAddress>connexion@gbif.fr</electronicMailAddress>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2019-09-05
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            This dataset concern the specimens registered in our paleontological collections estimated to 800 000 fossils. Collections were built since the 19th century by collects, donations or purchases and constitute a global knowledge for the paleobiodiversity through times. Some specialities were developped about the palaeontology of the Paleozoic in the Armorican massif and to a lower level in Europe and North Africa (Barrande, Bézier, Chauvel, Crépin, Destombes, Deunff, Henry, Hupé, Kerforne, Lardeux, Milon, Morzadec, Philippot, Picquenard, Renaud, Racheboeuf, Rouault, Seunes, Vannier...). We have also a great number of Cenozoic molluscs and vertebrates from the Paris and Aquitaine basin but also from West of France (Allix, Brébion, Crié, Du Laurens de la Barre, Harcouët de Keravel, Le March&amp;#39;adour, Néraudeau, Sacher, Sirodot...). Mesozoic times are principally represented by fossils from Normandy to Charente (West of France), Pyrenees and Burgundy.
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Rennes university</keyword>
+            <keyword>Collection</keyword>
+            <keyword>palaeontology</keyword>
+            <keyword>Université de Rennes</keyword>
+            <keyword>paléontologie</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">http://ipt.gbif.fr/archive.do?r=geosciences_rennes_pal</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Monde entier</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1730
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2019
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Damien</givenName>
+                <surName>Gendry</surName>
+            </individualName>
+            <organizationName>Université Rennes 1</organizationName>
+            <positionName>Data manager</positionName>
+            <address>
+                <deliveryPoint>263 avenue Général Leclerc - Bat.5 - porte 12</deliveryPoint>
+                <city>Rennes</city>
+                <administrativeArea>Bretagne</administrativeArea>
+                <postalCode>35042</postalCode>
+                <country>FRANCE</country>
+            </address>
+            <phone>33223236305</phone>
+            <electronicMailAddress>damien.gendry@univ-rennes1.fr</electronicMailAddress>
+            <onlineUrl>https://geosciences.univ-rennes1.fr/interlocuteurs/damien-gendry</onlineUrl>
+        </contact>
+
+            <project >
+                <title>Paleontological collections of University Rennes 1</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Damien</givenName>
+                    <surName>Gendry</surName>
+                    </individualName>
+                    <role>CONTENT_PROVIDER</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para>Géosciences Rennes - University Rennes 1</para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:17Z</dateStamp>
+                <citation>Gendry D (2019). Collections paléontologiques de l&apos;Université Rennes 1. Geosciences Rennes UMR 6118 Université Rennes 1. Occurrence dataset https://doi.org/10.15468/0mpf9u accessed via GBIF.org on 2026-11-26.</citation>
+                <bibliography>
+                <citation>Brun, J.-P. &amp; Ollivier, M.-A. 2000. 150 de géologie à Rennes. Mémoires de Géosciences Rennes, HS3: 1-105: http://www.geosciences.univ-rennes1.fr/IMG/pdf/150_ans_geologie.pdf</citation>
+                <citation>Houlbert, C. 1933. Le Musée d&apos;Histoire naturelle de la ville de Rennes. Rennes, Impr. Oberthür, 242 p.</citation>
+                <citation>Tréhin, R. 1951. Développement et activité scientifique de la Faculté des Sciences de Rennes. Les Conférences du palais de la découverte, série A, 216 : 1-31p.</citation>
+                <citation>Joubin, L. 1900. Histoire de la Faculté des Sciences de Rennes. Rennes, Impr. Fr. Simon, 178 p.</citation>
+                </bibliography>
+                <collection>
+                    
+                    <collectionIdentifier>IGR</collectionIdentifier>
+                    <collectionName>Collection paléontologique de l&apos;Université Rennes 1</collectionName>
+                </collection>
+                <specimenPreservationMethod>OTHER</specimenPreservationMethod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

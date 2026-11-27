@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="a8095fbb-0758-46b8-a3a5-caf8a3e1a5b0"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/757m9c</alternateIdentifier>
+        <alternateIdentifier>https://ipt.gbif.pl/resource?r=imbio-umcs-entomological-collection</alternateIdentifier>
+        <alternateIdentifier>a8095fbb-0758-46b8-a3a5-caf8a3e1a5b0</alternateIdentifier>
+        <alternateIdentifier>http://ipt.gbif.pl:8080/resource?r=imbio-umcs-entomological-collection</alternateIdentifier>
+        <title>UMCS Entomological Collection</title>
+        <creator>
+            <individualName>
+                <givenName>Bernard</givenName>
+                <surName>Staniec</surName>
+            </individualName>
+            <organizationName>Institute of Biological Sciences, UMCS</organizationName>
+            <positionName>full professor</positionName>
+            <address>
+                <deliveryPoint>19 Akademicka Street</deliveryPoint>
+                <city>Lublin</city>
+                <administrativeArea>Lubelskie</administrativeArea>
+                <postalCode>20-033</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>bernard.staniec@mail.umcs.pl</electronicMailAddress>
+            <onlineUrl>https://bazawiedzy.umcs.pl/info/author/UMCS4c6e69150c6c4824b455397dc201a537/Person%2Bprofile%2B%25E2%2580%2593%2BBernard%2BStaniec%2B%25E2%2580%2593%2BMaria%2BCurie-Sklodowska%2BUniversity?r=author</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Grzegorz Karol</givenName>
+                <surName>Wagner</surName>
+            </individualName>
+            <organizationName>Institute of Biological Sciences, UMCS</organizationName>
+            <positionName>assistant professor</positionName>
+            <address>
+                <deliveryPoint>19 Akademicka Street</deliveryPoint>
+                <city>Lublin</city>
+                <administrativeArea>Lubelskie</administrativeArea>
+                <postalCode>20-033</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>grzegorz.wagner@mail.umcs.pl</electronicMailAddress>
+            <onlineUrl>https://bazawiedzy.umcs.pl/info.seam?affil=ps=20id=UMCS13ef24c14a7e472a8bd0fa7a1a961301lang=enpn=1cid=271117</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-8532-4455</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Magdalena</givenName>
+                <surName>Kowalczyk</surName>
+            </individualName>
+            <organizationName>Institute of Biological Sciences, UMCS</organizationName>
+            <positionName>technician</positionName>
+            <address>
+                <deliveryPoint>19 Akademicka Street</deliveryPoint>
+                <city>Lublin</city>
+                <administrativeArea>Lubelskie</administrativeArea>
+                <postalCode>20-033</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>magdalena.kowalczyk@mail.umcs.pl</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Agata</givenName>
+                <surName>Dzyr</surName>
+            </individualName>
+            <organizationName>Institute of Biological Sciences, UMCS</organizationName>
+            <positionName>administration</positionName>
+            <address>
+                <deliveryPoint>19 Akademicka Street</deliveryPoint>
+                <city>Lublin</city>
+                <administrativeArea>Lubelskie</administrativeArea>
+                <postalCode>20-033</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>agata.dzyr@mail.umcs.pl</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Jacek</givenName>
+                <surName>Chobotow</surName>
+            </individualName>
+            <organizationName>Institute of Biological Sciences, UMCS</organizationName>
+            <positionName>technician</positionName>
+            <address>
+                <deliveryPoint>19 Akademicka Street</deliveryPoint>
+                <city>Lublin</city>
+                <administrativeArea>Lubelskie</administrativeArea>
+                <postalCode>20-033</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>jacek.chobotow@mail.umcs.pl</electronicMailAddress>
+            <onlineUrl>https://bazawiedzy.umcs.pl/info/author/UMCS19bfadc1eaa14cd39af072a0c3f74072/Person%2Bprofile%2B%25E2%2580%2593%2BJacek%2BS%25C5%2582awomir%2BChobotow%2B%25E2%2580%2593%2BMaria%2BCurie-Sklodowska%2BUniversity?r=author</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Kinga</givenName>
+                <surName>Kucharska</surName>
+            </individualName>
+            <address>
+                <city>-</city>
+                <country>POLAND</country>
+            </address>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Bernard</givenName>
+                <surName>Staniec</surName>
+            </individualName>
+            <organizationName>Institute of Biological Sciences, UMCS</organizationName>
+            <positionName>full professor</positionName>
+            <address>
+                <deliveryPoint>19 Akademicka Street</deliveryPoint>
+                <city>Lublin</city>
+                <administrativeArea>Lubelskie</administrativeArea>
+                <postalCode>20-033</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>bernard.staniec@mail.umcs.pl</electronicMailAddress>
+            <onlineUrl>https://bazawiedzy.umcs.pl/info/author/UMCS4c6e69150c6c4824b455397dc201a537/Person%2Bprofile%2B%25E2%2580%2593%2BBernard%2BStaniec%2B%25E2%2580%2593%2BMaria%2BCurie-Sklodowska%2BUniversity?r=author</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-6440-4704</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Piotr</givenName>
+                <surName>Tykarski</surName>
+            </individualName>
+            <organizationName>Faculty of Biology, University of Warsaw</organizationName>
+            <positionName>assistant professor</positionName>
+            <address>
+                <deliveryPoint>Żwirki i Wigury 101</deliveryPoint>
+                <city>Warszawa</city>
+                <administrativeArea>Mazowieckie</administrativeArea>
+                <postalCode>02-089</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>p.tykarski@uw.edu.pl</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-3259-8273</userId>
+            <role>EDITOR</role>
+        </associatedParty>
+        <pubDate>
+                2025-05-07
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>Entomological collections include over 20,000,000 specimens, representing over 5,400 species, mainly from eastern Poland. They are stored dry, in the form of permanent microscopic sliders, or preserved in alcohol. Many of them still require detailed study. They are of great scientific value, both in Poland and Europe. This is evidenced by the presence of 21 specimens of descriptive types, including 11 holotypes and 10 paratypes. The collection includes approximately 10,000 specimens of beetles, bugs and butterflies caught mainly in the second half of the last century in Bulgaria, Romania, the southern and western parts of present-day Ukraine, as well as in the former Soviet republics, mainly in Kazakhstan, Azerbaijan, Tajikistan, Turkmenistan, Uzbekistan, Georgia, as well as in Iran.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>KSIB</keyword>
+            <keyword>Polish Biodiversity Information Network</keyword>
+            <keyword>Digital Poland: IMBIO Project</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.gbif.pl/archive.do?r=imbio-umcs-entomological-collection</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Europe</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-13.359</westBoundingCoordinate>
+                    <eastBoundingCoordinate>51.328</eastBoundingCoordinate>
+                    <northBoundingCoordinate>71.074</northBoundingCoordinate>
+                    <southBoundingCoordinate>37.16</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>,</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Insecta</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Bernard</givenName>
+                <surName>Staniec</surName>
+            </individualName>
+            <organizationName>Institute of Biological Sciences, UMCS</organizationName>
+            <positionName>full professor</positionName>
+            <address>
+                <deliveryPoint>19 Akademicka Street</deliveryPoint>
+                <city>Lublin</city>
+                <administrativeArea>Lubelskie</administrativeArea>
+                <postalCode>19 Akademicka Street, 20-033</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>bernard.staniec@mail.umcs.pl</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-6440-4704</userId>
+        </contact>
+
+            <project id="IMBIO">
+                <title>Integration and Mobilization of Data about Biotic Diversity of Eukaryota in Resources of Polish Scientific Institutions (IMBIO)</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Piotr</givenName>
+                    <surName>Tykarski</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0003-3259-8273</userId>
+                    <role>ORIGINATOR</role>
+                </personnel>
+                <abstract>
+                    <para>The dataset resulted from the digitization project IMBIO, supported by the Operational Programme Digital Poland in 2020-2023. The IMBIO project is the most extensive Polish enterprise of natural data digitization, with respect to its range, complexity and volume of the processed content. There is 18 participant institutions with the University of Warsaw as a leader. The project delivered 9.5 million of occurrence records, c.a. 2 million of which are based on specimens deposited in collections, and the remaining data derived from other types of scientific sources: card files, legacy materials and bibliography, publicly unavailable older databases. Integration of these resources has made them accessible and searchable. The access platform is the new version of the Biodiversity Map portal (BioMap, https://portal.biomap.pl), while externally the resources are published via the Global Biodiversity Information Facility (GBIF).</para>
+                </abstract>
+                <funding>
+                    <para>Project ID: POPC.02.03.01-00-0081/19. The funding source: the Operational Programme Digital Poland 2014-2020, category: 2.3.1 Digital access to public sector information from administrative sources and scientific resources (type II: Digital access to scientific resources).</para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:11Z</dateStamp>
+                <citation>Staniec B, Wagner G K, Kowalczyk M, Dzyr A, Chobotow J, Kucharska K (2025). UMCS Entomological Collection. Version 1.1. Maria Curie-Skłodowska University in Lublin. Occurrence dataset https://doi.org/10.15468/757m9c accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

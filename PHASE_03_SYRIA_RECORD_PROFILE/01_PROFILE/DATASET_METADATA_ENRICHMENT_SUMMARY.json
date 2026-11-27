@@ -1,0 +1,212 @@
+{
+  "created_utc": "2026-11-26T06:02:20.055655+00:00",
+  "dataset_xml_files_available": 802,
+  "in_country_dataset_keys": 274,
+  "keys_with_eml_metadata": 274,
+  "keys_without_eml_metadata": 0,
+  "top10_dataset_keys_share_pct": 81.493,
+  "top20_dataset_keys_share_pct": 91.695,
+  "top20_sources": [
+    {
+      "datasetKey": "07044577-bd82-4089-9f3a-f4a9d2170b2e",
+      "in_country_records": 13706,
+      "datasetName_in_occurrence": "",
+      "metadata_title": "A global database for the distributions of crop wild relatives",
+      "creator_or_organization": "International Center for Tropical Agriculture (CIAT)",
+      "dataset_doi": "10.15468/jyrthk",
+      "resolved_dataset_title": "A global database for the distributions of crop wild relatives",
+      "metadata_resolution_status": "EML_METADATA_FOUND"
+    },
+    {
+      "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+      "in_country_records": 12381,
+      "datasetName_in_occurrence": "iNaturalist research-grade observations",
+      "metadata_title": "iNaturalist Research-grade Observations",
+      "creator_or_organization": "iNaturalist",
+      "dataset_doi": "10.15468/ab3s5x",
+      "resolved_dataset_title": "iNaturalist research-grade observations",
+      "metadata_resolution_status": "EML_METADATA_FOUND"
+    },
+    {
+      "datasetKey": "85818aea-f762-11e1-a439-00145eb45e9a",
+      "in_country_records": 8927,
+      "datasetName_in_occurrence": "",
+      "metadata_title": "The System-wide Information Network for Genetic Resources (SINGER)",
+      "creator_or_organization": "[CREATOR_MISSING]",
+      "dataset_doi": "10.15468/uw1buh",
+      "resolved_dataset_title": "The System-wide Information Network for Genetic Resources (SINGER)",
+      "metadata_resolution_status": "EML_METADATA_FOUND"
+    },
+    {
+      "datasetKey": "4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+      "in_country_records": 6577,
+      "datasetName_in_occurrence": "eBird",
+      "metadata_title": "EOD – eBird Observation Dataset",
+      "creator_or_organization": "Cornell Lab of Ornithology",
+      "dataset_doi": "10.15468/aomfnb",
+      "resolved_dataset_title": "eBird",
+      "metadata_resolution_status": "EML_METADATA_FOUND"
+    },
+    {
+      "datasetKey": "33795d9d-3f94-4b0e-a2f6-d3a03cfce7aa",
+      "in_country_records": 4328,
+      "datasetName_in_occurrence": "Collecting Mission for Horticultural Crops in Syria",
+      "metadata_title": "Bioversity Collecting Mission Database",
+      "creator_or_organization": "Bioversity International",
+      "dataset_doi": "10.15468/ulk1iz",
+      "resolved_dataset_title": "Collecting Mission for Horticultural Crops in Syria",
+      "metadata_resolution_status": "EML_METADATA_FOUND"
+    },
+    {
+      "datasetKey": "43411a7a-1503-4391-9791-e33801752053",
+      "in_country_records": 4303,
+      "datasetName_in_occurrence": "",
+      "metadata_title": "VectorDistributionStatus_2026",
+      "creator_or_organization": "ECDC/EFSA",
+      "dataset_doi": "10.15468/7e3bwm",
+      "resolved_dataset_title": "VectorDistributionStatus_2026",
+      "metadata_resolution_status": "EML_METADATA_FOUND"
+    },
+    {
+      "datasetKey": "96867b98-f762-11e1-a439-00145eb45e9a",
+      "in_country_records": 4184,
+      "datasetName_in_occurrence": "",
+      "metadata_title": "SINGER Coordinator",
+      "creator_or_organization": "[CREATOR_MISSING]",
+      "dataset_doi": "10.15468/oya7kn",
+      "resolved_dataset_title": "SINGER Coordinator",
+      "metadata_resolution_status": "EML_METADATA_FOUND"
+    },
+    {
+      "datasetKey": "b5cdf794-8fa4-4a85-8b26-755d087bf531",
+      "in_country_records": 4129,
+      "datasetName_in_occurrence": "",
+      "metadata_title": "The vascular plants collection (P) at the Herbarium of the Muséum national d'Histoire Naturelle (MNHN - Paris)",
+      "creator_or_organization": "MNHN",
+      "dataset_doi": "10.15468/nc6rxy",
+      "resolved_dataset_title": "The vascular plants collection (P) at the Herbarium of the Muséum national d'Histoire Naturelle (MNHN - Paris)",
+      "metadata_resolution_status": "EML_METADATA_FOUND"
+    },
+    {
+      "datasetKey": "6c8d87be-829d-4364-b2bc-578258761cc2",
+      "in_country_records": 2757,
+      "datasetName_in_occurrence": "INPA-Application",
+      "metadata_title": "INPA - Observations",
+      "creator_or_organization": "BioGIS",
+      "dataset_doi": "10.15468/nqx5dj",
+      "resolved_dataset_title": "INPA-Application",
+      "metadata_resolution_status": "EML_METADATA_FOUND"
+    },
+    {
+      "datasetKey": "712dba38-74cc-4704-87c0-63d1bf8484bc",
+      "in_country_records": 2311,
+      "datasetName_in_occurrence": "Birdmap data",
+      "metadata_title": "BirdMap Data - GPS tracking of Storks, Cranes and birds of prey, breeding in Northern and Eastern Europe",
+      "creator_or_organization": "Adojaan",
+      "dataset_doi": "10.15468/vnwmrx",
+      "resolved_dataset_title": "Birdmap data",
+      "metadata_resolution_status": "EML_METADATA_FOUND"
+    },
+    {
+      "datasetKey": "17298ce5-235a-4da7-ae6f-bd6cd26282ab",
+      "in_country_records": 1336,
+      "datasetName_in_occurrence": "",
+      "metadata_title": "Atlas of the dragonflies and damselflies of West and Central Asia",
+      "creator_or_organization": "NA",
+      "dataset_doi": "10.15468/gt3j2u",
+      "resolved_dataset_title": "Atlas of the dragonflies and damselflies of West and Central Asia",
+      "metadata_resolution_status": "EML_METADATA_FOUND"
+    },
+    {
+      "datasetKey": "9c0c7f86-142f-43e0-9162-3d1284cef41e",
+      "in_country_records": 1214,
+      "datasetName_in_occurrence": "",
+      "metadata_title": "ZFMK Ichthyology collection",
+      "creator_or_organization": "Dr. F. Herder",
+      "dataset_doi": "10.15468/nvuhqv",
+      "resolved_dataset_title": "ZFMK Ichthyology collection",
+      "metadata_resolution_status": "EML_METADATA_FOUND"
+    },
+    {
+      "datasetKey": "882161ab-5a7a-4206-b757-3f3383f4f363",
+      "in_country_records": 1047,
+      "datasetName_in_occurrence": "Griffon Vulture movement on the Balkans",
+      "metadata_title": "Griffon Vulture movement on the Balkans",
+      "creator_or_organization": "Peshev",
+      "dataset_doi": "10.15468/k68juc",
+      "resolved_dataset_title": "Griffon Vulture movement on the Balkans",
+      "metadata_resolution_status": "EML_METADATA_FOUND"
+    },
+    {
+      "datasetKey": "85714c48-f762-11e1-a439-00145eb45e9a",
+      "in_country_records": 1028,
+      "datasetName_in_occurrence": "",
+      "metadata_title": "Herbarium Berolinense, Berlin (B)",
+      "creator_or_organization": "Botanic Garden and Botanical Museum Berlin",
+      "dataset_doi": "10.15468/dlwwhz",
+      "resolved_dataset_title": "Herbarium Berolinense, Berlin (B)",
+      "metadata_resolution_status": "EML_METADATA_FOUND"
+    },
+    {
+      "datasetKey": "85802736-f762-11e1-a439-00145eb45e9a",
+      "in_country_records": 751,
+      "datasetName_in_occurrence": "",
+      "metadata_title": "United States National Plant Germplasm System Collection",
+      "creator_or_organization": "[CREATOR_MISSING]",
+      "dataset_doi": "10.15468/ce7fox",
+      "resolved_dataset_title": "United States National Plant Germplasm System Collection",
+      "metadata_resolution_status": "EML_METADATA_FOUND"
+    },
+    {
+      "datasetKey": "96582dc4-f762-11e1-a439-00145eb45e9a",
+      "in_country_records": 747,
+      "datasetName_in_occurrence": "",
+      "metadata_title": "Collection Pisces SMF",
+      "creator_or_organization": "Prof. Dr. Angelika Brandt (temporarily)",
+      "dataset_doi": "10.15468/xaofbe",
+      "resolved_dataset_title": "Collection Pisces SMF",
+      "metadata_resolution_status": "EML_METADATA_FOUND"
+    },
+    {
+      "datasetKey": "8a863029-f435-446a-821e-275f4f641165",
+      "in_country_records": 540,
+      "datasetName_in_occurrence": "",
+      "metadata_title": "Observation.org, Nature data from around the World",
+      "creator_or_organization": "Observation.org",
+      "dataset_doi": "10.15468/5nilie",
+      "resolved_dataset_title": "Observation.org, Nature data from around the World",
+      "metadata_resolution_status": "EML_METADATA_FOUND"
+    },
+    {
+      "datasetKey": "040c5662-da76-4782-a48e-cdea1892d14c",
+      "in_country_records": 449,
+      "datasetName_in_occurrence": "",
+      "metadata_title": "International Barcode of Life project (iBOL)",
+      "creator_or_organization": "International Barcode of Life project (iBOL)",
+      "dataset_doi": "10.15468/inygc6",
+      "resolved_dataset_title": "International Barcode of Life project (iBOL)",
+      "metadata_resolution_status": "EML_METADATA_FOUND"
+    },
+    {
+      "datasetKey": "85739778-f762-11e1-a439-00145eb45e9a",
+      "in_country_records": 445,
+      "datasetName_in_occurrence": "",
+      "metadata_title": "Lichens at Herbarium Berolinense, Berlin (B)",
+      "creator_or_organization": "Dr. Harrie Sipman",
+      "dataset_doi": "10.15468/gmyyyu",
+      "resolved_dataset_title": "Lichens at Herbarium Berolinense, Berlin (B)",
+      "metadata_resolution_status": "EML_METADATA_FOUND"
+    },
+    {
+      "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+      "in_country_records": 405,
+      "datasetName_in_occurrence": "",
+      "metadata_title": "Museum of Comparative Zoology, Harvard University",
+      "creator_or_organization": "Museum of Comparative Zoology",
+      "dataset_doi": "10.15468/p5rupv",
+      "resolved_dataset_title": "Museum of Comparative Zoology, Harvard University",
+      "metadata_resolution_status": "EML_METADATA_FOUND"
+    }
+  ],
+  "note": "Dataset names are enriched from the archive's EML metadata by datasetKey; raw occurrence fields remain unchanged."
+}

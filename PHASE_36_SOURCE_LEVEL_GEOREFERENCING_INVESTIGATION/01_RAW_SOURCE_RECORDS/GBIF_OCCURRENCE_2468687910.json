@@ -1,0 +1,269 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/2468687910",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:17.382228+00:00",
+  "data": {
+    "key": 2468687910,
+    "datasetKey": "f534f8bf-b84c-4412-bfee-536c000528c6",
+    "publishingOrgKey": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "installationKey": "2a3f6a56-7591-4f05-8c4c-a1bb77aa4ea6",
+    "hostingOrganizationKey": "6c4a0bb0-2a4d-11d8-aa2d-b8a03c50a862",
+    "publishingCountry": "ES",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-29T09:29:58.028+00:00",
+    "lastParsed": "2026-11-05T15:42:52.813+00:00",
+    "crawlId": 119,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "muscorum",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(A.Massal.) M.Choisy & Werner",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Caloplaca muscorum (A.Massal.) M.Choisy & Werner",
+          "http://rs.tdwg.org/dwc/terms/genus": "Caloplaca",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "0D2434C1-5AAC-40B9-08F0-365EDE3059FF",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Single label. Notes: Syn. C. cerina Th.Fr. v. muscorum (Mass.) Jatta"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "muscorum",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(A.Massal.) M.Choisy & Werner",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Caloplaca muscorum (A.Massal.) M.Choisy & Werner",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "1",
+          "http://rs.tdwg.org/dwc/terms/genus": "Caloplaca",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "25B34535-9ACA-4908-902A-B5164472CC26",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Stored under name"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "MG3K7",
+          "name": "Caloplaca muscorum (A.Massal.) M.Choisy & Werner",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(A.Massal.) M.Choisy & Werner",
+          "genericName": "Caloplaca",
+          "specificEpithet": "muscorum",
+          "formattedName": "<i>Caloplaca</i> <i>muscorum</i> (A.Massal.) M.Choisy & Werner"
+        },
+        "acceptedUsage": {
+          "key": "PZSY",
+          "name": "Caloplaca cerina (Hedw.) Th. Fr.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Hedw.) Th. Fr.",
+          "genericName": "Caloplaca",
+          "specificEpithet": "cerina",
+          "formattedName": "<i>Caloplaca</i> <i>cerina</i> (Hedw.) Th. Fr."
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "F",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "SM",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "DM",
+            "name": "Lecanoromycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "474",
+            "name": "Teloschistales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "GZ3",
+            "name": "Teloschistaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3FWK",
+            "name": "Caloplaca",
+            "rank": "GENUS"
+          },
+          {
+            "key": "PZSY",
+            "name": "Caloplaca cerina",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "3430514",
+          "name": "Caloplaca muscorum (A.Massal.) M.Choisy & Werner",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(A.Massal.) M.Choisy & Werner",
+          "genericName": "Caloplaca",
+          "specificEpithet": "muscorum",
+          "formattedName": "<i>Caloplaca</i> <i>muscorum</i> (A.Massal.) M.Choisy & Werner"
+        },
+        "acceptedUsage": {
+          "key": "7251342",
+          "name": "Caloplaca cerina (Hedw.) Th.Fr.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Hedw.) Th.Fr.",
+          "genericName": "Caloplaca",
+          "specificEpithet": "cerina",
+          "formattedName": "<i>Caloplaca</i> <i>cerina</i> (Hedw.) Th.Fr."
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "5",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "95",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "180",
+            "name": "Lecanoromycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1050",
+            "name": "Teloschistales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "8368",
+            "name": "Teloschistaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2599921",
+            "name": "Caloplaca",
+            "rank": "GENUS"
+          },
+          {
+            "key": "7251342",
+            "name": "Caloplaca cerina",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 3430514,
+    "kingdomKey": 5,
+    "phylumKey": 95,
+    "classKey": 180,
+    "orderKey": 1050,
+    "familyKey": 8368,
+    "genusKey": 2599921,
+    "speciesKey": 7251342,
+    "acceptedTaxonKey": 7251342,
+    "scientificName": "Caloplaca muscorum (A.Massal.) M.Choisy & Werner",
+    "scientificNameAuthorship": "(A.Massal.) M.Choisy & Werner",
+    "acceptedScientificName": "Caloplaca cerina (Hedw.) Th.Fr.",
+    "kingdom": "Fungi",
+    "phylum": "Ascomycota",
+    "order": "Teloschistales",
+    "family": "Teloschistaceae",
+    "genus": "Caloplaca",
+    "species": "Caloplaca cerina",
+    "genericName": "Caloplaca",
+    "specificEpithet": "muscorum",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "SYNONYM",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.8423,
+    "decimalLongitude": 35.9865,
+    "coordinateUncertaintyInMeters": 8000.0,
+    "elevation": 1200.0,
+    "elevationAccuracy": 0.0,
+    "continent": "ASIA",
+    "stateProvince": "Al lādhiqīyah",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.11_1",
+        "name": "Lattakia"
+      },
+      "level2": {
+        "gid": "SYR.11.3_1",
+        "name": "Latakia"
+      }
+    },
+    "year": 1938,
+    "month": 8,
+    "day": 27,
+    "eventDate": "1938-08-27",
+    "startDayOfYear": 239,
+    "endDayOfYear": 239,
+    "issues": [
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "INSTITUTION_MATCH_NONE"
+    ],
+    "modified": "2019-04-16T11:04:51.000+00:00",
+    "lastInterpreted": "2026-11-05T15:42:52.813+00:00",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "050A8C8D-DBD8-407F-8C52-59D089EF2E41"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetID": "doi:10.15470/gufuyr",
+    "datasetName": "Institut Botanic de Barcelona (IBB-CSIC-ICUB), BC-Lichen-Werner",
+    "recordedBy": "R.G. Werner",
+    "preparations": "Herbarium specimen",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Lecanoromycetes",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "050A8C8D-DBD8-407F-8C52-59D089EF2E41",
+    "habitat": "sur les mocetts. Avec Leptogium lichenoides (l.) Schlbr. et Collema multfidum (Schaer). Röhl.",
+    "institutionID": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "verbatimEventDate": "27/08/1938",
+    "http://unknown.org/crawl_attempt": "148",
+    "locality": "Alaouites, Monts Ansariéh, Cedretum près de Slenfé, vessant Est",
+    "collectionCode": "BC-Lichen-Werner",
+    "gbifID": "2468687910",
+    "occurrenceID": "050A8C8D-DBD8-407F-8C52-59D089EF2E41",
+    "type": "Collection",
+    "catalogNumber": "BC-Lichen-Werner-973603",
+    "institutionCode": "BC",
+    "fieldNotes": "Lichenes libano-syriaci",
+    "identificationRemarks": "Stored under name"
+  }
+}

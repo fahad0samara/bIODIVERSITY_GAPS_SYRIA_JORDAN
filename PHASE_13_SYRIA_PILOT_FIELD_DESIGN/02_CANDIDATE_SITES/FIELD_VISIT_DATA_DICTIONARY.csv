@@ -1,0 +1,14 @@
+field,definition
+visit_date_local,Field visit date
+observer_ids,Survey team
+taxonomic_group,Target group
+survey_method,Standardised method
+effort_minutes,Search effort
+weather_conditions,Weather
+habitat_verified,Verify mapped habitat
+access_route_verified,Confirm safe/legal access and permissions
+gps_latitude,Actual field GPS latitude
+gps_longitude,Actual field GPS longitude
+gps_accuracy_m,GPS horizontal accuracy
+zero_detection,Record zero detections only after completed protocol
+deviations,Protocol deviations

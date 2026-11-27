@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="a0551854-61b9-4c1b-ad08-7f10af835b6a"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/mupdkc</alternateIdentifier>
+        <alternateIdentifier>https://asc-ipt.asc.ohio-state.edu/mbd/resource?r=osum_invertebrate_zoology</alternateIdentifier>
+        <title>Invertebrate Zoology Collections at the Museum of Biological Diversity (OSUM)</title>
+        <creator>
+            <individualName>
+                <givenName>Nathaniel</givenName>
+                <surName>Shoobs</surName>
+            </individualName>
+            <organizationName>The Ohio State University Museum of Biological Diversity</organizationName>
+            <positionName>Curator</positionName>
+            <address>
+                <deliveryPoint>1315 Kinnear Rd.</deliveryPoint>
+                <city>Columbus</city>
+                <administrativeArea>Ohio</administrativeArea>
+                <postalCode>43212</postalCode>
+                <country>UNITED_STATES</country>
+            </address>
+            <phone>614-688-1342</phone>
+            <electronicMailAddress>shoobs.1@osu.edu</electronicMailAddress>
+            <onlineUrl>https://mbd.osu.edu/collections/invertebrates</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-5272-6255</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Nathaniel</givenName>
+                <surName>Shoobs</surName>
+            </individualName>
+            <organizationName>The Ohio State University Museum of Biological Diversity</organizationName>
+            <positionName>Curator</positionName>
+            <address>
+                <deliveryPoint>1315 Kinnear Rd.</deliveryPoint>
+                <city>Columbus</city>
+                <administrativeArea>Ohio</administrativeArea>
+                <postalCode>43212</postalCode>
+                <country>UNITED_STATES</country>
+            </address>
+            <phone>614-688-1342</phone>
+            <electronicMailAddress>shoobs.1@osu.edu</electronicMailAddress>
+            <onlineUrl>https://mbd.osu.edu/collections/invertebrates</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-5272-6255</userId>
+        </metadataProvider>
+        <pubDate>
+                2025-07-22
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>The Division of Invertebrate Zoology at The Ohio State University Museum of Biological Diversity is a major center for research on the evolution, ecology, taxonomy and conservation of global invertebrate biodiversity. We maintain several important natural history collections of invertebrates: Bivalve Mollusks, Gastropods (and other non-bivalve mollusks), Crustaceans, and General Invertebrates.
+Though we have specimens collected as early as the 1810s, the collections formally began in the 1890s as part of the &amp;#34;O.S.U. Museum of Zoology&amp;#34;. The collections were then managed by the Ohio Historical Society (OHS) which operated on OSU&amp;#39;s campus as &amp;#34;The Ohio State Museum&amp;#34; from about 1925 to the 1960s. In 1970, the University became the primary custodian of all the zoological collections aside from a small synoptic set of Ohio material retained by OHS. The invertebrate collections were historically curated independently as 3 separate Divisions of the museum, but have been been managed as one Invertebrate Zoology Division of the Museum of Biological Diversity since 2024. 
+The invertebrate zoology collections contain &gt;1.5 million dry and &gt;900,000 fluid-preserved specimens in ca. 125,000 cataloged lots. Our collecting and curatorial efforts are predominantly focused on documenting the worldwide distribution and diversity of non-marine (i.e. land and freshwater) invertebrates, specifically mollusks and crustaceans. We maintain the largest collection of freshwater bivalves in the world, and our gastropod and crayfish collections are also among the worlds&amp;#39; largest.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://invertebrates.osu.edu/</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://asc-ipt.asc.ohio-state.edu/mbd/archive.do?r=osum_invertebrate_zoology</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Worldwide.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-162.069</westBoundingCoordinate>
+                    <eastBoundingCoordinate>178.423</eastBoundingCoordinate>
+                    <northBoundingCoordinate>68.356</northBoundingCoordinate>
+                    <southBoundingCoordinate>-40.779</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1800-07-20
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2025-03-30
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>N/A</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Mollusca</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Mactridae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Unionidae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Bivalvia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Venerida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Unionida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Animalia</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>monthly</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Nathaniel</givenName>
+                <surName>Shoobs</surName>
+            </individualName>
+            <organizationName>The Ohio State University Museum of Biological Diversity</organizationName>
+            <positionName>Curator</positionName>
+            <address>
+                <deliveryPoint>1315 Kinnear Rd.</deliveryPoint>
+                <city>Columbus</city>
+                <administrativeArea>Ohio</administrativeArea>
+                <postalCode>43212</postalCode>
+                <country>UNITED_STATES</country>
+            </address>
+            <phone>614-688-1342</phone>
+            <electronicMailAddress>shoobs.1@osu.edu</electronicMailAddress>
+            <onlineUrl>https://mbd.osu.edu/collections/invertebrates</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-5272-6255</userId>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:41Z</dateStamp>
+                <citation>Shoobs N (2025). Invertebrate Zoology Collections at the Museum of Biological Diversity (OSUM). Museum of Biological Diversity, The Ohio State University. Occurrence dataset https://doi.org/10.15468/mupdkc accessed via GBIF.org on 2026-11-26.</citation>
+                <collection>
+                    <parentCollectionIdentifier>4e84a395-fa1a-4bd4-aa75-c0e18610e0ce</parentCollectionIdentifier>
+                    <collectionIdentifier>d139baa6-7fd3-4cba-b4b0-a2bd2ec2c9b8</collectionIdentifier>
+                    <collectionName>Bivalve Mollusks</collectionName>
+                </collection>
+                <collection>
+                    <parentCollectionIdentifier>4e84a395-fa1a-4bd4-aa75-c0e18610e0ce</parentCollectionIdentifier>
+                    <collectionIdentifier>ac3cb3f6-9761-4bfa-bff5-b16a152b46d6</collectionIdentifier>
+                    <collectionName>Gastropods and Other Mollusks</collectionName>
+                </collection>
+                <collection>
+                    <parentCollectionIdentifier>4e84a395-fa1a-4bd4-aa75-c0e18610e0ce</parentCollectionIdentifier>
+                    <collectionIdentifier>34b8abb6-c40d-4dff-a91b-46b8138df0b1</collectionIdentifier>
+                    <collectionName>Crustaceans</collectionName>
+                </collection>
+                <specimenPreservationMethod>DEEP_FROZEN</specimenPreservationMethod>
+                <jgtiCuratorialUnit>
+                    <jgtiUnitType>lots</jgtiUnitType>
+                    <jgtiUnitRange>
+                        <beginRange>120,000</beginRange>
+                        <endRange>130,000</endRange>
+                    </jgtiUnitRange>
+                </jgtiCuratorialUnit>
+                <jgtiCuratorialUnit>
+                    <jgtiUnitType>specimens</jgtiUnitType>
+                    <jgtiUnitRange>
+                        <beginRange>2,400,000</beginRange>
+                        <endRange>3,000,000</endRange>
+                    </jgtiUnitRange>
+                </jgtiCuratorialUnit>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

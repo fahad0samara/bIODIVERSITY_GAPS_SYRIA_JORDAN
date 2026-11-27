@@ -1,0 +1,113 @@
+{
+  "phase": 22,
+  "algorithm": "SHA-256",
+  "manifest_self_excluded": true,
+  "file_count": 21,
+  "files": [
+    {
+      "path": "00_CONTROL/finalize_phase22.py",
+      "bytes": 7582,
+      "sha256": "6ca62a68818462625e8658014236c284566d2b003b99e57f6fd54386710d62b3"
+    },
+    {
+      "path": "00_CONTROL/PHASE22_QA.json",
+      "bytes": 2859,
+      "sha256": "9eae75d712fa8bc8359f11cfcd08dc92f31c1cefd7a4a82d5ab0fd6ebcf468ff"
+    },
+    {
+      "path": "00_CONTROL/regionalize_phase22.py",
+      "bytes": 6969,
+      "sha256": "86cf67c22549f9852619bb669ed4ee2bfdc5d0409a9e70c842b25ac3f3356bc2"
+    },
+    {
+      "path": "00_CONTROL/register_phase22_sources.py",
+      "bytes": 4500,
+      "sha256": "9a1ae7def9197e8e9532d538efc12e5ced62d131e4af721f351af9985e5e268f"
+    },
+    {
+      "path": "00_CONTROL/run_phase22.py",
+      "bytes": 13748,
+      "sha256": "319b10a4aa98aa07fca685faf98c46f0527ce2d884deb4ea7817b3a7e9e9fdb3"
+    },
+    {
+      "path": "01_TAXON_ECOLOGY/PHASE22_CHECKLISTBANK_TAXON_INFO_RAW.jsonl",
+      "bytes": 28020701,
+      "sha256": "552b62114f5515c0be4379ad190ba333be799b9d504ccc97dbd158d0e81a6082"
+    },
+    {
+      "path": "01_TAXON_ECOLOGY/PHASE22_ENVIRONMENT_CATEGORIES.csv",
+      "bytes": 44195,
+      "sha256": "9af181a11babfb6e3572c342ac7206bff543626d46fea907cb74b7f0db1c5400"
+    },
+    {
+      "path": "01_TAXON_ECOLOGY/PHASE22_SITE_TAXON_ECOLOGICAL_CONTEXT.csv",
+      "bytes": 3197342,
+      "sha256": "48d5944e7b61a333dc1f2088cff28de9939ae967c45a6d9501a310b8309ff7fb"
+    },
+    {
+      "path": "01_TAXON_ECOLOGY/PHASE22_TAXON_ECOLOGICAL_METADATA.csv",
+      "bytes": 1200342,
+      "sha256": "56a4e699a1634562e08d579619a8e72e6e5f098e22acd25ccd143aa4e94c8beb"
+    },
+    {
+      "path": "01_TAXON_ECOLOGY/PHASE22_TAXON_MEASUREMENT_FACTS.csv",
+      "bytes": 111,
+      "sha256": "461c6949cc0c8f3679a1e71d545ae95fe3b695312e339528de769e2224dff7fd"
+    },
+    {
+      "path": "01_TAXON_ECOLOGY/PHASE22_TAXON_SYNONYMS.csv",
+      "bytes": 3294634,
+      "sha256": "1d1764cbd51442b4b95364fea9aa7f319b8116edc286c5cf9c9643d83e3b287f"
+    },
+    {
+      "path": "01_TAXON_ECOLOGY/PHASE22_TAXON_VERNACULAR_NAMES.csv",
+      "bytes": 3354162,
+      "sha256": "5c14395da84105cc77c70da55c741a6a8c2508540139d82fc4cd7a52e4e61111"
+    },
+    {
+      "path": "01_TAXON_ECOLOGY/PHASE22_TAXONOMIC_GROUP_CATEGORIES.csv",
+      "bytes": 177091,
+      "sha256": "b50d27755763c839778b9f8f954ff788328130676768e041fdc95d7c89a4ee1e"
+    },
+    {
+      "path": "02_DISTRIBUTION_EVIDENCE/PHASE22_DISTRIBUTION_LOCALITY_COUNTS.csv",
+      "bytes": 565022,
+      "sha256": "043482036a65fb454a9ea2df03f112d22486d249e8fe6d0d4c989bc72ac6cc31"
+    },
+    {
+      "path": "02_DISTRIBUTION_EVIDENCE/PHASE22_REGIONAL_EVIDENCE_COUNTS.csv",
+      "bytes": 205,
+      "sha256": "f50ab8cf29e2af8473310c0ac87ea3e2f3fa187e65ed7eb59a1e616be2569e57"
+    },
+    {
+      "path": "02_DISTRIBUTION_EVIDENCE/PHASE22_SYRIA_JORDAN_REGIONAL_DISTRIBUTION_EVIDENCE.csv",
+      "bytes": 661925,
+      "sha256": "d306bc31dfe305e1032861c66e5ae9ddacb2298f8a3a46c83ceecc824f972266"
+    },
+    {
+      "path": "02_DISTRIBUTION_EVIDENCE/PHASE22_TAXON_DISTRIBUTION_RECORDS.csv",
+      "bytes": 1851615,
+      "sha256": "22d34daf0df7eeb39f155598a94f0a256d79d5a689075d5d51738151b98dc201"
+    },
+    {
+      "path": "03_REFERENCE_EVIDENCE/PHASE22_TAXON_BIBLIOGRAPHY.csv",
+      "bytes": 5235644,
+      "sha256": "0164e915f076e21fb785259bea754bb8871b40e027d97a7499c7c695f6ee7ad3"
+    },
+    {
+      "path": "04_REPORTS/PHASE22_SOURCE_REGISTER.csv",
+      "bytes": 2443,
+      "sha256": "c25fae75caa89b3fea3c99f97115b763a0db39cf83104a449fdc527381280d8f"
+    },
+    {
+      "path": "04_REPORTS/PHASE22_SUMMARY.json",
+      "bytes": 1899,
+      "sha256": "878c01a3c1ab57c42ff6591668613c6e115e773142bc954bbeefb486134bf476"
+    },
+    {
+      "path": "04_REPORTS/PHASE_22_REPORT.md",
+      "bytes": 2523,
+      "sha256": "707e7f842498a5aae623f50ccee782d899b0bc25134d0edfdc896db8b5029f35"
+    }
+  ]
+}

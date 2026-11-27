@@ -1,0 +1,775 @@
+{
+  "specimens__component__search.cfc": [
+    {
+      "name": "reformatDateSearchTerm",
+      "tag": "<cffunction name=\"reformatDateSearchTerm\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"searchText\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "executeKeywordSearch",
+      "tag": "<cffunction name=\"executeKeywordSearch\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"result_id\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"searchText\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"collection_cde\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"debug\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"recordstartindex\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"recordendindex\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"pagesize\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"pagenum\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"sortdatafield\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"sortorder\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"filterscount\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"returnallrecords\" type=\"string\" required=\"no\">"
+      ]
+    },
+    {
+      "name": "executeBuilderSearch",
+      "tag": "<cffunction name=\"executeBuilderSearch\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"result_id\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"builderMaxRows\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"debug\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"recordstartindex\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"recordendindex\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"pagesize\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"pagenum\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"sortdatafield\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"sortorder\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"filterscount\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"returnallrecords\" type=\"string\" required=\"no\">"
+      ]
+    },
+    {
+      "name": "executeFixedSearch",
+      "tag": "<cffunction name=\"executeFixedSearch\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"result_id\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"collection\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"cat_num\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"coll_object_entered_date\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"entered_by\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"entered_by_agent_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"last_edit_date\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"last_edited_person\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"last_edited_person_agent_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"media_type\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"biol_indiv_relationship\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"other_id_type\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"part_name\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"preserve_method\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"part_remarks\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"coll_object_remarks\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"lot_count\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"coll_obj_disposition\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"disposition_remarks\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"other_id_number\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"part_attribute_type\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"type_status\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"full_taxon_name\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"any_taxa_term\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"current_id_only\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"species\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"genus\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"family\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"phylorder\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"phylclass\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"phylum\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"kingdom\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"author_text\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"scientific_name\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"taxon_name_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"any_geography\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"higher_geog\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"continent_ocean\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"ocean_region\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"ocean_subregion\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"sea\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"country\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"state_prov\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"county\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"island\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"island_group\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"feature\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"water_feature\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"min_depth_in_m\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"max_depth_in_m\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"min_elev_in_m\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"max_elev_in_m\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"spec_locality\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"geo_att_value\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verificationstatus\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collector\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collector_agent_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"preparator\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"preparator_agent_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatim_date\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"date_began_date\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"date_ended_date\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatim_locality\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"date_collected\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collecting_source\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collecting_method\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"loan_number\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"accession_number\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"deaccession_number\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"publication_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"citation\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"nature_of_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"determiner\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"determiner_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"identification_remarks\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"common_name\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"keyword\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"received_date\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"underscore_collection_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"underscore_collection\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"root_container_label\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"root_container_barcode\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"root_container_type\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"permit_num\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"permit_title\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"IssuedByAgent\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"issued_by_agent_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"IssuedToAgent\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"issued_to_agent_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"permit_type\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"specific_type\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"accession_agent\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"accession_agent_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"loan_agent\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"loan_agent_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"deaccession_agent\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"deaccession_agent_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"debug\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"recordstartindex\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"recordendindex\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"pagesize\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"pagenum\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"sortdatafield\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"sortorder\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"filterscount\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"returnallrecords\" type=\"string\" required=\"no\">"
+      ]
+    },
+    {
+      "name": "getCatalogedItemAutocompleteMeta",
+      "tag": "<cffunction name=\"getCatalogedItemAutocompleteMeta\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"term\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "getPartAttributeUnits",
+      "tag": "<cffunction name=\"getPartAttributeUnits\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"term\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "getLocalityAutocompleteMeta",
+      "tag": "<cffunction name=\"getLocalityAutocompleteMeta\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"term\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"limitType\" type=\"string\" required=\"no\" default=\"\">"
+      ]
+    },
+    {
+      "name": "getCollectingEventAutocompleteMeta",
+      "tag": "<cffunction name=\"getCollectingEventAutocompleteMeta\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"term\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "getTypes",
+      "tag": "<cffunction name=\"getTypes\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"collection\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"kind\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"phylorder\" type=\"string\" required=\"no\" default=\"\">",
+        "<cfargument name=\"family\" type=\"string\" required=\"no\" default=\"\">",
+        "<cfargument name=\"author_text\" type=\"string\" required=\"no\" default=\"\">",
+        "<cfargument name=\"showplaceholders\" type=\"string\" required=\"no\" default=\"\">"
+      ]
+    },
+    {
+      "name": "getPartNameAutocompleteMeta",
+      "tag": "<cffunction name=\"getPartNameAutocompleteMeta\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"term\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"collection_cde\" type=\"string\" required=\"no\" default=\"\">"
+      ]
+    },
+    {
+      "name": "getPreserveMethodAutocompleteMeta",
+      "tag": "<cffunction name=\"getPreserveMethodAutocompleteMeta\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"term\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "getSpecResColsAutocomplete",
+      "tag": "<cffunction name=\"getSpecResColsAutocomplete\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"term\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"field\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "getSpecSearchColsAutocomplete",
+      "tag": "<cffunction name=\"getSpecSearchColsAutocomplete\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"term\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"field\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "getSpecimensAsCSVProfile",
+      "tag": "<cffunction name=\"getSpecimensAsCSVProfile\" access=\"remote\" returntype=\"any\" returnformat=\"plain\">",
+      "args": [
+        "<cfargument name=\"result_id\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"download_profile_id\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"token\" type=\"string\" required=\"no\" default=\"\">",
+        "<cfargument name=\"paging\" type=\"string\" required=\"no\" default=\"no\">"
+      ]
+    },
+    {
+      "name": "setupSpecimenDownload",
+      "tag": "<cffunction name=\"setupSpecimenDownload\" returntype=\"any\" access=\"remote\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"result_id\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "checkSpecimenDownload",
+      "tag": "<cffunction name=\"checkSpecimenDownload\" returntype=\"any\" access=\"remote\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"token\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "getDownloadRequestsHTML",
+      "tag": "<cffunction name=\"getDownloadRequestsHTML\" returntype=\"string\" access=\"remote\" returnformat=\"plain\">",
+      "args": []
+    },
+    {
+      "name": "getDownloadDialogHTML",
+      "tag": "<cffunction name=\"getDownloadDialogHTML\" returntype=\"string\" access=\"remote\" returnformat=\"plain\">",
+      "args": [
+        "<cfargument name=\"result_id\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"filename\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "getDownloadAgreeDialogHTML",
+      "tag": "<cffunction name=\"getDownloadAgreeDialogHTML\" returntype=\"string\" access=\"remote\" returnformat=\"plain\">",
+      "args": [
+        "<cfargument name=\"result_id\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"filename\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "logExternalDownload",
+      "tag": "<cffunction name=\"logExternalDownload\" returntype=\"string\" access=\"remote\" returnformat=\"plain\">",
+      "args": [
+        "<cfargument name=\"result_id\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"first_name\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"last_name\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"affiliation\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"middle_name\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"email\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"download_purpose\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"agree\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"csrfToken\" type=\"string\" required=\"no\" default=\"\">"
+      ]
+    },
+    {
+      "name": "saveBasicSrchPref",
+      "tag": "<cffunction name=\"saveBasicSrchPref\" access=\"remote\">",
+      "args": [
+        "<cfargument name=\"id\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"onOff\" type=\"numeric\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "removeItemFromResult",
+      "tag": "<cffunction name=\"removeItemFromResult\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"result_id\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"collection_object_id\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "removeItemsFromResult",
+      "tag": "<cffunction name=\"removeItemsFromResult\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"result_id\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"grouping_criterion\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"grouping_value\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "removeItemListFromResult",
+      "tag": "<cffunction name=\"removeItemListFromResult\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"result_id\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"collection_object_id\" type=\"string\" required=\"yes\">"
+      ]
+    }
+  ],
+  "agents__component__search.cfc": [
+    {
+      "name": "getAgents",
+      "tag": "<cffunction name=\"getAgents\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"agent_type\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"edited\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"first_name\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"last_name\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"middle_name\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"suffix\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"prefix\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"birth_date\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"death_date\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collected_date\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"to_birth_date\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"to_death_date\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"to_collected_date\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"anyName\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"agent_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"address\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"email\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"phone\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"agent_remarks\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"biography\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"remarks_biography\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"ranking\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collector_collection\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"author_collection\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"trans_agent_collection\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"trans_agent_role\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"permit_agent_role\" type=\"string\" required=\"no\">"
+      ]
+    },
+    {
+      "name": "getAgentList",
+      "tag": "<cffunction name=\"getAgentList\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"name\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "getPreferredNameExists",
+      "tag": "<cffunction name=\"getPreferredNameExists\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"agent_name\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "getAgentAutocomplete",
+      "tag": "<cffunction name=\"getAgentAutocomplete\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"term\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "getAgentAutocompleteMeta",
+      "tag": "<cffunction name=\"getAgentAutocompleteMeta\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"term\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"constraint\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"show_agent_id\" type=\"string\" required=\"no\">"
+      ]
+    },
+    {
+      "name": "getAuthorAutocompleteMeta",
+      "tag": "<cffunction name=\"getAuthorAutocompleteMeta\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"term\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"show_agent_id\" type=\"string\" required=\"no\">"
+      ]
+    },
+    {
+      "name": "getAgentNameOfType",
+      "tag": "<cffunction name=\"getAgentNameOfType\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"agent_id\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"agent_name_type\" type=\"string\" required=\"yes\">"
+      ]
+    }
+  ],
+  "localities__component__search.cfc": [
+    {
+      "name": "getSovereignNationAutocomplete",
+      "tag": "<cffunction name=\"getSovereignNationAutocomplete\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"term\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "getSpecLocalityAutocomplete",
+      "tag": "<cffunction name=\"getSpecLocalityAutocomplete\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"term\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "getCountryAutocomplete",
+      "tag": "<cffunction name=\"getCountryAutocomplete\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"term\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "getHigherGeogAutocomplete",
+      "tag": "<cffunction name=\"getHigherGeogAutocomplete\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"term\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "getGeogAutocomplete",
+      "tag": "<cffunction name=\"getGeogAutocomplete\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"term\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"rank\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "getHigherGeographies",
+      "tag": "<cffunction name=\"getHigherGeographies\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"higher_geog\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"geog_auth_rec_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"continent_ocean\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"ocean_region\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"ocean_subregion\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"sea\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"island\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"island_group\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"feature\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"water_feature\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"country\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"state_prov\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"county\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"highergeographyid\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"highergeographyid_guid_type\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"source_authority\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"return_wkt\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"show_unused\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"curated_fg\" type=\"string\" required=\"no\">"
+      ]
+    },
+    {
+      "name": "getLocalities",
+      "tag": "<cffunction name=\"getLocalities\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"any_geography\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"higher_geog\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"geog_auth_rec_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"continent_ocean\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"ocean_region\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"ocean_subregion\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"sea\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"island\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"island_group\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"feature\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"water_feature\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"country\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"state_prov\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"county\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"highergeographyid\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"highergeographyid_guid_type\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"source_authority\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"return_wkt\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"locality_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"spec_locality\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"locality_remarks\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"orig_elev_units\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"minElevOper\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"minimum_elevation\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"minimum_elevation_m\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"maxElevOper\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"maximum_elevation\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"maximum_elevation_m\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"depth_units\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"minDepthOper\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"min_depth\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"min_depth_m\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"maxDepthOper\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"max_depth\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"max_depth_m\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"accentInsenstive\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collection_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collnOper\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"include_counts\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"township\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"range\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"township_direction\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"range_direction\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"section\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"section_part\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"dec_lat\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"dec_long\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"datum\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"max_error_distance\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"georef_updated_date\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"georef_by\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"geolocate_precision\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"geolocate_score\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"geolocate_score2\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"gs_comparator\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"coordinateDeterminer\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"georeference_verified_by_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"georeference_verified_by\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"show_unused\" type=\"string\" required=\"no\">"
+      ]
+    },
+    {
+      "name": "getCollectingEvents",
+      "tag": "<cffunction name=\"getCollectingEvents\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"any_geography\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"higher_geog\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"geog_auth_rec_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"continent_ocean\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"ocean_region\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"ocean_subregion\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"sea\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"island\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"island_group\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"feature\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"water_feature\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"country\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"state_prov\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"county\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"highergeographyid\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"highergeographyid_guid_type\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"source_authority\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"return_wkt\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"locality_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"spec_locality\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"locality_remarks\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"orig_elev_units\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"minElevOper\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"minimum_elevation\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"minimum_elevation_m\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"maxElevOper\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"maximum_elevation\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"maximum_elevation_m\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"depth_units\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"minDepthOper\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"min_depth\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"min_depth_m\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"maxDepthOper\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"max_depth\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"max_depth_m\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"accentInsenstive\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collection_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collnOper\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collnEvOper\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"include_counts\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"township\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"range\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"township_direction\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"range_direction\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"section\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"section_part\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"dec_lat\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"dec_long\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"datum\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"max_error_distance\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"georef_updated_date\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"georef_by\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"geolocate_precision\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"geolocate_score\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"geolocate_score2\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"gs_comparator\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"coordinateDeterminer\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"georeference_verified_by_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"georeference_verified_by\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatim_locality\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatimdepth\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatimelevation\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatim_date\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collecting_source\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collecting_method\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"habitat_desc\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"coll_event_remarks\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"began_date\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"ended_date\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatimCoordinates\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatimsrs\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatimcoordinatesystem\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatimlatitude\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatimlongitude\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"startdayofyear\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"enddayofyear\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collectingtime\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"fish_field_number\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatim_collectors\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatim_field_numbers\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatim_habitat\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"date_determined_by_agent_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"date_determined_by_agent\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"valid_distribution_fg\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"show_unused\" type=\"string\" required=\"no\">"
+      ]
+    },
+    {
+      "name": "getCollectingEvents_queryExecute",
+      "tag": "<cffunction name=\"getCollectingEvents_queryExecute\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"any_geography\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"higher_geog\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"geog_auth_rec_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"continent_ocean\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"ocean_region\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"ocean_subregion\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"sea\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"island\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"island_group\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"feature\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"water_feature\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"country\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"state_prov\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"county\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"sovereign_nation\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"highergeographyid\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"highergeographyid_guid_type\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"source_authority\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"return_wkt\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"locality_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"spec_locality\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"locality_remarks\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"orig_elev_units\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"minElevOper\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"minimum_elevation\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"minimum_elevation_m\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"maxElevOper\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"maximum_elevation\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"maximum_elevation_m\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"depth_units\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"minDepthOper\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"min_depth\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"min_depth_m\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"maxDepthOper\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"max_depth\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"max_depth_m\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"accentInsenstive\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collection_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collnOper\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collnEvOper\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"include_counts\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"township\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"range\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"township_direction\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"range_direction\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"section\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"section_part\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"geology_attribute\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"geo_att_value\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"geology_attribute_hier\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"dec_lat\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"dec_long\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"datum\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"max_error_distance\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"georef_updated_date\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"georef_by\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"geolocate_precision\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"geolocate_score\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"geolocate_score2\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"gs_comparator\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"coordinateDeterminer\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"georeference_determined_by_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"georeference_verified_by_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"georeference_verified_by\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"findNoGeoRef\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"findHasGeoRef\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"findNoAccGeoRef\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"NoGeorefBecause\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"isIncomplete\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"nullNoGeorefBecause\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"VerificationStatus\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"onlyShared\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"GeorefMethod\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collecting_event_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatim_locality\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatimdepth\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatimelevation\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatim_date\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collecting_source\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collecting_method\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"habitat_desc\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"coll_event_remarks\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"began_date\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"ended_date\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatimCoordinates\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatimsrs\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatimcoordinatesystem\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatimlatitude\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatimlongitude\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"startdayofyear\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"enddayofyear\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collectingtime\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"fish_field_number\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatim_collectors\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatim_field_numbers\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"verbatim_habitat\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"date_determined_by_agent_id\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"date_determined_by_agent\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"valid_distribution_fg\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"show_unused\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collector_agent\" type=\"string\" required=\"no\">",
+        "<cfargument name=\"collector_agent_id\" type=\"string\" required=\"no\">"
+      ]
+    },
+    {
+      "name": "getCEFieldAutocomplete",
+      "tag": "<cffunction name=\"getCEFieldAutocomplete\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"term\" type=\"string\" required=\"yes\">",
+        "<cfargument name=\"field\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "suggestSovereignNation",
+      "tag": "<cffunction name=\"suggestSovereignNation\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"geog_auth_rec_id\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "getLocalitySummary",
+      "tag": "<cffunction name=\"getLocalitySummary\" returntype=\"string\" access=\"remote\" returnformat=\"plain\">",
+      "args": [
+        "<cfargument name=\"locality_id\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "getHigherTermsForCounty",
+      "tag": "<cffunction name=\"getHigherTermsForCounty\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"county\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "getHigherTermsForStateProv",
+      "tag": "<cffunction name=\"getHigherTermsForStateProv\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"state_prov\" type=\"string\" required=\"yes\">"
+      ]
+    },
+    {
+      "name": "getHigherTermsForOceanSubregion",
+      "tag": "<cffunction name=\"getHigherTermsForOceanSubregion\" access=\"remote\" returntype=\"any\" returnformat=\"json\">",
+      "args": [
+        "<cfargument name=\"ocean_subregion\" type=\"string\" required=\"yes\">"
+      ]
+    }
+  ],
+  "specimens_search_js": []
+}

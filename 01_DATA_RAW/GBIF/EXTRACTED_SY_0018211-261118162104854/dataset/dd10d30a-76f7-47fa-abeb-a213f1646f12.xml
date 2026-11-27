@@ -1,0 +1,539 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="dd10d30a-76f7-47fa-abeb-a213f1646f12"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/frm59p</alternateIdentifier>
+        <alternateIdentifier>https://doi.org/10.17616/R31NJNLU</alternateIdentifier>
+        <alternateIdentifier>dd10d30a-76f7-47fa-abeb-a213f1646f12</alternateIdentifier>
+        <alternateIdentifier>https://ipt.ibbr.cnr.it/ipt/resource?r=ita436-mgg-triticum</alternateIdentifier>
+        <shortName>ITA436-MGG-Triticum</shortName>
+        <title>Mediterranean Germplasm Genebank - Triticum collection (ITA436-MGG-Triticum)</title>
+        <creator>
+            <individualName>
+                <givenName>Gaetano</givenName>
+                <surName>Laghetti</surName>
+            </individualName>
+            <organizationName>CNR-IBBR-BA, Institute of Biosciences and Bioresources (IBBR) - Headquarters, National Research Council of Italy</organizationName>
+            <positionName>Senior Research Scientist</positionName>
+            <address>
+                <deliveryPoint>v. Amendola 165/A</deliveryPoint>
+                <city>Bari</city>
+                <administrativeArea>BA</administrativeArea>
+                <postalCode>IT-70126</postalCode>
+                <country>ITALY</country>
+            </address>
+            <userId directory="https://orcid.org/">0000-0002-0892-3307</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Domenico</givenName>
+                <surName>De Paola</surName>
+            </individualName>
+            <organizationName>CNR-IBBR-BA, Institute of Biosciences and Bioresources (IBBR) - Headquarters, National Research Council of Italy</organizationName>
+            <positionName>Researcher</positionName>
+            <address>
+                <deliveryPoint>v. Amendola 165/A</deliveryPoint>
+                <city>Bari</city>
+                <administrativeArea>BA</administrativeArea>
+                <postalCode>IT-70126</postalCode>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>domenico.depaola@cnr.it</electronicMailAddress>
+            <onlineUrl>https://www.ibbr.cnr.it/ibbr/info/people/domenico-de-paola</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-5667-3114</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Lucia</givenName>
+                <surName>Stimolo</surName>
+            </individualName>
+            <organizationName>CNR-IBBR-BA, Institute of Biosciences and Bioresources (IBBR) - Headquarters, National Research Council of Italy</organizationName>
+            <positionName>Technician responsible for the collection storage</positionName>
+            <address>
+                <deliveryPoint>v. Amendola 165/A</deliveryPoint>
+                <city>Bari</city>
+                <administrativeArea>BA</administrativeArea>
+                <postalCode>IT-70126</postalCode>
+                <country>ITALY</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Pasquale</givenName>
+                <surName>Cataldo</surName>
+            </individualName>
+            <organizationName>CNR-IBBR-BA, Institute of Biosciences and Bioresources (IBBR) - Headquarters, National Research Council of Italy</organizationName>
+            <positionName>Technician/Metadata Manager</positionName>
+            <address>
+                <deliveryPoint>v. Amendola 165/A</deliveryPoint>
+                <city>Bari</city>
+                <administrativeArea>BA</administrativeArea>
+                <postalCode>IT-70126</postalCode>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>pasquale.cataldo@cnr.it</electronicMailAddress>
+            <onlineUrl>https://www.ibbr.cnr.it/ibbr/info/people/pasquale-cataldo</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Marisa</givenName>
+                <surName>Scarascia</surName>
+            </individualName>
+            <organizationName>CNR-IBBR-BA, Institute of Biosciences and Bioresources (IBBR) - Headquarters, National Research Council of Italy</organizationName>
+            <positionName>Technician/Metadata manager</positionName>
+            <address>
+                <deliveryPoint>v. Amendola 165/A</deliveryPoint>
+                <city>Bari</city>
+                <administrativeArea>BA</administrativeArea>
+                <postalCode>IT-70126</postalCode>
+                <country>ITALY</country>
+            </address>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Nicoletta</givenName>
+                <surName>Rapanà</surName>
+            </individualName>
+            <organizationName>CNR-IBBR-BA, Institute of Biosciences and Bioresources (IBBR) - Headquarters, National Research Council of Italy</organizationName>
+            <positionName>Technician</positionName>
+            <address>
+                <deliveryPoint>v. Amendola 165/A</deliveryPoint>
+                <city>Bari</city>
+                <administrativeArea>BA</administrativeArea>
+                <postalCode>IT-70126</postalCode>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>nicoletta.rapana@cnr.it</electronicMailAddress>
+            <onlineUrl>https://www.ibbr.cnr.it/ibbr/info/people/nicoletta-rapana</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Rosella</givenName>
+                <surName>Giunta</surName>
+            </individualName>
+            <organizationName>CNR-IBBR-BA, Institute of Biosciences and Bioresources (IBBR) - Headquarters, National Research Council of Italy</organizationName>
+            <positionName>Technician</positionName>
+            <address>
+                <deliveryPoint>v. Amendola 165/A</deliveryPoint>
+                <city>Bari</city>
+                <administrativeArea>BA</administrativeArea>
+                <postalCode>IT-70126</postalCode>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>rosella.giunta@cnr.it</electronicMailAddress>
+            <onlineUrl>https://www.ibbr.cnr.it/ibbr/info/people/rosella-giunta</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-9957-4845</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Paolo</givenName>
+                <surName>Direnzo</surName>
+            </individualName>
+            <organizationName>CNR-IBBR-BA, Institute of Biosciences and Bioresources (IBBR) - Headquarters, National Research Council of Italy</organizationName>
+            <positionName>Technician</positionName>
+            <address>
+                <deliveryPoint>v. Amendola 165/A</deliveryPoint>
+                <city>Bari</city>
+                <administrativeArea>BA</administrativeArea>
+                <postalCode>IT-70126</postalCode>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>paolo.direnzo@cnr.it</electronicMailAddress>
+            <onlineUrl>https://www.ibbr.cnr.it/ibbr/info/people/paolo-direnzo</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-0564-5022</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Marcella</givenName>
+                <surName>Urbano</surName>
+            </individualName>
+            <organizationName>CNR-IBBR-BA, Institute of Biosciences and Bioresources (IBBR) - Headquarters, National Research Council of Italy</organizationName>
+            <positionName>Researcher</positionName>
+            <address>
+                <deliveryPoint>v. Amendola 165/A</deliveryPoint>
+                <city>Bari</city>
+                <administrativeArea>BA</administrativeArea>
+                <postalCode>IT-70126</postalCode>
+                <country>ITALY</country>
+            </address>
+            <userId directory="https://orcid.org/">0000-0002-8529-4778</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Giovanni Giuseppe</givenName>
+                <surName>Vendramin</surName>
+            </individualName>
+            <organizationName>CNR-IBBR-FI, Institute of Biosciences and Bioresources (IBBR) - Section of Sesto Fiorentino, National Research Council of Italy</organizationName>
+            <positionName>Research Director</positionName>
+            <address>
+                <deliveryPoint>v. Madonna del Piano 10</deliveryPoint>
+                <city>Sesto Fiorentino</city>
+                <administrativeArea>FI</administrativeArea>
+                <postalCode>IT-50019</postalCode>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>giovannigiuseppe.vendramin@cnr.it</electronicMailAddress>
+            <onlineUrl>https://www.ibbr.cnr.it/ibbr/info/people/giovanni-giuseppe-vendramin</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-9921-7872</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Raffaella</givenName>
+                <surName>Balestrini</surName>
+            </individualName>
+            <organizationName>CNR-IBBR-BA, Institute of Biosciences and Bioresources (IBBR) - Headquarters</organizationName>
+            <positionName>Institute Head - Reference person</positionName>
+            <address>
+                <deliveryPoint>v. Amendola 165/A</deliveryPoint>
+                <city>Bari</city>
+                <administrativeArea>BA</administrativeArea>
+                <postalCode>IT-70126</postalCode>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>raffaellamaria.balestrini@cnr.it</electronicMailAddress>
+            <onlineUrl>https://www.ibbr.cnr.it/ibbr/people/raffaella-maria-balestrini</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-7958-7681</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Gabriele</givenName>
+                <surName>Bucci</surName>
+            </individualName>
+            <organizationName>CNR-IBBR, Institute of Biosciences and BioResources, National Research Council of Italy</organizationName>
+            <positionName>Senior Researcher, Data Manager</positionName>
+            <address>
+                <deliveryPoint>v. Madonna del Piano 10</deliveryPoint>
+                <city>Sesto Fiorentino</city>
+                <administrativeArea>FI</administrativeArea>
+                <postalCode>IT-50019</postalCode>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>gabriele.bucci@cnr.it</electronicMailAddress>
+            <onlineUrl>https://www.ibbr.cnr.it/info/people/gabriele-bucci</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-8931-0344</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Massimo</givenName>
+                <surName>Ianigro</surName>
+            </individualName>
+            <organizationName>CNR-IRSA-BA, Water Research Institute (IRSA) - Section of Bari, National Research Council of Italy</organizationName>
+            <positionName>Senior Technologist, System Manager</positionName>
+            <address>
+                <deliveryPoint>v. F. De Blasio 5</deliveryPoint>
+                <city>Bari</city>
+                <administrativeArea>BA</administrativeArea>
+                <postalCode>IT-70132</postalCode>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>massimo.ianigro@cnr.it</electronicMailAddress>
+            <onlineUrl>https://www.irsa.cnr.it/wp/?page_id=1168&amp;author=massimo.ianigro</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0003-1256-771X</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Eleonora</givenName>
+                <surName>Fornaro</surName>
+            </individualName>
+            <organizationName>CNR-IBBR-BA, Institute of Biosciences and Bioresources (IBBR) - Headquarters, National Research Council of Italy</organizationName>
+            <positionName>IT Technician</positionName>
+            <address>
+                <deliveryPoint>v. G. Amendola 165/A</deliveryPoint>
+                <city>Bari</city>
+                <administrativeArea>BA</administrativeArea>
+                <postalCode>IT-70126</postalCode>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>eleonora.fornaro@cnr.it</electronicMailAddress>
+            <userId directory="https://orcid.org/">0009-0008-0886-5339</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Marina</givenName>
+                <surName>Tumolo</surName>
+            </individualName>
+            <organizationName>National Research Council of Italy</organizationName>
+            <positionName>Technician</positionName>
+            <address>
+                <deliveryPoint>v. G. Amendola 165/A</deliveryPoint>
+                <city>Bari</city>
+                <administrativeArea>BA</administrativeArea>
+                <postalCode>IT-70126</postalCode>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>marina.tumolo@cnr.it</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-8182-0454</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Institute of Biosciences and BioResources</givenName>
+                <surName>CNR-IBBR</surName>
+            </individualName>
+            <organizationName>National Research Council of Italy (CNR)</organizationName>
+            <address>
+                <deliveryPoint>v. G. Amendola 165/A</deliveryPoint>
+                <city>Bari</city>
+                <administrativeArea>BA</administrativeArea>
+                <postalCode>IT-70126</postalCode>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>mgd.staff@ibbr.cnr.it</electronicMailAddress>
+            <onlineUrl>https://www.ibbr.cnr.it/mgd/</onlineUrl>
+            <role>OWNER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Department of Bio-Agri-Food Sciences</givenName>
+                <surName>CNR-DiSBA</surName>
+            </individualName>
+            <organizationName>National Research Council of Italy</organizationName>
+            <address>
+                <city>Roma</city>
+                <administrativeArea>RM</administrativeArea>
+                <postalCode>IT-00100</postalCode>
+                <country>ITALY</country>
+            </address>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <pubDate>
+                2026-11-17
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>The dataset includes about 14,000 accessions from 29 Triticum species maintained at the Mediterranean Germplasm Genebank (MGG) in Bari (Italy). More details are available at https://ibbr.cnr.it/mgd/</para><para>Seeds are maintained in sealed cans at -20 °C (long-term storage) and paper bags at 4 °C (short-term storage), and periodically checked for germination and refreshed. Seed lots are available upon request at https://ibbr.cnr.it/mgd/ or by contacting mgd.staff&amp;#64;ibbr.cnr.it.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Durum wheat</keyword>
+            <keyword>Triticum spp.</keyword>
+            <keyword>Ancient wheat germplasm</keyword>
+            <keyword>Wheat</keyword>
+            <keywordThesaurus>none</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Germplasm</keyword>
+            <keyword>Crop Wild Relatives (CWR)</keyword>
+            <keyword>Breeding</keyword>
+            <keyword>Crops</keyword>
+            <keyword>Agriculture</keyword>
+            <keyword>Wild Food Plants (WFP)</keyword>
+            <keyword>Weedy Plants</keyword>
+            <keyword>Food</keyword>
+            <keywordThesaurus>none</keywordThesaurus>
+        </keywordSet>
+        <additionalInfo>
+            <para>A full list of the projects involving the MGG seed bank in Bari is reported on the IBBR project page (http://ibbr.cnr.it/ibbr/projects).</para>
+        </additionalInfo>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://mgd.ibbr.cnr.it/</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.ibbr.cnr.it/ipt/archive.do?r=ita436-mgg-triticum</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Mediterranean Basin, Southern Europe, Northern Africa, Eastern Africa (Italy, Spain, Portugal, Greece, Tunisia, Algeria, Lybia, Egypt, Ethiopia).</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-8.63333</westBoundingCoordinate>
+                    <eastBoundingCoordinate>40.183334</eastBoundingCoordinate>
+                    <northBoundingCoordinate>43.466667</northBoundingCoordinate>
+                    <southBoundingCoordinate>5.15</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1971-01-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                1971-01-01
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Triticum aestivum, Triticum durum, Triticum dicoccum, Triticum spelta, Triticum boeticum, Triticum turgidum, Triticum dicoccoides, Triticum urartu, Triticum araraticum, Triticum monococcum, Triticum timopheevi, Triticum polonicum, Triticum compactum, Triticum macha, Triticum persicum, Triticum sphaerococcum, Triticum carthlicum, Triticum aegilopoides, Triticum aethiopicum, Triticum fungicidum, Triticum isphanicum, Triticum orientale, Triticum paleocolchicum, Triticum vavilovii, Triticum zhukovsky, Triticum abyssinicum, Triticum turanicum, Triticum militinae, Triticum timonorum.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Poales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Liliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Poaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Tracheophyta</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <purpose><para>The Mediterranean Germplasm Database (MGD) is the digital twin of the agri-food plant seed collection (Mediterranean Germplasm Genebank - MGG) maintained at the Institute of Biosciences and BioResources (IBBR) of the Italian National Research Council (CNR) in Bari, Italy. Overall, the collection preserves more than 59,000 accessions of 870 species from 203 genera and 39 families (mainly Poaceae, Fabaceae, Solanaceae, Brassicaceae, Asteraceae, etc.). Over 13,000 samples have been directly collected through time and georeferenced by IBBR exploration teams, while others have been acquired from other Institutions through exchange activities. The main objective of MGG is to preserve the genetic resources of herbaceous plants of interest for Mediterranean agriculture. Particular attention is dedicated to specific segments of plant genetic resources, such as local varieties (including "typical products") or endangered agroecotypes, wild relatives of crops, and plants potentially useful for extracting bioactive or biotechnological compounds. The main commitments of MGG since 1970 are (i) the collection, conservation, and distribution of PGR; (ii) the characterization and evaluation of PGRs and the analysis of their genetic structure; (ii) the selection and pre-breeding of PGR, and the recognition of useful genes.</para></purpose>
+        <acknowledgements><para>PNRR Project IR0000032—ITINERIS, Italian Integrated Environmental Research Infrastructures System—CUP B53C22002150006 (D.D. n. 130/2022) Funded by the EU—Next Generation EU—Mission 4 “Education and Research”—Component 2: “From research to business”—Investment 3.1: “Fund for the realization of an integrated system of research and innovation infrastructures”</para><para>CNR-DiSBA Project No. SAC.AD002.173 BioMemory - Network of scientific collections for bio-monitoring, biodiversity conservation, agri-food and environmental sustainability, and well-being.</para></acknowledgements>
+        <maintenance>
+            <description>
+                <para>The seed bank is endowed with refrigerated rooms at 5 °C, 0 °C, and -20 °C, where more than 14,700 kgs of seeds are currently stored.</para>
+            </description>
+            <maintenanceUpdateFrequency>asNeeded</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Domenico</givenName>
+                <surName>De Paola</surName>
+            </individualName>
+            <organizationName>CNR-IBBR-BA, Institute of Biosciences and Bioresources (IBBR) - Headquarters, National Research Council of Italy</organizationName>
+            <positionName>Researcher</positionName>
+            <address>
+                <deliveryPoint>v. Amendola 165/A</deliveryPoint>
+                <city>Bari</city>
+                <administrativeArea>BA</administrativeArea>
+                <postalCode>IT-70126</postalCode>
+                <country>ITALY</country>
+            </address>
+            <electronicMailAddress>domenico.depaola@cnr.it</electronicMailAddress>
+            <onlineUrl>https://www.ibbr.cnr.it/ibbr/info/people/domenico-de-paola</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0001-5667-3114</userId>
+        </contact>
+
+            <project id="PNRR Project IR0000032 || CNR-DiSBA no. SAC.AD002.173">
+                <title>ITINERIS - Italian Integrated Environmental Research Infrastructures System | BIOMEMORY Project</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Domenico</givenName>
+                    <surName>De Paola</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0001-5667-3114</userId>
+                    <role>CURATOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Giovanni Giuseppe</givenName>
+                    <surName>Vendramin</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0001-9921-7872</userId>
+                    <role>PRINCIPAL_INVESTIGATOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Gabriele</givenName>
+                    <surName>Bucci</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0001-8931-0344</userId>
+                    <role>CUSTODIAN_STEWARD</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Massimo</givenName>
+                    <surName>Ianigro</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0003-1256-771X</userId>
+                    <role>PROGRAMMER</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Eleonora</givenName>
+                    <surName>Fornaro</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0009-0008-0886-5339</userId>
+                    <role>PROGRAMMER</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Marina</givenName>
+                    <surName>Tumolo</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0001-8182-0454</userId>
+                    <role>METADATA_AUTHOR</role>
+                </personnel>
+                <personnel>
+                    <individualName>
+                    <givenName>Raffaella</givenName>
+                    <surName>Balestrini</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0001-7958-7681</userId>
+                    <role>POINT_OF_CONTACT</role>
+                </personnel>
+                <abstract>
+                    <para>ITINERIS - Activity 6.5 &quot;Mining and mapping the functional biodiversity in vivo and ex-situ research collections&quot; - This activity aims to provide biodiversity (meta)data linked to Natural Science Collections (NSC) in terms of extended digital specimens fully linked to related information (e.g.. images and videos, codification of functional traits, DNA and protein sequences, environmental parameters, etc.). The expected outcome of the activity is the implementation of a national network of biological research collections, including all the existing in vivo and ex-situ collections of biological organisms (animals, plants, fungi, algae, archaea, bacteria, viruses, etc.) that have been created and maintained through past and current research projects.
+
+BioMemory (CNR-DiSBA Project No. SAC.AD002.173) is the network of biological collections of the Department of Biology, Agriculture and Food Sciences (DiSBA) of the National Research Council of Italy (CNR) for bio-monitoring, biodiversity conservation, agri-food and environmental sustainability, and human well-being. The project aims to create a network of biobanks (i.e., scientific research collections) where data and metadata associated with biological samples of different natures are collected and stored systematically and well-organized.</para>
+                </abstract>
+                <funding>
+                    <para>PNRR project IR0000032 - ITINERIS, Italian Integrated Environmental Research Infrastructures System - CUP B53C22002150006 (D.D. n. 130/2022) Funded by the EU - Next Generation EU - Mission 4 “Education and Research” - Component 2: “From research to business” - Investment 3.1: “Fund for the realisation of an integrated system of research and innovation infrastructures” || BioMemory (CNR-DiSBA Project No. SAC.AD002.173)</para>
+                </funding>
+                <award>
+                    <funderName>Consiglio Nazionale delle Ricerche</funderName>
+                    <funderIdentifier>https://doi.org/10.13039/501100004462</funderIdentifier>
+                    <awardNumber>CNR-DiSBA no. SAC.AD002.173</awardNumber>
+                    <title>BioMemory Project (CNR-DiSBA)</title>
+                    <awardUrl>https://www.disba.cnr.it/en/</awardUrl>
+                </award>
+                <award>
+                    <funderName>Ministero dell&apos;Università e della Ricerca</funderName>
+                    <funderIdentifier>https://doi.org/10.13039/501100021856</funderIdentifier>
+                    <awardNumber>PNRR Project IR0000032</awardNumber>
+                    <title>ITINERIS - Italian Integrated Environmental Research Infrastructures System</title>
+                    <awardUrl>https://itineris.cnr.it/</awardUrl>
+                </award>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:32Z</dateStamp>
+                <citation identifier="https://doi.org/10.15468/frm59p">Laghetti G, De Paola D, Stimolo L, Cataldo P, Scarascia M, Rapanà N, Giunta R, Direnzo P, Urbano M, Vendramin G G, Balestrini R, Bucci G, Ianigro M, Fornaro E, Tumolo M (2026). Mediterranean Germplasm Genebank - Triticum collection (ITA436-MGG-Triticum). Version 1.8. Consiglio Nazionale delle Ricerche. Occurrence dataset https://doi.org/10.15468/frm59p accessed via GBIF.org on 2026-11-26.</citation>
+                <physical>
+                    <objectName>API JSON</objectName>
+                    <characterEncoding>UTF8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>Darwin Core</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://biomemory.cnr.it/api/occurrences/json/?dataset=101</url>
+                        </online>
+                    </distribution>
+                </physical>
+                <resourceLogoUrl>https://ipt.ibbr.cnr.it/ipt/logo.do?r=ita436-mgg-triticum</resourceLogoUrl>
+                <collection>
+                    
+                    <collectionIdentifier>15ae67ae-82f3-449a-9e78-c336989b8f90</collectionIdentifier>
+                    <collectionName>Mediterranean Germplasm Genebank (MGG)</collectionName>
+                </collection>
+                <specimenPreservationMethod>FREEZE_DRIED</specimenPreservationMethod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

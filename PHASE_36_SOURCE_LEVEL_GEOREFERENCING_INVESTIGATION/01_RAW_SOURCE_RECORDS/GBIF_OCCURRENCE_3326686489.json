@@ -1,0 +1,292 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/3326686489",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:22.312089+00:00",
+  "data": {
+    "key": 3326686489,
+    "datasetKey": "f534f8bf-b84c-4412-bfee-536c000528c6",
+    "publishingOrgKey": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "installationKey": "2a3f6a56-7591-4f05-8c4c-a1bb77aa4ea6",
+    "hostingOrganizationKey": "6c4a0bb0-2a4d-11d8-aa2d-b8a03c50a862",
+    "publishingCountry": "ES",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-29T09:29:58.028+00:00",
+    "lastParsed": "2026-11-05T15:43:17.616+00:00",
+    "crawlId": 119,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "leptalea",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Ach.) DC.",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Physcia leptalea (Ach.) DC.",
+          "http://rs.tdwg.org/dwc/terms/genus": "Physcia",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "3A1F7D9B-DAE1-43D9-9D5A-86A0F549AAB2",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Single label"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "leptalea",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Ach.) DC.",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Physcia leptalea (Ach.) DC.",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "1",
+          "http://rs.tdwg.org/dwc/terms/genus": "Physcia",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "D51ED73B-C7E7-4908-BE54-003DBA9242D5",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Species",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Stored under name"
+        }
+      ],
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpg",
+          "http://purl.org/dc/terms/identifier": "http://www.ibb.csic.es/herbari/JPEG/Werner/BC977302.jpg",
+          "http://purl.org/dc/terms/title": "Physcia leptalea (Ach.) DC. - BC977302",
+          "http://purl.org/dc/terms/rightsHolder": "© Institut Botànic de Barcelona (IBB, CSIC-Ajuntament de Barcelona)",
+          "http://purl.org/dc/terms/creator": "Diana Muñiz",
+          "http://purl.org/dc/terms/created": "11/03/2020",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "4HGLY",
+          "name": "Physcia leptalea (Ach.) DC.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Ach.) DC.",
+          "genericName": "Physcia",
+          "specificEpithet": "leptalea",
+          "formattedName": "<i>Physcia</i> <i>leptalea</i> (Ach.) DC."
+        },
+        "acceptedUsage": {
+          "key": "4HGLY",
+          "name": "Physcia leptalea (Ach.) DC.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Ach.) DC.",
+          "genericName": "Physcia",
+          "specificEpithet": "leptalea",
+          "formattedName": "<i>Physcia</i> <i>leptalea</i> (Ach.) DC."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "F",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "SM",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "DM",
+            "name": "Lecanoromycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "62222",
+            "name": "Caliciales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "625LP",
+            "name": "Physciaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "6PWQ",
+            "name": "Physcia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "4HGLY",
+            "name": "Physcia leptalea",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2608911",
+          "name": "Physcia leptalea (Ach.) DC.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Ach.) DC.",
+          "genericName": "Physcia",
+          "specificEpithet": "leptalea",
+          "formattedName": "<i>Physcia</i> <i>leptalea</i> (Ach.) DC."
+        },
+        "acceptedUsage": {
+          "key": "2608911",
+          "name": "Physcia leptalea (Ach.) DC.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Ach.) DC.",
+          "genericName": "Physcia",
+          "specificEpithet": "leptalea",
+          "formattedName": "<i>Physcia</i> <i>leptalea</i> (Ach.) DC."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "5",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "95",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "180",
+            "name": "Lecanoromycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "10861608",
+            "name": "Caliciales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "8369",
+            "name": "Physciaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2600367",
+            "name": "Physcia",
+            "rank": "GENUS"
+          },
+          {
+            "key": "2608911",
+            "name": "Physcia leptalea",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 2608911,
+    "kingdomKey": 5,
+    "phylumKey": 95,
+    "classKey": 180,
+    "orderKey": 10861608,
+    "familyKey": 8369,
+    "genusKey": 2600367,
+    "speciesKey": 2608911,
+    "acceptedTaxonKey": 2608911,
+    "scientificName": "Physcia leptalea (Ach.) DC.",
+    "scientificNameAuthorship": "(Ach.) DC.",
+    "acceptedScientificName": "Physcia leptalea (Ach.) DC.",
+    "kingdom": "Fungi",
+    "phylum": "Ascomycota",
+    "order": "Caliciales",
+    "family": "Physciaceae",
+    "genus": "Physcia",
+    "species": "Physcia leptalea",
+    "genericName": "Physcia",
+    "specificEpithet": "leptalea",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.8423,
+    "decimalLongitude": 35.9865,
+    "coordinateUncertaintyInMeters": 8000.0,
+    "elevation": 1300.0,
+    "elevationAccuracy": 0.0,
+    "continent": "ASIA",
+    "stateProvince": "Al lādhiqīyah",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.11_1",
+        "name": "Lattakia"
+      },
+      "level2": {
+        "gid": "SYR.11.3_1",
+        "name": "Latakia"
+      }
+    },
+    "year": 1938,
+    "month": 8,
+    "day": 27,
+    "eventDate": "1938-08-27",
+    "startDayOfYear": 239,
+    "endDayOfYear": 239,
+    "issues": [
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "MULTIMEDIA_DATE_INVALID",
+      "INSTITUTION_MATCH_NONE"
+    ],
+    "modified": "2020-03-30T08:14:59.000+00:00",
+    "lastInterpreted": "2026-11-05T15:43:17.616+00:00",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "3D3A9326-1160-4FFF-A37F-8FC0C73DEA73"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpg",
+        "title": "Physcia leptalea (Ach.) DC. - BC977302",
+        "creator": "Diana Muñiz",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "© Institut Botànic de Barcelona (IBB, CSIC-Ajuntament de Barcelona)",
+        "identifier": "http://www.ibb.csic.es/herbari/JPEG/Werner/BC977302.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetID": "doi:10.15470/gufuyr",
+    "datasetName": "Institut Botanic de Barcelona (IBB-CSIC-ICUB), BC-Lichen-Werner",
+    "recordedBy": "R.G. Werner",
+    "preparations": "Herbarium specimen",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Lecanoromycetes",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "3D3A9326-1160-4FFF-A37F-8FC0C73DEA73",
+    "habitat": "sur Cedrus libanotis",
+    "institutionID": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "verbatimEventDate": "27/08/1938",
+    "http://unknown.org/crawl_attempt": "148",
+    "locality": "Alaouites, Monts Ansariéh, Cedretum près de Slenfé, vessant Est",
+    "collectionCode": "BC-Lichen-Werner",
+    "gbifID": "3326686489",
+    "occurrenceID": "3D3A9326-1160-4FFF-A37F-8FC0C73DEA73",
+    "type": "Collection",
+    "catalogNumber": "BC-Lichen-Werner-977302-2",
+    "institutionCode": "BC",
+    "fieldNotes": "Lichenes libano-syriaci",
+    "identificationRemarks": "Stored under name"
+  }
+}

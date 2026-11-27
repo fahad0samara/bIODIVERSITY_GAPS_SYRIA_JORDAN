@@ -1,0 +1,11 @@
+field,rule,requirement
+visit_id,"Unique ID per site, date and module; never reuse.",Required
+effort_value and effort_unit,"Actual completed effort, not planned effort.",Required
+zero_detection_after_completed_protocol,True only when full protocol completed and no target detected; otherwise false or blank with reason.,Required
+gps_accuracy_m,Device-reported accuracy; never guess.,Required
+habitat_verified,Record observed habitat; mapped land cover is not assumed correct.,Required
+permission_status,Document authorisation as locally required; no entry before approval.,Required
+protocol_deviation,"Log any change to method, timing, effort or location.",Required
+sensitive_record_flag,Restrict precise coordinates and media for sensitive taxa.,Conditional
+individual_count_if_observed,Only count where method supports defensible counts; otherwise record detection only.,Conditional
+taxon identification,Retain original identification and qualifier; expert corrections must be auditable.,Required

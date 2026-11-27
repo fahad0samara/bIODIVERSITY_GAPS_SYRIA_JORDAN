@@ -1,0 +1,277 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/1703118193",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:16.196397+00:00",
+  "data": {
+    "key": 1703118193,
+    "datasetKey": "f534f8bf-b84c-4412-bfee-536c000528c6",
+    "publishingOrgKey": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "installationKey": "2a3f6a56-7591-4f05-8c4c-a1bb77aa4ea6",
+    "hostingOrganizationKey": "6c4a0bb0-2a4d-11d8-aa2d-b8a03c50a862",
+    "publishingCountry": "ES",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-29T09:29:58.028+00:00",
+    "lastParsed": "2026-11-05T15:42:44.147+00:00",
+    "crawlId": 119,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "pulmonaria",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "Werner",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Lobaria pulmonaria (L.) Hoffm. f. papillari-sorediata Werner",
+          "http://rs.tdwg.org/dwc/terms/infraspecificEpithet": "papillari-sorediata",
+          "http://rs.tdwg.org/dwc/terms/genus": "Lobaria",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "3E40E4F8-4C2B-419C-9575-A07EFDEFB1EC",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Forma",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Original label"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "pulmonaria",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "Werner",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Lobaria pulmonaria (L.) Hoffm. f. papillari-sorediata Werner",
+          "http://rs.tdwg.org/dwc/terms/infraspecificEpithet": "papillari-sorediata",
+          "http://rs.tdwg.org/dwc/terms/genus": "Lobaria",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "3E4ECAD4-6404-499D-BBBE-67A39D59DB6C",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Forma",
+          "http://rs.tdwg.org/dwc/terms/typeStatus": "Tipo",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Last label. Notes: Bull.Soc.Bot.Fr.  101 (7-9): 356 (1954)"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "3VR6N",
+          "name": "Lobaria pulmonaria (L.) Hoffm.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) Hoffm.",
+          "genericName": "Lobaria",
+          "specificEpithet": "pulmonaria",
+          "formattedName": "<i>Lobaria</i> <i>pulmonaria</i> (L.) Hoffm."
+        },
+        "acceptedUsage": {
+          "key": "3VR6N",
+          "name": "Lobaria pulmonaria (L.) Hoffm.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) Hoffm.",
+          "genericName": "Lobaria",
+          "specificEpithet": "pulmonaria",
+          "formattedName": "<i>Lobaria</i> <i>pulmonaria</i> (L.) Hoffm."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "F",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "SM",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "DM",
+            "name": "Lecanoromycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "3S4",
+            "name": "Peltigerales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "C5M",
+            "name": "Lobariaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "639ZV",
+            "name": "Lobaria",
+            "rank": "GENUS"
+          },
+          {
+            "key": "3VR6N",
+            "name": "Lobaria pulmonaria",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "5260693",
+          "name": "Lobaria pulmonaria (L.) Hoffm.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) Hoffm.",
+          "genericName": "Lobaria",
+          "specificEpithet": "pulmonaria",
+          "formattedName": "<i>Lobaria</i> <i>pulmonaria</i> (L.) Hoffm."
+        },
+        "acceptedUsage": {
+          "key": "5260693",
+          "name": "Lobaria pulmonaria (L.) Hoffm.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) Hoffm.",
+          "genericName": "Lobaria",
+          "specificEpithet": "pulmonaria",
+          "formattedName": "<i>Lobaria</i> <i>pulmonaria</i> (L.) Hoffm."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "5",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "95",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "180",
+            "name": "Lecanoromycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1055",
+            "name": "Peltigerales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "8375",
+            "name": "Lobariaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2600355",
+            "name": "Lobaria",
+            "rank": "GENUS"
+          },
+          {
+            "key": "5260693",
+            "name": "Lobaria pulmonaria",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_MATCH_HIGHERRANK"
+        ]
+      }
+    },
+    "taxonKey": 5260693,
+    "kingdomKey": 5,
+    "phylumKey": 95,
+    "classKey": 180,
+    "orderKey": 1055,
+    "familyKey": 8375,
+    "genusKey": 2600355,
+    "speciesKey": 5260693,
+    "acceptedTaxonKey": 5260693,
+    "scientificName": "Lobaria pulmonaria (L.) Hoffm.",
+    "scientificNameAuthorship": "(L.) Hoffm.",
+    "acceptedScientificName": "Lobaria pulmonaria (L.) Hoffm.",
+    "kingdom": "Fungi",
+    "phylum": "Ascomycota",
+    "order": "Peltigerales",
+    "family": "Lobariaceae",
+    "genus": "Lobaria",
+    "species": "Lobaria pulmonaria",
+    "genericName": "Lobaria",
+    "specificEpithet": "pulmonaria",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.8423,
+    "decimalLongitude": 35.9865,
+    "coordinateUncertaintyInMeters": 8000.0,
+    "elevation": 1250.0,
+    "elevationAccuracy": 50.0,
+    "continent": "ASIA",
+    "stateProvince": "Al lādhiqīyah",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.11_1",
+        "name": "Lattakia"
+      },
+      "level2": {
+        "gid": "SYR.11.3_1",
+        "name": "Latakia"
+      }
+    },
+    "year": 1938,
+    "month": 8,
+    "day": 27,
+    "eventDate": "1938-08-27",
+    "startDayOfYear": 239,
+    "endDayOfYear": 239,
+    "typeStatus": "Type",
+    "issues": [
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_MATCH_HIGHERRANK",
+      "INSTITUTION_MATCH_NONE"
+    ],
+    "modified": "2017-05-10T16:27:15.000+00:00",
+    "lastInterpreted": "2026-11-05T15:42:44.147+00:00",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "3F8B182B-12A4-46E9-BCCD-5964821F6540"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetID": "doi:10.15470/gufuyr",
+    "datasetName": "Institut Botanic de Barcelona (IBB-CSIC-ICUB), BC-Lichen-Werner",
+    "recordedBy": "R.G. Werner",
+    "preparations": "Herbarium specimen",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Lecanoromycetes",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "3F8B182B-12A4-46E9-BCCD-5964821F6540",
+    "habitat": "corticole",
+    "institutionID": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "verbatimEventDate": "27/08/1938",
+    "http://unknown.org/crawl_attempt": "148",
+    "locality": "Alaouites, Monts Ansariéh, Cedretum près de Slenfé, vessant Est",
+    "collectionCode": "BC-Lichen-Werner",
+    "gbifID": "1703118193",
+    "occurrenceID": "3F8B182B-12A4-46E9-BCCD-5964821F6540",
+    "type": "Collection",
+    "catalogNumber": "BC-Lichen-Werner-959182",
+    "institutionCode": "BC",
+    "fieldNotes": "Lichenes libano-syriaci",
+    "identificationRemarks": "Last label. Notes: Bull.Soc.Bot.Fr.  101 (7-9): 356 (1954)"
+  }
+}

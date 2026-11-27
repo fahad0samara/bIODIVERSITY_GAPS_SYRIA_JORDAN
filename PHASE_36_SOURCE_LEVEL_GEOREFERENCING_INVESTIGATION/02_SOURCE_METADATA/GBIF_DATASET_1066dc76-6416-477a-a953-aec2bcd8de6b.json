@@ -1,0 +1,527 @@
+{
+  "url": "https://api.gbif.org/v1/dataset/1066dc76-6416-477a-a953-aec2bcd8de6b",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:33.854723+00:00",
+  "data": {
+    "key": "1066dc76-6416-477a-a953-aec2bcd8de6b",
+    "installationKey": "834a30a5-9170-415c-8411-ea85db9157fb",
+    "publishingOrganizationKey": "e147be40-75eb-11d9-b257-b8a03c50a862",
+    "doi": "10.15468/2jbra3",
+    "version": "1.2",
+    "external": false,
+    "numConstituents": 0,
+    "type": "OCCURRENCE",
+    "subtype": "OBSERVATION",
+    "title": "Historical Ringing Data of Birds with Polish Rings",
+    "description": "The Polish Ringing Centre was founded in 1931 to coordinate birds ringing in Poland. It collects and exchanges information about birds with Polish rings and ringed birds recovered in Poland. As a member of the European Union for Bird Ringing (EURING) it cooperates with other national ringing centres. So far, over 5 million records of birds marked with Polish rings have been collected in Polish Ringing Centre database, however, another hundreds of thousands need to be digitalised. This dataset contains the ringing data of birds ringed with Polish rings between 1950-1955 and 1967-2011.",
+    "language": "eng",
+    "citation": {
+      "text": "Mokwa T, Fischer I, Nowakowska M, Rohde Z, Stawska A, Trzyńska L, Zawadzka A (2024). Historical Ringing Data of Birds with Polish Rings. Version 1.2. Museum and Institute of Zoology, Polish Academy of Sciences (MIIZ PAN). Occurrence dataset https://doi.org/10.15468/2jbra3 accessed via GBIF.org on 2026-11-26.",
+      "citationProvidedBySource": false
+    },
+    "contactsCitation": [
+      {
+        "key": 5333583,
+        "abbreviatedName": "Mokwa T",
+        "firstName": "Tomasz",
+        "lastName": "Mokwa",
+        "roles": [
+          "METADATA_AUTHOR",
+          "ORIGINATOR"
+        ],
+        "userId": []
+      },
+      {
+        "key": 5333584,
+        "abbreviatedName": "Fischer I",
+        "firstName": "Izabela",
+        "lastName": "Fischer",
+        "roles": [
+          "ORIGINATOR"
+        ],
+        "userId": []
+      },
+      {
+        "key": 5333585,
+        "abbreviatedName": "Nowakowska M",
+        "firstName": "Magdalena",
+        "lastName": "Nowakowska",
+        "roles": [
+          "ORIGINATOR"
+        ],
+        "userId": []
+      },
+      {
+        "key": 5333586,
+        "abbreviatedName": "Rohde Z",
+        "firstName": "Zenon",
+        "lastName": "Rohde",
+        "roles": [
+          "ORIGINATOR"
+        ],
+        "userId": []
+      },
+      {
+        "key": 5333587,
+        "abbreviatedName": "Stawska A",
+        "firstName": "Aleksandra",
+        "lastName": "Stawska",
+        "roles": [
+          "ORIGINATOR"
+        ],
+        "userId": []
+      },
+      {
+        "key": 5333588,
+        "abbreviatedName": "Trzyńska L",
+        "firstName": "Laura",
+        "lastName": "Trzyńska",
+        "roles": [
+          "ORIGINATOR"
+        ],
+        "userId": []
+      },
+      {
+        "key": 5333589,
+        "abbreviatedName": "Zawadzka A",
+        "firstName": "Anna",
+        "lastName": "Zawadzka",
+        "roles": [
+          "ORIGINATOR"
+        ],
+        "userId": []
+      }
+    ],
+    "lockedForAutoUpdate": false,
+    "createdBy": "e147be40-75eb-11d9-b257-b8a03c50a862",
+    "modifiedBy": "crawler.gbif.org",
+    "created": "2023-02-06T14:47:50.866+00:00",
+    "modified": "2024-05-23T22:44:47.064+00:00",
+    "contacts": [
+      {
+        "key": 5333583,
+        "type": "ORIGINATOR",
+        "primary": true,
+        "userId": [],
+        "firstName": "Tomasz",
+        "lastName": "Mokwa",
+        "position": [
+          "Head of Polish Ringing Scheme"
+        ],
+        "email": [
+          "tmokwa@miiz.waw.pl"
+        ],
+        "phone": [],
+        "homepage": [
+          "http://www.stornit.gda.pl"
+        ],
+        "organization": "Polish Ringing Centre, Ornithological Station, Museum and Institute of Zoology, Polish Academy of Science",
+        "address": [
+          "Nadwiślańska 108"
+        ],
+        "city": "Gdańsk",
+        "province": "Pomorskie",
+        "country": "PL",
+        "postalCode": "80-868",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2024-05-23T22:44:47.036+00:00",
+        "modified": "2024-05-23T22:44:47.036+00:00"
+      },
+      {
+        "key": 5333584,
+        "type": "ORIGINATOR",
+        "primary": false,
+        "userId": [],
+        "firstName": "Izabela",
+        "lastName": "Fischer",
+        "position": [
+          "Data Technician"
+        ],
+        "email": [],
+        "phone": [],
+        "homepage": [],
+        "organization": "Polish Ringing Centre, Ornithological Station, Museum and Institute of Zoology, Polish Academy of Science",
+        "address": [
+          "Nadwiślańska 108"
+        ],
+        "city": "Gdańsk",
+        "province": "Pomorskie",
+        "country": "PL",
+        "postalCode": "80-868",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2024-05-23T22:44:47.039+00:00",
+        "modified": "2024-05-23T22:44:47.039+00:00"
+      },
+      {
+        "key": 5333585,
+        "type": "ORIGINATOR",
+        "primary": false,
+        "userId": [],
+        "firstName": "Magdalena",
+        "lastName": "Nowakowska",
+        "position": [
+          "Data Technician"
+        ],
+        "email": [],
+        "phone": [],
+        "homepage": [],
+        "organization": "Polish Ringing Centre, Ornithological Station, Museum and Institute of Zoology, Polish Academy of Science",
+        "address": [
+          "Nadwiślańska 108"
+        ],
+        "city": "Gdańsk",
+        "province": "Pomorskie",
+        "country": "PL",
+        "postalCode": "80-868",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2024-05-23T22:44:47.040+00:00",
+        "modified": "2024-05-23T22:44:47.040+00:00"
+      },
+      {
+        "key": 5333586,
+        "type": "ORIGINATOR",
+        "primary": false,
+        "userId": [],
+        "firstName": "Zenon",
+        "lastName": "Rohde",
+        "position": [
+          "Data Technician"
+        ],
+        "email": [],
+        "phone": [],
+        "homepage": [],
+        "organization": "Polish Ringing Centre, Ornithological Station, Museum and Institute of Zoology, Polish Academy of Science",
+        "address": [
+          "Nadwiślańska 108"
+        ],
+        "city": "Gdańsk",
+        "province": "Pomorskie",
+        "country": "PL",
+        "postalCode": "80-868",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2024-05-23T22:44:47.041+00:00",
+        "modified": "2024-05-23T22:44:47.041+00:00"
+      },
+      {
+        "key": 5333587,
+        "type": "ORIGINATOR",
+        "primary": false,
+        "userId": [],
+        "firstName": "Aleksandra",
+        "lastName": "Stawska",
+        "position": [
+          "Data Technician"
+        ],
+        "email": [],
+        "phone": [],
+        "homepage": [],
+        "organization": "Polish Ringing Centre, Ornithological Station, Museum and Institute of Zoology, Polish Academy of Science",
+        "address": [
+          "Nadwiślańska 108"
+        ],
+        "city": "Gdańsk",
+        "province": "Pomorskie",
+        "country": "PL",
+        "postalCode": "80-868",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2024-05-23T22:44:47.042+00:00",
+        "modified": "2024-05-23T22:44:47.042+00:00"
+      },
+      {
+        "key": 5333588,
+        "type": "ORIGINATOR",
+        "primary": false,
+        "userId": [],
+        "firstName": "Laura",
+        "lastName": "Trzyńska",
+        "position": [
+          "Data Technician"
+        ],
+        "email": [],
+        "phone": [],
+        "homepage": [],
+        "organization": "Polish Ringing Centre, Ornithological Station, Museum and Institute of Zoology, Polish Academy of Science",
+        "address": [
+          "Nadwiślańska 108"
+        ],
+        "city": "Gdańsk",
+        "province": "Pomorskie",
+        "country": "PL",
+        "postalCode": "80-868",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2024-05-23T22:44:47.044+00:00",
+        "modified": "2024-05-23T22:44:47.044+00:00"
+      },
+      {
+        "key": 5333589,
+        "type": "ORIGINATOR",
+        "primary": false,
+        "userId": [],
+        "firstName": "Anna",
+        "lastName": "Zawadzka",
+        "position": [
+          "Data Technician"
+        ],
+        "email": [],
+        "phone": [],
+        "homepage": [],
+        "organization": "Polish Ringing Centre, Ornithological Station, Museum and Institute of Zoology, Polish Academy of Science",
+        "address": [
+          "Nadwiślańska 108"
+        ],
+        "city": "Gdańsk",
+        "province": "Pomorskie",
+        "country": "PL",
+        "postalCode": "80-868",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2024-05-23T22:44:47.044+00:00",
+        "modified": "2024-05-23T22:44:47.044+00:00"
+      },
+      {
+        "key": 5333590,
+        "type": "METADATA_AUTHOR",
+        "primary": true,
+        "userId": [],
+        "firstName": "Tomasz",
+        "lastName": "Mokwa",
+        "position": [
+          "Head of Polish Ringing Scheme"
+        ],
+        "email": [
+          "tmokwa@miiz.waw.pl"
+        ],
+        "phone": [],
+        "homepage": [
+          "http://www.stornit.gda.pl"
+        ],
+        "organization": "Polish Ringing Centre, Ornithological Station, Museum and Institute of Zoology, Polish Academy of Science",
+        "address": [
+          "Nadwiślańska 108"
+        ],
+        "city": "Gdańsk",
+        "province": "Pomorskie",
+        "country": "PL",
+        "postalCode": "80-868",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2024-05-23T22:44:47.045+00:00",
+        "modified": "2024-05-23T22:44:47.045+00:00"
+      },
+      {
+        "key": 5333591,
+        "type": "EDITOR",
+        "primary": false,
+        "userId": [
+          "https://orcid.org/0000-0003-3259-8273"
+        ],
+        "firstName": "Piotr",
+        "lastName": "Tykarski",
+        "position": [
+          "assistant professor"
+        ],
+        "email": [
+          "p.tykarski@uw.edu.pl"
+        ],
+        "phone": [],
+        "homepage": [],
+        "organization": "Faculty of Biology, University of Warsaw",
+        "address": [
+          "Żwirki i Wigury 101"
+        ],
+        "city": "Warszawa",
+        "province": "Mazowieckie",
+        "country": "PL",
+        "postalCode": "02-089",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2024-05-23T22:44:47.047+00:00",
+        "modified": "2024-05-23T22:44:47.047+00:00"
+      },
+      {
+        "key": 5333592,
+        "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+        "primary": true,
+        "userId": [],
+        "firstName": "Tomasz",
+        "lastName": "Mokwa",
+        "position": [
+          "Head of Polish Ringing Scheme"
+        ],
+        "email": [
+          "tmokwa@miiz.waw.pl"
+        ],
+        "phone": [],
+        "homepage": [
+          "http://www.stornit.gda.pl"
+        ],
+        "organization": "Polish Ringing Centre, Ornithological Station, Museum and Institute of Zoology, Polish Academy of Science",
+        "address": [
+          "Nadwiślańska 108"
+        ],
+        "city": "Gdańsk",
+        "province": "Pomorskie",
+        "country": "PL",
+        "postalCode": "80-868",
+        "createdBy": "crawler.gbif.org",
+        "modifiedBy": "crawler.gbif.org",
+        "created": "2024-05-23T22:44:47.047+00:00",
+        "modified": "2024-05-23T22:44:47.047+00:00"
+      }
+    ],
+    "endpoints": [
+      {
+        "key": 1015732,
+        "type": "DWC_ARCHIVE",
+        "url": "https://ipt.gbif.pl/archive.do?r=imbio-miz-ringing_data",
+        "createdBy": "e147be40-75eb-11d9-b257-b8a03c50a862",
+        "modifiedBy": "e147be40-75eb-11d9-b257-b8a03c50a862",
+        "created": "2024-05-23T22:43:15.971+00:00",
+        "modified": "2024-05-23T22:43:15.971+00:00",
+        "machineTags": []
+      },
+      {
+        "key": 1015731,
+        "type": "EML",
+        "url": "https://ipt.gbif.pl/eml.do?r=imbio-miz-ringing_data",
+        "createdBy": "e147be40-75eb-11d9-b257-b8a03c50a862",
+        "modifiedBy": "e147be40-75eb-11d9-b257-b8a03c50a862",
+        "created": "2024-05-23T22:43:15.920+00:00",
+        "modified": "2024-05-23T22:43:15.920+00:00",
+        "machineTags": []
+      }
+    ],
+    "machineTags": [
+      {
+        "key": 33680499,
+        "namespace": "crawler.gbif.org",
+        "name": "crawl_attempt",
+        "value": "189",
+        "createdBy": "crawler.gbif.org",
+        "created": "2026-11-25T03:35:12.001+00:00"
+      }
+    ],
+    "tags": [],
+    "identifiers": [
+      {
+        "key": 366088,
+        "type": "URL",
+        "identifier": "http://ipt.gbif.pl:8080/resource?r=imbio-miz-ringing_data",
+        "createdBy": "crawler.gbif.org",
+        "created": "2024-05-23T22:44:47.049+00:00",
+        "primary": false
+      },
+      {
+        "key": 335950,
+        "type": "UUID",
+        "identifier": "1066dc76-6416-477a-a953-aec2bcd8de6b",
+        "createdBy": "crawler.gbif.org",
+        "created": "2023-02-10T15:21:31.938+00:00",
+        "primary": false
+      },
+      {
+        "key": 335793,
+        "type": "URL",
+        "identifier": "https://ipt.gbif.pl/resource?r=imbio-miz-ringing_data",
+        "createdBy": "crawler.gbif.org",
+        "created": "2023-02-06T14:49:11.024+00:00",
+        "primary": false
+      }
+    ],
+    "comments": [],
+    "bibliographicCitations": [],
+    "curatorialUnits": [],
+    "taxonomicCoverages": [
+      {
+        "coverages": [
+          {
+            "scientificName": "Aves",
+            "rank": {
+              "verbatim": "class",
+              "interpreted": "CLASS"
+            }
+          }
+        ]
+      }
+    ],
+    "geographicCoverages": [
+      {
+        "description": "worldwide",
+        "boundingBox": {
+          "minLatitude": -90.0,
+          "maxLatitude": 90.0,
+          "minLongitude": -180.0,
+          "maxLongitude": 180.0,
+          "globalCoverage": true
+        }
+      }
+    ],
+    "temporalCoverages": [],
+    "keywordCollections": [
+      {
+        "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml",
+        "keywords": [
+          "Occurrence"
+        ]
+      },
+      {
+        "thesaurus": "GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml",
+        "keywords": [
+          "Observation"
+        ]
+      },
+      {
+        "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml",
+        "keywords": [
+          "Occurrence"
+        ]
+      }
+    ],
+    "project": {
+      "title": "Integration and Mobilization of Data about Biotic Diversity of Eukaryota in Resources of Polish Scientific Institutions (IMBIO)",
+      "identifier": "IMBIO",
+      "contacts": [
+        {
+          "type": "ORIGINATOR",
+          "primary": false,
+          "userId": [
+            "https://orcid.org/0000-0003-3259-8273"
+          ],
+          "firstName": "Piotr",
+          "lastName": "Tykarski",
+          "position": [],
+          "email": [],
+          "phone": [],
+          "homepage": [],
+          "address": []
+        }
+      ],
+      "funding": "Project ID: POPC.02.03.01-00-0081/19. The funding source: the Operational Programme Digital Poland 2014-2020, category: 2.3.1 Digital access to public sector information from administrative sources and scientific resources (type II: Digital access to scientific resources).",
+      "awards": [],
+      "relatedProjects": [],
+      "abstract": "The dataset resulted from the digitization project IMBIO, supported by the Operational Programme Digital Poland in 2020-2023. The IMBIO project is the most extensive Polish enterprise of natural data digitization, with respect to its range, complexity and volume of the processed content. There is 18 participant institutions with the University of Warsaw as a leader. The project delivered 9.5 million of occurrence records, c.a. 2 million of which are based on specimens deposited in collections, and the remaining data derived from other types of scientific sources: card files, legacy materials and bibliography, publicly unavailable older databases. Integration of these resources has made them accessible and searchable. The access platform is the new version of the Biodiversity Map portal (BioMap, https://portal.biomap.pl), while externally the resources are published via the Global Biodiversity Information Facility (GBIF)."
+    },
+    "countryCoverage": [],
+    "collections": [],
+    "dataDescriptions": [],
+    "dataLanguage": "eng",
+    "pubDate": "2024-05-23T00:00:00.000+00:00",
+    "maintenanceUpdateFrequency": "UNKOWN",
+    "maintenanceDescription": "",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "dwca": {
+      "coreType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+      "extensions": [],
+      "modified": "2026-03-03T02:50:04.621+00:00"
+    },
+    "approximateCounts": {
+      "occurrenceCount": 1629608
+    }
+  }
+}

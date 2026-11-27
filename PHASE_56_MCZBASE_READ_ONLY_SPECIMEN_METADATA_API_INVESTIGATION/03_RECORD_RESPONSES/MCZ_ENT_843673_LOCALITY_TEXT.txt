@@ -1,0 +1,25 @@
+Continent:
+Asia
+Country:
+Lebanon
+State/Province:
+Beirut
+dwc:highergeographyID:
+http://vocab.getty.edu/tgn/1001148
+Specimens with same Higher Geography
+Specimens from the same Locality
+Specimens from the same Collecting Event
+Specific Locality:
+American University Campus
+Verbatim Locality:
+Amer. Univ. Campus. Beirut III.1.53 229.c; Lebanon --- K. Christiansen leg. 1952
+Collecting Source:
+wild caught
+Collected On:
+1953-03-01
+Verbatim Date:
+III.1.53
+Verbatim Collectors:
+K. Christiansen
+Collector:
+Keith Christianson

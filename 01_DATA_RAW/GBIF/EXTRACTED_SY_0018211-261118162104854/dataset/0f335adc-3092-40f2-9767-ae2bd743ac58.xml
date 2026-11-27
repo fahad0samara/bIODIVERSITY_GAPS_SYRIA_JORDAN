@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="0f335adc-3092-40f2-9767-ae2bd743ac58"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/mxgsvs</alternateIdentifier>
+        <alternateIdentifier>311253</alternateIdentifier>
+        <alternateIdentifier>6607E753652CFF81FF90FFFFFFCB5423</alternateIdentifier>
+        <title>5062</title>
+        <creator>
+            <individualName>
+                <givenName>Helen</givenName>
+                <surName>Alipanah</surName>
+            </individualName>
+            <electronicMailAddress>alipanah@iripp.ac.ir &amp; halipanah@gmail.com</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-3717-6304</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Roman</givenName>
+                <surName>Yakovlev</surName>
+            </individualName>
+            <userId directory="https://orcid.org/">0000-0001-9512-8709</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Hossein</givenName>
+                <surName>Falsafi</surName>
+            </individualName>
+            <userId directory="https://orcid.org/">0000-0002-9349-3718</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Thomas</givenName>
+                <surName>Witt</surName>
+            </individualName>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Aidas</givenName>
+                <surName>Saldaitis</surName>
+            </individualName>
+            <userId directory="https://orcid.org/">0000-0003-0999-3996</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>plazi</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Magnolia Press</organizationName>
+            <address>
+                <deliveryPoint>St. Lukes 1346</deliveryPoint>
+                <city>Auckland</city>
+                <country>NEW_ZEALAND</country>
+            </address>
+            <electronicMailAddress>magnolia@mapress.com</electronicMailAddress>
+            <onlineUrl>https://www.mapress.com/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2021-11-08
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Alipanah, Helen, Yakovlev, Roman, Falsafi, Hossein, Witt, Thomas, Saldaitis, Aidas (2021): 5062. Zootaxa 5062 (1): 1-100, DOI: 10.11646/zootaxa.5062.1.1, URL: http://dx.doi.org/10.11646/zootaxa.5062.1.1</para><para>Abstract</para><para>A taxonomic revision of the Iranian species of the family Cossidae is conducted. Sixthy-nine species and 16 subspecies in 26 genera and five subfamilies, namely Catoptinae, Mehariinae, Stygiinae, Cossinae and Zeuzerinae, are identified. Meharia baluchestana Alipanah &amp; Yakovlev, sp. n. and Cossulus kopetdaghensis Yakovlev &amp; Alipanah, sp. n. are described. Dyspessa elbursensis derbenti Daniel, 1964 is raised to the species level, Dyspessa derbenti Daniel, 1964, stat. n.; Dieida ledereri (Staudinger, 1817) is considered as the senior synonym of D. persa Strand in Stichel, 1911, syn. n.; Cossus coccus araraticus Teich, 1896 is considered as a senior synonym of C. c. armeniaca Rothschild, 1912, syn. n.; C c. kossai Wiltshire, 1957 as a senior synonym of C. c. omrana Wiltshire, 1957, syn. n.; and Deserticossus arenicola iranica (Austaut, 1897), syn. n. and D. arenicola transcaucasicus (Zukowsky, 1936), syn. n. are newly synonymized with D. arenicola arenicola (Staudinger, 1879). Additionally, the genus Mormogystia Schoorl, 1990, and 15 species, namely Dyspessa alpherakyi (Christoph in Romanoff, 1885), D. artemis Yakovlev, 2008, D. blonda Yakovlev, 2008, D. stroehlei Yakovlev, 2008, D. tsvetaevi Yakovlev, 2008, Barchaniella inspersa (Christoph, 1887), B. sacara (Grum-Grshimailo, 1902), Cossulus intractatus (Staudinger, 1887), C. mollis (Christoph, 1887), C. stertzi (Püngeler, 1899), Deserticossus campicola (Eversmann, 1854), Kotchevnik durelli Yakovlev, 2004, Mormogystia reibellii (Oberthür, 1876), Eremocossus erebuni Yakovlev, 2008 and Phragmataecia turkmenbashi Yakovlev, 2008 are newly reported for the fauna of Iran. Moreover, the hitherto unknown female of Kotchevnik durelli is described. Additional data of the species previously reported from Iran is provided and the collecting data maps of the entire studied species are presented.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>new species</keyword>
+            <keyword>new synonymy</keyword>
+            <keyword>Iran</keyword>
+            <keyword>new record</keyword>
+            <keyword>new combination</keyword>
+            <keyword>new status</keyword>
+            <keyword>Cossidae</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/6607E753652CFF81FF90FFFFFFCB5423</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/6607E753652CFF81FF90FFFFFFCB5423.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:33Z</dateStamp>
+                <citation>Alipanah H, Yakovlev R, Falsafi H, Witt T, Saldaitis A, plazi (2021). 5062. Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.15468/mxgsvs accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

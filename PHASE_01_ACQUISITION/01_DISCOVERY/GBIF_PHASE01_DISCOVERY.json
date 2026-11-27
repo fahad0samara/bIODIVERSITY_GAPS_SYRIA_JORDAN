@@ -1,0 +1,1815 @@
+{
+  "project": "Biodiversity Observation Coverage and Spatial Monitoring Gaps in Syria and Jordan",
+  "phase": "01 acquisition discovery; no occurrence records downloaded",
+  "retrieved_utc": "2026-11-26T05:03:29.441875+00:00",
+  "api": "https://api.gbif.org/v1/occurrence/search",
+  "method": "Count-only occurrence search and one-facet-at-a-time summaries; no pagination or bulk extraction.",
+  "countries": {
+    "SY": {
+      "country_code": "SY",
+      "country_name": "Syria",
+      "all_records": {
+        "count": 171706,
+        "status": "OK"
+      },
+      "with_coordinates": {
+        "count": 98792,
+        "status": "OK"
+      },
+      "coordinates_no_gbif_geospatial_issue": {
+        "count": 97655,
+        "status": "OK"
+      },
+      "coordinate_facets": {
+        "kingdom": {
+          "count": 98792,
+          "values": [],
+          "status": "OK"
+        },
+        "basisOfRecord": {
+          "count": 98792,
+          "values": [
+            {
+              "name": "HUMAN_OBSERVATION",
+              "count": 40252
+            },
+            {
+              "name": "OCCURRENCE",
+              "count": 29666
+            },
+            {
+              "name": "PRESERVED_SPECIMEN",
+              "count": 13474
+            },
+            {
+              "name": "MATERIAL_SAMPLE",
+              "count": 6343
+            },
+            {
+              "name": "LIVING_SPECIMEN",
+              "count": 4801
+            },
+            {
+              "name": "MACHINE_OBSERVATION",
+              "count": 3591
+            },
+            {
+              "name": "MATERIAL_CITATION",
+              "count": 592
+            },
+            {
+              "name": "FOSSIL_SPECIMEN",
+              "count": 73
+            }
+          ],
+          "status": "OK"
+        },
+        "license": {
+          "count": 98792,
+          "values": [
+            {
+              "name": "CC_BY_4_0",
+              "count": 54503
+            },
+            {
+              "name": "CC_BY_NC_4_0",
+              "count": 35730
+            },
+            {
+              "name": "CC0_1_0",
+              "count": 8559
+            }
+          ],
+          "status": "OK"
+        },
+        "year": {
+          "count": 98792,
+          "values": [
+            {
+              "name": "2026",
+              "count": 8883
+            },
+            {
+              "name": "2019",
+              "count": 6576
+            },
+            {
+              "name": "2023",
+              "count": 4123
+            },
+            {
+              "name": "1986",
+              "count": 3402
+            },
+            {
+              "name": "1984",
+              "count": 2381
+            },
+            {
+              "name": "2022",
+              "count": 2257
+            },
+            {
+              "name": "1980",
+              "count": 2204
+            },
+            {
+              "name": "2010",
+              "count": 2132
+            },
+            {
+              "name": "2008",
+              "count": 1885
+            },
+            {
+              "name": "2006",
+              "count": 1815
+            },
+            {
+              "name": "2024",
+              "count": 1769
+            },
+            {
+              "name": "2020",
+              "count": 1740
+            },
+            {
+              "name": "2025",
+              "count": 1670
+            },
+            {
+              "name": "2021",
+              "count": 1626
+            },
+            {
+              "name": "1985",
+              "count": 1569
+            },
+            {
+              "name": "2009",
+              "count": 1323
+            },
+            {
+              "name": "2004",
+              "count": 1297
+            },
+            {
+              "name": "1999",
+              "count": 1289
+            },
+            {
+              "name": "2007",
+              "count": 1120
+            },
+            {
+              "name": "1987",
+              "count": 1089
+            },
+            {
+              "name": "1988",
+              "count": 1029
+            },
+            {
+              "name": "1977",
+              "count": 605
+            },
+            {
+              "name": "2002",
+              "count": 589
+            },
+            {
+              "name": "1983",
+              "count": 576
+            },
+            {
+              "name": "1934",
+              "count": 575
+            },
+            {
+              "name": "2018",
+              "count": 558
+            },
+            {
+              "name": "2003",
+              "count": 556
+            },
+            {
+              "name": "1932",
+              "count": 515
+            },
+            {
+              "name": "1933",
+              "count": 483
+            },
+            {
+              "name": "1979",
+              "count": 476
+            },
+            {
+              "name": "2016",
+              "count": 460
+            },
+            {
+              "name": "1993",
+              "count": 455
+            },
+            {
+              "name": "2017",
+              "count": 448
+            },
+            {
+              "name": "1978",
+              "count": 421
+            },
+            {
+              "name": "1998",
+              "count": 419
+            },
+            {
+              "name": "1938",
+              "count": 409
+            },
+            {
+              "name": "1937",
+              "count": 380
+            },
+            {
+              "name": "1995",
+              "count": 365
+            },
+            {
+              "name": "1996",
+              "count": 361
+            },
+            {
+              "name": "1994",
+              "count": 357
+            },
+            {
+              "name": "1989",
+              "count": 347
+            },
+            {
+              "name": "1992",
+              "count": 323
+            },
+            {
+              "name": "2001",
+              "count": 313
+            },
+            {
+              "name": "1982",
+              "count": 311
+            },
+            {
+              "name": "1939",
+              "count": 281
+            },
+            {
+              "name": "2014",
+              "count": 269
+            },
+            {
+              "name": "2015",
+              "count": 264
+            },
+            {
+              "name": "2013",
+              "count": 231
+            },
+            {
+              "name": "1936",
+              "count": 222
+            },
+            {
+              "name": "1931",
+              "count": 220
+            },
+            {
+              "name": "1997",
+              "count": 214
+            },
+            {
+              "name": "2000",
+              "count": 188
+            },
+            {
+              "name": "1942",
+              "count": 182
+            },
+            {
+              "name": "2011",
+              "count": 179
+            },
+            {
+              "name": "1991",
+              "count": 152
+            },
+            {
+              "name": "2012",
+              "count": 143
+            },
+            {
+              "name": "1972",
+              "count": 133
+            },
+            {
+              "name": "1955",
+              "count": 131
+            },
+            {
+              "name": "1855",
+              "count": 122
+            },
+            {
+              "name": "1990",
+              "count": 120
+            },
+            {
+              "name": "1935",
+              "count": 110
+            },
+            {
+              "name": "1981",
+              "count": 106
+            },
+            {
+              "name": "1927",
+              "count": 99
+            },
+            {
+              "name": "1841",
+              "count": 94
+            },
+            {
+              "name": "1943",
+              "count": 92
+            },
+            {
+              "name": "1949",
+              "count": 92
+            },
+            {
+              "name": "1926",
+              "count": 79
+            },
+            {
+              "name": "1928",
+              "count": 76
+            },
+            {
+              "name": "1945",
+              "count": 71
+            },
+            {
+              "name": "2005",
+              "count": 64
+            },
+            {
+              "name": "1929",
+              "count": 63
+            },
+            {
+              "name": "1953",
+              "count": 62
+            },
+            {
+              "name": "1950",
+              "count": 58
+            },
+            {
+              "name": "1961",
+              "count": 55
+            },
+            {
+              "name": "1948",
+              "count": 51
+            },
+            {
+              "name": "1910",
+              "count": 50
+            },
+            {
+              "name": "1930",
+              "count": 50
+            },
+            {
+              "name": "1951",
+              "count": 50
+            },
+            {
+              "name": "1944",
+              "count": 44
+            },
+            {
+              "name": "1976",
+              "count": 44
+            },
+            {
+              "name": "1975",
+              "count": 40
+            },
+            {
+              "name": "1914",
+              "count": 38
+            },
+            {
+              "name": "1865",
+              "count": 37
+            },
+            {
+              "name": "1908",
+              "count": 35
+            },
+            {
+              "name": "1940",
+              "count": 33
+            },
+            {
+              "name": "1952",
+              "count": 33
+            },
+            {
+              "name": "1856",
+              "count": 32
+            },
+            {
+              "name": "1971",
+              "count": 32
+            },
+            {
+              "name": "1885",
+              "count": 31
+            },
+            {
+              "name": "1973",
+              "count": 31
+            },
+            {
+              "name": "1846",
+              "count": 28
+            },
+            {
+              "name": "1884",
+              "count": 28
+            },
+            {
+              "name": "1966",
+              "count": 27
+            },
+            {
+              "name": "1965",
+              "count": 25
+            },
+            {
+              "name": "1968",
+              "count": 25
+            },
+            {
+              "name": "1895",
+              "count": 24
+            },
+            {
+              "name": "1857",
+              "count": 23
+            },
+            {
+              "name": "1882",
+              "count": 21
+            },
+            {
+              "name": "1888",
+              "count": 20
+            },
+            {
+              "name": "1890",
+              "count": 20
+            }
+          ],
+          "status": "OK"
+        },
+        "datasetKey": {
+          "count": 98792,
+          "values": [
+            {
+              "name": "07044577-bd82-4089-9f3a-f4a9d2170b2e",
+              "count": 14674
+            },
+            {
+              "name": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+              "count": 13033
+            },
+            {
+              "name": "85818aea-f762-11e1-a439-00145eb45e9a",
+              "count": 9804
+            },
+            {
+              "name": "863c1269-5f38-4862-a161-ea3a50654d4f",
+              "count": 7611
+            },
+            {
+              "name": "4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+              "count": 6730
+            },
+            {
+              "name": "9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10",
+              "count": 5793
+            },
+            {
+              "name": "43411a7a-1503-4391-9791-e33801752053",
+              "count": 4634
+            },
+            {
+              "name": "33795d9d-3f94-4b0e-a2f6-d3a03cfce7aa",
+              "count": 4533
+            },
+            {
+              "name": "96867b98-f762-11e1-a439-00145eb45e9a",
+              "count": 4363
+            },
+            {
+              "name": "b5cdf794-8fa4-4a85-8b26-755d087bf531",
+              "count": 4295
+            },
+            {
+              "name": "6c8d87be-829d-4364-b2bc-578258761cc2",
+              "count": 3523
+            },
+            {
+              "name": "712dba38-74cc-4704-87c0-63d1bf8484bc",
+              "count": 2377
+            },
+            {
+              "name": "17298ce5-235a-4da7-ae6f-bd6cd26282ab",
+              "count": 1353
+            },
+            {
+              "name": "9c0c7f86-142f-43e0-9162-3d1284cef41e",
+              "count": 1317
+            },
+            {
+              "name": "882161ab-5a7a-4206-b757-3f3383f4f363",
+              "count": 1070
+            },
+            {
+              "name": "85714c48-f762-11e1-a439-00145eb45e9a",
+              "count": 1065
+            },
+            {
+              "name": "96582dc4-f762-11e1-a439-00145eb45e9a",
+              "count": 810
+            },
+            {
+              "name": "85802736-f762-11e1-a439-00145eb45e9a",
+              "count": 775
+            },
+            {
+              "name": "8a863029-f435-446a-821e-275f4f641165",
+              "count": 540
+            },
+            {
+              "name": "040c5662-da76-4782-a48e-cdea1892d14c",
+              "count": 462
+            },
+            {
+              "name": "85739778-f762-11e1-a439-00145eb45e9a",
+              "count": 447
+            },
+            {
+              "name": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+              "count": 432
+            },
+            {
+              "name": "9c76ffd1-36b0-47ab-baf9-d4ec14202872",
+              "count": 399
+            },
+            {
+              "name": "fb9863f4-68cf-4e90-bc4d-2b15bdebf889",
+              "count": 399
+            },
+            {
+              "name": "5f20e856-9c2d-424f-b2c7-7092c1d6908f",
+              "count": 390
+            },
+            {
+              "name": "14d5676a-2c54-4f94-9023-1e8dcd822aa0",
+              "count": 385
+            },
+            {
+              "name": "4abd984b-122c-44a0-8c92-b37e2f5299b1",
+              "count": 351
+            },
+            {
+              "name": "7e380070-f762-11e1-a439-00145eb45e9a",
+              "count": 335
+            },
+            {
+              "name": "b6834d2b-77de-49ac-9b23-c93ebf54e245",
+              "count": 305
+            },
+            {
+              "name": "bb5b30b4-827e-4d5e-a86a-825d65cb6583",
+              "count": 298
+            },
+            {
+              "name": "9f113fae-1666-4bdc-99af-4d0c94beb936",
+              "count": 272
+            },
+            {
+              "name": "865df020-f762-11e1-a439-00145eb45e9a",
+              "count": 246
+            },
+            {
+              "name": "b2390da7-9704-4215-b038-3727df6e7fee",
+              "count": 245
+            },
+            {
+              "name": "cd6e21c8-9e8a-493a-8a76-fbf7862069e5",
+              "count": 226
+            },
+            {
+              "name": "63e9e22d-a649-4087-b39e-acb1651af077",
+              "count": 219
+            },
+            {
+              "name": "32faf458-6a50-4926-ae57-33a3d76c1bfb",
+              "count": 214
+            },
+            {
+              "name": "d8cd16ba-bb74-4420-821e-083f2bac17c2",
+              "count": 184
+            },
+            {
+              "name": "7a3679ef-5582-4aaa-81f0-8c2545cafc81",
+              "count": 172
+            },
+            {
+              "name": "d446193a-7bbd-4c76-b90a-2546fcafa85c",
+              "count": 165
+            },
+            {
+              "name": "6ac3f774-d9fb-4796-b3e9-92bf6c81c084",
+              "count": 152
+            },
+            {
+              "name": "4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+              "count": 147
+            },
+            {
+              "name": "85796928-f762-11e1-a439-00145eb45e9a",
+              "count": 145
+            },
+            {
+              "name": "7b904404-f762-11e1-a439-00145eb45e9a",
+              "count": 140
+            },
+            {
+              "name": "eff7d030-3013-43da-b686-6bafdd228131",
+              "count": 119
+            },
+            {
+              "name": "902c8fe7-8f38-45b0-854e-c324fed36303",
+              "count": 111
+            },
+            {
+              "name": "86b50d88-f762-11e1-a439-00145eb45e9a",
+              "count": 105
+            },
+            {
+              "name": "1bec5de3-758c-4ed2-ab13-1597601ad07a",
+              "count": 101
+            },
+            {
+              "name": "1e81eb56-22e3-482f-85ce-70ae9573724a",
+              "count": 100
+            },
+            {
+              "name": "6ff8b3b0-ef0f-4f79-a310-5a5615c6aa0b",
+              "count": 99
+            },
+            {
+              "name": "857bce66-f762-11e1-a439-00145eb45e9a",
+              "count": 98
+            },
+            {
+              "name": "84b18cce-083a-4464-bee8-25b2083a17cd",
+              "count": 97
+            },
+            {
+              "name": "8138eb72-f762-11e1-a439-00145eb45e9a",
+              "count": 89
+            },
+            {
+              "name": "f534f8bf-b84c-4412-bfee-536c000528c6",
+              "count": 89
+            },
+            {
+              "name": "8ce8e762-1ebd-4b8c-9b4b-3810e6b19b68",
+              "count": 78
+            },
+            {
+              "name": "aab0cf80-0c64-11dd-84d1-b8a03c50a862",
+              "count": 74
+            },
+            {
+              "name": "292a71df-588b-48fa-9ab5-29ae868ba88c",
+              "count": 71
+            },
+            {
+              "name": "2ea221ef-6fa8-4bac-b23e-be2a2e7feb7d",
+              "count": 71
+            },
+            {
+              "name": "7bd65a7a-f762-11e1-a439-00145eb45e9a",
+              "count": 66
+            },
+            {
+              "name": "9661bc40-f762-11e1-a439-00145eb45e9a",
+              "count": 63
+            },
+            {
+              "name": "b8c97ae9-e444-48d8-8705-198d8c1e6fdd",
+              "count": 63
+            },
+            {
+              "name": "86e45c6f-6d8e-432e-803b-9251202d4239",
+              "count": 62
+            },
+            {
+              "name": "9368f520-0e2d-11de-b8e6-b8a03c50a862",
+              "count": 61
+            },
+            {
+              "name": "9668b676-f762-11e1-a439-00145eb45e9a",
+              "count": 60
+            },
+            {
+              "name": "8581f44d-7373-4138-9a3f-7d7508047419",
+              "count": 57
+            },
+            {
+              "name": "b740eaa0-0679-41dc-acb7-990d562dfa37",
+              "count": 56
+            },
+            {
+              "name": "500935fc-fd0d-4cd1-b994-390f35fddadb",
+              "count": 53
+            },
+            {
+              "name": "de5a61e2-ef59-450d-be70-fcb241a2d567",
+              "count": 52
+            },
+            {
+              "name": "7d8ed137-1d30-42f1-8b78-12a4957e4690",
+              "count": 51
+            },
+            {
+              "name": "821cc27a-e3bb-4bc5-ac34-89ada245069d",
+              "count": 50
+            },
+            {
+              "name": "4ed1f109-0bf2-45c1-94ee-88078dc512dd",
+              "count": 48
+            },
+            {
+              "name": "042b1820-ae36-4663-9930-307a10afa042",
+              "count": 47
+            },
+            {
+              "name": "854bc2fc-f762-11e1-a439-00145eb45e9a",
+              "count": 47
+            },
+            {
+              "name": "15f819bd-6612-4447-854b-14d12ee1022d",
+              "count": 45
+            },
+            {
+              "name": "ed820bdb-4345-4143-a280-4fbffaacd31d",
+              "count": 43
+            },
+            {
+              "name": "add0eb9b-5d2c-40c3-a0c6-d4a9a0105312",
+              "count": 42
+            },
+            {
+              "name": "393b8c26-e4e0-4dd0-a218-93fc074ebf4e",
+              "count": 37
+            },
+            {
+              "name": "a5effd4e-8a15-48fe-9e66-d8f46ff4694e",
+              "count": 37
+            },
+            {
+              "name": "ae24fb7b-af3c-478c-a1ed-2215a90793cc",
+              "count": 37
+            },
+            {
+              "name": "bf2a4bf0-5f31-11de-b67e-b8a03c50a862",
+              "count": 37
+            },
+            {
+              "name": "13b70480-bd69-11dd-b15f-b8a03c50a862",
+              "count": 36
+            },
+            {
+              "name": "7f5260c2-f762-11e1-a439-00145eb45e9a",
+              "count": 35
+            },
+            {
+              "name": "d740f242-6c26-4229-9a8f-b63bfab63dc6",
+              "count": 32
+            },
+            {
+              "name": "f58922e2-93ed-4703-ba22-12a0674d1b54",
+              "count": 30
+            },
+            {
+              "name": "f875121b-07ae-4b44-a928-9fb793874d54",
+              "count": 30
+            },
+            {
+              "name": "7931dcab-94f1-46ce-8092-56e4335423de",
+              "count": 29
+            },
+            {
+              "name": "5fe177dc-3607-4875-83c6-7e6f3404bbef",
+              "count": 28
+            },
+            {
+              "name": "a307e4d7-1de2-4adc-95d5-a0a8d5f57236",
+              "count": 27
+            },
+            {
+              "name": "e1539f14-f749-4f73-8c18-3355277f94f4",
+              "count": 27
+            },
+            {
+              "name": "52e0fe59-6da4-4707-ab31-c8873f415dc9",
+              "count": 25
+            },
+            {
+              "name": "1c5c3e48-7fc0-4d4f-96e6-c4df2c747f34",
+              "count": 24
+            },
+            {
+              "name": "962f59bc-f762-11e1-a439-00145eb45e9a",
+              "count": 24
+            },
+            {
+              "name": "9cd0014c-b7b1-4ed1-bef7-0225acfa4ef2",
+              "count": 24
+            },
+            {
+              "name": "a9c0892e-0991-4c73-826d-8629cd71d95a",
+              "count": 23
+            },
+            {
+              "name": "ab1de8e9-8a18-4ffe-b2c6-e13ffbec3e7e",
+              "count": 23
+            },
+            {
+              "name": "074c9a1c-367d-43de-befe-aee91d3227de",
+              "count": 22
+            },
+            {
+              "name": "2a3d5f9f-9362-4fce-bd11-d2f9146ba35d",
+              "count": 22
+            },
+            {
+              "name": "98db0c34-403c-448d-9ac7-e8546abd6e63",
+              "count": 22
+            },
+            {
+              "name": "064508e2-255e-4d82-9f13-05d73476cc03",
+              "count": 21
+            },
+            {
+              "name": "0daed095-478a-4af6-abf5-18acb790fbb2",
+              "count": 20
+            },
+            {
+              "name": "3a3c40ec-fb9b-4de3-aa32-4c8a2e101d16",
+              "count": 20
+            }
+          ],
+          "status": "OK"
+        }
+      }
+    },
+    "JO": {
+      "country_code": "JO",
+      "country_name": "Jordan",
+      "all_records": {
+        "count": 226610,
+        "status": "OK"
+      },
+      "with_coordinates": {
+        "count": 193440,
+        "status": "OK"
+      },
+      "coordinates_no_gbif_geospatial_issue": {
+        "count": 192180,
+        "status": "OK"
+      },
+      "coordinate_facets": {
+        "kingdom": {
+          "count": 193440,
+          "values": [],
+          "status": "OK"
+        },
+        "basisOfRecord": {
+          "count": 193440,
+          "values": [
+            {
+              "name": "HUMAN_OBSERVATION",
+              "count": 165344
+            },
+            {
+              "name": "OCCURRENCE",
+              "count": 10631
+            },
+            {
+              "name": "PRESERVED_SPECIMEN",
+              "count": 8974
+            },
+            {
+              "name": "MACHINE_OBSERVATION",
+              "count": 4843
+            },
+            {
+              "name": "MATERIAL_SAMPLE",
+              "count": 1412
+            },
+            {
+              "name": "MATERIAL_CITATION",
+              "count": 1352
+            },
+            {
+              "name": "LIVING_SPECIMEN",
+              "count": 735
+            },
+            {
+              "name": "FOSSIL_SPECIMEN",
+              "count": 149
+            }
+          ],
+          "status": "OK"
+        },
+        "license": {
+          "count": 193440,
+          "values": [
+            {
+              "name": "CC_BY_4_0",
+              "count": 151635
+            },
+            {
+              "name": "CC_BY_NC_4_0",
+              "count": 37933
+            },
+            {
+              "name": "CC0_1_0",
+              "count": 3872
+            }
+          ],
+          "status": "OK"
+        },
+        "year": {
+          "count": 193440,
+          "values": [
+            {
+              "name": "2023",
+              "count": 25940
+            },
+            {
+              "name": "2025",
+              "count": 25255
+            },
+            {
+              "name": "2024",
+              "count": 18956
+            },
+            {
+              "name": "2022",
+              "count": 17320
+            },
+            {
+              "name": "2019",
+              "count": 11918
+            },
+            {
+              "name": "2021",
+              "count": 10380
+            },
+            {
+              "name": "1980",
+              "count": 10170
+            },
+            {
+              "name": "2018",
+              "count": 7476
+            },
+            {
+              "name": "2020",
+              "count": 6526
+            },
+            {
+              "name": "2026",
+              "count": 5483
+            },
+            {
+              "name": "2011",
+              "count": 3608
+            },
+            {
+              "name": "2017",
+              "count": 3292
+            },
+            {
+              "name": "2010",
+              "count": 2839
+            },
+            {
+              "name": "2013",
+              "count": 2704
+            },
+            {
+              "name": "2016",
+              "count": 2448
+            },
+            {
+              "name": "2014",
+              "count": 2414
+            },
+            {
+              "name": "2012",
+              "count": 1664
+            },
+            {
+              "name": "2015",
+              "count": 1372
+            },
+            {
+              "name": "2009",
+              "count": 1338
+            },
+            {
+              "name": "1988",
+              "count": 1304
+            },
+            {
+              "name": "2002",
+              "count": 1216
+            },
+            {
+              "name": "1990",
+              "count": 1121
+            },
+            {
+              "name": "2006",
+              "count": 1054
+            },
+            {
+              "name": "2008",
+              "count": 1039
+            },
+            {
+              "name": "1998",
+              "count": 1038
+            },
+            {
+              "name": "1989",
+              "count": 1029
+            },
+            {
+              "name": "2001",
+              "count": 971
+            },
+            {
+              "name": "2005",
+              "count": 950
+            },
+            {
+              "name": "2000",
+              "count": 891
+            },
+            {
+              "name": "1996",
+              "count": 878
+            },
+            {
+              "name": "2007",
+              "count": 872
+            },
+            {
+              "name": "2003",
+              "count": 798
+            },
+            {
+              "name": "1985",
+              "count": 760
+            },
+            {
+              "name": "2004",
+              "count": 724
+            },
+            {
+              "name": "1992",
+              "count": 553
+            },
+            {
+              "name": "1995",
+              "count": 531
+            },
+            {
+              "name": "1963",
+              "count": 470
+            },
+            {
+              "name": "1914",
+              "count": 423
+            },
+            {
+              "name": "1977",
+              "count": 419
+            },
+            {
+              "name": "1981",
+              "count": 417
+            },
+            {
+              "name": "1983",
+              "count": 409
+            },
+            {
+              "name": "1986",
+              "count": 345
+            },
+            {
+              "name": "1993",
+              "count": 336
+            },
+            {
+              "name": "1994",
+              "count": 305
+            },
+            {
+              "name": "1979",
+              "count": 294
+            },
+            {
+              "name": "1997",
+              "count": 293
+            },
+            {
+              "name": "1984",
+              "count": 243
+            },
+            {
+              "name": "1999",
+              "count": 234
+            },
+            {
+              "name": "1991",
+              "count": 224
+            },
+            {
+              "name": "1987",
+              "count": 195
+            },
+            {
+              "name": "1972",
+              "count": 142
+            },
+            {
+              "name": "1945",
+              "count": 138
+            },
+            {
+              "name": "1978",
+              "count": 107
+            },
+            {
+              "name": "1968",
+              "count": 85
+            },
+            {
+              "name": "1969",
+              "count": 85
+            },
+            {
+              "name": "1958",
+              "count": 82
+            },
+            {
+              "name": "1959",
+              "count": 79
+            },
+            {
+              "name": "1965",
+              "count": 72
+            },
+            {
+              "name": "1964",
+              "count": 71
+            },
+            {
+              "name": "1911",
+              "count": 67
+            },
+            {
+              "name": "1976",
+              "count": 61
+            },
+            {
+              "name": "1956",
+              "count": 59
+            },
+            {
+              "name": "1975",
+              "count": 51
+            },
+            {
+              "name": "1953",
+              "count": 39
+            },
+            {
+              "name": "1937",
+              "count": 38
+            },
+            {
+              "name": "1967",
+              "count": 34
+            },
+            {
+              "name": "1936",
+              "count": 31
+            },
+            {
+              "name": "1966",
+              "count": 31
+            },
+            {
+              "name": "1974",
+              "count": 31
+            },
+            {
+              "name": "1935",
+              "count": 30
+            },
+            {
+              "name": "1926",
+              "count": 27
+            },
+            {
+              "name": "1940",
+              "count": 27
+            },
+            {
+              "name": "1982",
+              "count": 24
+            },
+            {
+              "name": "1933",
+              "count": 23
+            },
+            {
+              "name": "1930",
+              "count": 22
+            },
+            {
+              "name": "1927",
+              "count": 21
+            },
+            {
+              "name": "1957",
+              "count": 21
+            },
+            {
+              "name": "1942",
+              "count": 17
+            },
+            {
+              "name": "1973",
+              "count": 17
+            },
+            {
+              "name": "1934",
+              "count": 16
+            },
+            {
+              "name": "1922",
+              "count": 15
+            },
+            {
+              "name": "1946",
+              "count": 15
+            },
+            {
+              "name": "1938",
+              "count": 13
+            },
+            {
+              "name": "1923",
+              "count": 12
+            },
+            {
+              "name": "1943",
+              "count": 12
+            },
+            {
+              "name": "1932",
+              "count": 11
+            },
+            {
+              "name": "1955",
+              "count": 11
+            },
+            {
+              "name": "1900",
+              "count": 9
+            },
+            {
+              "name": "1912",
+              "count": 9
+            },
+            {
+              "name": "1952",
+              "count": 9
+            },
+            {
+              "name": "1962",
+              "count": 9
+            },
+            {
+              "name": "1835",
+              "count": 7
+            },
+            {
+              "name": "1902",
+              "count": 7
+            },
+            {
+              "name": "1908",
+              "count": 7
+            },
+            {
+              "name": "1909",
+              "count": 7
+            },
+            {
+              "name": "1918",
+              "count": 7
+            },
+            {
+              "name": "1941",
+              "count": 7
+            },
+            {
+              "name": "1947",
+              "count": 7
+            },
+            {
+              "name": "1954",
+              "count": 6
+            },
+            {
+              "name": "1915",
+              "count": 5
+            }
+          ],
+          "status": "OK"
+        },
+        "datasetKey": {
+          "count": 193440,
+          "values": [
+            {
+              "name": "4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
+              "count": 122042
+            },
+            {
+              "name": "6c8d87be-829d-4364-b2bc-578258761cc2",
+              "count": 15310
+            },
+            {
+              "name": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+              "count": 12186
+            },
+            {
+              "name": "8a863029-f435-446a-821e-275f4f641165",
+              "count": 6051
+            },
+            {
+              "name": "07044577-bd82-4089-9f3a-f4a9d2170b2e",
+              "count": 5134
+            },
+            {
+              "name": "712dba38-74cc-4704-87c0-63d1bf8484bc",
+              "count": 4268
+            },
+            {
+              "name": "43411a7a-1503-4391-9791-e33801752053",
+              "count": 3972
+            },
+            {
+              "name": "85818aea-f762-11e1-a439-00145eb45e9a",
+              "count": 3855
+            },
+            {
+              "name": "7f5260c2-f762-11e1-a439-00145eb45e9a",
+              "count": 1654
+            },
+            {
+              "name": "6ff8b3b0-ef0f-4f79-a310-5a5615c6aa0b",
+              "count": 1355
+            },
+            {
+              "name": "bb5b30b4-827e-4d5e-a86a-825d65cb6583",
+              "count": 1176
+            },
+            {
+              "name": "96867b98-f762-11e1-a439-00145eb45e9a",
+              "count": 1129
+            },
+            {
+              "name": "cd6e21c8-9e8a-493a-8a76-fbf7862069e5",
+              "count": 1062
+            },
+            {
+              "name": "040c5662-da76-4782-a48e-cdea1892d14c",
+              "count": 986
+            },
+            {
+              "name": "17298ce5-235a-4da7-ae6f-bd6cd26282ab",
+              "count": 928
+            },
+            {
+              "name": "6ac3f774-d9fb-4796-b3e9-92bf6c81c084",
+              "count": 923
+            },
+            {
+              "name": "fb9863f4-68cf-4e90-bc4d-2b15bdebf889",
+              "count": 919
+            },
+            {
+              "name": "96582dc4-f762-11e1-a439-00145eb45e9a",
+              "count": 742
+            },
+            {
+              "name": "33795d9d-3f94-4b0e-a2f6-d3a03cfce7aa",
+              "count": 712
+            },
+            {
+              "name": "966426ce-f762-11e1-a439-00145eb45e9a",
+              "count": 686
+            },
+            {
+              "name": "d8cd16ba-bb74-4420-821e-083f2bac17c2",
+              "count": 633
+            },
+            {
+              "name": "7c56c0cb-66e3-4e8f-acb9-db6370c87451",
+              "count": 541
+            },
+            {
+              "name": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+              "count": 487
+            },
+            {
+              "name": "14d5676a-2c54-4f94-9023-1e8dcd822aa0",
+              "count": 434
+            },
+            {
+              "name": "882161ab-5a7a-4206-b757-3f3383f4f363",
+              "count": 412
+            },
+            {
+              "name": "840ebec6-f762-11e1-a439-00145eb45e9a",
+              "count": 384
+            },
+            {
+              "name": "e5774d90-9f01-42bb-a747-32331be82b18",
+              "count": 319
+            },
+            {
+              "name": "b2390da7-9704-4215-b038-3727df6e7fee",
+              "count": 253
+            },
+            {
+              "name": "85b1cfb6-f762-11e1-a439-00145eb45e9a",
+              "count": 249
+            },
+            {
+              "name": "812c1e24-f762-11e1-a439-00145eb45e9a",
+              "count": 223
+            },
+            {
+              "name": "863c1269-5f38-4862-a161-ea3a50654d4f",
+              "count": 217
+            },
+            {
+              "name": "25e3e8f1-86ee-440c-adfc-8e63759a6505",
+              "count": 201
+            },
+            {
+              "name": "857bce66-f762-11e1-a439-00145eb45e9a",
+              "count": 186
+            },
+            {
+              "name": "52e0fe59-6da4-4707-ab31-c8873f415dc9",
+              "count": 176
+            },
+            {
+              "name": "eff7d030-3013-43da-b686-6bafdd228131",
+              "count": 159
+            },
+            {
+              "name": "4abd984b-122c-44a0-8c92-b37e2f5299b1",
+              "count": 151
+            },
+            {
+              "name": "f29ab192-5964-40ae-a397-fa48ffdf0661",
+              "count": 151
+            },
+            {
+              "name": "1ec643b8-ef3c-47ef-842c-618d18d50f2f",
+              "count": 144
+            },
+            {
+              "name": "b1047888-ae52-4179-9dd5-5448ea342a24",
+              "count": 143
+            },
+            {
+              "name": "07c92aa7-bbd8-49f7-ad89-87a8d2480c4b",
+              "count": 122
+            },
+            {
+              "name": "4885f6dd-9c4d-4242-8ce7-24769a2cfd6d",
+              "count": 117
+            },
+            {
+              "name": "7a3679ef-5582-4aaa-81f0-8c2545cafc81",
+              "count": 117
+            },
+            {
+              "name": "85802736-f762-11e1-a439-00145eb45e9a",
+              "count": 113
+            },
+            {
+              "name": "1f2cfb6f-c91b-498e-80f3-8eeeec688292",
+              "count": 109
+            },
+            {
+              "name": "85714c48-f762-11e1-a439-00145eb45e9a",
+              "count": 98
+            },
+            {
+              "name": "393b8c26-e4e0-4dd0-a218-93fc074ebf4e",
+              "count": 97
+            },
+            {
+              "name": "66f6192f-6cc0-45fd-a2d1-e76f5ae3eab2",
+              "count": 90
+            },
+            {
+              "name": "965bbbd8-f762-11e1-a439-00145eb45e9a",
+              "count": 83
+            },
+            {
+              "name": "aab0cf80-0c64-11dd-84d1-b8a03c50a862",
+              "count": 83
+            },
+            {
+              "name": "52ff7a75-4354-464c-9765-eca68cf90859",
+              "count": 79
+            },
+            {
+              "name": "41fc5c40-5e81-496f-9733-6b5681b3b7a5",
+              "count": 69
+            },
+            {
+              "name": "9c0c7f86-142f-43e0-9162-3d1284cef41e",
+              "count": 62
+            },
+            {
+              "name": "8e9974a4-12e2-475f-9aec-5abdf24a1f50",
+              "count": 56
+            },
+            {
+              "name": "263bbfe7-f643-43bb-b448-f0705d1c0e18",
+              "count": 49
+            },
+            {
+              "name": "821cc27a-e3bb-4bc5-ac34-89ada245069d",
+              "count": 49
+            },
+            {
+              "name": "baa86fb2-7346-4507-a34f-44e4c1bd0d57",
+              "count": 47
+            },
+            {
+              "name": "15f819bd-6612-4447-854b-14d12ee1022d",
+              "count": 42
+            },
+            {
+              "name": "68513375-3aa5-4f6f-9975-d97d56c21d61",
+              "count": 40
+            },
+            {
+              "name": "89d78af0-ad71-4136-9812-fb1d415ec933",
+              "count": 40
+            },
+            {
+              "name": "d4359efd-992b-414d-9b0a-3b83cb71b5c8",
+              "count": 40
+            },
+            {
+              "name": "99adc7d8-c65c-44f1-b300-488bb6aef788",
+              "count": 39
+            },
+            {
+              "name": "31fd4785-7ed4-422f-91fa-03b3833937a0",
+              "count": 37
+            },
+            {
+              "name": "7e380070-f762-11e1-a439-00145eb45e9a",
+              "count": 35
+            },
+            {
+              "name": "0943f690-fde5-11dd-83f4-b8a03c50a862",
+              "count": 32
+            },
+            {
+              "name": "add0eb9b-5d2c-40c3-a0c6-d4a9a0105312",
+              "count": 32
+            },
+            {
+              "name": "4ee5a8eb-9320-4935-8a33-ce7ba180676f",
+              "count": 31
+            },
+            {
+              "name": "aae308f4-9f9c-4cdd-b4ef-c026f48be551",
+              "count": 30
+            },
+            {
+              "name": "4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+              "count": 27
+            },
+            {
+              "name": "b6834d2b-77de-49ac-9b23-c93ebf54e245",
+              "count": 27
+            },
+            {
+              "name": "2a1034af-7400-4e8c-b21b-3837926a9682",
+              "count": 24
+            },
+            {
+              "name": "32faf458-6a50-4926-ae57-33a3d76c1bfb",
+              "count": 24
+            },
+            {
+              "name": "9642d0e6-f762-11e1-a439-00145eb45e9a",
+              "count": 24
+            },
+            {
+              "name": "d740f242-6c26-4229-9a8f-b63bfab63dc6",
+              "count": 24
+            },
+            {
+              "name": "ee2ae0e8-2a06-4305-987e-e7e1fc97154a",
+              "count": 24
+            },
+            {
+              "name": "0afba960-be3b-4202-a7de-736ae05aec9e",
+              "count": 21
+            },
+            {
+              "name": "ed820bdb-4345-4143-a280-4fbffaacd31d",
+              "count": 20
+            },
+            {
+              "name": "1e81eb56-22e3-482f-85ce-70ae9573724a",
+              "count": 19
+            },
+            {
+              "name": "84c91672-f762-11e1-a439-00145eb45e9a",
+              "count": 18
+            },
+            {
+              "name": "bf2a4bf0-5f31-11de-b67e-b8a03c50a862",
+              "count": 17
+            },
+            {
+              "name": "de5a61e2-ef59-450d-be70-fcb241a2d567",
+              "count": 17
+            },
+            {
+              "name": "df12ca07-f133-4550-ab3b-fde13f0e76ba",
+              "count": 17
+            },
+            {
+              "name": "de55d6c3-248a-4f08-ba75-66dcff510f13",
+              "count": 15
+            },
+            {
+              "name": "8138eb72-f762-11e1-a439-00145eb45e9a",
+              "count": 14
+            },
+            {
+              "name": "85796928-f762-11e1-a439-00145eb45e9a",
+              "count": 14
+            },
+            {
+              "name": "865df020-f762-11e1-a439-00145eb45e9a",
+              "count": 14
+            },
+            {
+              "name": "dce8feb0-6c89-11de-8225-b8a03c50a862",
+              "count": 14
+            },
+            {
+              "name": "6ee7a8b4-5e12-4c09-8fb4-106f2bd06965",
+              "count": 13
+            },
+            {
+              "name": "7b904404-f762-11e1-a439-00145eb45e9a",
+              "count": 13
+            },
+            {
+              "name": "84ab7b76-f762-11e1-a439-00145eb45e9a",
+              "count": 13
+            },
+            {
+              "name": "86b50d88-f762-11e1-a439-00145eb45e9a",
+              "count": 13
+            },
+            {
+              "name": "5a659248-1f70-11e3-b2c5-00145eb45e9a",
+              "count": 12
+            },
+            {
+              "name": "96596036-f762-11e1-a439-00145eb45e9a",
+              "count": 12
+            },
+            {
+              "name": "9f3e4781-2e40-4071-8c7c-aacb050aa793",
+              "count": 12
+            },
+            {
+              "name": "c1492854-5d15-40e9-9ee7-24a18ac05112",
+              "count": 12
+            },
+            {
+              "name": "cece4fc2-1fec-4bb5-a335-7252548e3f0b",
+              "count": 12
+            },
+            {
+              "name": "7bd65a7a-f762-11e1-a439-00145eb45e9a",
+              "count": 11
+            },
+            {
+              "name": "e619c09d-1d89-40b8-adbd-141de877a618",
+              "count": 11
+            },
+            {
+              "name": "eccf4b09-f0c8-462d-a48c-41a7ce36815a",
+              "count": 11
+            },
+            {
+              "name": "6120f0db-2d3a-42e4-bb53-047126773529",
+              "count": 10
+            },
+            {
+              "name": "66710da6-058b-423f-ad8b-712a66ae63ec",
+              "count": 10
+            }
+          ],
+          "status": "OK"
+        }
+      }
+    }
+  },
+  "limitations": [
+    "GBIF country filters are discovery filters only; coordinates must later be checked against authoritative country polygons.",
+    "hasCoordinate=true does not establish coordinate precision, correctness, or ecological validity.",
+    "hasGeospatialIssue=false is only GBIF's interpreted flag and does not replace independent QA.",
+    "Facet counts can overlap only according to the queried facet and should not be summed across categories.",
+    "Live counts may change; this discovery output is timestamped and is not a citable occurrence download.",
+    "No taxon absence, abundance, population size, or biodiversity richness inference is supported by record counts."
+  ],
+  "python_environment": {
+    "version": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "requests": true,
+      "pandas": true,
+      "geopandas": true,
+      "shapely": true,
+      "pyproj": true,
+      "rasterio": true,
+      "pyogrio": true,
+      "matplotlib": true,
+      "scipy": true
+    }
+  },
+  "baseline_file_count": 13
+}

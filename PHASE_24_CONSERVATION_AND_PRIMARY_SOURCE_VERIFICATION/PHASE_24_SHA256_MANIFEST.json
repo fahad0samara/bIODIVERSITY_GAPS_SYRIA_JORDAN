@@ -1,0 +1,73 @@
+{
+  "phase": 24,
+  "algorithm": "SHA-256",
+  "manifest_self_excluded": true,
+  "file_count": 13,
+  "files": [
+    {
+      "path": "00_CONTROL/finalize_phase24.py",
+      "bytes": 8841,
+      "sha256": "ee9922c8be63eb85c00cef9fc82708632db61bd5b83d76f92af9570c831febab"
+    },
+    {
+      "path": "00_CONTROL/PHASE24_QA.json",
+      "bytes": 670,
+      "sha256": "e1c6b8f0b4be5fee36379d0f14292acb1e532f525950388874ff760b56a2af70"
+    },
+    {
+      "path": "00_CONTROL/refine_phase24_iucn.py",
+      "bytes": 5741,
+      "sha256": "47c682bdee236a3718eb5b74db4a2159e52f42cbf39d73c29c2b9d4979452b67"
+    },
+    {
+      "path": "00_CONTROL/run_phase24.py",
+      "bytes": 15300,
+      "sha256": "fa28baa1b89ae9684372c0d78328d0084f0b6a69fe7702da669d7ef28b4dfd71"
+    },
+    {
+      "path": "01_IUCN_VERIFICATION/PHASE24_GBIF_IUCN_FIELD_COMPARISON.csv",
+      "bytes": 4686,
+      "sha256": "92e55dbd310771e62891c582d6e0a0c41d2b4f2a157a2320e9717f48304f2bf2"
+    },
+    {
+      "path": "01_IUCN_VERIFICATION/PHASE24_IUCN_CATEGORY_COUNTS.csv",
+      "bytes": 605,
+      "sha256": "e0d5477ffdfb6346f47ad8f494b07e81dcea22ba151c025d8cd73b42bf6152f4"
+    },
+    {
+      "path": "01_IUCN_VERIFICATION/PHASE24_IUCN_FETCH_LOG.csv",
+      "bytes": 3478,
+      "sha256": "85a16443f4668d809f377978867818867e784765a94c266188ca3daeb8cb1d1e"
+    },
+    {
+      "path": "01_IUCN_VERIFICATION/PHASE24_IUCN_OFFICIAL_ASSESSMENT_VERIFICATION.csv",
+      "bytes": 12348,
+      "sha256": "56f56b623518f5a757f6fa81686d1bb855ec01a6a8ae0cd6e367fc1ab4f29ec3"
+    },
+    {
+      "path": "02_OPEN_LICENSE_TREATMENTS/PHASE24_ZENODO_TREATMENT_RETRIEVAL_LOG.csv",
+      "bytes": 1238,
+      "sha256": "e1b2644c30742c2fcc370558f4138a0b49f05c26fcf6e2ad2580a87d8bda7fb7"
+    },
+    {
+      "path": "03_EVIDENCE_REGISTER/PHASE24_OPEN_LICENSE_TEXT_EVIDENCE_CANDIDATES.csv",
+      "bytes": 77,
+      "sha256": "85eaf94cec47f2cbb585191b15dea4b2fa774289b0a20aaf428719430dcf9a49"
+    },
+    {
+      "path": "04_REPORTS/PHASE24_SOURCE_REGISTER.csv",
+      "bytes": 1191,
+      "sha256": "09fed6233e18eb112d1cd15465eed4f3ee344c4b7af75f91cf568391d2e02d39"
+    },
+    {
+      "path": "04_REPORTS/PHASE24_SUMMARY.json",
+      "bytes": 1462,
+      "sha256": "358b695b843dd907eee94bb14b39b1d83ea9a4c95244540119668033db5f1cbe"
+    },
+    {
+      "path": "04_REPORTS/PHASE_24_REPORT.md",
+      "bytes": 2097,
+      "sha256": "c2f42751f6c00a913a8730d15b09f236afdab71bd4be43e7cad191dc8829828f"
+    }
+  ]
+}

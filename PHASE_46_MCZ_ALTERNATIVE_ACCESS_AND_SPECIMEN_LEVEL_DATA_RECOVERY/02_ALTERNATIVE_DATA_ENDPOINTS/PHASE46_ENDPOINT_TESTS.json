@@ -1,0 +1,188 @@
+[
+  {
+    "catalog_number": "843621",
+    "endpoint": "https://mczbase.mcz.harvard.edu/specimens/component/search.cfc",
+    "http_status": 200,
+    "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/search.cfc?method=executeFixedSearch&returnformat=json&result_id=7197aaa3-66d5-4d96-a7ff-af968ab948d9&collection=MCZ%3AEnt&cat_num=843621&pagesize=25&recordstartindex=0&recordendindex=24",
+    "content_type": "text/html;charset=UTF-8"
+  },
+  {
+    "catalog_number": "843622",
+    "endpoint": "https://mczbase.mcz.harvard.edu/specimens/component/search.cfc",
+    "http_status": 200,
+    "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/search.cfc?method=executeFixedSearch&returnformat=json&result_id=f33a3521-7c43-41bb-9d2d-53eafd0fda82&collection=MCZ%3AEnt&cat_num=843622&pagesize=25&recordstartindex=0&recordendindex=24",
+    "content_type": "text/html;charset=UTF-8"
+  },
+  {
+    "catalog_number": "843623",
+    "endpoint": "https://mczbase.mcz.harvard.edu/specimens/component/search.cfc",
+    "http_status": 200,
+    "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/search.cfc?method=executeFixedSearch&returnformat=json&result_id=d5737c1f-f626-464c-932b-b9d8d4de7c18&collection=MCZ%3AEnt&cat_num=843623&pagesize=25&recordstartindex=0&recordendindex=24",
+    "content_type": "text/html;charset=UTF-8"
+  },
+  {
+    "catalog_number": "843624",
+    "endpoint": "https://mczbase.mcz.harvard.edu/specimens/component/search.cfc",
+    "http_status": 200,
+    "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/search.cfc?method=executeFixedSearch&returnformat=json&result_id=21305ef9-8a65-41de-99c5-70ae1cd12572&collection=MCZ%3AEnt&cat_num=843624&pagesize=25&recordstartindex=0&recordendindex=24",
+    "content_type": "text/html;charset=UTF-8"
+  },
+  {
+    "catalog_number": "843625",
+    "endpoint": "https://mczbase.mcz.harvard.edu/specimens/component/search.cfc",
+    "http_status": 200,
+    "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/search.cfc?method=executeFixedSearch&returnformat=json&result_id=d480f4a2-011e-4389-ab84-e12e7226f226&collection=MCZ%3AEnt&cat_num=843625&pagesize=25&recordstartindex=0&recordendindex=24",
+    "content_type": "text/html;charset=UTF-8"
+  },
+  {
+    "catalog_number": "843626",
+    "endpoint": "https://mczbase.mcz.harvard.edu/specimens/component/search.cfc",
+    "http_status": 200,
+    "final_url": "https://mczbase.mcz.harvard.edu/specimens/component/search.cfc?method=executeFixedSearch&returnformat=json&result_id=db57dc60-3e10-49e7-8ed0-d27836ae67b5&collection=MCZ%3AEnt&cat_num=843626&pagesize=25&recordstartindex=0&recordendindex=24",
+    "content_type": "text/html;charset=UTF-8"
+  },
+  {
+    "catalog_number": "843621",
+    "representation": "html",
+    "url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843621",
+    "http_status": 403,
+    "final_url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843621",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "catalog_number": "843621",
+    "representation": "/json-ld",
+    "url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843621/json-ld",
+    "http_status": 403,
+    "final_url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843621/json-ld",
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  {
+    "catalog_number": "843621",
+    "representation": "/turtle",
+    "url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843621/turtle",
+    "http_status": 403,
+    "final_url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843621/turtle",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "catalog_number": "843622",
+    "representation": "html",
+    "url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843622",
+    "http_status": 403,
+    "final_url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843622",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "catalog_number": "843622",
+    "representation": "/json-ld",
+    "url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843622/json-ld",
+    "http_status": 403,
+    "final_url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843622/json-ld",
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  {
+    "catalog_number": "843622",
+    "representation": "/turtle",
+    "url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843622/turtle",
+    "http_status": 403,
+    "final_url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843622/turtle",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "catalog_number": "843623",
+    "representation": "html",
+    "url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843623",
+    "http_status": 403,
+    "final_url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843623",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "catalog_number": "843623",
+    "representation": "/json-ld",
+    "url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843623/json-ld",
+    "http_status": 403,
+    "final_url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843623/json-ld",
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  {
+    "catalog_number": "843623",
+    "representation": "/turtle",
+    "url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843623/turtle",
+    "http_status": 403,
+    "final_url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843623/turtle",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "catalog_number": "843624",
+    "representation": "html",
+    "url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843624",
+    "http_status": 403,
+    "final_url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843624",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "catalog_number": "843624",
+    "representation": "/json-ld",
+    "url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843624/json-ld",
+    "http_status": 403,
+    "final_url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843624/json-ld",
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  {
+    "catalog_number": "843624",
+    "representation": "/turtle",
+    "url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843624/turtle",
+    "http_status": 403,
+    "final_url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843624/turtle",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "catalog_number": "843625",
+    "representation": "html",
+    "url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843625",
+    "http_status": 403,
+    "final_url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843625",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "catalog_number": "843625",
+    "representation": "/json-ld",
+    "url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843625/json-ld",
+    "http_status": 403,
+    "final_url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843625/json-ld",
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  {
+    "catalog_number": "843625",
+    "representation": "/turtle",
+    "url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843625/turtle",
+    "http_status": 403,
+    "final_url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843625/turtle",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "catalog_number": "843626",
+    "representation": "html",
+    "url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843626",
+    "http_status": 403,
+    "final_url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843626",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "catalog_number": "843626",
+    "representation": "/json-ld",
+    "url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843626/json-ld",
+    "http_status": 403,
+    "final_url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843626/json-ld",
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  {
+    "catalog_number": "843626",
+    "representation": "/turtle",
+    "url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843626/turtle",
+    "http_status": 403,
+    "final_url": "https://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843626/turtle",
+    "content_type": "text/html; charset=UTF-8"
+  }
+]

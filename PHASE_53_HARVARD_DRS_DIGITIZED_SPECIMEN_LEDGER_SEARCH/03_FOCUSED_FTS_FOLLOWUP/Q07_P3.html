@@ -1,0 +1,409 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='K Christiansen Syria' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 21 - 30 of 1459381</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=1'>1</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=2'>2</a></li>
+      <li class='active'><a href='#'>3</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=4'>4</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=145939'>145939</a></li>
+      <li class='next'><a href='/fts/search?query=K%20Christiansen%20Syria&page=4'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 21 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.GEN:29995339?n=120' target='_blank'>VOL. 8, No. 12 (DECEMBER, 1920). CLASSIFIED LIST OF MEMBERS. page XXXIV. 120</a></h3>
+        <!-- Score 7.81563663482666 -->
+        <div class='result_context' style='clear:both'>., Imp 
+Silver Ware 
+Gross Freres, Handan Han 9-10, Stamb 
+Kroubalkian, <b>K</b>. Impr. "Sole Agent for Turkey" 
+"Reed and Barton of New-York," Grand Tunnel 
+Han Galata 
+Aleppo, <b>Syria</b>. 
+Constantinople. 
+Hanni, E. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 22 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.GEN:29995321?n=92' target='_blank'>VOL. 8, No. 5 (MAY, 1920). CLASSIFIED LIST OF MEMBERS. page X. 92</a></h3>
+        <!-- Score 7.804476737976074 -->
+        <div class='result_context' style='clear:both'>Ccnstantinoole. 
+Constantinople. 
+Teheran, Persia. 
+Alexandretta, <b>Syria</b>. 
+Yanina, Greece. 
+New York 
+Aleppo, <b>Syria</b>. 
+Mersina, Turkey. 
+Beirut, <b>Syria</b>. 
+Salonika, Greece. 
+Bagdad, Turkey. 
+Aleppo, <b>Syria</b>. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 23 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:16037027?n=181' target='_blank'>Naturwissenschaftlicher Verein für Schleswig-Holstein. Schriften des Naturwissenschaftlichen Vereins für Schleswig-Holstein. 7.Bd. (1888-1889).  181</a></h3>
+        <!-- Score 7.791077613830566 -->
+        <div class='result_context' style='clear:both'>J., Dr. phil., Seminar- 
+lehrer, Segeberg. 
+Christensen, H. C, Schuldirector, Hamburg. 
+<b>Christiansen</b>, Forstrath, Oberförster, 
+
+Rensing pr. Kellinghusen. 
+<b>Christiansen</b>, C. C, Lehrer, Uetersen. 
+Cords, W., Gymnasiallehrer, Culm a. d.W. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 24 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.GEN:29995349?n=97' target='_blank'>VOL. 9, No. 4 (APRIL, 1921). CLASSIFIED LIST OF MEMBERS American Chamber of Commerce for the Levant. page XV. 97</a></h3>
+        <!-- Score 7.790755271911621 -->
+        <div class='result_context' style='clear:both'>c„i.,:..!.„ m„v— r r„„<b>k</b>„.,.<; «..„ r r„<b>k</b>„,.i, .,.,.-, 
+Mersina, Turkey. 
+Constantinople. 
+Constantinople. 
+Piraeus, Greece. 
+Sa'em, Alexandre & Freres . . . 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 25 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.GEN:29995329?n=120' target='_blank'>VOL. 8, No. 8 (AUGUST, 1920). CLASSIFIED LIST OF MEMBERS. page XXXIV. 120</a></h3>
+        <!-- Score 7.787398338317871 -->
+        <div class='result_context' style='clear:both'>Aleppo, Bagdad, <b>Syria</b>. 
+Tirnovo, Bulgar a. 
+Constantinople, 
+Aleppo, <b>Syria</b>. 
+Constantinople. 
+Aleppo, <b>Syria</b>. 
+Constantinople. 
+Aleppo, <b>Syria</b>. 
+Constantinople. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 26 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:893802?n=39' target='_blank'>REPORT ON THE SYRIANS. page 36. 39</a></h3>
+        <!-- Score 7.787070274353027 -->
+        <div class='result_context' style='clear:both'>By Burckhardt. 
+Baedeker's Palestine and <b>Syria</b>. 
+<b>Syria</b>. An article in the Universal Cyclopaedia and Atlas. 
+The Assyrian Church. By the Rev. W. A. Wigram. 
+(S. P. C. <b>K</b>.) This deals with the history of the Assyrian 
+Church through the early period of Christianity, A.D. 100^640. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 27 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:33728773?n=208' target='_blank'>THE SCHACK GALLERY. ORIGINAL PAINTINGS. page 10. 208</a></h3>
+        <!-- Score 7.786681175231934 -->
+        <div class='result_context' style='clear:both'>.— Baths. 
+Proprietress: Frau Lilly Schottler. 
+Artistical Handwork 
+<b>K</b>. & A. Gutmanns Nachf. 
+MUNICH 
+Fromenadeplatz 5/1, vis-a-vis Bavarian 
+Hotel ===== Telephone 4905 
+Sole Agent for Professor Christiansen’s 
+Art Productions. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 28 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:9741918?n=199' target='_blank'>20th (1894). II.—MARINE DEPARTMENT. page 95. 199</a></h3>
+        <!-- Score 7.786681175231934 -->
+        <div class='result_context' style='clear:both'>Thorkelsen . Norwegian; 1887, Sept 1891, June... | xiVtsi?. 
+/-. -<b>k</b> T-i 01 i t ,o m I Kiutocm, 
+O. U. i. boderberg Swedish...! 1892, June i°92, „ ...| Shanghai. 
+D. E. <b>Christiansen</b> German... „ Not 1894, April.. | 
+ACTING MATES. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 29 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.GEN:29995352?n=91' target='_blank'>VOL. 9, No. 5 (MAY, 1921). CLASSIFIED LIST OF MEMBERS American Chamber of Commerce for the Levant. page IX. 91</a></h3>
+        <!-- Score 7.786636829376221 -->
+        <div class='result_context' style='clear:both'>Constantinoole. 
+Teheran, Persia. 
+Alexandretta, <b>Syria</b>. 
+Janina, Greece. 
+New York 
+Aleppo, <b>Syria</b>. 
+Mersina, Turkey. 
+Beirut, <b>Syria</b>. 
+Beirut, <b>Syria</b>. 
+Constantinople. 
+Bagdad, Mesopotamia. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 30 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.GEN:29995333?n=120' target='_blank'>VOL. 8, No. 10 (OCTOBER, 1920). CLASSIFIED LIST OF MEMBERS. page XXXIV. 120</a></h3>
+        <!-- Score 7.743505001068115 -->
+        <div class='result_context' style='clear:both'>Beythoum, Jeboury, Exporter Constantinople. 
+Blattner, A., Huriet Han Galata 
+Cahbabeh <b>K</b>. & S. Importers Aleppo, <b>Syria</b>. 
+Coenca Freres, Exporters Constantinople. 
+Djenandji, Michel & Mansour, Exp. Aleppo, <b>Syria</b>. 
+EsseKan, Parsegh G., Exporter Constantinople. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=1'>1</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=2'>2</a></li>
+      <li class='active'><a href='#'>3</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=4'>4</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=K%20Christiansen%20Syria&page=145939'>145939</a></li>
+      <li class='next'><a href='/fts/search?query=K%20Christiansen%20Syria&page=4'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

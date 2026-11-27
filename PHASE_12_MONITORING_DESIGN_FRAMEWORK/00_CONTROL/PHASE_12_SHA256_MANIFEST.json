@@ -1,0 +1,101 @@
+{
+  "phase": "12",
+  "file_count": 19,
+  "files": [
+    {
+      "path": "00_CONTROL\\finalize_phase12.py",
+      "size_bytes": 1415,
+      "sha256": "c81cb45c3c531800cf87a699fd6fd76bfc529bcf89c026bd595617a9a9f351a0"
+    },
+    {
+      "path": "00_CONTROL\\fix_script_linebreak.py",
+      "size_bytes": 386,
+      "sha256": "f2fea3ab752e0ac3fd6e941d11f9904545a81b76ca10ec3f37830be844d46134"
+    },
+    {
+      "path": "00_CONTROL\\inspect_inputs.py",
+      "size_bytes": 796,
+      "sha256": "ae820a40e82ff3a5b4c81a67b8643a072223a28ccad99b6a02eb6b30d78fe17b"
+    },
+    {
+      "path": "00_CONTROL\\patch_phase12.py",
+      "size_bytes": 1425,
+      "sha256": "3dc8ede3d4b5dbe070c178053be370fb2acb4cf482806d8091e0468828aeeb6b"
+    },
+    {
+      "path": "00_CONTROL\\PHASE12_UPSTREAM_INTEGRITY_AUDIT.json",
+      "size_bytes": 543,
+      "sha256": "305d290ddab547864d4eb4d5f3efa4c1a2568c6e0cab0b8d8a09e65b7b6b9dbc"
+    },
+    {
+      "path": "00_CONTROL\\run_phase12.py",
+      "size_bytes": 12847,
+      "sha256": "8033b8e1f3c72e928eceadeaefb185176479cd3109e4f5d4744c803ca4731190"
+    },
+    {
+      "path": "00_CONTROL\\verify_upstream_integrity.py",
+      "size_bytes": 925,
+      "sha256": "3ea6ff56fdbf4c37044c602bb72e6d3834d2dccf808c9e5a94df01709049771b"
+    },
+    {
+      "path": "01_DIMENSIONAL_METRICS\\SYRIA_HEX_MONITORING_DIMENSIONS.csv",
+      "size_bytes": 474836,
+      "sha256": "0481ef828aa3b2c1b8fcc33ac53c925e491d000f56747315a9b7568fc8bcd7f1"
+    },
+    {
+      "path": "02_SCENARIO_TESTS\\EXPLORATORY_SCENARIO_RANKS_NOT_FINAL_PRIORITIES.csv",
+      "size_bytes": 547499,
+      "sha256": "e4889492c986bfa120fc3e1ec96c81e17b2d254eefd189de1a1d18b28c45d79c"
+    },
+    {
+      "path": "02_SCENARIO_TESTS\\SCENARIO_RANK_SPEARMAN_CORRELATION.csv",
+      "size_bytes": 375,
+      "sha256": "faed411ebba780fb0b76ffa825981b3bbc1b460422a80332af6a5ba871cd1f39"
+    },
+    {
+      "path": "02_SCENARIO_TESTS\\SCENARIO_SENSITIVITY_SUMMARY.json",
+      "size_bytes": 1212,
+      "sha256": "1ab6b19dbeeebf44bf31cc2e8ffa16766dda513edd95775f55fe2374605cb1d3"
+    },
+    {
+      "path": "03_MAPS\\MAP01_ENVIRONMENTAL_NO_RECORD_CELLS.png",
+      "size_bytes": 462743,
+      "sha256": "4a9b41a5c7f80a0fdb3ca81d5ead954ce0f5bc4794d06b1cf8f427fbacdb9869"
+    },
+    {
+      "path": "03_MAPS\\MAP02_SOURCE_DOMINANCE.png",
+      "size_bytes": 439791,
+      "sha256": "ed91227e1114d3fbbe8c4433f0bbf3ec3ac7d75af84b4fdaca389a695827a6b1"
+    },
+    {
+      "path": "03_MAPS\\MAP03_EVENT_YEAR_MISSINGNESS.png",
+      "size_bytes": 441708,
+      "sha256": "d6d11c1443580113f7ba0b2f114a240a6f1e1ccdb4cbc25e3f946416c1cd68d6"
+    },
+    {
+      "path": "03_MAPS\\MAP04_COORDINATE_UNCERTAINTY_MISSINGNESS.png",
+      "size_bytes": 417215,
+      "sha256": "a11b76fca0cc82ecb0acfd905732567678a5447ecd93068149a13c051e9e399d"
+    },
+    {
+      "path": "03_MAPS\\MAP05_ROAD_ACCESSIBILITY_CONTEXT.png",
+      "size_bytes": 501637,
+      "sha256": "87fa5a7e49273c6429cc8d13613f89b7def73288322a1cfbf2ea292e99b989f5"
+    },
+    {
+      "path": "03_MAPS\\MAP06_DOCUMENTED_TAXONOMIC_BREADTH.png",
+      "size_bytes": 453120,
+      "sha256": "03e1fa68486d576494861c30c081c1d386649a0a71d6c0135776b22422b41bd8"
+    },
+    {
+      "path": "04_REPORTS\\PHASE12_SUMMARY.json",
+      "size_bytes": 4616,
+      "sha256": "86debc404013fb9ffd3216a146a2c7b1b38c422efb43464a704e9ab3dba81aa2"
+    },
+    {
+      "path": "PHASE_12_REPORT.md",
+      "size_bytes": 1851,
+      "sha256": "01654dcbf4e4a24e3501835af3dfc07a53eee86582811ca544c2216ae3781103"
+    }
+  ]
+}

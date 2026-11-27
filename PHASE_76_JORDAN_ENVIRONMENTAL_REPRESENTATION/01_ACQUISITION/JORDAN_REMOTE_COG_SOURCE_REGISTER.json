@@ -1,0 +1,368 @@
+{
+  "created_utc": "2026-11-26T18:21:08.565699+00:00",
+  "worldcover": {
+    "product": "ESA WorldCover 10m 2021 v200",
+    "doi": "10.5281/zenodo.7254221",
+    "license": "CC BY 4.0",
+    "tiles": [
+      {
+        "tile": "N27E033",
+        "product": "ESA WorldCover 2021 v200",
+        "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N27E033_Map.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "8648221",
+        "etag": "\"0c331233d1f886334093363d0a359425-2\""
+      },
+      {
+        "tile": "N27E036",
+        "product": "ESA WorldCover 2021 v200",
+        "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N27E036_Map.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "8398405",
+        "etag": "\"71c302d5c9bc04cc55ad4feb0c30b85b-2\""
+      },
+      {
+        "tile": "N27E039",
+        "product": "ESA WorldCover 2021 v200",
+        "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N27E039_Map.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "6246171",
+        "etag": "\"25d79d299a7a3a872bb6876ce0af0e78\""
+      },
+      {
+        "tile": "N30E033",
+        "product": "ESA WorldCover 2021 v200",
+        "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N30E033_Map.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "50429555",
+        "etag": "\"2b3bc68728c733c28556e4605bbde719-7\""
+      },
+      {
+        "tile": "N30E036",
+        "product": "ESA WorldCover 2021 v200",
+        "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N30E036_Map.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "27285369",
+        "etag": "\"77c43b98c657131b4e03ebee6a317ecc-4\""
+      },
+      {
+        "tile": "N30E039",
+        "product": "ESA WorldCover 2021 v200",
+        "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N30E039_Map.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "5136635",
+        "etag": "\"fd43a999b9f1476172ab49819f4de916\""
+      },
+      {
+        "tile": "N33E033",
+        "product": "ESA WorldCover 2021 v200",
+        "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N33E033_Map.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "31235439",
+        "etag": "\"aec58fc5dec6a62e4eb8c88dbffc1a09-4\""
+      },
+      {
+        "tile": "N33E036",
+        "product": "ESA WorldCover 2021 v200",
+        "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N33E036_Map.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "83997158",
+        "etag": "\"3a0ea2c1068ffedf09fdaba46afdc719-11\""
+      },
+      {
+        "tile": "N33E039",
+        "product": "ESA WorldCover 2021 v200",
+        "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N33E039_Map.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "45019756",
+        "etag": "\"4e4a012ff37c309852f0112a7a12294f-6\""
+      }
+    ]
+  },
+  "copernicus_dem": {
+    "product": "Copernicus DEM GLO-30",
+    "doi": "10.5270/ESA-c5d3d65",
+    "note": "DSM, not bare-earth DTM.",
+    "tiles": [
+      {
+        "tile": "Copernicus_DSM_COG_10_N29_00_E034_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E034_00_DEM/Copernicus_DSM_COG_10_N29_00_E034_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "38970733",
+        "etag": "\"46fbe7cc9397a985f4f01d9ffae0fe90\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N29_00_E035_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E035_00_DEM/Copernicus_DSM_COG_10_N29_00_E035_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "41980738",
+        "etag": "\"906e438b101b1711982d1eddb862f2a1\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N29_00_E036_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E036_00_DEM/Copernicus_DSM_COG_10_N29_00_E036_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "38358632",
+        "etag": "\"a9659635320bc5ede25997b2e0deee28\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N29_00_E037_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E037_00_DEM/Copernicus_DSM_COG_10_N29_00_E037_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "39690154",
+        "etag": "\"6b4db4609f3e6fd4926d63797788930b\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N29_00_E038_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E038_00_DEM/Copernicus_DSM_COG_10_N29_00_E038_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "38457920",
+        "etag": "\"29c92a975fcb877bbadc53eed94c1541\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N29_00_E039_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E039_00_DEM/Copernicus_DSM_COG_10_N29_00_E039_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "39037943",
+        "etag": "\"e1ade98c567480e1f53f2e519dccb744\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N30_00_E034_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N30_00_E034_00_DEM/Copernicus_DSM_COG_10_N30_00_E034_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "42796580",
+        "etag": "\"f62b17f6d1d8819e6d07e7784d464446\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N30_00_E035_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N30_00_E035_00_DEM/Copernicus_DSM_COG_10_N30_00_E035_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "42876088",
+        "etag": "\"9086d071b3ba18d7d81fae2be906ee3b\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N30_00_E036_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N30_00_E036_00_DEM/Copernicus_DSM_COG_10_N30_00_E036_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "36882122",
+        "etag": "\"ec28130af6915f78abb8dd61eb633ca0\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N30_00_E037_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N30_00_E037_00_DEM/Copernicus_DSM_COG_10_N30_00_E037_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "37497206",
+        "etag": "\"e8bf20b07091844f55fa26e5cdc9cf45\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N30_00_E038_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N30_00_E038_00_DEM/Copernicus_DSM_COG_10_N30_00_E038_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "36660066",
+        "etag": "\"53362096a44d0dc4ccf79f855c14f03c\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N30_00_E039_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N30_00_E039_00_DEM/Copernicus_DSM_COG_10_N30_00_E039_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "36936727",
+        "etag": "\"45e6701c178f9c6be35f6e7aef35c9b6\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N31_00_E034_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N31_00_E034_00_DEM/Copernicus_DSM_COG_10_N31_00_E034_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "28960707",
+        "etag": "\"0283b64c92086b1f44dee16f03f0b5a8\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N31_00_E035_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N31_00_E035_00_DEM/Copernicus_DSM_COG_10_N31_00_E035_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "41402019",
+        "etag": "\"e505be5b031c34ed397bbcf1e866c5b9\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N31_00_E036_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N31_00_E036_00_DEM/Copernicus_DSM_COG_10_N31_00_E036_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "38403426",
+        "etag": "\"556b2432c04284f300a6740a22290df8\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N31_00_E037_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N31_00_E037_00_DEM/Copernicus_DSM_COG_10_N31_00_E037_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "38114205",
+        "etag": "\"f318ac7df6ddd8770265fd5b5906f774\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N31_00_E038_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N31_00_E038_00_DEM/Copernicus_DSM_COG_10_N31_00_E038_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "37175846",
+        "etag": "\"8133ec8eb3df50b13d21bec702b65856\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N31_00_E039_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N31_00_E039_00_DEM/Copernicus_DSM_COG_10_N31_00_E039_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "35880766",
+        "etag": "\"c6fe86137f1029af050c6e2e4df69db7\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N32_00_E034_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N32_00_E034_00_DEM/Copernicus_DSM_COG_10_N32_00_E034_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "6011978",
+        "etag": "\"d01e9c5295466e710674c817ebd40dbc\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N32_00_E035_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N32_00_E035_00_DEM/Copernicus_DSM_COG_10_N32_00_E035_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "44324196",
+        "etag": "\"e7fd058d905df16b6a3499592d9a3ed9\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N32_00_E036_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N32_00_E036_00_DEM/Copernicus_DSM_COG_10_N32_00_E036_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "38293559",
+        "etag": "\"e4c3867081bdb1ff7ef3aa25675ec0e4\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N32_00_E037_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N32_00_E037_00_DEM/Copernicus_DSM_COG_10_N32_00_E037_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "37464094",
+        "etag": "\"2f63137ed9f3f880b0cd4e40ed29b00f\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N32_00_E038_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N32_00_E038_00_DEM/Copernicus_DSM_COG_10_N32_00_E038_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "35958849",
+        "etag": "\"adf25230b6919e82c7f4429464987a3e\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N32_00_E039_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N32_00_E039_00_DEM/Copernicus_DSM_COG_10_N32_00_E039_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "36090651",
+        "etag": "\"ef4e73b11427cf8bbfa2071b4677ad1f\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N33_00_E034_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N33_00_E034_00_DEM/Copernicus_DSM_COG_10_N33_00_E034_00_DEM.tif",
+        "status": "URL_HEAD_HTTP_404",
+        "http_status": 404,
+        "content_length": null,
+        "etag": null
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N33_00_E035_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N33_00_E035_00_DEM/Copernicus_DSM_COG_10_N33_00_E035_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "29293414",
+        "etag": "\"7b9fa2471035985ffe0cdf9bb6cfdce4\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N33_00_E036_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N33_00_E036_00_DEM/Copernicus_DSM_COG_10_N33_00_E036_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "38971002",
+        "etag": "\"665f8a72dc4f4d69c6f37e34b47072f1\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N33_00_E037_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N33_00_E037_00_DEM/Copernicus_DSM_COG_10_N33_00_E037_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "37344098",
+        "etag": "\"7953560f10e781f290530090f5494bde\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N33_00_E038_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N33_00_E038_00_DEM/Copernicus_DSM_COG_10_N33_00_E038_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "36068311",
+        "etag": "\"d8f97af28feb36920a8d650272fbd6f6\""
+      },
+      {
+        "tile": "Copernicus_DSM_COG_10_N33_00_E039_00_DEM",
+        "product": "Copernicus DEM GLO-30",
+        "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N33_00_E039_00_DEM/Copernicus_DSM_COG_10_N33_00_E039_00_DEM.tif",
+        "status": "URL_HEAD_OK",
+        "http_status": 200,
+        "content_length": "36148679",
+        "etag": "\"418cd5365f1bcf2d1dc96941fc3d2dcd\""
+      }
+    ]
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/4946184695",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:35.845957+00:00",
+  "data": {
+    "key": 4946184695,
+    "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7",
+    "publishingOrgKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "datasetCategory": [
+      "CitizenScience"
+    ],
+    "installationKey": "997448a8-f762-11e1-a439-00145eb45e9a",
+    "hostingOrganizationKey": "28eb1a3f-1c15-4a95-931a-4af90ecb574d",
+    "publishingCountry": "GB",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-19T00:42:59.795+00:00",
+    "lastParsed": "2026-11-19T20:34:44.649+00:00",
+    "crawlId": 615,
+    "projectId": "https://www.inaturalist.org/projects/io-database",
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/430298028/original.jpeg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/430298028",
+          "http://purl.org/dc/terms/rightsHolder": "Ziad Aleissa",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "430298028",
+          "http://purl.org/dc/terms/creator": "Ziad Aleissa",
+          "http://purl.org/dc/terms/created": "2024-09-13T10:37:15Z",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/430298042/original.jpeg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/430298042",
+          "http://purl.org/dc/terms/rightsHolder": "Ziad Aleissa",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "430298042",
+          "http://purl.org/dc/terms/creator": "Ziad Aleissa",
+          "http://purl.org/dc/terms/created": "2024-09-13T10:37:15Z",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/430298054/original.jpeg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/430298054",
+          "http://purl.org/dc/terms/rightsHolder": "Ziad Aleissa",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "430298054",
+          "http://purl.org/dc/terms/creator": "Ziad Aleissa",
+          "http://purl.org/dc/terms/created": "2024-09-13T13:34:57-07:00",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/430298070/original.jpeg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/430298070",
+          "http://purl.org/dc/terms/rightsHolder": "Ziad Aleissa",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "430298070",
+          "http://purl.org/dc/terms/creator": "Ziad Aleissa",
+          "http://purl.org/dc/terms/created": "2024-09-13T10:37:15Z",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        },
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/publisher": "iNaturalist",
+          "http://purl.org/dc/terms/identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/430298081/original.jpeg",
+          "http://purl.org/dc/terms/references": "https://www.inaturalist.org/photos/430298081",
+          "http://purl.org/dc/terms/rightsHolder": "Ziad Aleissa",
+          "http://rs.tdwg.org/dwc/terms/catalogNumber": "430298081",
+          "http://purl.org/dc/terms/creator": "Ziad Aleissa",
+          "http://purl.org/dc/terms/created": "2024-09-13T10:37:15Z",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "HUMAN_OBSERVATION",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "X8L2",
+          "name": "Colotis fausta (Olivier, [1804] )",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Olivier, [1804] )",
+          "genericName": "Colotis",
+          "specificEpithet": "fausta",
+          "formattedName": "<i>Colotis</i> <i>fausta</i> (Olivier, [1804] )"
+        },
+        "acceptedUsage": {
+          "key": "X8L2",
+          "name": "Colotis fausta (Olivier, [1804] )",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Olivier, [1804] )",
+          "genericName": "Colotis",
+          "specificEpithet": "fausta",
+          "formattedName": "<i>Colotis</i> <i>fausta</i> (Olivier, [1804] )"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "B6L67",
+            "name": "Lepidoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "5G9",
+            "name": "Papilionoidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "625MK",
+            "name": "Pieridae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3SK8",
+            "name": "Colotis",
+            "rank": "GENUS"
+          },
+          {
+            "key": "X8L2",
+            "name": "Colotis fausta",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "1920357",
+          "name": "Colotis fausta (Olivier, 1804)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Olivier, 1804)",
+          "genericName": "Colotis",
+          "specificEpithet": "fausta",
+          "formattedName": "<i>Colotis</i> <i>fausta</i> (Olivier, 1804)"
+        },
+        "acceptedUsage": {
+          "key": "1920357",
+          "name": "Colotis fausta (Olivier, 1804)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Olivier, 1804)",
+          "genericName": "Colotis",
+          "specificEpithet": "fausta",
+          "formattedName": "<i>Colotis</i> <i>fausta</i> (Olivier, 1804)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "797",
+            "name": "Lepidoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "5481",
+            "name": "Pieridae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "1920346",
+            "name": "Colotis",
+            "rank": "GENUS"
+          },
+          {
+            "key": "1920357",
+            "name": "Colotis fausta",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 1920357,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 797,
+    "familyKey": 5481,
+    "genusKey": 1920346,
+    "speciesKey": 1920357,
+    "acceptedTaxonKey": 1920357,
+    "scientificName": "Colotis fausta (Olivier, 1804)",
+    "scientificNameAuthorship": "(Olivier, 1804)",
+    "acceptedScientificName": "Colotis fausta (Olivier, 1804)",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Lepidoptera",
+    "family": "Pieridae",
+    "genus": "Colotis",
+    "species": "Colotis fausta",
+    "genericName": "Colotis",
+    "specificEpithet": "fausta",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "2024-09-13T10:51:24",
+    "decimalLatitude": 33.487103,
+    "decimalLongitude": 36.288219,
+    "coordinateUncertaintyInMeters": 15221.0,
+    "continent": "ASIA",
+    "stateProvince": "Rif Dimashq",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "year": 2024,
+    "month": 9,
+    "day": 13,
+    "eventDate": "2024-09-13T13:37:15",
+    "startDayOfYear": 257,
+    "endDayOfYear": 257,
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_ID_NOT_FOUND"
+    ],
+    "modified": "2024-09-17T18:05:09.000+00:00",
+    "lastInterpreted": "2026-11-19T20:34:44.649+00:00",
+    "references": "https://www.inaturalist.org/observations/241435201",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "241435201"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/430298028",
+        "created": "2024-09-13T10:37:15.000+00:00",
+        "creator": "Ziad Aleissa",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ziad Aleissa",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/430298028/original.jpeg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/430298042",
+        "created": "2024-09-13T10:37:15.000+00:00",
+        "creator": "Ziad Aleissa",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ziad Aleissa",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/430298042/original.jpeg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/430298054",
+        "created": "2024-09-13T20:34:57.000+00:00",
+        "creator": "Ziad Aleissa",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ziad Aleissa",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/430298054/original.jpeg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/430298070",
+        "created": "2024-09-13T10:37:15.000+00:00",
+        "creator": "Ziad Aleissa",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ziad Aleissa",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/430298070/original.jpeg"
+      },
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "https://www.inaturalist.org/photos/430298081",
+        "created": "2024-09-13T10:37:15.000+00:00",
+        "creator": "Ziad Aleissa",
+        "publisher": "iNaturalist",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "Ziad Aleissa",
+        "identifier": "https://inaturalist-open-data.s3.amazonaws.com/photos/430298081/original.jpeg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetName": "iNaturalist research-grade observations",
+    "recordedBy": "Ziad Aleissa",
+    "identifiedBy": "Ziad Aleissa",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "rightsHolder": "Ziad Aleissa",
+    "identifier": "241435201",
+    "http://unknown.org/nick": "ziad89issa",
+    "verbatimEventDate": "2024-09-13 13:37:15",
+    "http://unknown.org/crawl_attempt": "616",
+    "http://unknown.org/status": "not_reviewed",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Observations",
+    "verbatimLocality": "Markaz Rif Dimashq, SY-RD, SY",
+    "gbifID": "4946184695",
+    "occurrenceID": "https://www.inaturalist.org/observations/241435201",
+    "taxonID": "446977",
+    "http://unknown.org/captive_cultivated": "wild",
+    "catalogNumber": "241435201",
+    "institutionCode": "iNaturalist",
+    "eventTime": "13:37:15+03:00",
+    "identificationID": "539784391"
+  }
+}

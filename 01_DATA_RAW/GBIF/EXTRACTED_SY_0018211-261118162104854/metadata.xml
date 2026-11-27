@@ -1,0 +1,867 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="d19498c5-afa9-4cb5-a44d-b3fa4a31cc6a"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <title>GBIF Occurrence Download 0018211-261118162104854</title>
+        <creator>
+            <individualName>
+                <surName>GBIF Download Service</surName>
+            </individualName>
+            <electronicMailAddress>support@gbif.org</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>GBIF Download Service</surName>
+            </individualName>
+            <electronicMailAddress>support@gbif.org</electronicMailAddress>
+        </metadataProvider>
+        <pubDate>
+                2026-11-26
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            A dataset containing all occurrences available in GBIF matching the query:
+{
+  "Country" : [
+    "is Syrian Arab Republic"
+  ]
+}
+The dataset includes records from the following constituent datasets. The full metadata for each constituent is also included in this archive:
+2 records from Seed Collection of Vegetable and Industrial crops of Armenia
+10 records from UniLodz NHM Entomological Collection
+2 records from Yeast ITS &amp; LSU DNA sequences
+29 records from The Vascular Plant Collection at the Botanische Staatssammlung München
+1294 records from United States National Plant Germplasm System Collection
+2 records from UJ Nature Education Centre - the Lepidoptera Collection
+6 records from Taxonomic, distributional and biological study of the genus Agrilus (Coleoptera: Buprestidae). Part II
+69 records from ISEA PAS Lepidoptera Collection
+1317 records from ZFMK Ichthyology collection
+2 records from Ohio State University Tetrapod Division - Mammal Collection (OSUM)
+1070 records from Griffon Vulture movement on the Balkans
+12 records from Mystus misrai Anuradha, 1986, a valid species from the Orontes drainage (Teleostei: Bagridae)
+5 records from Insect Collection in Shiojiri City Museum of Natural History
+99 records from Birda - Global Observation Dataset
+5793 records from Global soil organisms
+2570 records from Naturalis Biodiversity Center (NL) - Botany
+3 records from WFVZ Bird Collections
+50 records from University of Tartu Natural History Museum and Botanical Garden Zooloogical Collections
+4 records from Northern Cyprus 2009 (aggregated per 1-degree cell)
+5 records from Wisconsin State Herbarium, Vascular Plants
+1 records from Colección Oológica Cornelis Johannes Marinkelle CJM del Instituto de Investigación de Recursos Biológicos Alexander von Humboldt
+21109 records from A global database for the distributions of crop wild relatives
+2 records from published Chenopodium vulvaria observations
+2 records from UAZ Mammals
+47 records from Invertebrate Paleontology Division, Yale Peabody Museum
+94 records from The New York Botanical Garden Herbarium (NY)
+182 records from Odonata collection of National Museum of Nature and Science
+540 records from Observation.org, Nature data from around the World
+1 records from Zakynthos Nesting Turtles (aggregated per 1-degree cell)
+2 records from University of Minnesota Insect Collection
+71 records from Bird ringing and recovery database (TIPU)
+2 records from Cleveland Museum of Natural History Invertebrate Paleontology Collection
+46 records from FishBase Database
+5 records from Nezahat Gökyiğit Botanic Garden (NGBB) Herbarium Specimens
+11 records from Hymenoptera (NATUREUM:DZ-HYMENO) of Naturéum — Muséum cantonal des sciences naturelles, Lausanne, Département Zoologie
+1 records from ENBI-Dataset of GART-GloBIS
+1 records from Mandralisca malacological collection (Museo Mandralisca, Cefalù, Palermo, Italy)
+723 records from International Barcode of Life project (iBOL)
+6 records from Entomology, Oslo (O) UiO
+2 records from University of Florida Herpetology
+2 records from University of Florida Herbarium (FLAS)
+134 records from Harvard University Herbaria: All Records
+3 records from NRM-Mammals
+4 records from Herpetology Collection NRM
+6 records from Invertebrates Collection of the Swedish Museum of Natural History
+4 records from Ornithology Collection NRM
+1 records from Field Museum of Natural History (Zoology) Bird Egg Collection
+53 records from Field Museum of Natural History (Zoology) Insect, Arachnid and Myriapod Collection
+163 records from AMNH Bird Collection
+942 records from INSDC Sequences
+90 records from Brigham Young University Arthropod Collection
+6 records from hymenoptera
+13033 records from iNaturalist Research-grade Observations
+2 records from Aves Collection of Institute of Systematics and Evolution of Animals
+4 records from Type Specimen Database of Museum and Institute of Zoology PAS
+4 records from Collection Soil Aninmals
+152 records from NABU|naturgucker
+25 records from Naturalis Biodiversity Center (NL) - Lepidoptera
+78 records from Naturalis Biodiversity Center (NL) - Mollusca
+11 records from Naturalis Biodiversity Center (NL) - Hymenoptera
+3523 records from INPA - Observations
+12376 records from Royal Botanic Gardens, Kew - Herbarium Specimens
+7 records from Aix-Marseille Université - MARS herbarium – Cytogenetic data-base
+120 records from ZOBODAT (Zoological Botanical Database)
+1 records from Collection Mammalogie - ZSRO
+13 records from Herbarium GZU
+7 records from Biodiversitätsdatenbank Salzburg
+792 records from Tropicos MO Specimen Data
+1 records from Naturalis Biodiversity Center (NL) - Hemiptera
+33 records from Naturalis Biodiversity Center (NL) - Pisces
+22 records from Fish Collection (MHNG-ICHT) of Muséum d'histoire naturelle de Genève
+1 records from MPM Milwaukee Public Museum Invertebrate Zoology Collection
+4 records from UWBM Malacology Collection
+1716 records from Natural History Museum (London) Collection Specimens
+2 records from Grethe Hasle Diatom Collection
+23 records from Tetranychus urticae literature occurrences in a predator-prey system: Phytoseiulus persimilis (Acari: Phytoseiidae) and Tetranychus urticae (Acari: Tetranychidae)
+1 records from ALA species sightings and OzAtlas
+3 records from Canadian Museum of Nature Herbarium
+7 records from Systematics of the weevil genus &lt;i&gt; Mecinus &lt;/ i&gt; Germar, 1821 (Coleoptera: Curculionidae). I. Taxonomic treatment of the species
+3 records from RBINS Reptile collection
+6730 records from EOD – eBird Observation Dataset
+1 records from ZFMK Scorpiones collection
+3 records from Freshwater fishes of Iraq: a revised and updated annotated checklist- 2023
+1 records from A checklist of Leiodidae (Coleoptera: Staphylinoidea) of Iran
+3 records from Taxonomic revision of the genus Asellia (Chiroptera: Hipposideridae) with a description of a new species from southern Arabia
+1 records from Royal Ontario Museum - Invertebrate Zoology
+1359 records from Meise Botanic Garden Herbarium (BR)
+97 records from Natural History Collections of the Faculty of Biology AMU
+1 records from Ohio Wesleyan University Paleontology Specimens (Arctos)
+1662 records from NMNH Extant Specimen Records (USNM, US)
+115 records from Tropicos Specimens Non-MO
+4 records from Australian Museum provider for OZCAM
+1 records from Natural History Museum Maastricht (NL) - Entomological Collection
+1 records from MEXU/Tipos de plantas vasculares
+7 records from Texas A&amp;M University Insect Collection
+720 records from Museum of Comparative Zoology, Harvard University
+13 records from Fish - The National Natural History Collections
+1 records from Herpetology Collection
+4 records from ZFMK Mantodea collection
+13 records from Zoologische Staatssammlung Muenchen - International Barcode of Life (iBOL) - Barcode of Life Project Specimen Data
+9 records from The Keiichi Omoto Butterfly Collection(Papilionidae), The University Museum, The University of Tokyo
+126 records from CSIC-Real Jardín Botánico-Colección de Plantas Vasculares (MA)
+9 records from GYPSUM LICHENS: a global data set of lichen species from gypsum ecosystems
+80 records from Botany (UPS)
+6 records from NSW AVH feed
+2 records from Herbarium of Umeå University (UME)
+1 records from The Palaearctic types of Chrysididae (Insecta, Hymenoptera) deposited in the Linsenmaier collection. Part 6. Parnopini: genus Parnopes Latreille; Chrysidini: genus Euchroeus Latreille and Stilbum Spinola
+385 records from Pl@ntNet automatically identified occurrences
+2 records from Flora Iberica / Vol. IX: Rhamnaceae - Polygalaceae
+53 records from INIA-CRF (CSIC) Plant genetic resources for agriculture and food base- collection
+7104 records from The vascular plants collection (P) at the Herbarium of the Muséum national d'Histoire Naturelle (MNHN - Paris)
+348 records from Reptiles &amp; Amphibians - The National Natural History Collections
+1 records from Santa Barbara Museum of Natural History - Invertebrate Zoology
+1 records from Calomyscidae
+2 records from RBINS Cnidaria collection
+22 records from AMNH Herpetology Collections
+7 records from Botanical Research Institute of Texas, Philecology Herbarium
+50 records from The cryptogamy collection (PC) at the Herbarium of the Muséum national d'Histoire Naturelle (MNHN - Paris)
+1 records from Coleção Entomológica Padre Jesus Santiago Moure (DZUP) - Coleoptera
+3 records from The Myriapoda &amp; Onychophora collection (MY) of the Muséum national d'Histoire naturelle (MNHN - Paris)
+9 records from Middle East Caridina (Decapoda: Atyidae): Redescription of C. fossarum Heller, 1862, description of three new species, and remarks on the status of C. syriaca Bouvier, 1904 and C. babaulti basrensis Al-Adhub &amp; Hamzah, 1987
+1 records from Planetary Biodiversity Inventory Eumycetozoan Databank
+10 records from Identity of species-group taxa of the Western Palaearctic Clytrini (Coleoptera: Chrysomelidae) described by Maurice Pic and Louis Kocher
+3 records from Turtles and tortoises of Syria: Diversity, distribution, and conservation
+3 records from The Albert J. Cook Arthropod Research Collection
+3507 records from EURISCO, The European Genetic Resources Search Catalogue
+1 records from New and little-known bees of the genus Colletes Latreille, 1802 (Hymenoptera, Colletidae) from the Nakhchivan Autonomous Republic of Azerbaijan, with descriptions of two new species
+40 records from Martin Luther Universität Halle Wittenberg
+30 records from Avena wild species collection. (N.I.Vavilov Institute of Plant Genetic Resources (VIR))
+62 records from Taxonomic assessment of Leptodoras (Siluriformes: Doradidae) with descriptions of three new species
+305 records from BioGIS - Land snails - HUJ collections
+298 records from Paleobiology Database
+3 records from UCM Entomology Collection
+4 records from Institut Botanic de Barcelona (IBB), CSIC-CMCNB – BC-Plantae
+4 records from Herbarium Horti Botanici Pisani (PI), Sistema Museale di Ateneo, Università di Pisa
+586 records from MIZ PAS Zoological Collections
+1 records from Royal Ontario Museum - Mammalogy
+1 records from Entomology and other arthropods (MHNN-ARTHRO) of Muséum d'histoire naturelle de Neuchâtel
+78 records from ORMEF_v1.1: Occurrence Records of Mediterranean Exotic Fishes (updated to 01/01/2026)
+246 records from University of Michigan Herbarium
+2 records from Type locality distributions from the World Register of Marine Species
+8 records from Canadian National Mycological Herbarium
+10 records from Entomological Collection (GNM)
+1 records from The new annotated checklist of the wild bees of Europe (Hymenoptera: Anthophila) - version 2025
+2 records from The echinoderm collection (IE) of the Muséum national d'Histoire naturelle (MNHN - Paris)
+2 records from Empis s. str. (Diptera: Empididae) from Egypt, Israel and Syria: notes on some species described by J. E. Collin and a key to species
+8 records from Vascular Plant Herbarium (H): Herbarium Generale
+29 records from Delaware Museum of Nature and Science – Mollusks
+10 records from AMNH Mammal Collections
+3 records from Vertebrate Zoology Division - Mammalogy, Yale Peabody Museum
+229 records from Malacology Collection at the Academy of Natural Sciences of Philadelphia
+19 records from USMB Insecta
+159 records from Academy of Natural Sciences of Philadelphia Vertebrate Paleontology Collection
+4 records from Academy of Natural Sciences of Philadelphia Ornithology Collection
+2 records from Academy of Natural Sciences of Philadelphia Herpetology Collection
+5 records from Academy of Natural Sciences Ichthyology Collection
+1 records from Review of the Palaearctic genera of Saprininae (Coleoptera: Histeridae)
+16 records from DORSA - German Orthoptera Collections
+2 records from Herbier Louis-Marie (QFA) - Collection de plantes vasculaires
+3 records from Oxynoemacheilus shehabi, a new nemacheilid loach from the upper Orontes in southern Syria (Teleostei: Nemacheilidae)
+1 records from Revisión taxonómica del género Bombycilaena (DC.) Smoljan. (Asteraceae)
+5 records from University of Colorado, Museum of Natural History Herbarium Lichen Collection
+396 records from INSDC Host Organism Sequences
+1 records from KUBI Mammalogy Collection
+1 records from The University and Jepson Herbaria -- Bryophytes
+1353 records from Atlas of the dragonflies and damselflies of West and Central Asia
+5 records from Vascular Plant Herbarium (H): Type collection
+87 records from USDA United States National Fungus Collections
+4 records from Universidad Politécnica de Madrid, Dpto. Biología Vegetal, Banco de Germoplasma
+38 records from The nematodes collection (IN) of the Muséum national d'Histoire naturelle (MNHN - Paris)
+172 records from Pl@ntNet observations
+6 records from Laboratory of Tree-Ring Research Natural History Collection
+19 records from Estonian University of Life Sciences Institute of Agricultural and Environmental Sciences Entomological Collection
+665 records from General Herbarium – Cryptogamy &amp; Phanerogamy (CJBG-G) of Jardin botanique de Genève
+4 records from Collezioni aracnologiche di ordini minori del Museo di Storia naturale di Firenze | Minor Arachnida orders collections of the Natural History Museum of Florence
+8 records from RBINS Bird collection
+1 records from Entomological collections (MHNF-ENTOMO) of Musée d'histoire naturelle Fribourg
+4 records from ZFMK Hymenoptera collection
+1 records from Israel&amp;#039;s sea turtle monitoring program (aggregated per 1-degree cell)
+1 records from Genetic and multivariate morphometric analyses unveil cryptic diversity in sympatric populations of the Mediterranean wool carder bee, identified as Anthidium undulatum Dours, 1873 (Hymenoptera: Megachilidae: Anthidiini)
+34 records from University of Vienna, Institute for Botany - Herbarium WU
+80 records from The fossil collection (F) of the Muséum national d'Histoire naturelle (MNHN - Paris)
+19 records from KwaZulu-Natal Museum Mollusca Collection
+57 records from NMNH Paleobiology Specimen Records (USNM)
+28 records from The Vascular Plant Collection at the Staatliches Museum für Naturkunde Karlsruhe
+243 records from The Coleoptera collection (EC) of the Muséum national d'Histoire naturelle (MNHN - Paris)
+2 records from UConn Mammals
+14 records from Freshwater lamprey and fishes of Iran: Reappraisal and updated checklist with a note on Eagderi et al. (2022)
+29 records from ZFMK Ornithology collection
+2 records from Review of the Oxynoemacheilus tigris group with the description of two new species from the Euphrates drainage (Teleostei: Nemacheilidae)
+2 records from Catalogue of the type specimens of Polycestinae (Coleoptera: Buprestidae) from research collections of the Zoological Institute, Russian Academy of Sciences
+3 records from Bourguignat's land and freshwater molluscs
+2 records from Herbarium specimens of Société des Sciences Naturelles et Mathématiques de Cherbourg (CHE)
+4634 records from VectorDistributionStatus_2026
+1 records from SDNHM Herpetology Collection
+8 records from Zur Kenntnis der paläarktischen Meringopus-Arten (Hymenoptera, Ichneumonidae, Cryptinae)
+8 records from Resolving issues in the genus Dioxys (Hymenoptera, Megachilidae, Dioxyini) in the West Palaearctic with a new identification key
+2 records from Bernice P. Bishop Museum
+1 records from Siewierz Forest District Lepidoptera Collection
+52 records from Fish Occurrence Database of the Family Aphaniidae
+2377 records from BirdMap Data - GPS tracking of Storks, Cranes and birds of prey, breeding in Northern and Eastern Europe
+116 records from The mammals collection (ZM) of the Muséum national d'Histoire naturelle (MNHN - Paris)
+26 records from SMNS Herpetologie
+2 records from Revisions to the Andrena fauna of north-western Africa with a focus on Morocco (Hymenoptera: Andrenidae)
+21 records from Osteology - The National Natural History Collections
+29 records from Fungal Biodiversity Centre (CBS) - Fungi strains
+30 records from African fish collection of the Africamuseum
+1 records from Herbarium specimens, Harmas J.H. Fabre (FABR - Sérignan-du-Comtat) of the Muséum national d'Histoire naturelle (MNHN - Paris)
+1 records from Catalogue of species of the subgenus Afromorgus Scholtz, 1986 (Coleoptera: Trogidae: Omorginae) known from the Oriental and Palaearctic Regions, including a description of one new species from the Deccan Plateau in India
+1 records from Review of the genus Defilippia Lioy (Bombyliidae, Diptera) from Egypt, with description of a new species, new combinations, and a neotype designation for D. pharaonis (Paramonov, 1928)
+3 records from NMNH Material Samples (USNM)
+1 records from Green Turtles in Syria (aggregated per 1-degree cell)
+3 records from Redescription of Tachyura (s. str.) ferrugata (Reitter, 1895) (Coleoptera, Carabidae), with the comments on the availability of varieties described by Johan Reinhold Sahlberg in Tachyina
+70 records from Twenty-five new species of mining bees (Hymenoptera: Andrenidae: Andrena) from Israel and the Levant
+6 records from KUBI Herpetology Collection
+6 records from ZFMK Homoptera collection
+8 records from Field Museum of Natural History (Botany) Fungi Collection
+19 records from Herbarium Hamburgense
+159 records from Herbarium – Boissier's Flora Orientalis (CJBG-G-BOIS) of Conservatoire et Jardin botaniques de Genève
+55 records from Herbarium specimens of Université de Montpellier 2, Institut de Botanique (MPU))
+2 records from A first revision of the Andrena of Iraq (Hymenoptera, Andrenidae), with the description of two new species from Iraqi Kurdistan and additional records from surrounding countries
+57 records from Field Museum of Natural History (Zoology) Amphibian and Reptile Collection
+9 records from The Dragon-flies (Odonata) of Palestine, based primarily on collection made by Dr. P. A. Buxton, with Notes on the Species of the Adjacent Regions.
+1 records from Review of the Poecilimon (Poecilimon) zonatus species group and description of new species from Turkey with data on bioacoustics and morphology (Orthoptera: Phaneropterinae)
+1 records from NCSM Mammalogy Collection
+10 records from Revision of the genus Luridiblatta (Blaberoidea, Ectobiidae, Ectobiinae)
+14 records from Museu de Ciències Naturals de Barcelona: MCNB-Art
+3 records from Colección de Microorganismos con Interés Biofertilizante (CMIB)
+5 records from Two new freshwater blennies from the Eastern Mediterranean basin (Teleostei: Blenniidae)
+16 records from KRA Vascular Plant Collection
+12 records from Illinois Natural History Survey Insect Collection
+1 records from Amphibian and reptile specimens at the Bombay Natural History Society museum
+1 records from SBBG - Clifton Smith Herbarium, Santa Barbara Botanic Garden
+4 records from Fiocruz/CEIOC - Coleção Entomológica do Instituto Oswaldo Cruz
+2 records from Fish collection of National Museum of Nature and Science
+3 records from University of Colorado, Museum of Natural History Herbarium Bryophyte Collection
+6 records from ZMH Ichthyology collection
+28 records from The Herpetology Collection at the Staatliches Museum für Naturkunde Stuttgart
+1 records from Bell Museum plants
+81 records from The molluscs collection (IM) of the Muséum national d'Histoire naturelle (MNHN - Paris)
+1 records from Tall Timbers Research Station and Land Conservancy Ornithology Collection
+3 records from The Scorpiones collection (RS) of the Muséum national d'Histoire naturelle (MNHN - Paris)
+59 records from Field Museum of Natural History (Zoology) Bird Collection
+3 records from Aves MZS
+2 records from MfN - Fossil vertebrates IV
+48 records from A revision of the Andrena (Hymenoptera: Andrenidae) fauna of Iran, with the description of 16 new species
+19 records from ZFMK Mammalia collection
+2 records from Taxonomic revision of the huntsman spider genus Eusparassus Simon, 1903 (Araneae: Sparassidae) in Eurasia
+37 records from Museo Nacional de Ciencias Naturales, Colección de Malacología: MNCN-Malac
+5 records from A review of the genus Leiurus Ehrenberg, 1828 (Scorpiones: Buthidae) with description of four new species from the Arabian Peninsula
+1 records from Northern Cyprus 2006-08: Loggerhead Turtles (aggregated per 1-degree cell)
+145 records from Centre for Genetic Resources, the Netherlands, PGR passport data
+4 records from University of British Columbia Herbarium (UBC) - Vascular Plant Collection
+390 records from SPNI - Mammals
+7 records from Palaearctic Osmia bees of the subgenera Allosmia and Neosmia (Megachilidae Osmiini): biology, taxonomy and key to species
+2 records from Zoological Museum Amsterdam, University of Amsterdam (NL) - Diptera_Types
+1 records from A new Pseudophoxinus species (Teleostei, Cypriniformes, Leuciscidae) from the upper Jordan River basin (Israel) with comments on the status of a few other congeneric species
+1 records from Integrative revision of the Palaearctic owlfly genus Deleproctophylla Lefèbvre (Neuroptera, Myrmeleontidae, Ascalaphinae)
+2 records from Herbarium of Taiwan Forestry Research Institute
+1 records from New records of the genusBryobia (Acari: Tetranychidae) from Syria with description of a new species
+1 records from Telemetry of loggeread turtles in Amvrakikos Bay (aggregated per 1-degree cell)
+1 records from A new species of Dropephylla Mulsant &amp; Rey, 1880 from northeastern Türkiye, and faunistic records of some species of Omaliini from Western Palaearctic Region (Coleoptera: Staphylinidae: Omaliinae)
+1 records from Collection entomologique Pierre Lachiver
+1 records from MSB Bird Collection (Arctos)
+1 records from ZMH Ornithology collection
+1 records from National Academy of Sciences of Republic of Armenia - Institute of Botany - Herbarium ERE
+27 records from World distribution of the aquatic Oligochaeta
+2 records from Global occurrence database of Leveillula taurica (Lév.) Arnaud 1921 (synonym: Erysiphe taurica Léveillé 1851, Phyllactinia taurica Bradshaw 2025) - Phylum Ascomycota, Order Helotiales, Family Erysiphaceae - between 1851 and 2023
+6 records from Hesselbarth, Oorschot and Wagener Butterfly data of Turkey
+10 records from Botany Division, Yale Peabody Museum
+1 records from Squalius namak, a new chub from Lake Namak basin in Iran (Teleostei: Cyprinidae)
+3 records from North Cyprus 2017 (aggregated per 1-degree cell)
+4 records from Zoology (Museum of Evolution - Uppsala)
+3 records from University of Tartu Natural History Museum and Botanical Garden Botanical Collections
+7 records from Herbario HSS Finca La Orden-Valdesequera (CICYTEX). Junta de Extremadura
+1 records from On some western Palaearctic species of the genus Omalium Gravenhorst, 1802 (Coleoptera: Omaliinae: Omaliini)
+3 records from Distribution of invertebrate cryptogenic and non-native species in the Mediterranean Sea
+1 records from William F. Barr Entomological Museum
+3 records from Herbarium Pacificum (Bishop Museum)
+1 records from RBINS Fish collection
+15 records from E. C. Smith Herbarium (ACAD)
+24 records from Herbarium of the University of Coimbra (COI)
+5 records from Michigan State University Herbarium Lichens
+2 records from Western Palaearctic Chelostoma bees of the subgenus Chelostoma (Megachilidae, Osmiini): biology, taxonomy and key to species
+1 records from Catalogue of the type specimens of Issidae (Hemiptera: Fulgoroidea) from research collections of the Zoological Institute, Russian Academy of Sciences
+1 records from Global caridean shrimp fauna
+333 records from The fishes collection (IC) of the Muséum national d'Histoire naturelle (MNHN - Paris)
+45 records from Snow Entomological Museum Collection
+1 records from ZFMK Blattodea collection
+1 records from Marine Invertebrata specimens deposited in the Fukui City Museum of Natural History, Japan
+2 records from Eine neue Art der Gattung Quedius STEPHENS aus Syrien (Coleoptera, Staphylinidae, Staphylininae, Staphylinini, Quediina
+1 records from University of Florida Lepidoptery
+2 records from Triplehorn Insect Collection, The Ohio State University
+12158 records from Svalbard Global Seed Vault Collection
+2 records from Field Museum of Natural History (Zoology) Fish Collection
+2 records from Brachiopoda collection of the Shirshov Institute of Oceanology, Laboratory of Ocean Benthic Fauna
+4 records from Presence-absence records of the Diadematidae species through the Mediterranean Sea
+26 records from Bird Specimens in the Museum of Nature and Human Activities, Hyogo
+399 records from SPNI - Bats
+6 records from Contribution to the knowledge of the Clytrini of the Eastern Mediterranean, the Near East and the Arabian Peninsula, with descriptions of four new species (Coleoptera: Chrysomelidae: Cryptocephalinae)
+1 records from University of Idaho, Stillinger Herbarium Vascular Plants
+1 records from RBINS Amphibian collection
+13 records from Taxonomic revision of the Western Palaearctic bees of the subgenus Pseudomegachile (Hymenoptera, Apiformes, Megachilidae, Megachile)
+245 records from VectorDistributionStatus_2025
+2 records from Genera of the Asian Catfish Families Sisoridae and Erethistidae (Teleostei: Siluriformes).
+2 records from Species of the subgenus Psacasta s. str. (Heteroptera: Scutelleridae)
+54 records from PRA herbarium dataset
+100 records from KTU Herbarium - General collection
+1 records from Updated catalogue of Pompilidae (Hymenoptera) in Iran
+35 records from NHMD Quaternary Zoology Collection
+1 records from Estonian University of Life Sciences Institute of Agricultural and Environmental Sciences Vascular Plant Herbarium
+2 records from Revision of the genus Pachytomella (Heteroptera: Miridae: Orthotylinae: Halticini)
+2 records from CAS Invertebrate Zoology (IZ)
+1 records from CAS Ornithology (ORN)
+657 records from CAS Botany (BOT)
+1 records from Historical Ringing Data of Birds with Polish Rings
+7 records from Coleoptera of G. Polentz Collection
+18 records from Rye, Barley, Oats Genetic Resources. N.I.Vavilov Research Institute of Plant Industry, St. Petersburg
+2 records from CSIC-Real Jardín Botánico-Anthos. Sistema de Información de las Plantas de España
+1 records from CMC Cincinnati Museum Center Invertebrate Paleontology
+2 records from Revision of the Palaearctic Trachusa interrupta species complex (Apoidea: Anthidiini) with description of four new species
+1 records from Exochomus cedri SAHLBERG, 1913 (Coleoptera: Coccinellidae: Chilocorini) – eine von E. quadripustulatus LINNAEUS, 1758 verschiedene Art?
+8 records from The AAU Herbarium Database
+2 records from Flora Iberica / Vol. XVI (III): Compositae (partim)
+51 records from AntWeb
+181 records from Vascular Plant Herbarium, Oslo (O) UiO
+4 records from Vascular Plant Herbarium, UiB
+7 records from Vascular plant herbarium TRH, NTNU University Museum
+1 records from University of South Florida Herbarium (USF)
+2 records from UF Florida Museum of Natural History Ornithology
+193 records from Lund University Biological Museum - Botanical collection (LD)
+15 records from CAS Herpetology (HERP)
+3 records from CAS Entomology (ENT)
+1055 records from Collection Mammalia SMF
+12 records from ZMUT Type specimen collections of Turku University
+11 records from Vertebrates of the Gothenburg Natural History Museum (GNM)
+5 records from Lund University Biological Museum - Insect collections Specimens
+1748 records from Phanerogamic Botanical Collections (S)
+2 records from Palaeozoological Collections (PZ), Swedish Museum of Natural History (NRM)
+81 records from Fungi (S)
+5 records from Mosses (S)
+1 records from Algae (S)
+8 records from Palaeobotanical Collections (PB), Swedish Museum of Natural History (NRM)
+169 records from Entomological Collections (NHRS), Swedish Museum of Natural History (NRM)
+5 records from Fish Collection NRM
+62 records from RBINS Mammal collection
+1 records from Botanical Database of Southern Africa (BODATSA): Botanical Collections
+7 records from Macaulay Library Audio and Video Collection
+845 records from Vascular plants - Herbarium of The National Natural History Collections
+284 records from Moscow University Herbarium (MW)
+5 records from Centre for Australian National Biodiversity Research (CANB) AVH data
+2 records from Arachnida and Myriapoda (Luomus)
+263 records from National Herbarium of Victoria (MEL) AVH data
+64 records from Entomological Specimens of Museum of Nature and Human Activities, Hyogo Pref., Japan
+5 records from Royal Ontario Museum - Ornithology
+11 records from The crustaceans collection (IU) of the Muséum national d'Histoire naturelle (MNHN - Paris)
+1 records from Insect collection of Itami City Museum of Insects
+23 records from Coleção de Herpetologia (Lizards) do MZUSP)
+1 records from Revision of the huntsman spider genus Micrommata Latreille, 1804 (Sparassidae Sparassinae)
+2 records from Estonian Museum of Natural History Department of Botany
+14 records from IZIKO South Africa Museum Collection (1800-2013)
+1 records from PACA-Fungi - Herbarium Anchieta - Fungi Rickiani
+346 records from ZFMK Herpetology collection
+3 records from UMCS Mycological collection
+180 records from University of Michigan Museum of Zoology, Division of Mollusks
+1 records from University of Wisconsin Zoological Museum Bird Specimens (Arctos)
+49 records from Typification of Edmond Boissier’s Cruciferae (Brassicaceae) names enumerated in Flora Orientalis
+39 records from Lycosa Latreille, 1804 (Araneae, Lycosidae) of Israel, with a note on Geolycosa Montgomery, 1904
+1 records from WRSL Mycological Collection
+13528 records from The System-wide Information Network for Genetic Resources (SINGER)
+1 records from The Suguru Igarashi Insect Collection (Lepidoptera: Papilionidae) of The University Museum, The University of Tokyo
+191 records from Herbarium Dresdense
+15 records from CABI Bioscience Genetic Resource Collection
+1 records from The spine armament of the legs as an important means for the characterisation of the genera of Corydiinae and their relationships (Blattodea, Corydiidae)
+20 records from MVZ Mammal Collection (Arctos)
+2 records from C. A. Westerlund's Mollusca (Luomus)
+2 records from Queensland Museum provider for OZCAM
+1 records from Review of the genus Anthobium Leach, 1819 (Coleoptera: Staphylinidae: Omaliinae) of Western Palaearctic region
+14 records from Platyhelminthes Collection (MHNG-PLAT) of Muséum d'histoire naturelle de Genève
+68 records from Coleoptera of R. Scholz Collection
+2 records from Marie-Victorin Herbarium (MT) - Plantes vasculaires
+41 records from DSMZ Prokarya Collection Catalogue
+11 records from World Plant Specimen from the Herbaria in China
+15 records from The University and Jepson Herbaria -- Vascular Plants
+2 records from SP - Herbário do Estado "Maria Eneyda P. Kaufmann Fidalgo" - Coleção de Fanerógamas
+1 records from University of California Museum of Paleontology
+7 records from Naturalis Biodiversity Center (NL) - Coleoptera
+20 records from ARMENIAN_GULL - Armenian gulls (Larus armenicus, Laridae) breeding in Sevan National Park and Lake Arpi National Park (Armenia)
+3 records from LACM Malacology
+1 records from Freshwater fishes of Syria: a revised and updated annotated checklist- 2023
+4 records from Lepidoptera specimen database of Japan
+3 records from University of Louisiana at Monroe Herbarium, R. Dale Thomas Collection
+1 records from A new species of Syrioiulus Verhoeff, 1914 from Iran, with remarks on the taxonomy of the genus (Diplopoda: Julida: Julidae)
+46 records from RSA - California Botanic Garden Herbarium
+1 records from An annotated catalogue of type and non-type material of praying mantises (Insecta: Mantodea) housed in the Zoological Museum of the University of Greifswald (ZIMG), Germany
+2 records from DAO Herbarium Type Specimens
+16 records from Entomology (NMBE-ENT) of Naturhistorisches Museum der Burgergemeinde Bern
+1 records from Bryophyte herbarium TRH, NTNU University Museum
+86 records from UF Invertebrate Zoology
+1 records from Integrating museum collections and molecules reveals genus-level synonymy and new species in red devil spiders (Araneae, Dysderidae) from the Middle East and Central Asia
+3 records from An annotated checklist of Malachiidae (Coleoptera: Cleroidea) from Iran
+5 records from Auburn University Museum of Natural History Mollusks
+10 records from Academy of Natural Sciences of Philadelphia Mammalogy Collection
+2 records from Dorcadionini of Turkey (Coleoptera: Cerambycidae)
+69 records from Coleoptera Palaearctic (Luomus) (PC)
+7 records from Arachnida MZS
+89 records from Coleoptera, Lepidoptera, Hymenoptera, Diptera Collection (MHNG-ENTO) of Muséum d'histoire naturelle de Genève
+4 records from Mammals (MHNN-MAMMALIA) of Muséum d'histoire naturelle de Neuchâtel
+6 records from Coleção Entomológica do MNRJ - Diptera
+7 records from Entomology Division, Yale Peabody Museum
+7 records from UMZC Zoological Specimens
+8 records from NHMD Biocultural Botany Collection
+8 records from The French Collection of Medicago truncatula
+15 records from UMCS Entomological Collection
+11 records from NHMD Herpetology Collection
+1 records from Reptilia Collection of Museum and Institute of Zoology PAS
+4 records from The University and Jepson Herbaria -- Lichen
+2455 records from Edinburgh (E) Herbarium Specimens
+24 records from Collections and observation data National Museum of Natural History Luxembourg
+53 records from San Diego Natural History Museum Marine Invertebrate Collection
+3 records from Coleção Entomológica do Museu Nacional / UFRJ
+1 records from Recent Invertebrates Specimens
+1 records from Fungarium, Oslo (O) UiO
+190 records from Lund University Biological Museum - Insect collections Inventory
+4 records from A review of Smicronyx Schoenherr (Coleoptera, Curculionidae) of Israel, with description of two new species
+2 records from Taxonomic revision of the aequata - group of the subgenus Eucera s. str. (Hymenoptera, Apidae, Eucerini)
+9 records from NHMD Entomology Collection
+2 records from CMC Cincinnati Museum Center Vertebrate Paleontology
+3 records from The Lepidoptera collection (EL) of the Muséum national d'Histoire naturelle (MNHN - Paris)
+4 records from Mammalia Collection of Institute of Systematics and Evolution of Animals
+2 records from DSMZ Collection of Filamentous Fungi and Yeasts
+6 records from Mammal Collection (MHNG-MAMO) of Muséum d'histoire naturelle de Genève
+6 records from MfN - Fossil invertebrates Ia
+8 records from Collection Malakologie - SNSD
+10 records from Collection Herpetologie - SNSD
+123 records from Royal Botanic Gardens, Kew - Fungarium Specimens
+1 records from Mollusca (NATUREUM:DZ-MOLLU) of Naturéum — Muséum cantonal des sciences naturelles, Lausanne, Département Zoologie
+66 records from Trinity College Dublin Herbarium
+1 records from The bees of the genus Colletes Latreille (Hymenoptera: Colletidae) of the Caucasus region
+3 records from Arachnomorpha collection of the Royal Museum for Central Africa
+24 records from Palaearctic Osmia bees of the subgenus Hoplosmia (Megachilidae, Osmiini): biology, taxonomy and key to species
+80 records from GalliForm: Galliformes occurrence records from the Indo-Malay and Palaearctic, 1800-2008
+4 records from NHMD Vascular Plants Collection
+1 records from UCR - University of California, Riverside Herbarium - Vascular Plants
+101 records from Terrestrial and limnic invertebrates systematic collection, NTNU University Museum
+2 records from Survey of cuckoo wasps of Lebanon (Hymenoptera: Chrysididae) with description of four new species
+2 records from ZFMK Heteroptera collection
+1 records from Estonian Museum of Natural History Department of Zoology
+3 records from Taxonomic revision of genus Verbascum (Scrophulariaceae) in the Arabian Peninsula
+75 records from Academy of Natural Sciences of Drexel University
+39 records from Carnegie Museum of Natural History Herbarium
+1 records from North Dakota State University Herbarium
+1 records from Alabama Museum of Natural History Invertebrate Zoology (Arctos)
+16 records from Naturalis Biodiversity Center (NL) - Amphibia and Reptilia
+1 records from Mollusca (Luomus)
+2 records from Cleveland Museum of Natural History
+10 records from Naturalis Biodiversity Center (NL) - Crustacea
+152 records from World Auchenorrhyncha Database
+31 records from Mollusks (MHNN-MOLLUSCA) of Muséum d'histoire naturelle de Neuchâtel
+16 records from Birds (MHNN-AVES) of Muséum d'histoire naturelle de Neuchâtel
+4 records from Xeno-canto - Bird sounds from around the world
+413 records from Entomologische Sammlung (ETHZ-ENT) of Eidgenössische Technische Hochschule Zürich
+61 records from Collection Thysanoptera SMF
+448 records from Lichens at Herbarium Berolinense, Berlin (B)
+10 records from Myriapoda - SMF
+1 records from Phytopathogenic Fungi Observed by Hans and Hanna Doppelbaur
+41 records from Naturalis Biodiversity Center (NL) - Paleontology
+4 records from NHMO Amphibian and Reptile collection
+1 records from Bird study skins held by Leeds Museums and Galleries (non-UK records)
+7 records from Bryophyte Herbarium (H): V. F. Brotherus Herbarium (H-BR)
+1 records from Dermaptera
+10 records from Collection Aves (bird skeletons) SMF
+9 records from Collection Coleoptera SMF
+931 records from Collection Pisces SMF
+4 records from Collections paléontologiques de l'Université Rennes 1
+233 records from RBINS DaRWIN
+1 records from Herpetile collection NTNU University Museum
+1 records from Collection paléontologique du Museum d'histoire naturelle de la ville de Bourges (BOUM)
+3 records from Arachnologie - SMNG
+1 records from Two species of Cleonini new for Pakistan and new synonymies (Coleoptera: Curculionidae: Lixinae)
+5 records from Collection ornithologique A. Maës
+4540 records from Bioversity Collecting Mission Database
+1 records from Malacological Collection of the Kaunas Tadas Ivanauskas Museum of Zoology
+11 records from The genus Haplidia Hope in Lebanon (Coleoptera: Scarabaeidae: Melolonthinae: Rhizotrogini)
+1 records from Ornithologie Federsammlung - SNSD
+1 records from AD AVH Data
+1 records from Bird collection NTNU University Museum
+7 records from Naturalis Biodiversity Center (NL) - Vermes
+3 records from Mammal skeletons in the modern Osteological Collections at the University Museum of Bergen
+1 records from Herbarium specimens of the Muséum d'Histoire Naturelle of Aix-en-Provence (AIX)
+9 records from Resolving a 182 - year-old taxonomic puzzle: Luciobarbus in the Persian Gulf basin (Teleostei: Cyprinidae)
+2 records from Charles University Prague - Herbarium PRC
+2 records from Amphibia and Reptilia (Luomus)
+1 records from Minor insect orders (Luomus)
+1 records from Review of the genus Cobitis in the Middle East, with the description of eight new species (Teleostei: Cobitidae)
+473 records from Natural History Museum, Vienna - Herbarium W
+5 records from NHMD Invertebrate Zoology Collection
+4 records from Taxonomic revision of the genus Rhopalapion Schilsky, 1906 (Coleoptera Apionidae) with description of Rhopalapion celatum n. sp. from the Turanian Region
+1 records from srli_global_araneae
+5 records from On the Palaearctic and Oriental species of Scymbalium and Micrillus (Coleoptera: Staphylinidae: Paederinae)
+5 records from Foreign Asia herbarium collection in CSBG (NS)
+1 records from Birds (coll. Bonnetain)
+4 records from NHMD Ornithology Collection
+182 records from Aves - The National Natural History Collections
+3 records from HSU Vertebrate Museum Mammals Collection
+5 records from Mandibulata - The National Natural History Collections
+2 records from Denver Museum of Nature &amp; Science - Entomology
+102 records from University of Warsaw Herbarium (WA): Flora Polonica
+4 records from LACM Entomology Collection
+30 records from Afromoths, online database of Afrotropical moth species (Lepidoptera)
+1 records from Michigan State University bryophytes
+4 records from Further revisions to the Palaearctic Andrena fauna (Hymenoptera: Andrenidae)
+140 records from TLM Tiroler Landesmuseen Botanik
+17 records from Herbarium GAT
+2 records from Museo Argentino de Ciencias Naturales "Bernardino Rivadavia" (MACN). Mammalogy National Collection (MACNMa)
+10 records from Masaryk University - Herbarium BRNU
+3 records from CM Birds Collection
+11 records from Chelicerata - The National Natural History Collections
+9 records from INSDC Environment Sample Sequences
+1 records from Bell Museum fungi
+66 records from ChromoDB: chromosome counts database for vascular plants
+1 records from Tasmanian Herbarium (HO) AVH data
+1 records from Taxonomic review of the genus Dascillus Latreille, 1797 in the Western Palaearctic (Coleoptera: Dascillidae)
+20 records from Natural History Museum Aarhus Malacology Collection
+1 records from Jurica-Suchy Nature Museum at Benedictine University Fossil Specimens (Arctos)
+2 records from URM - Herbário Pe. Camille Torrand
+2 records from From just a few to the most type-rich herbarium for Veronica L. (Plantaginaceae) - The effect of digitization of the Muséum national d’Histoire naturelle herbarium in Paris
+39 records from Natural History Museum Rotterdam - Specimens
+1 records from Fiocruz/CMN - Coleção de Mosquitos Neotropicais
+29 records from The Araneae collection (AR) of the Muséum national d'Histoire naturelle (MNHN - Paris)
+310 records from The reptiles and amphibians collection (RA) of the Muséum national d'Histoire Naturelle (MNHN - Paris)
+15 records from Zoological Museum Amsterdam, University of Amsterdam (NL) - Lepidoptera_Nymphalidae_Palearctic
+1 records from Personal library collection of Martin Angel of published and unpublished Halocyprid (Ostracoda) occurrences
+2 records from A revision of the genus Malus Mill. (Rosaceae)
+49 records from Oskarshamn herbarium (OHN)
+7 records from Coleoptera collection of National Museum of Nature and Science
+1 records from Bird specimens of the Yamashina Institute for Ornithology
+7 records from Invertebrate Zoology Division, Yale Peabody Museum
+3 records from Canadian Museum of Nature Fish Collection
+1 records from Global Butterfly Information System (GloBIS)
+3 records from KwaZulu-Natal Museum-Arachnida-Collection
+2 records from FBIP:IZIKO-UCT:Historical Survey (1930-1980)
+2 records from Coleção Entomológica do MNRJ - Coleoptera
+2 records from Oxynoemacheilus karunensis, a new species from the Persian Gulf basin (Teleostei: Nemacheilidae)
+3 records from CHAS Malacology Collection (Arctos)
+15 records from New data on zodariid spiders (Arachnida, Araneae) in the Middle East and Eastern Mediterranean
+18 records from WELT Herbarium at Museum of New Zealand Te Papa Tongarewa
+4 records from Museo Argentino de Ciencias Naturales "Bernardino Rivadavia" (MACN). Invertebrates National Collection (MACNIn)
+1 records from Western Palearctic migratory birds in continental Africa
+54 records from BRI AVH Data and Images
+524 records from University of Jena, Herbarium Haussknecht - Herbarium JE
+36 records from University of Vermont, Pringle Herbarium
+1 records from Old Dominion University Herbarium
+28 records from Mediterranean Germplasm Genebank - Hordeum dataset (ITA436-MGG-Hordeum)
+101 records from Mediterranean Germplasm Genebank - Miscellaneous species (ITA436-MGG-Miscellaneous)
+2 records from MGC Herbarium of University of Malaga (Spain): MGC-Cormof dataset
+214 records from The Israeli Oak Association
+9 records from MVZ Herp Collection (Arctos)
+12 records from Museums Victoria provider for OZCAM
+4 records from Zoological Museum Amsterdam, University of Amsterdam (NL) - Diptera_Tipulidae_Palearctic
+1 records from NCSM Mollusk Collection
+8 records from The Ichthyology Collection at the Naturkundemuseum Stuttgart
+4 records from The Hymenoptera collection (EY) of the Muséum national d'Histoire naturelle (MNHN - Paris)
+118 records from Field Museum of Natural History (Zoology) Invertebrate Collection
+111 records from Polish gene bank – passport data of plants accessions which are important in human life
+96 records from Carnegie Museum of Natural History - Mollusks
+1 records from Collection Crustacea ZMG
+37 records from ECatSym: Electronic World Catalog of Symphyta
+214 records from SysTax -  Zoological Collections
+26 records from Herbarium specimens of Jardins botaniques and Conservatoire Botanique of Nancy (NCY)
+68 records from Collection Arachnida - ZSRO
+272 records from BioGIS - Israeli Lepidopterists Society
+1 records from To the knowledge of the Near East species of the genus Odocnemis Allard, 1876 (Coleoptera: Tenebrionidae: Helopini)
+1 records from New data on the European species of three genera Scelionidae (Hymenoptera).
+6 records from MVZ Bird Collection (Arctos)
+5 records from ZFMK Orthoptera collection
+2 records from Tipi di Nymphalidae nella Collezione entomologica di lepidotteri di Roger Verity | Nymphalidae types in the Roger Verity's entomological collection of lepidopterans
+1 records from Academy of Natural Sciences of Drexel University
+1 records from Geologisch-Paläontologische Sammlung Universität Leipzig
+4 records from Colaphellus palaestinus Achard, a new leaf-beetle for Europe (Coleoptera, Chrysomelidae, Chrysomelinae)
+3 records from GSPB Prokarya Catalogue
+29 records from Pamphagidae (Orthoptera: Acridoidea) from the Palaearctic Region: taxonomy, classification, keys to genera and a review of the tribe Nocarodeini I. Bolívar
+3 records from The Vascular Plants Collection of the Regensburgische Botanische Gesellschaft
+3 records from Revisions of Holocnemus and Crossopriza: the spotted-leg clade of Smeringopinae (Araneae, Pholcidae)
+32 records from Contribution to Pentatomoidea (Hemiptera: Heteroptera: Pentatomomorpha) fauna of Tartous with a new record for Syria
+2 records from Herps Specimens
+9 records from Miami University Turrell Herbarium - Vascular Plants
+1 records from Field Museum of Natural History (Botany) Seed Plant Collection
+7 records from Col·lecció de plantes de l'herbari de la Universitat de Barcelona
+4 records from Herbarium specimens of Herbiers Universitaires de Clermont-Ferrand (CLF)
+36 records from Fungi - Herbarium of The National Natural History Collections
+1 records from Virtual Herbarium ALTB (South-Siberian Botanical Garden)
+4 records from University of Tennessee Bryophyte Herbarium
+3 records from MIL: Milwaukee Public Museum (MPM) Herbarium
+1 records from The ground beetle genus Zuphium and subgenus Chlaenius (Trichochlaenius) (Coleoptera: Carabidae) from Iran, with the description of two new species
+1 records from Butterflies of Guinea-Bissau: VIII. New data, new reports, corrections and biodiversity (Lepidoptera: Papilionoidea)
+1 records from University of Nebraska State Museum, C.E. Bessey Herbarium - Fungi
+9 records from Museu de Ciències Naturals de Barcelona: MCNB-Malac
+2 records from On the taxonomy and zoogeography of some West Palaearctic Quedius species, with a focus on the East Mediterranean and the species allied to Quedius umbrinus and Q. nivicola (Coleoptera: Staphylinidae: Staphylininae)
+1407 records from Herbarium Berolinense, Berlin (B)
+3 records from Stenomesius japonicus (Ashmead) (Hymenoptera: Eulophidae): a new parasitoid of Tuta absoluta (Meyrick) (Lepidoptera: Gelechiidae) in Syria
+1 records from Nordic Genetic Resources
+2 records from The genus Haplodrassus Chamberlin, 1922 in the Mediterranean and the Maghreb in particular (Araneae: Gnaphosidae)
+2 records from CM Vertebrate Paleontology Collection
+10 records from Bryotropha (Lepidoptera: Gelechiidae) in Western Palaearctic
+2 records from Phylogeny and taxonomy of European funnel-web spiders of the Tegenaria-Malthonica complex (Araneae: Agelenidae) based upon morphological and molecular data
+4 records from KUBI Vertebrate Paleontology Collection
+7 records from Dataflos
+1 records from A redescription of Acanthinozodium odem (Levy, 2007) comb. nov. (Araneae, Zodariidae), with first description of the male
+1 records from Non-vertebrate Paleontology, Jackson School Museum of Earth History, University of Texas at Austin
+1 records from The early-diverging subgenera of the bee genus Andrena (Hymenoptera: Andrenidae) in the Old World
+351 records from VectorNet observations
+2 records from International Collection of Microorganisms from Plants (ICMP)
+1 records from ZMH Crustacea collection
+2 records from Herbarium GB, University of Gothenburg
+2 records from KwaZulu-Natal Museum-Entomology-collection
+2 records from Sizing Ocean Giants
+1 records from Dekamer- Pamukkale Universitesi, Deniz Kaplumbagalarý Arastýrma Merkezi (Pamukkale UniversitySea Turtle Research Center- Dekamer) (aggregated per 1-degree cell)
+1 records from Collezione malacologica Fantini | Fantini malacological collection
+3 records from TLM Tiroler Landesmuseen Entomologie
+1 records from New national and regional plant records: Contribution to the flora of the Old World countries, 2
+4 records from Invasive Species Monitoring Program
+9 records from SMNK Mantid Collection
+2 records from Bell Museum lichens
+1 records from University of Pretoria: Dung Beetles (Coleoptera: Scarabaeidae: Scarabaeinae)
+23 records from Delaware State University, Claude E. Phillips Herbarium
+1 records from Microbiology Lab IBBA Pisa Collection of Fungi (IBBA-MLIP-FUNGI)
+2 records from Louisiana State University, Shirley C. Tucker Herbarium - Vascular Plants
+34 records from Mediterranean Germplasm Genebank - Triticum collection (ITA436-MGG-Triticum)
+1 records from Order Rodentia - Family Cricetidae
+1 records from UPOS Herbarium – Vascular Plant Collection
+5 records from Carnegie Museum of Natural History - Mammals
+7 records from Royal Botanic Garden Edinburgh Living Plant Collections (E)
+1 records from Northern Cyprus 2012 (aggregated per 1-degree cell)
+1 records from Collection Strepsiptera SMF
+71 records from Asaf Tsoar bats database
+70 records from ZFMK Lepidoptera collection
+1 records from A new species of the genus Anthaxia (Anthaxia) (Coleoptera: Buprestidae) from The Islamic Republic of Iran
+36 records from Palynological Reference Collection
+171 records from RBINS Mollusc collection
+2 records from Two new species of Jungiella (Diptera: Psychodidae: Psychodinae) from the Palaearctic Region
+6 records from Charles Gardner Shaw Mycological Herbarium, Washington State University
+19 records from The Pisces Collection at the Zoologische Staatssammlung München
+1 records from 5062
+101 records from INIA-CRF (CSIC) Plant genetic resources for agriculture and food active collection
+1 records from Vertebrate Paleontology Division, Yale Peabody Museum
+14 records from The Mammalia Collection at the Staatssammlung für Anthropologie und Paläoanatomie München
+47 records from CABI Bioscience Fungus Collection
+4 records from Hymenoptera of J. Noskiewicz Collection
+27 records from Formicidae Collection Univesity of Granada
+9 records from ISEA PAS Coleoptera: Curculionidae and Chrysomelidae Collection
+2 records from Revision der westpaläarktischen Arten der Gattungen Oligota MANNERHEƗM, 1830 und Holobus SOLƗER, 1849 (Coleoptera, Staphylinidae, Aleocharinae, Hypocyphtini)
+1 records from WRSL Main Collection
+19 records from The Arthropoda Varia Collection at the Zoologische Staatssammlung München
+6 records from The birds collection (ZO) of the Muséum national d'Histoire Naturelle (MNHN - Paris)
+6 records from ZFMK Odonata collection
+1 records from DSMZ Collection of Plant Viruses
+1 records from A revision of the spider genus Zaitunia (Araneae, Filistatidae)
+3 records from Cornell University Insect Collection (CUIC)
+2 records from Israel Sea Turtle Tracking Project 2008: Loggerhead &amp; Green Turtles (aggregated per 1-degree cell)
+2 records from Acer L. specimens held in the KOR Herbarium of the Institute of Dendrology, Polish Academy of Sciences
+3 records from LACM Vertebrate Collection
+13 records from Field Museum of Natural History (Geology) Fossil Invertebrates Collection
+1 records from Paleobotany Division, Yale Peabody Museum
+3 records from Ghent university - Zoology Museum - Nematod Collection
+13 records from Illinois Natural History Survey - Mollusk Collection
+1 records from Wisconsin State Herbarium, Fungi
+3 records from Bird Collection (MHNG-AVES) of Muséum d'histoire naturelle de Genève
+914 records from Herbarium of the Basel Botanical Society (UNIBAS:HERBARIA-BASBG) of Universität Basel, Herbaria Basel
+3 records from CAS Mammalogy (MAM)
+5 records from University of Michigan Museum of Zoology, Division of Reptiles &amp; Amphibians
+96 records from CZE National PGR Inventory
+1 records from Hemiptera World (Luomus)
+5 records from Diptera Collection of Richard Frey (MZH/Luomus, Helsinki, Finland)
+4 records from Oology (Luomus)
+11 records from Naturkundemuseum im Ottoneum Kassel, Entomological Collection
+2 records from NYSM Birds
+17 records from Coleoptera Mannerheim (Luomus) (CM)
+6 records from Field Museum of Natural History (Botany) Pteridophyte Collection
+1 records from Distribution of Oxybasis section Oxybasis in Asia
+5 records from Polish seed gene bank – historical passport data of accessions
+70 records from Amphibian, Reptile Collection (MHNG-HERP) of Muséum d'histoire naturelle de Genève
+2 records from Bolbelasmus (Bolbelasmus) zagrosensis (Coleoptera: Scarabaeoidea: Bolboceratidae), a new species from Iran, along with an updated key to the western Palaearctic species of the subgenus
+3 records from The Keiichi Omoto Butterffly Collection, The University Museum, The University of Tokyo (Nymphalidae: Satyrinae)
+1 records from A taxonomic revision of the species of Licea subg. Licea (Myxomycetes)
+4363 records from SINGER Coordinator
+1 records from Zakynthos 2007: Loggerhead Turtles (aggregated per 1-degree cell)
+9 records from The Orthoptera collection (EO) of the Muséum national d'Histoire naturelle (MNHN - Paris)
+9 records from The Vascular Plant Collection at the Herbarium MSB, Universität München
+1 records from Crustacea collection (Cru)  at UiO NHM, Oslo
+219 records from Herbarium – De Candolle's Prodromus (CJBG-G-DC) of Conservatoire et Jardin botaniques de Genève
+5 records from Vertebrate Zoology Division - Ornithology, Yale Peabody Museum
+4 records from Estonian University of Life Sciences Institute of Agricultural and Environmental Sciences Department of Plant Protection
+4 records from Mammals MZS
+3 records from The bee genus Borgatomelissa Patiny, 2000 (Anthophila: Andrenidae: Panurginae) with the description of a new species from northern Oman, and a key to species
+5 records from A taxonomic revision of the Formica rufibarbis Fabricius, 1793 group (Hymenoptera: Formicidae).
+9 records from A proposal for a new generic structure of the killifish family Aphaniidae, with the description of Aphaniops teimorii (Teleostei: Cyprinodontiformes)
+7611 records from Avinoam Danin vascular plants database
+1 records from Phylogenomics and the rise of the angiosperms
+3 records from New species, new synonyms, and resurrected taxa: A review of West and Central Palaearctic members of the genus Pseudoanthidium (Apoidea: Megachilidae)
+1 records from Herbario ABH (Universidad de Alicante)
+13 records from Ichthyology Collection, University Museum Bergen, University of Bergen
+14 records from Field Museum of Natural History (Zoology) Mammal Collection
+1 records from CSIC-Real Jardín Botánico-Colección de Musgos (MA-Musci)
+2 records from DNA barcoding reveals a taxonomic fraud: Note on validity of Propomacrus muramotoae (Coleoptera, Scarabaeidae)
+1 records from Oxynoemacheilus chaboras, a new loach species from the Euphrates drainage in Türkiye (Teleostei, Nemacheilidae)
+7 records from The genus Andrena Fabricius, 1775 in the southern Balkans (Hymenoptera, Andrenidae)
+21 records from Iowa State University, Ada Hayden Herbarium - Bryophytes
+1 records from North Cyprus 2015 - Green Turtles (aggregated per 1-degree cell)
+13 records from The Hemiptera collection (EH) of the Muséum national d'Histoire naturelle (MNHN - Paris)
+1 records from Hymenoptera World (Luomus)
+1 records from A contribution to the knowledge of the genus Thyreus Panzer in the West and Central Palaearctic (Hymenoptera, Apidae), with two new species, taxonomic updates, host relationships, and a key to European species
+43 records from Revision of the subgenus Stigmatophorella of Chalcophorella (Coleoptera: Buprestidae: Chrysochroinae)
+3 records from BCCM/LMG Bacteria collection
+2 records from CAS Ichthyology (ICH)
+3 records from Aves (Luomus)
+5 records from Invertebrate Zoology Collections at the Museum of Biological Diversity (OSUM)
+210 records from Mollusca Collection (MHNG-MOLL) of Muséum d'histoire naturelle de Genève
+32 records from Royal Botanic Gardens, Kew - Economic Botany Collection Specimens
+1 records from A review of Solierella Spinola, 1851 (Hymenoptera, Crabronidae) from Iran with description of four new species
+1 records from Museo Nacional de Ciencias Naturales, Madrid: MNCN_Herpeto
+4 records from Collection Aves (spirit preserved) SMF
+2 records from Order Artiodactyla
+2 records from Laboratorio de Entomología y Control de Plagas del Instituto Cavanilles de Biodiversidad y Biología Evolutiva de la Universidad de Valencia: ENV
+1 records from Invertebrate Collection (MHNG-INVE) of Muséum d'histoire naturelle de Genève
+2 records from Mammalia (Luomus)
+2 records from Coleoptera Eastern Fennoscandia (Luomus) (FC)
+2 records from Bryophyte Herbarium (H): Herbarium Generale
+22 records from Lepidoptera World (Luomus) (LEPW)
+1 records from Wet collection (BERN-Wet) of Herbarium of the Botanical Garden of the University of Bern
+34 records from Naturalis Biodiversity Center (NL) - Mammalia
+1 records from Insectarium de Montréal (IMQC)
+20 records from Collection Aves (bird skins) SMF
+101 records from Collection Mollusca SMF
+10 records from Collection Crustacea - ZMB
+3 records from Collection Vermes - ZMB
+149 records from Manchester Museum, University of Manchester, Botany Collection
+16 records from CorMedNet.Distribution and demographic data of habitat-forming invertebrate species from Mediterranean coralligenous assemblages between 1882 and 2019.
+1 records from Morphology of male and female terminalia and taxonomic revision of the burrower bugs genus Canthophorus (Heteroptera: Cydnidae)
+5 records from Lund University Biological Museum - Zoological collections (MZLU)
+1 records from OUPR - Herbário "Professor José Badini"
+43 records from The Pisces Collection at the Staatssammlung für Anthropologie und Paläoanatomie München
+1 records from Cornell University Plant Pathology Herbarium
+2 records from Odonata Collection
+3 records from Aphidoidea Collection
+1 records from Herbario de Plantas Vasculares de la Universidad de Salamanca: SALA
+3 records from Museo Nacional de Ciencias Naturales, Entomología
+1 records from Collection Hymenoptera SMF
+37 records from The Vascular Plants Collection of the University of Goettingen
+1 records from A taxonomic revision of the members of the Camponotus lateralis species group (Hymenoptera: Formicidae) from Europe, Asia Minor and Caucasia
+83 records from Clitellata - SMF
+54 records from Mammalia fossil Kleinsäuger - SMF
+1 records from Rutgers University, Chrysler Herbarium
+3 records from Herbarium SUNY Oswego
+192 records from United Herbaria of the University and ETH Zurich
+22 records from Mycological collection of the United Herbaria of the University and ETH Zurich (Z+ZT)
+14 records from IPSP Cypress Multipurpose Clonal Dataset (IPSP-CYPRESS)
+1 records from University of Michigan Museum of Zoology, Division of Birds
+1 records from Vicia ervilia, Lathyrus cicera, and Panicum virgatum from the Mediterranean basin (ITA463-Vicia)
+27 records from The Vascular Plant Collection at the Herbarium Tubingense
+2 records from Invertebrata Collection of Institute of Systematics and Evolution of Animals
+91 records from Institut Botanic de Barcelona (IBB, CSIC-Ajuntament de Barcelona), BC-Lichen-Werner
+1 records from Intermountain Herbarium (fungi, not lichens), Utah State University
+1 records from Mushroom Observer
+6 records from Garra orontesi, a new species from the Orontes River drainage (Teleostei: Cyprinidae)
+2 records from Academy of Natural Sciences of Drexel University - Lichens
+87 records from Naturalis Biodiversity Center (NL) - Aves
+2 records from AMNH Invertebrate Paleontology Collection
+1 records from Naturalis Biodiversity Center (NL) - Chelicerata and Myriapoda
+48 records from Senckenberg's collection management system
+26 records from Type herbarium, Göttingen (GOET)
+78 records from Collection Arachnology SMF
+184 records from Collection Crustacea SMF
+203 records from Collection Herpetology SMF
+8 records from Staatliches Museum für Naturkunde Stuttgart, Herbarium
+3 records from Algaterra Types
+3 records from Phytoseiulus persimilis literature occurrences in a predator-prey system: Phytoseiulus persimilis (Acari: Phytoseiidae) and Tetranychus urticae (Acari: Tetranychidae)
+1 records from Order Rodentia - Family Calomyscidae
+12 records from Bird Collection of Museum and Institute of Zoology PAS
+1 records from Coleccion Micologica
+5 records from Reptiles MZS
+3 records from Palaeobiology - Vertebrate Fossils Collection - Non Mammalia - Royal Ontario Museum
+1 records from Australian National Insect Collection
+1 records from Raccolta Ornitologica Ercole Turati - Picidae di Alfred Malherbe | Ercole Turati's Ornithological Collection - Alfred Malherbe's Picidae
+19 records from Living Collection of the Gothenburg Botanical Garden
+2 records from DNA barcoding confirms the validity of Anthidium melanopygum Friese, 1917 stat. nov. (Hymenoptera: Megachilidae) as a distinct species of Western Asia
+2 records from BCCM/MUCL - Agro-food &amp; Environmental Fungal Collection
+56 records from HZI (GBF) Reichenbach Collection of Myxobacteria
+11 records from Buffalo Society of Natural Sciences Clinton Herbarium
+27 records from Coleção de Herpetologia (Serpentes) do MZUSP
+1 records from Asia-Pacific Dataset
+6 records from Palaearctic Osmia bees of the subgenera Hemiosmia, Tergosmia and Erythrosmia (Megachilidae, Osmiini): biology, taxonomy and key to species
+1 records from William &amp; Mary Herbarium
+1 records from Vanderbilt University Herbarium
+1 records from North Carolina State University Vascular Plant Herbarium
+1 records from Two hundred years of wild bee research in Egypt: review of the resin and wool-carder bees of the tribe Anthidiini in Egypt (Apoidea: Megachilidae)
+1 records from Michigan State University
+1 records from Fondazione Cetacea (aggregated per 1-degree cell)
+8 records from Satellite-tracking of loggerhead sea turtles tracked from western Mediterranean
+5 records from CUMV Mammal Collection
+1 records from Biological Resource Center, Department of Biotechnology, National Institute of Technology and Evaluation
+5 records from Herbarium Senckenbergianum (FR)
+
+        </abstract>
+        <contact>
+            <individualName>
+                <surName>GBIF Download Service</surName>
+            </individualName>
+            <electronicMailAddress>support@gbif.org</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:50Z</dateStamp>
+                <citation identifier="0018211-261118162104854">GBIF Occurrence Download 0018211-261118162104854</citation>
+                <physical>
+                    <objectName>Darwin Core Archive</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>Darwin Core Archive</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://api.gbif.org/v1/occurrence/download/request/0018211-261118162104854.zip</url>
+                        </online>
+                    </distribution>
+                </physical>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

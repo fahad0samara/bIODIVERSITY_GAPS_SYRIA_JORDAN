@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-11-26T06:05:08.023840+00:00",
+  "scope": "Phase 04 spatial coverage deliverables and exact Phase 02 input",
+  "files_count": 7,
+  "files": [
+    {
+      "path": "PHASE_04_SPATIAL_COVERAGE_EXPLORATION\\00_CONTROL\\build_phase04_manifest.py",
+      "bytes": 1179,
+      "sha256": "60a3b9a4ce7cb4ede1a697f4af0402eb0ed8accd32cb150d48952ced5035b98d"
+    },
+    {
+      "path": "PHASE_04_SPATIAL_COVERAGE_EXPLORATION\\01_HEX_COVERAGE\\build_10km_hex_coverage.py",
+      "bytes": 6557,
+      "sha256": "e906b5407652ff101289d11eceaad9119e58395ef3733371ec7fb2256e9471e7"
+    },
+    {
+      "path": "PHASE_04_SPATIAL_COVERAGE_EXPLORATION\\01_HEX_COVERAGE\\HEX_COVERAGE_SUMMARY.json",
+      "bytes": 915,
+      "sha256": "5d0be31d161d22b25038aa38b1697708124d067b66f7afd48987a01535aa3988"
+    },
+    {
+      "path": "PHASE_04_SPATIAL_COVERAGE_EXPLORATION\\01_HEX_COVERAGE\\SYRIA_GBIF_10KM_HEX_COVERAGE.csv",
+      "bytes": 178468,
+      "sha256": "9325a64151e7932784320b8e611cb064b4297f33d39d4185fcfcb95acfb2f253"
+    },
+    {
+      "path": "PHASE_04_SPATIAL_COVERAGE_EXPLORATION\\01_HEX_COVERAGE\\SYRIA_GBIF_10KM_HEX_COVERAGE.gpkg",
+      "bytes": 815104,
+      "sha256": "88fa3019ed3f4c46928a07122c6c9c694d54a28446b20998d12b6bc0404e8ed0"
+    },
+    {
+      "path": "PHASE_04_SPATIAL_COVERAGE_EXPLORATION\\PHASE_04_REPORT.md",
+      "bytes": 2500,
+      "sha256": "a2a5315c9e6f808f7ce8f3e9d1217ae7cf2b85ab6b97e5ae3e0fe580ac8fce18"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\02_COUNTRY_FILTERED\\GBIF_SYRIA_OCCURRENCES_POINT_IN_POLYGON.csv",
+      "bytes": 93302798,
+      "sha256": "3a31443bca0eec206f52dd118124d46d6294c6ab65ccdafaa700198bde60fcad"
+    }
+  ]
+}

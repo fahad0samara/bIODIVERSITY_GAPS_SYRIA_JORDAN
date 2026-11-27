@@ -1,0 +1,32 @@
+{
+  "phase": 36,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "checks": {
+    "six_upstream_manifests_clean": true,
+    "396_unique_special_records_requested": true,
+    "all_occurrence_responses_preserved": true,
+    "all_dataset_metadata_responses_preserved": true,
+    "traceability_rows_396": true,
+    "no_coordinate_corrections": true,
+    "no_candidate_reassignment": true,
+    "no_upstream_modification": true,
+    "no_field_authorisation_inferred": true,
+    "all_396_occurrence_responses_http_200": true,
+    "all_25_dataset_metadata_http_200": true,
+    "all_25_eml_documents_http_200": true,
+    "pattern_screen_rows_396": true,
+    "followup_queue_matches": true,
+    "followup_queue_present": true,
+    "no_upstream_files_modified": true
+  },
+  "counts": {
+    "occurrence_http_200": 396,
+    "occurrence_not_200": 0,
+    "datasets": 25,
+    "upstream_files_verified": 156,
+    "records_at_35_38": 141,
+    "extreme_uncertainty_records": 34,
+    "extreme_uncertainty_999999_or_more": 34,
+    "source_traceable_records": 396
+  }
+}

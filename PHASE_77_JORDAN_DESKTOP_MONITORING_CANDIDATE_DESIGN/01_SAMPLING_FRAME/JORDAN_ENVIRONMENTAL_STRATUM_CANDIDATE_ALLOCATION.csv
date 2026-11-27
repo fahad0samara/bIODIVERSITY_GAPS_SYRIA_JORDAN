@@ -1,0 +1,19 @@
+environment_stratum,hex_cells,primary_allocation
+Bare/sparse vegetation | Q1 lowest,221,3
+Bare/sparse vegetation | Q2 lower-middle,270,4
+Bare/sparse vegetation | Q3 upper-middle,270,4
+Bare/sparse vegetation | Q4 highest,273,4
+Built-up | Q1 lowest,2,1
+Built-up | Q3 upper-middle,2,1
+Built-up | Q4 highest,2,1
+Cropland | Q1 lowest,13,1
+Cropland | Q2 lower-middle,5,1
+Cropland | Q3 upper-middle,5,1
+Cropland | Q4 highest,3,1
+Grassland | Q1 lowest,35,2
+Grassland | Q2 lower-middle,9,1
+Grassland | Q3 upper-middle,7,1
+Grassland | Q4 highest,4,1
+Permanent water | Q1 lowest,10,1
+Tree cover | Q1 lowest,3,1
+Tree cover | Q4 highest,2,1

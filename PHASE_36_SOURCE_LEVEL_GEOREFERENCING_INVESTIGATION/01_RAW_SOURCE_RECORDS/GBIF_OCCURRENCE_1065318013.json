@@ -1,0 +1,337 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/1065318013",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:26.013392+00:00",
+  "data": {
+    "key": 1065318013,
+    "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+    "publishingOrgKey": "b4640710-8e03-11d8-b956-b8a03c50a862",
+    "networkKeys": [
+      "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+      "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+    ],
+    "installationKey": "b0f5183c-5ed0-47f4-b75f-65e0c1036cb5",
+    "hostingOrganizationKey": "b4640710-8e03-11d8-b956-b8a03c50a862",
+    "publishingCountry": "US",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-31T18:54:24.430+00:00",
+    "lastParsed": "2026-11-05T14:14:01.530+00:00",
+    "crawlId": 745,
+    "extensions": {
+      "http://rs.tdwg.org/ac/terms/Multimedia": [
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Tetramorium caespitum",
+          "http://purl.org/dc/terms/identifier": "http://mczbase.mcz.harvard.edu/media/256646",
+          "http://purl.org/dc/terms/title": "MCZ:Ent:543987 Tetramorium caespitum",
+          "http://ns.adobe.com/xap/1.0/rights/Owner": "© President and Fellows of Harvard College",
+          "http://rs.tdwg.org/ac/terms/serviceExpectation": "online",
+          "http://iptc.org/std/Iptc4xmpExt/2008-02-29/CountryName": "Syria",
+          "http://rs.tdwg.org/ac/terms/providerLiteral": "Museum of Comparative Zoology, Harvard University",
+          "http://ns.adobe.com/exif/1.0/PixelXDimension": "3456",
+          "http://ns.adobe.com/exif/1.0/PixelYDimension": "5184",
+          "http://purl.org/dc/elements/1.1/rights": "http://creativecommons.org/licences/by-nc-sa/4.0/legalcode",
+          "http://purl.org/dc/terms/rights": "http://creativecommons.org/licences/by-nc-sa/3.0/legalcode",
+          "http://ns.adobe.com/photoshop/1.0/Credit": "Museum of Comparative Zoology, Harvard University",
+          "http://ns.adobe.com/xap/1.0/rights/UsageTerms": "Available under Creative Commons Attribution Share Alike Non Commerical (CC-BY-NC-SA 4.0) license",
+          "http://purl.org/dc/terms/modified": "2015-01-21",
+          "http://purl.org/dc/elements/1.1/format": "image/jpeg",
+          "http://purl.org/dc/terms/description": "MCZ-ENT00543987",
+          "http://rs.tdwg.org/ac/terms/associatedSpecimenReference": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ent:543987",
+          "http://rs.tdwg.org/ac/terms/metadataLanguage": "en",
+          "http://rs.tdwg.org/ac/terms/hashValue": "3a4842e347f05c3dfdc5da4607fb8e41",
+          "http://iptc.org/std/Iptc4xmpExt/2008-02-29/WorldRegion": "Asia",
+          "http://rs.tdwg.org/ac/terms/metadataProviderLiteral": "Museum of Comparative Zoology, Harvard University",
+          "http://ns.adobe.com/xap/1.0/rights/WebStatement": "http://creativecommons.org/licences/by-nc-sa/4.0/",
+          "http://rs.tdwg.org/ac/terms/variant": "ac:BestQuality",
+          "http://rs.tdwg.org/ac/terms/variantLiteral": "Best Quality",
+          "http://rs.tdwg.org/ac/terms/accessURI": "https://iiif.mcz.harvard.edu/iiif/3/256646/full/max/0/default.jpg",
+          "http://purl.org/dc/elements/1.1/type": "StillImage",
+          "http://purl.org/dc/terms/type": "http://purl.org/dc/dcmitype/StillImage"
+        }
+      ],
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Tetramorium caespitum",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "legacy",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "3045086"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "individualCount": 3,
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "55PJV",
+          "name": "Tetramorium caespitum (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Tetramorium",
+          "specificEpithet": "caespitum",
+          "formattedName": "<i>Tetramorium</i> <i>caespitum</i> (Linnaeus, 1758)"
+        },
+        "acceptedUsage": {
+          "key": "55PJV",
+          "name": "Tetramorium caespitum (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Tetramorium",
+          "specificEpithet": "caespitum",
+          "formattedName": "<i>Tetramorium</i> <i>caespitum</i> (Linnaeus, 1758)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "HYM",
+            "name": "Hymenoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "KZPW7",
+            "name": "Apocrita",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "KZMNP",
+            "name": "Aculeata",
+            "rank": "INFRAORDER"
+          },
+          {
+            "key": "VGRS7",
+            "name": "Formicoidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "CLRKP",
+            "name": "Formicidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "CMD7Z",
+            "name": "Myrmicinae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "CLMZ7",
+            "name": "Crematogastrini",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "63V54",
+            "name": "Tetramorium",
+            "rank": "GENUS"
+          },
+          {
+            "key": "55PJV",
+            "name": "Tetramorium caespitum",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "1323381",
+          "name": "Tetramorium caespitum (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Tetramorium",
+          "specificEpithet": "caespitum",
+          "formattedName": "<i>Tetramorium</i> <i>caespitum</i> (Linnaeus, 1758)"
+        },
+        "acceptedUsage": {
+          "key": "1323381",
+          "name": "Tetramorium caespitum (Linnaeus, 1758)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Linnaeus, 1758)",
+          "genericName": "Tetramorium",
+          "specificEpithet": "caespitum",
+          "formattedName": "<i>Tetramorium</i> <i>caespitum</i> (Linnaeus, 1758)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1457",
+            "name": "Hymenoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "4342",
+            "name": "Formicidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "1323128",
+            "name": "Tetramorium",
+            "rank": "GENUS"
+          },
+          {
+            "key": "1323381",
+            "name": "Tetramorium caespitum",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 1323381,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 1457,
+    "familyKey": 4342,
+    "genusKey": 1323128,
+    "speciesKey": 1323381,
+    "acceptedTaxonKey": 1323381,
+    "scientificName": "Tetramorium caespitum (Linnaeus, 1758)",
+    "scientificNameAuthorship": "(Linnaeus, 1758)",
+    "acceptedScientificName": "Tetramorium caespitum (Linnaeus, 1758)",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Hymenoptera",
+    "family": "Formicidae",
+    "genus": "Tetramorium",
+    "species": "Tetramorium caespitum",
+    "genericName": "Tetramorium",
+    "specificEpithet": "caespitum",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.0,
+    "decimalLongitude": 38.0,
+    "coordinatePrecision": 1e-05,
+    "coordinateUncertaintyInMeters": 462859.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.8_1",
+        "name": "Hamah"
+      },
+      "level2": {
+        "gid": "SYR.8.5_1",
+        "name": "Salamiyah"
+      }
+    },
+    "distanceFromCentroidInMeters": 0.0,
+    "higherGeography": "Asia: Syria",
+    "georeferencedBy": "Jeremy Kisala",
+    "issues": [
+      "INSTITUTION_MATCH_FUZZY",
+      "COLLECTION_MATCH_FUZZY"
+    ],
+    "modified": "2024-12-20T16:18:06.000+00:00",
+    "lastInterpreted": "2026-11-05T14:14:01.530+00:00",
+    "references": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ent:543987",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "MCZ:Ent:543987"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "title": "MCZ:Ent:543987 Tetramorium caespitum",
+        "description": "MCZ-ENT00543987",
+        "publisher": "Museum of Comparative Zoology, Harvard University",
+        "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+        "rightsHolder": "© President and Fellows of Harvard College",
+        "identifier": "https://iiif.mcz.harvard.edu/iiif/3/256646/full/max/0/default.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "1cfca87c-083e-4d67-8e60-cb7d311f6058",
+    "collectionKey": "42844cb6-421e-4bcf-bdeb-c56039bee08c",
+    "isInCluster": false,
+    "otherCatalogNumbers": "additional number=235 E",
+    "recordedBy": "Kenneth A. Christiansen",
+    "preparations": "whole animal (pointed)",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "rightsHolder": "President and Fellows of Harvard College",
+    "identifier": "MCZ:Ent:543987",
+    "institutionID": "b4640710-8e03-11d8-b956-b8a03c50a862",
+    "nomenclaturalCode": "ICZN",
+    "verbatimEventDate": "[no verbatim date data]",
+    "http://unknown.org/crawl_attempt": "746",
+    "georeferenceProtocol": "GEOLocate",
+    "subfamily": "Myrmicinae",
+    "georeferenceVerificationStatus": "verified by MCZ collection",
+    "locality": "Bahr Ataibe",
+    "verbatimCoordinateSystem": "decimal degrees",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Ent",
+    "verbatimLocality": "Bahr Ataibe; Syria",
+    "gbifID": "1065318013",
+    "occurrenceID": "MCZ:Ent:543987",
+    "catalogNumber": "543987",
+    "disposition": "in collection",
+    "locationRemarks": "Bahrat-el-Atēbe near Dimashk is sugggested as a possible interpretation",
+    "institutionCode": "MCZ",
+    "ownerInstitutionCode": "Museum of Comparative Zoology, Harvard University",
+    "higherClassification": "Animalia Arthropoda Hexapoda Insecta Pterygota Hymenoptera Apocrita Aculeata Formicoidea Formicidae Myrmicinae Tetramorium caespitum",
+    "georeferenceSources": "GEOLocate"
+  }
+}

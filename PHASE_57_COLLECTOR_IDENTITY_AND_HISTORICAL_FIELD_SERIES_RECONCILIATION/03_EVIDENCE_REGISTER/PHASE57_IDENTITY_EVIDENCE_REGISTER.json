@@ -1,0 +1,37 @@
+[
+  {
+    "topic": "24172",
+    "evidence": "MCZbase structured Keith Christianson, verbatim Christiansen, target 135-c",
+    "assessment": "not merged with agent 53750"
+  },
+  {
+    "topic": "53750",
+    "evidence": "Separate Kenneth A. Christiansen/Dr Kenneth authority record",
+    "assessment": "No crosswalk evidence"
+  },
+  {
+    "topic": "Wilson 1955",
+    "evidence": "MCZ ant collection activity in Lebanese Lasius series attributed to K. Christiansen",
+    "assessment": "Regional collector context only"
+  },
+  {
+    "topic": "Christiansen 1957",
+    "evidence": "Cyphoderus assimilis, Bahr Atibe, 10 July 1953; p85; no series number",
+    "assessment": "Not linked to 135-c"
+  },
+  {
+    "topic": "Hoberlandt 1983",
+    "evidence": "Patapius spinosus, Bahr Ataibe, 7-10 April 1953; 18 males, 27 females; 235-c",
+    "assessment": "Separate taxon/context"
+  },
+  {
+    "topic": "Kment and Jindra 2005",
+    "evidence": "Coranus aegyptius, Bahr Ataibe environs, 7-10 April 1952; NMPC",
+    "assessment": "Separate year/taxon/repository"
+  },
+  {
+    "topic": "135-c",
+    "evidence": "Six Monomorium records, event, no date, no linked media, 462859m georeference uncertainty",
+    "assessment": "Unresolved"
+  }
+]

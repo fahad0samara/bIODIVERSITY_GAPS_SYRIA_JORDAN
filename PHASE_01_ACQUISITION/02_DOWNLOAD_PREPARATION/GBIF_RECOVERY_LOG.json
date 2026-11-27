@@ -1,0 +1,19 @@
+{
+  "requests": [
+    {
+      "country": "SY",
+      "name": "Syria",
+      "download_key": "0018211-261118162104854",
+      "status": "SUCCEEDED",
+      "total_records": 171706,
+      "size_bytes": 55060670,
+      "number_datasets": 802,
+      "download_link": "https://api.gbif.org/v1/occurrence/download/request/0018211-261118162104854.zip",
+      "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+      "doi": "10.15468/dl.db66ec",
+      "citation": null,
+      "last_verified_utc": "2026-11-26T05:56:40.429565+00:00"
+    }
+  ],
+  "updated_utc": "2026-11-26T05:56:40.429584+00:00"
+}

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="0ec61c42-6eda-441e-b327-7ec241c8ec95"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/uz8hza</alternateIdentifier>
+        <alternateIdentifier>https://www.mycoportal.org/portal/collections/misc/collprofiles.php?collid=61</alternateIdentifier>
+        <alternateIdentifier>https://mycoportal.org/portal/collections/misc/collprofiles.php?collid=61</alternateIdentifier>
+        <title>Charles Gardner Shaw Mycological Herbarium, Washington State University</title>
+        <creator>
+            <organizationName>Mycology Collections Portal</organizationName>
+            <electronicMailAddress>help@symbiota.org</electronicMailAddress>
+            <onlineUrl>https://mycoportal.org/portal/index.php</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <organizationName>Mycology Collections Portal</organizationName>
+            <electronicMailAddress>help@symbiota.org</electronicMailAddress>
+            <onlineUrl>https://mycoportal.org/portal/index.php</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Monique</givenName>
+                <surName>Slipher</surName>
+            </individualName>
+            <positionName>Collections Manager</positionName>
+            <electronicMailAddress>mslipher@wsu.edu</electronicMailAddress>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>Jana</givenName>
+                <surName>U&apos;Ren</surName>
+            </individualName>
+            <positionName>Director</positionName>
+            <electronicMailAddress>jana.uren@wsu.edu</electronicMailAddress>
+            <role>CONTENT_PROVIDER</role>
+        </associatedParty>
+        <pubDate>
+                2026-01-27
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>The original herbarium of Washington State University was founded in the early 1890&amp;#39;s by Charles V. Piper, and the mycological collections were moved into a separate facility in the Plant Pathology Department around 1917 by Frederick D. Heald.&amp;nbsp; Renamed the Charles Gardner Shaw Mycological Herbarium in 2011, it currently includes nearly 75,000 accessioned specimens.
+Important collections include: smuts (G.W. Fischer, R. Duran, L.M. Carris, K. Vanky); downy mildews (C.G. Shaw); powdery mildews (D.A. Glawe); Xylariaceae, Diatrypaceae, and other pyrenomycetes (J. D. Rogers &amp;amp; others); and fungi on grasses (R. Sprague), with a focus on the Northwest United States. Fungal exsiccati of historical Northwest collectors including Suksdorf, Piper, &amp;amp; others are available, as well as original complete sets of Fungi Columbiani (E. &amp;amp; E., Bartholomew) and North American Fungi (Ellis &amp;amp; Everhart). Collections from the USA including Alaska &amp;amp; Hawai&amp;#39;i, Canada, the UK, Austria, Germany, Finland, Romania &amp;amp; E. Europe, Mexico, Brazil, Taiwan &amp;amp; SE Asia, Russia, and New Zealand are also well represented.</para>
+        </abstract>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://www.mycoportal.org/portal/content/dwca/WSP_DwC-A.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <organizationName>Charles Gardner Shaw Mycological Herbarium, Washington State University</organizationName>
+            <phone>509-335-5242</phone>
+            <electronicMailAddress>mslipher@wsu.edu</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:33Z</dateStamp>
+                <citation>Charles Gardner Shaw Mycological Herbarium, Washington State University (2026). Charles Gardner Shaw Mycological Herbarium, Washington State University. Occurrence dataset https://doi.org/10.15468/uz8hza accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

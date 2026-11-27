@@ -1,0 +1,51 @@
+{
+  "created_utc": "2026-11-26T06:39:05.819437+00:00",
+  "hex_cells": 2289,
+  "record_total": 78047,
+  "cells_with_records": 1237,
+  "cells_without_records": 1052,
+  "area_total_km2": 185939.59979436896,
+  "area_without_records_km2": 83645.54247213743,
+  "landcover_strata": 8,
+  "elevation_strata": 5,
+  "joint_strata": 23,
+  "prior_phase_integrity": [
+    {
+      "phase": "PHASE_02_GBIF_SYRIA_VALIDATION",
+      "files": 29,
+      "issues": []
+    },
+    {
+      "phase": "PHASE_03_SYRIA_RECORD_PROFILE",
+      "files": 24,
+      "issues": []
+    },
+    {
+      "phase": "PHASE_05_SOURCE_BIAS_STRATIFICATION",
+      "files": 6,
+      "issues": []
+    },
+    {
+      "phase": "PHASE_06_ACCESSIBILITY_ENVIRONMENT",
+      "files": 22,
+      "issues": []
+    },
+    {
+      "phase": "PHASE_07_LANDCOVER_TERRAIN",
+      "files": 29,
+      "issues": []
+    },
+    {
+      "phase": "PHASE_08_SPATIAL_BIAS_MODELLING",
+      "files": 11,
+      "issues": []
+    },
+    {
+      "phase": "PHASE_09_SOURCE_AND_SPATIAL_EFFECTS",
+      "files": 12,
+      "issues": []
+    }
+  ],
+  "prior_phases_intact": true,
+  "overall": "PASS"
+}

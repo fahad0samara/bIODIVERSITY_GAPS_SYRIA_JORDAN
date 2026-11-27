@@ -1,0 +1,21 @@
+{
+  "phase": 68,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "generated": "2026-11-26T19:04:51.533326+02:00",
+  "inventory_files": 3337,
+  "inventory_directories": 432,
+  "inventory_bytes": 1809318522,
+  "phase_report_register_rows": 71,
+  "manifest_entries": 14,
+  "all_phase01_to67_folders_present": true,
+  "upstream_files_modified": false,
+  "jordan_analysis_available": false,
+  "phase18_recorded_qa_pass": true,
+  "notes": [
+    "Inventory is not a completeness certification for each historical phase.",
+    "Jordan bulk acquisition and harmonised analysis were not found.",
+    "Field approval and validation remain outstanding."
+  ],
+  "manifest_verified": true,
+  "hash_failures": []
+}

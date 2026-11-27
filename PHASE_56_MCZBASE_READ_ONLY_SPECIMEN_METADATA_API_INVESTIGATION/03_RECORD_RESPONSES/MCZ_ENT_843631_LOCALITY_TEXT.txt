@@ -1,0 +1,25 @@
+Continent:
+Asia
+Country:
+Lebanon
+State/Province:
+South Governorate
+dwc:highergeographyID:
+http://vocab.getty.edu/tgn/1001084
+Specimens with same Higher Geography
+Specimens from the same Locality
+Specimens from the same Collecting Event
+Specific Locality:
+Near Mouth of Litani River
+Verbatim Locality:
+Litani River nr. mouth VIII. 23. 53 264-e; Lebanon__K. Christiansen leg. 1953
+Collecting Source:
+wild caught
+Collected On:
+1953-08-23
+Verbatim Date:
+VIII. 23. 53
+Verbatim Collectors:
+K. Christiansen
+Collector:
+Keith Christianson

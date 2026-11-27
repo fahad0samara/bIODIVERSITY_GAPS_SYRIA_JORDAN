@@ -1,0 +1,41 @@
+{
+  "phase": "83",
+  "status": "PASS",
+  "pass": true,
+  "pdf_pages": 29,
+  "pdf_bytes": 29081957,
+  "pdf_sha256": "8d752f190b1cb47b19bb3d19023b2a93ef0236e094dd24f5741b6f557adc24dc",
+  "maps_included": 38,
+  "all_map_hashes_match_phase78_register": true,
+  "gpkg_integrity_check": "ok",
+  "gpkg_layers": [
+    [
+      "regional_10km_gbif_coverage",
+      "features",
+      6933
+    ]
+  ],
+  "gpkg_bytes": 1200128,
+  "linkedin_image": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_83_ENGLISH_PUBLICATION_LINKEDIN\\03_LINKEDIN_ASSETS\\SYRIA_JORDAN_BIODIVERSITY_GIS_LINKEDIN_1200x627.jpg",
+  "linkedin_image_size": [
+    1200,
+    627
+  ],
+  "linkedin_post_words": 278,
+  "extracted_text_chars": 23821,
+  "content_checks": {
+    "syria_records": true,
+    "jordan_records": true,
+    "syria_coverage": true,
+    "jordan_coverage": true,
+    "top4": true,
+    "crs": true,
+    "syria_doi": true,
+    "regional_literature": true,
+    "caveat": true,
+    "linkedin_caveat": true
+  },
+  "source_phase82_untouched": true,
+  "source_phase78_untouched": true,
+  "field_validation_claimed": false
+}

@@ -1,0 +1,11 @@
+{
+  "phase": 52,
+  "status": "READY_FOR_AUTHOR_REVIEW",
+  "target_specimens": 6,
+  "request_draft_created": true,
+  "specimen_register_created": true,
+  "external_messages_sent": 0,
+  "authorization_required_before_contact": true,
+  "no_spatial_or_taxonomic_changes": true,
+  "previous_phases_modified": false
+}

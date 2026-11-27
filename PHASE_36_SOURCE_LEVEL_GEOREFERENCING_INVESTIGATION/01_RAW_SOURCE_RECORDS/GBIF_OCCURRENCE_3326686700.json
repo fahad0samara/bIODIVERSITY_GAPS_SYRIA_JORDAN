@@ -1,0 +1,297 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/3326686700",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:23.431839+00:00",
+  "data": {
+    "key": 3326686700,
+    "datasetKey": "f534f8bf-b84c-4412-bfee-536c000528c6",
+    "publishingOrgKey": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "installationKey": "2a3f6a56-7591-4f05-8c4c-a1bb77aa4ea6",
+    "hostingOrganizationKey": "6c4a0bb0-2a4d-11d8-aa2d-b8a03c50a862",
+    "publishingCountry": "ES",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-29T09:29:58.028+00:00",
+    "lastParsed": "2026-11-05T15:43:20.186+00:00",
+    "crawlId": 119,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "cerina",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Ach.) H.Olivier",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Caloplaca cerina (Hedw.) Th.Fr. var. anthracina (Ach.) H.Olivier",
+          "http://rs.tdwg.org/dwc/terms/infraspecificEpithet": "anthracina",
+          "http://rs.tdwg.org/dwc/terms/genus": "Caloplaca",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "3A38858D-5000-4C32-A63E-7A6AD15AB9EC",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Varietas",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Single label"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/specificEpithet": "cerina",
+          "http://rs.tdwg.org/dwc/terms/scientificNameAuthorship": "(Ach.) H.Olivier",
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Caloplaca cerina (Hedw.) Th.Fr. var. anthracina (Ach.) H.Olivier",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "1",
+          "http://rs.tdwg.org/dwc/terms/infraspecificEpithet": "anthracina",
+          "http://rs.tdwg.org/dwc/terms/genus": "Caloplaca",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "7669299E-6238-4069-8819-0F120D15CAFC",
+          "http://rs.tdwg.org/dwc/terms/taxonRank": "Varietas",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "Stored under name"
+        }
+      ],
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpg",
+          "http://purl.org/dc/terms/identifier": "http://www.ibb.csic.es/herbari/JPEG/Werner/BC977302.jpg",
+          "http://purl.org/dc/terms/title": "Caloplaca cerina (Hedw.) Th.Fr. var. anthracina (Ach.) H.Olivier - BC977302",
+          "http://purl.org/dc/terms/rightsHolder": "© Institut Botànic de Barcelona (IBB, CSIC-Ajuntament de Barcelona)",
+          "http://purl.org/dc/terms/creator": "Diana Muñiz",
+          "http://purl.org/dc/terms/created": "11/03/2020",
+          "http://purl.org/dc/terms/license": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+          "http://purl.org/dc/terms/type": "StillImage"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "5MRMB",
+          "name": "Caloplaca cerina var. anthracina (Ach.) H. Olivier",
+          "rank": "VARIETY",
+          "code": "BOTANICAL",
+          "authorship": "(Ach.) H. Olivier",
+          "genericName": "Caloplaca",
+          "specificEpithet": "cerina",
+          "infraspecificEpithet": "anthracina",
+          "formattedName": "<i>Caloplaca</i> <i>cerina</i> var. <i>anthracina</i> (Ach.) H. Olivier"
+        },
+        "acceptedUsage": {
+          "key": "PZSY",
+          "name": "Caloplaca cerina (Hedw.) Th. Fr.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Hedw.) Th. Fr.",
+          "genericName": "Caloplaca",
+          "specificEpithet": "cerina",
+          "formattedName": "<i>Caloplaca</i> <i>cerina</i> (Hedw.) Th. Fr."
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "F",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "SM",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "DM",
+            "name": "Lecanoromycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "474",
+            "name": "Teloschistales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "GZ3",
+            "name": "Teloschistaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3FWK",
+            "name": "Caloplaca",
+            "rank": "GENUS"
+          },
+          {
+            "key": "PZSY",
+            "name": "Caloplaca cerina",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "3430715",
+          "name": "Caloplaca cerina var. anthracina (Ach.) H.Olivier",
+          "rank": "VARIETY",
+          "code": "BOTANICAL",
+          "authorship": "(Ach.) H.Olivier",
+          "genericName": "Caloplaca",
+          "specificEpithet": "cerina",
+          "infraspecificEpithet": "anthracina",
+          "formattedName": "<i>Caloplaca</i> <i>cerina</i> var. <i>anthracina</i> (Ach.) H.Olivier"
+        },
+        "acceptedUsage": {
+          "key": "7251342",
+          "name": "Caloplaca cerina (Hedw.) Th.Fr.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(Hedw.) Th.Fr.",
+          "genericName": "Caloplaca",
+          "specificEpithet": "cerina",
+          "formattedName": "<i>Caloplaca</i> <i>cerina</i> (Hedw.) Th.Fr."
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "5",
+            "name": "Fungi",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "95",
+            "name": "Ascomycota",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "180",
+            "name": "Lecanoromycetes",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1050",
+            "name": "Teloschistales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "8368",
+            "name": "Teloschistaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2599921",
+            "name": "Caloplaca",
+            "rank": "GENUS"
+          },
+          {
+            "key": "7251342",
+            "name": "Caloplaca cerina",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 3430715,
+    "kingdomKey": 5,
+    "phylumKey": 95,
+    "classKey": 180,
+    "orderKey": 1050,
+    "familyKey": 8368,
+    "genusKey": 2599921,
+    "speciesKey": 7251342,
+    "acceptedTaxonKey": 7251342,
+    "scientificName": "Caloplaca cerina var. anthracina (Ach.) H.Olivier",
+    "scientificNameAuthorship": "(Ach.) H.Olivier",
+    "acceptedScientificName": "Caloplaca cerina (Hedw.) Th.Fr.",
+    "kingdom": "Fungi",
+    "phylum": "Ascomycota",
+    "order": "Teloschistales",
+    "family": "Teloschistaceae",
+    "genus": "Caloplaca",
+    "species": "Caloplaca cerina",
+    "genericName": "Caloplaca",
+    "specificEpithet": "cerina",
+    "infraspecificEpithet": "anthracina",
+    "taxonRank": "VARIETY",
+    "taxonomicStatus": "SYNONYM",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.8423,
+    "decimalLongitude": 35.9865,
+    "coordinateUncertaintyInMeters": 8000.0,
+    "elevation": 1300.0,
+    "elevationAccuracy": 0.0,
+    "continent": "ASIA",
+    "stateProvince": "Al lādhiqīyah",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.11_1",
+        "name": "Lattakia"
+      },
+      "level2": {
+        "gid": "SYR.11.3_1",
+        "name": "Latakia"
+      }
+    },
+    "year": 1938,
+    "month": 8,
+    "day": 27,
+    "eventDate": "1938-08-27",
+    "startDayOfYear": 239,
+    "endDayOfYear": 239,
+    "issues": [
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "MULTIMEDIA_DATE_INVALID",
+      "INSTITUTION_MATCH_NONE"
+    ],
+    "modified": "2020-03-30T08:16:24.000+00:00",
+    "lastInterpreted": "2026-11-05T15:43:20.186+00:00",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "3DEA6D0C-04DF-400A-B040-B3304EF75672"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpg",
+        "title": "Caloplaca cerina (Hedw.) Th.Fr. var. anthracina (Ach.) H.Olivier - BC977302",
+        "creator": "Diana Muñiz",
+        "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+        "rightsHolder": "© Institut Botànic de Barcelona (IBB, CSIC-Ajuntament de Barcelona)",
+        "identifier": "http://www.ibb.csic.es/herbari/JPEG/Werner/BC977302.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "isInCluster": false,
+    "datasetID": "doi:10.15470/gufuyr",
+    "datasetName": "Institut Botanic de Barcelona (IBB-CSIC-ICUB), BC-Lichen-Werner",
+    "recordedBy": "R.G. Werner",
+    "preparations": "Herbarium specimen",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Lecanoromycetes",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "3DEA6D0C-04DF-400A-B040-B3304EF75672",
+    "habitat": "sur Cedrus libanotis",
+    "institutionID": "6f3ccc65-0a54-4e65-ae7e-13b92d618e7c",
+    "verbatimEventDate": "27/08/1938",
+    "http://unknown.org/crawl_attempt": "148",
+    "locality": "Alaouites, Monts Ansariéh, Cedretum près de Slenfé, vessant Est",
+    "collectionCode": "BC-Lichen-Werner",
+    "gbifID": "3326686700",
+    "occurrenceID": "3DEA6D0C-04DF-400A-B040-B3304EF75672",
+    "type": "Collection",
+    "catalogNumber": "BC-Lichen-Werner-977302-3",
+    "institutionCode": "BC",
+    "fieldNotes": "Lichenes libano-syriaci",
+    "identificationRemarks": "Stored under name"
+  }
+}

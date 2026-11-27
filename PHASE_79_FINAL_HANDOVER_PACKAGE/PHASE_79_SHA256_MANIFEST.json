@@ -1,0 +1,43 @@
+{
+  "phase": 79,
+  "created_utc": "2026-11-26T18:30:30.699947+00:00",
+  "files_count": 7,
+  "total_bytes": 24137,
+  "files": [
+    {
+      "path": "PHASE_79_FINAL_HANDOVER_PACKAGE\\01_EXECUTIVE_HANDOVER\\EXECUTIVE_HANDOVER_AR.docx",
+      "bytes": 4603,
+      "sha256": "f93eb5a96da217e639cc9f5c3e3d60fe23e4801187fce6a1c514a9fd2cc9fc96"
+    },
+    {
+      "path": "PHASE_79_FINAL_HANDOVER_PACKAGE\\01_EXECUTIVE_HANDOVER\\EXECUTIVE_HANDOVER_AR.md",
+      "bytes": 7216,
+      "sha256": "87ba6cb80e2db381f196225d510128feb66b391d47691581b79c9352d041af23"
+    },
+    {
+      "path": "PHASE_79_FINAL_HANDOVER_PACKAGE\\02_DELIVERABLES_REGISTER\\FINAL_DELIVERABLES_REGISTER.csv",
+      "bytes": 1905,
+      "sha256": "9c0168ddc232678159fb0943dec4ef7a44d58cee86078e685e9459f783ced34a"
+    },
+    {
+      "path": "PHASE_79_FINAL_HANDOVER_PACKAGE\\03_LIMITATIONS_AND_NEXT_ACTIONS\\LIMITATIONS_AND_NEXT_ACTIONS_AR.md",
+      "bytes": 3853,
+      "sha256": "9ad401694efbac563bc1e3f37e3fce00a84c4ef6e6a3b93b6b33e079b8d31b00"
+    },
+    {
+      "path": "PHASE_79_FINAL_HANDOVER_PACKAGE\\04_QA_AND_MANIFEST\\PHASE_79_QA.json",
+      "bytes": 1892,
+      "sha256": "b12e7ee17bafb4312a7c835b3827866be78c1ea7c9d7c51f5226d0bb77dab684"
+    },
+    {
+      "path": "PHASE_79_FINAL_HANDOVER_PACKAGE\\04_QA_AND_MANIFEST\\run_phase79_qa_manifest.py",
+      "bytes": 3746,
+      "sha256": "11b42f2d7fb352227af46d8e96e497e4665dbcfcb98295325d9821db6802523f"
+    },
+    {
+      "path": "PHASE_79_FINAL_HANDOVER_PACKAGE\\README.md",
+      "bytes": 922,
+      "sha256": "075b2a00aebc323fae39b0ff54e8e1ecb65e32ce6b1be6eb4144badfe647d7e1"
+    }
+  ]
+}

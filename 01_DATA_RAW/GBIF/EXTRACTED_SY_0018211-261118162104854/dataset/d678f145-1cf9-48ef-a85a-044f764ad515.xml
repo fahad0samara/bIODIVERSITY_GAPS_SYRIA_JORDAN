@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="d678f145-1cf9-48ef-a85a-044f764ad515"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/wuknct</alternateIdentifier>
+        <alternateIdentifier>288829</alternateIdentifier>
+        <alternateIdentifier>d678f145-1cf9-48ef-a85a-044f764ad515</alternateIdentifier>
+        <alternateIdentifier>https://ipt.zin.ru/resource?r=zin_issidae</alternateIdentifier>
+        <title>Catalogue of the type specimens of Issidae (Hemiptera: Fulgoroidea) from research collections of the Zoological Institute, Russian Academy of Sciences</title>
+        <creator>
+            <individualName>
+                <givenName>Vladimir</givenName>
+                <surName>Neimorovets</surName>
+            </individualName>
+            <organizationName>All-Russian Institute for Plant Protection RAS; Zoological Institute RAS</organizationName>
+            <positionName>Senior Researcher</positionName>
+            <address>
+                <deliveryPoint>Podbelskogo sh., 3; Universitetskaya emb., 1</deliveryPoint>
+                <city>Saint Petersburg</city>
+                <postalCode>196608; 199034</postalCode>
+                <country>RUSSIAN_FEDERATION</country>
+            </address>
+            <electronicMailAddress>neimorovets@mail.ru</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-7096-5447</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Vladimir</givenName>
+                <surName>Gnezdilov</surName>
+            </individualName>
+            <organizationName>Zoological Institute RAS</organizationName>
+            <positionName>Leading Researcher</positionName>
+            <address>
+                <deliveryPoint>Universitetskaya emb., 1</deliveryPoint>
+                <city>Saint Petersburg</city>
+                <postalCode>199034</postalCode>
+                <country>RUSSIAN_FEDERATION</country>
+            </address>
+            <phone>+7 (812) 328-12-12</phone>
+            <electronicMailAddress>Vladimir.Gnezdilov@zin.ru</electronicMailAddress>
+            <onlineUrl>https://www.zin.ru/staff/Gnezdilov_V.M.html</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-7331-8744</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Roman</givenName>
+                <surName>Khalikov</surName>
+            </individualName>
+            <organizationName>Zoological Institute RAS</organizationName>
+            <positionName>Head, IT Department</positionName>
+            <address>
+                <deliveryPoint>Universitetskaya emb., 1</deliveryPoint>
+                <city>Saint Petersburg</city>
+                <postalCode>199034</postalCode>
+                <country>RUSSIAN_FEDERATION</country>
+            </address>
+            <phone>+7 (812) 328-06-11</phone>
+            <electronicMailAddress>Roman.Khalikov@zin.ru</electronicMailAddress>
+            <onlineUrl>https://www.zin.ru/staff/Khalikov_R.G.html</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-6218-1463</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Vladimir</givenName>
+                <surName>Neimorovets</surName>
+            </individualName>
+            <organizationName>All-Russian Institute for Plant Protection RAS; Zoological Institute RAS</organizationName>
+            <positionName>Senior Researcher</positionName>
+            <address>
+                <deliveryPoint>Podbelskogo sh., 3; Universitetskaya emb., 1</deliveryPoint>
+                <city>Saint Petersburg</city>
+                <postalCode>196608; 199034</postalCode>
+                <country>RUSSIAN_FEDERATION</country>
+            </address>
+            <electronicMailAddress>neimorovets@mail.ru</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-7096-5447</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Vladimir</givenName>
+                <surName>Gnezdilov</surName>
+            </individualName>
+            <organizationName>Zoological Institute RAS</organizationName>
+            <positionName>Leading Researcher</positionName>
+            <address>
+                <deliveryPoint>Universitetskaya emb., 1</deliveryPoint>
+                <city>Saint Petersburg</city>
+                <postalCode>199034</postalCode>
+                <country>RUSSIAN_FEDERATION</country>
+            </address>
+            <phone>+7 (812) 328-12-12</phone>
+            <electronicMailAddress>Vladimir.Gnezdilov@zin.ru</electronicMailAddress>
+            <onlineUrl>https://www.zin.ru/staff/Gnezdilov_V.M.html</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-7331-8744</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Roman</givenName>
+                <surName>Khalikov</surName>
+            </individualName>
+            <organizationName>Zoological Institute RAS</organizationName>
+            <positionName>Head, IT Department</positionName>
+            <address>
+                <deliveryPoint>Universitetskaya emb., 1</deliveryPoint>
+                <city>Saint Petersburg</city>
+                <postalCode>199034</postalCode>
+                <country>RUSSIAN_FEDERATION</country>
+            </address>
+            <phone>+7 (812) 328-06-11</phone>
+            <electronicMailAddress>Roman.Khalikov@zin.ru</electronicMailAddress>
+            <onlineUrl>https://www.zin.ru/staff/Khalikov_R.G.html</onlineUrl>
+            <userId directory="https://orcid.org/">0000-0002-6218-1463</userId>
+        </metadataProvider>
+        <pubDate>
+                2026-07-01
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset includes georeferenced label data of 114 type specimens (holotypes, paratypes, lectotypes or syntypes) belonging to 50 genera of the family Issidae Spinola, 1839 (Hemiptera). Additionally, it includes images of labels, dorsal and lateral habitus views, and in some cases, male genitalia structures or hind wings.</para><para>The listed taxa were described by many authors, including Becker (1865), Melichar (1902), Kusnezov (1926, 1927, 1929, 1930), Logvinenko (1974), Emeljanov (1964, 1978), Anufriev (2004), Lindberg (1954), Linnavuori (1970), Gnezdilov (2003, 2004, 2017, 2020), Gnezdilov &amp; Drosopoulos (2005), Gnezdilov &amp; Wilson (2005, 2008), Gnezdilov &amp; O’Brien (2008), Gnezdilov &amp; Bartlett (2018, 2020), and others.</para><para>The species housed in the collection are primarily from the Palaearctic region (mainly Mediterranean, Middle East, Middle Asia, Caucasus), Oriental region (mainly Southeastern Asia), and Neotropical region (South and Central America). The majority of taxa (85 species) belong to the subfamily Hysteropterinae Melichar, 1906, with the genera Mycterodus Spinola, 1839, Celyphoma Emeljanov, 1971, and Tshurtshurnella Kusnezov, 1927 being the most represented, with 19, 17, and eight species respectively. Other genera are represented by 1–4 species each. The subfamily Issinae Spinola, 1839 is represented by 29 species accumulated in the tribes Issini Spinola, 1839 (4), Thioniini Melichar, 1906 (10), Sarimini Wang, Zhang et Bourgoin, 2016 (6), Kodaianellini Wang, Zhang et Bourgoin, 2016 (1), Parahiraciini Cheng et Yang, 1991 (6), Hemisphaeriini Melichar, 1906 (1), and Eupilisini Gnezdilov, 2020 (1).</para><para>The Issidae collection is a part of general world collection of Auchenorrhyncha deposited in the Hemiptera Department of the Laboratory of Insect Systematics of the Zoological Institute of the Russian Academy of Sciences (Saint Petersburg, Russia). It is stored in 36 standard wooden drawers with glass lids across five wooden cabinets. The types and other identified specimens are kept together in the drawers following taxonomic order sensu Gnezdilov et al. (2014, 2022). The Issidae collection has been maintained in its present state, including mounting and identification of the materials, by A.F. Emeljanov, since 1959, and V.M. Gnezdilov, since 2000.</para><para>Digitizing of the Issidae type specimens collection of the Zoological Institute RAS was financially supported by the grant of Ministry of Science and Higher Education of the Russian Federation (N 075-15-2021-1069).</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Checklist</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Inventorythematic</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.zin.ru/archive.do?r=zin_issidae</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>All over the world.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1865-01-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2023-12-31
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Issidae (Hemiptera: Fulgoroidea) collection identified to species.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Issidae</taxonRankValue>
+                    <commonName>Issid planthoppers</commonName>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>continually</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Vladimir</givenName>
+                <surName>Neimorovets</surName>
+            </individualName>
+            <organizationName>All-Russian Institute for Plant Protection RAS; Zoological Institute RAS</organizationName>
+            <positionName>Senior Researcher</positionName>
+            <address>
+                <deliveryPoint>Podbelskogo sh., 3; Universitetskaya emb., 1</deliveryPoint>
+                <city>Saint Petersburg</city>
+                <postalCode>196608; 199034</postalCode>
+                <country>RUSSIAN_FEDERATION</country>
+            </address>
+            <electronicMailAddress>neimorovets@mail.ru</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-7096-5447</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Collected materials on Issidae (mainly dry) were identified to species level and deposited in the collection of the Zoological Institute of the Russian Academy of Sciences (Saint Petersburg, Russia).</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>Sampling is carried out all over the world, during the period from middle of XIX to present using different collecting methods.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Sampling was carried out using preferably sweeping with entomological net and light traps.</para>
+                </samplingDescription>
+            </sampling>
+        </methods>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:58Z</dateStamp>
+                <citation>Neimorovets V, Gnezdilov V, Khalikov R (2026). Catalogue of the type specimens of Issidae (Hemiptera: Fulgoroidea) from research collections of the Zoological Institute, Russian Academy of Sciences. Version 1.9. Zoological Institute, Russian Academy of Sciences, St. Petersburg. Checklist dataset https://doi.org/10.15468/wuknct accessed via GBIF.org on 2026-11-26.</citation>
+                <bibliography>
+                <citation>Anufriev G.A. 2004. Review of the planthopper genus Celyphoma Emeljanov, 1971 (Homoptera, Auchenorrhyncha, Issidae) with the description of new species from Kazakhstan and Middle Asia. Vestnik Nizhegorodskogo gosuniversiteta im. N.I. Lobachevskogo, Ser. Biologia, 3(5): 35–52. [In Russian]</citation>
+                <citation>Becker A. 1865. Naturhistorische mittheilungen. Bulletin de le Société Impériale des naturalistes de Moscou, 37: 477–493.</citation>
+                <citation>Emeljanov A.F. 1964. Suborder Cicadinea (Auchenorrhyncha). Keys to the Insects of European Part of USSR (Ed.: G.Ya. Bei-Bienko.), V. 1. Nauka, Moskva–Leningrad: 337–437. [In Russian]</citation>
+                <citation>Emeljanov A.F. 1978. New genera and species of leafhoppers (Homoptera, Auchenorrhyncha) from the USSR and Mongolia. Entomologicheskoe obozrenie, 57(2): 316–332. [In Russian]. English translation published in Entomological Review 57(2): 220–233.</citation>
+                <citation>Gnezdilov V.M. 2003. Review of the family Issidae (Homoptera, Cicadina) of the European fauna, with notes on the structure of ovipositor in planthoppers. Chteniya pamyati N.A. Kholodkovskogo (Meetings in memory of N.A. Cholodkovsky), St. Petersburg, 56(1): 1–145. [In Russian with English summary]</citation>
+                <citation>Gnezdilov V.M. 2004. New species of the genus Latilica (Homoptera, Cicadina, Issidae) from Lebanon. Zoologichesky zhurnal, 83(5): 621–625. [In Russian]. English translation published in Entomological Review, 83(3): 370–374.</citation>
+                <citation identifier="https://doi.org/10.1134/S0013873816090074">Gnezdilov V.M. 2017. To the knowledge of the African fauna of the family Issidae (Hemiptera, Auchenorrhyncha: Fulgoroidea) with descriptions of new genera and new species. Entomological Review, 96(9): 1234–1260.</citation>
+                <citation identifier="https://doi.org/10.31610/trudyzin/2020.324.3.306">Gnezdilov V.M. 2020. New tribe, new genera, and new species of the family Issidae (Hemiptera: Fulgoroidea) from Southeastern Asia and New Guinea, with notes on morphology and evolution of the family. Proceedings of the Zoological Institute RAS, 324(3): 306–345.</citation>
+                <citation identifier="https://doi.org/10.1080/00379271.2004.10697422">Gnezdilov V.M. &amp; Drosopoulos S. 2005. Review of the subgenus Semirodus Dlabola of the genus Mycterodus Spinola (Homoptera, Fulgoroidea, Issidae). Annales de la Société Entomologique de France, 40(3–4): 235–241.</citation>
+                <citation>Gnezdilov V.M. &amp; Wilson M.R. 2005. Revision of the genus Semissus Melichar (Hemiptera: Fulgoromorpha: Issidae). Annales Zoologici (Warszawa), 55(2): 421–428.</citation>
+                <citation identifier="https://doi.org/10.1080/00222930802106229">Gnezdilov V.M. &amp; Wilson M.R. 2008. Revision of the genus Falcidius Stål (Hemiptera: Fulgoroidea: Issidae). Journal of Natural History, 42(21–22): 1447–1475.</citation>
+                <citation>Gnezdilov V.M. &amp; O’Brien L.B. 2008. New taxa and new combinations in Neotropical Issidae (Hemiptera: Fulgoroidea). Insecta Mundi, 31: 1–26.</citation>
+                <citation identifier="https://doi.org/10.4289/0013-8797.120.1.62">Gnezdilov V.M. &amp; Bartlett C.R. 2018. A new genus and two new species of the family Issidae (Hemiptera, Auchenorrhyncha: Fulgoroidea) from Amazonian Ecuador. Proceedings of the Entomological Society of Washington, 120(1): 62–75.</citation>
+                <citation identifier="https://doi.org/10.4289/0013-8797.122.1.63">Gnezdilov V.M. &amp; Bartlett C.R. 2020. New species of the genus Oronoqua Fennah (Hemiptera: Auchenorrhyncha: Fulgoroidea: Issidae) from inland Ecuador. Proceedings of the Entomological Society of Washington, 122(1): 63–80.</citation>
+                <citation>Gnezdilov V.M., Holzinger W.E. &amp; Wilson M.R. 2014. The Western Palaearctic Issidae (Hemiptera, Fulgoroidea): an illustrated checklist and key to genera and subgenera. Proceedings of the Zoological Institute RAS, Vol. 318, Supplement 1, 124 pp.</citation>
+                <citation identifier="https://doi.org/10.1111/syen.12546">Gnezdilov V.M., Konstantinov F.V. &amp; Namyatova A.A. 2022. From modern to classic: classification of the planthopper family Issidae (Hemiptera, Auchenorrhyncha, Fulgoroidea) derived from a total-evidence phylogeny. Systematic Entomology, 47(4): 551–568.</citation>
+                <citation>Kusnezov V. 1926. Beschreibung der neuen Hysteropterum-Arten (Homoptera). Russkoe Entomologicheskoe obozrenie, 20: 280–283.</citation>
+                <citation>Kusnezov V. 1927. Eine neue Fulgoriden-Gattung und Art (Homoptera). Konowia, 6(3): 219–221.</citation>
+                <citation>Kusnezov V. 1929. Materialien zur Kenntnis der Homopteren-Fauna Turkestans. Zoologischer Anzeiger, 79(9/12): 305–334.</citation>
+                <citation>Kusnezov V. 1930. Eine neue Issiden-Gattung und Art. Wiener Entomologische Zeitung, 47(2): 98.</citation>
+                <citation>Lindberg H. 1954. Hemiptera Insularum Canariensium. Commentationes Biologicae, 14(1): 1–304.</citation>
+                <citation>Linnavuori R. 1970. On the Hysteropterum species of NE Africa. Annales Entomologici Fennici, 36: 213–217.</citation>
+                <citation>Logvinenko V.N. 1974. A review of species of the genus Mycterodus Spin. (Homoptera, Issidae) of the fauna of the USSR. Entomologicheskoe obozrenie, 53(4): 830–852. ([In Russian]</citation>
+                <citation>Melichar, L. 1902. Homopteren aus West-China, Persien und dem Süd-Ussuri-Gebiete gesammelt von Potanin, Berezovski, Zarudny und Jankovski. Annuaire du Musée Zoologique de l’Académie Impériale des Sciences de St. Pétersbourg, 7: 76–146, taf. 5.</citation>
+                </bibliography>
+                <resourceLogoUrl>https://www.zin.ru/images/zin-logo.svg</resourceLogoUrl>
+                <collection>
+                    
+                    
+                    <collectionName>Research collections of Hemiptera Department, Laboratory of Insect Taxonomy, Zoological Institute RAS</collectionName>
+                </collection>
+                <specimenPreservationMethod>MICROSCOPIC_PREPARATION</specimenPreservationMethod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

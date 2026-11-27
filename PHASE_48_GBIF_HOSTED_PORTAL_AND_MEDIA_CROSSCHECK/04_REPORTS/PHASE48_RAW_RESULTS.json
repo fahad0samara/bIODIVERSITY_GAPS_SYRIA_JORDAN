@@ -1,0 +1,275 @@
+{
+  "phase": 48,
+  "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+  "targets": [
+    "843621",
+    "843622",
+    "843623",
+    "843624",
+    "843625",
+    "843626"
+  ],
+  "portal": [
+    {
+      "url": "https://idigbio.gbif.us/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843621",
+      "status": 200,
+      "final_url": "https://idigbio.gbif.us/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843621",
+      "content_type": "text/html",
+      "title_present": true,
+      "body_length": 28340
+    }
+  ],
+  "queries": [
+    {
+      "catalog_number": "843621",
+      "query": "all_media_types",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843621&limit=100",
+      "count": 1,
+      "results": [
+        {
+          "key": 6181874806,
+          "catalogNumber": "843621",
+          "scientificName": "Monomorium Mayr, 1855",
+          "media": [],
+          "references": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843621",
+          "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843621",
+      "query": "still_image",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843621&limit=100&mediaType=StillImage",
+      "count": 0,
+      "results": []
+    },
+    {
+      "catalog_number": "843621",
+      "query": "moving_image",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843621&limit=100&mediaType=MovingImage",
+      "count": 0,
+      "results": []
+    },
+    {
+      "catalog_number": "843621",
+      "query": "sound",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843621&limit=100&mediaType=Sound",
+      "count": 0,
+      "results": []
+    },
+    {
+      "catalog_number": "843622",
+      "query": "all_media_types",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843622&limit=100",
+      "count": 1,
+      "results": [
+        {
+          "key": 6181874865,
+          "catalogNumber": "843622",
+          "scientificName": "Monomorium Mayr, 1855",
+          "media": [],
+          "references": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843622",
+          "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843622",
+      "query": "still_image",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843622&limit=100&mediaType=StillImage",
+      "count": 0,
+      "results": []
+    },
+    {
+      "catalog_number": "843622",
+      "query": "moving_image",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843622&limit=100&mediaType=MovingImage",
+      "count": 0,
+      "results": []
+    },
+    {
+      "catalog_number": "843622",
+      "query": "sound",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843622&limit=100&mediaType=Sound",
+      "count": 0,
+      "results": []
+    },
+    {
+      "catalog_number": "843623",
+      "query": "all_media_types",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843623&limit=100",
+      "count": 1,
+      "results": [
+        {
+          "key": 6181874871,
+          "catalogNumber": "843623",
+          "scientificName": "Monomorium Mayr, 1855",
+          "media": [],
+          "references": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843623",
+          "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843623",
+      "query": "still_image",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843623&limit=100&mediaType=StillImage",
+      "count": 0,
+      "results": []
+    },
+    {
+      "catalog_number": "843623",
+      "query": "moving_image",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843623&limit=100&mediaType=MovingImage",
+      "count": 0,
+      "results": []
+    },
+    {
+      "catalog_number": "843623",
+      "query": "sound",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843623&limit=100&mediaType=Sound",
+      "count": 0,
+      "results": []
+    },
+    {
+      "catalog_number": "843624",
+      "query": "all_media_types",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843624&limit=100",
+      "count": 1,
+      "results": [
+        {
+          "key": 6181874812,
+          "catalogNumber": "843624",
+          "scientificName": "Monomorium Mayr, 1855",
+          "media": [],
+          "references": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843624",
+          "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843624",
+      "query": "still_image",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843624&limit=100&mediaType=StillImage",
+      "count": 0,
+      "results": []
+    },
+    {
+      "catalog_number": "843624",
+      "query": "moving_image",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843624&limit=100&mediaType=MovingImage",
+      "count": 0,
+      "results": []
+    },
+    {
+      "catalog_number": "843624",
+      "query": "sound",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843624&limit=100&mediaType=Sound",
+      "count": 0,
+      "results": []
+    },
+    {
+      "catalog_number": "843625",
+      "query": "all_media_types",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843625&limit=100",
+      "count": 1,
+      "results": [
+        {
+          "key": 6181874828,
+          "catalogNumber": "843625",
+          "scientificName": "Monomorium Mayr, 1855",
+          "media": [],
+          "references": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843625",
+          "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843625",
+      "query": "still_image",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843625&limit=100&mediaType=StillImage",
+      "count": 0,
+      "results": []
+    },
+    {
+      "catalog_number": "843625",
+      "query": "moving_image",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843625&limit=100&mediaType=MovingImage",
+      "count": 0,
+      "results": []
+    },
+    {
+      "catalog_number": "843625",
+      "query": "sound",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843625&limit=100&mediaType=Sound",
+      "count": 0,
+      "results": []
+    },
+    {
+      "catalog_number": "843626",
+      "query": "all_media_types",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843626&limit=100",
+      "count": 1,
+      "results": [
+        {
+          "key": 6181874823,
+          "catalogNumber": "843626",
+          "scientificName": "Monomorium Mayr, 1855",
+          "media": [],
+          "references": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ent:843626",
+          "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3"
+        }
+      ]
+    },
+    {
+      "catalog_number": "843626",
+      "query": "still_image",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843626&limit=100&mediaType=StillImage",
+      "count": 0,
+      "results": []
+    },
+    {
+      "catalog_number": "843626",
+      "query": "moving_image",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843626&limit=100&mediaType=MovingImage",
+      "count": 0,
+      "results": []
+    },
+    {
+      "catalog_number": "843626",
+      "query": "sound",
+      "status": 200,
+      "url": "https://api.gbif.org/v1/occurrence/search?datasetKey=4bfac3ea-8763-4f4b-a71a-76a6f5f243d3&catalogNumber=843626&limit=100&mediaType=Sound",
+      "count": 0,
+      "results": []
+    }
+  ],
+  "errors": [],
+  "successful_queries": 24,
+  "total_queries": 24,
+  "any_media_results": 0,
+  "all_media_results_total": 6
+}

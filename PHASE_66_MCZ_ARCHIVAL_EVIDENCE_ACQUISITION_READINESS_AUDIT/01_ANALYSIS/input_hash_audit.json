@@ -1,0 +1,161 @@
+{
+  "phase": 66,
+  "created_utc": "2026-11-26T16:53:38.548374+00:00",
+  "inputs": [
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_52_MCZ_EVIDENCE_REQUEST_PACKAGE\\PHASE_52_SHA256_MANIFEST.json",
+      "sha256": "bb3e7f9bfb18c7caa855ab3504cc23a5b3972d62263f980051efec726589f3cc",
+      "bytes": 1204
+    },
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_52_MCZ_EVIDENCE_REQUEST_PACKAGE\\02_REQUEST_DRAFTS\\MCZ_ENTOMOLOGY_ARCHIVAL_ENQUIRY_DRAFT.md",
+      "sha256": "a2ed44c1a668344239b76367ca0e2a597460560bdc3a4fa40410d6be8f653af0",
+      "bytes": 2537
+    },
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_52_MCZ_EVIDENCE_REQUEST_PACKAGE\\03_EVIDENCE_SCOPE\\PHASE52_REQUEST_SCOPE.json",
+      "sha256": "ae2a03050b3a7af8f364d4a0f7f0a5f5d588852e75c8dcb58b21cfc313587611",
+      "bytes": 975
+    },
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_63_INDEPENDENT_135C_EVIDENCE_CORROBORATION_AUDIT\\02_REPORTS\\PHASE_63_SUMMARY.json",
+      "sha256": "156c6fdd904c3494238b0e24af5982e08b224b59875ae10ee559b6d15decde8c",
+      "bytes": 75904
+    },
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_64_MCZ_PRIMARY_EVIDENCE_REQUEST_PACKAGE_REVIEW\\02_REPORTS\\PHASE_64_REPORT.md",
+      "sha256": "ebf3e34e01b3b6511a92ebb08e24ebdaa0bd6b36834431287a8aea11e0b6e370",
+      "bytes": 2462
+    },
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_65_MCZ_PRIMARY_EVIDENCE_REQUEST_DRAFT_REVISION\\01_DRAFT\\MCZ_ENTOMOLOGY_ARCHIVAL_ENQUIRY_REVISED_DRAFT.md",
+      "sha256": "b4dd0bb4df811c47cfe60d6c988d2a3ca724f52a33958ee7438e783575adabe7",
+      "bytes": 5309
+    },
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_65_MCZ_PRIMARY_EVIDENCE_REQUEST_DRAFT_REVISION\\02_SCOPE_AND_TARGETS\\PHASE65_REQUEST_SCOPE.json",
+      "sha256": "c141c254000f94ed84a2c66c3825d66528d7fffc0b3a571aeb7d7661e88480a6",
+      "bytes": 1324
+    },
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_65_MCZ_PRIMARY_EVIDENCE_REQUEST_DRAFT_REVISION\\02_SCOPE_AND_TARGETS\\PHASE65_TARGET_REGISTER.csv",
+      "sha256": "cbc0502c239dca2b141b36eeee05a5fdf93169edfbcd85cc16d52bd4156a78c6",
+      "bytes": 1072
+    },
+    {
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_65_MCZ_PRIMARY_EVIDENCE_REQUEST_DRAFT_REVISION\\PHASE_65_SHA256_MANIFEST.json",
+      "sha256": "cfb845eeec3f1e91563807a3b54b74a1668d518cd266d8d8527b8418403eb2d8",
+      "bytes": 1213
+    }
+  ],
+  "phase52_verification": [
+    {
+      "path": "00_CONTROL\\build_phase52.py",
+      "hash_match": true
+    },
+    {
+      "path": "01_TARGET_SPECIMENS\\PHASE52_TARGET_SPECIMEN_REGISTER.csv",
+      "hash_match": true
+    },
+    {
+      "path": "02_REQUEST_DRAFTS\\MCZ_ENTOMOLOGY_ARCHIVAL_ENQUIRY_DRAFT.md",
+      "hash_match": true
+    },
+    {
+      "path": "03_EVIDENCE_SCOPE\\PHASE52_REQUEST_SCOPE.json",
+      "hash_match": true
+    },
+    {
+      "path": "04_REPORTS\\PHASE52_FINAL_QA.json",
+      "hash_match": true
+    },
+    {
+      "path": "04_REPORTS\\PHASE_52_REPORT.md",
+      "hash_match": true
+    }
+  ],
+  "phase65_verification": [
+    {
+      "path": "01_DRAFT\\MCZ_ENTOMOLOGY_ARCHIVAL_ENQUIRY_REVISED_DRAFT.md",
+      "hash_match": true
+    },
+    {
+      "path": "02_SCOPE_AND_TARGETS\\PHASE65_REQUEST_SCOPE.json",
+      "hash_match": true
+    },
+    {
+      "path": "02_SCOPE_AND_TARGETS\\PHASE65_TARGET_REGISTER.csv",
+      "hash_match": true
+    },
+    {
+      "path": "03_REPORTS\\PHASE65_INPUT_HASH_AUDIT.json",
+      "hash_match": true
+    },
+    {
+      "path": "03_REPORTS\\PHASE_65_REPORT.md",
+      "hash_match": true
+    },
+    {
+      "path": "03_REPORTS\\PHASE_65_SUMMARY.json",
+      "hash_match": true
+    }
+  ],
+  "checks": [
+    {
+      "check": "Six catalogue and GBIF target IDs",
+      "status": "PASS"
+    },
+    {
+      "check": "Exactly six primary targets in register",
+      "status": "PASS"
+    },
+    {
+      "check": "235-f and 235-b comparison-only",
+      "status": "PASS"
+    },
+    {
+      "check": "Recipients match draft",
+      "status": "PASS"
+    },
+    {
+      "check": "Collector authorities kept distinct",
+      "status": "PASS"
+    },
+    {
+      "check": "No collector identity merge",
+      "status": "PASS"
+    },
+    {
+      "check": "No numbered-series merge",
+      "status": "PASS"
+    },
+    {
+      "check": "No new coordinate requested",
+      "status": "PASS"
+    },
+    {
+      "check": "Phase 65 scope was draft-only",
+      "status": "PASS"
+    },
+    {
+      "check": "Phase 65 manifest verifies",
+      "status": "PASS"
+    },
+    {
+      "check": "Phase 52 original manifest verifies",
+      "status": "PASS"
+    },
+    {
+      "check": "Phase 63 limitation retained",
+      "status": "PASS"
+    },
+    {
+      "check": "Phase 64 review conclusion retained",
+      "status": "PASS"
+    }
+  ],
+  "failed_checks": [],
+  "user_send_authorization_received": true,
+  "external_contact_sent": false,
+  "mailbox_connection": "required"
+}

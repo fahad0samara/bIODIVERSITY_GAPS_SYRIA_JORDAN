@@ -1,0 +1,52 @@
+{
+  "phase": 65,
+  "input_hashes": [
+    {
+      "path": "PHASE_52_MCZ_EVIDENCE_REQUEST_PACKAGE\\02_REQUEST_DRAFTS\\MCZ_ENTOMOLOGY_ARCHIVAL_ENQUIRY_DRAFT.md",
+      "sha256": "a2ed44c1a668344239b76367ca0e2a597460560bdc3a4fa40410d6be8f653af0",
+      "bytes": 2537
+    },
+    {
+      "path": "PHASE_52_MCZ_EVIDENCE_REQUEST_PACKAGE\\03_EVIDENCE_SCOPE\\PHASE52_REQUEST_SCOPE.json",
+      "sha256": "ae2a03050b3a7af8f364d4a0f7f0a5f5d588852e75c8dcb58b21cfc313587611",
+      "bytes": 975
+    },
+    {
+      "path": "PHASE_52_MCZ_EVIDENCE_REQUEST_PACKAGE\\01_TARGET_SPECIMENS\\PHASE52_TARGET_SPECIMEN_REGISTER.csv",
+      "sha256": "80451fec350084715a474715eac0b59745d748812250b9197097b9a39d824dd0",
+      "bytes": 724
+    },
+    {
+      "path": "PHASE_63_INDEPENDENT_135C_EVIDENCE_CORROBORATION_AUDIT\\02_REPORTS\\PHASE_63_SUMMARY.json",
+      "sha256": "156c6fdd904c3494238b0e24af5982e08b224b59875ae10ee559b6d15decde8c",
+      "bytes": 75904
+    },
+    {
+      "path": "PHASE_64_MCZ_PRIMARY_EVIDENCE_REQUEST_PACKAGE_REVIEW\\02_REPORTS\\PHASE_64_REPORT.md",
+      "sha256": "ebf3e34e01b3b6511a92ebb08e24ebdaa0bd6b36834431287a8aea11e0b6e370",
+      "bytes": 2462
+    },
+    {
+      "path": "PHASE_64_MCZ_PRIMARY_EVIDENCE_REQUEST_PACKAGE_REVIEW\\PHASE_64_SHA256_MANIFEST.json",
+      "sha256": "11fb5047d2d3b95004678930b10f8f75cdd76e2a101ddad3ddb3fa709d299d20",
+      "bytes": 809
+    }
+  ],
+  "phase52_original_sent": false,
+  "revised_draft_sent": false,
+  "external_contact_sent": false,
+  "upstream_modified": false,
+  "required_terms_verified": [
+    "MCZ:Ent:843621",
+    "MCZ:Ent:843626",
+    "135-c",
+    "235-b",
+    "235-c",
+    "235-f",
+    "Keith Christianson",
+    "Kenneth A. Christiansen",
+    "new coordinate estimate",
+    "not requesting specimen loans"
+  ],
+  "created_utc": "2026-11-26T16:48:30.589740+00:00"
+}

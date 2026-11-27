@@ -1,0 +1,13 @@
+{
+  "catalog_number": "843622",
+  "query_index": 1,
+  "query_type": "rq",
+  "query": {
+    "catalognumber": "843622",
+    "recordset": "271a9ce9-c6d3-4b63-a722-cb0adc48863f"
+  },
+  "status": 410,
+  "url": "https://search.idigbio.org/v2/search/media/?rq=%7B%22catalognumber%22%3A%22843622%22%2C%22recordset%22%3A%22271a9ce9-c6d3-4b63-a722-cb0adc48863f%22%7D&limit=50",
+  "json": null,
+  "body_preview": "The legacy iDigBio API has been retired. Data remains available through https://idigbio.gbif.us and the GBIF API. \r\n"
+}

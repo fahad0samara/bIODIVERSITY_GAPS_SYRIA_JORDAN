@@ -1,0 +1,10 @@
+from pathlib import Path
+p=Path(r"C:\Users\fahad\Documents\BIODIVERSITY_GAPS_SYRIA_JORDAN\PHASE_12_MONITORING_DESIGN_FRAMEWORK\00_CONTROL\run_phase12.py")
+s=p.read_text(encoding="utf-8")
+s=s.replace('pct=lambda x:(pd.to_numeric(x,errors="coerce")/den*100).fillna(0).clip(0,100)','pct=lambda x:(pd.to_numeric(x,errors="coerce")/den*100).clip(0,100)')
+s=s.replace('d["source_dominance_pct"]=pd.to_numeric(d.dominant_dataset_share_pct,errors="coerce")','d["source_dominance_pct"]=pd.to_numeric(d.dominant_dataset_share_pct,errors="coerce").where(n>0)')
+s=s.replace('d["source_top4_concentration_pct"]=pd.to_numeric(d.top4_source_share_pct,errors="coerce")','d["source_top4_concentration_pct"]=pd.to_numeric(d.top4_source_share_pct,errors="coerce").where(n>0)')
+s=s.replace('score=sum(ranks[k]*v for k,v in weights.items())/sum(weights.values())','weighted=ranks.mul(pd.Series(weights),axis=1)\\n  score=weighted.sum(axis=1,min_count=1)/ranks.notna().mul(pd.Series(weights),axis=1).sum(axis=1).replace(0,np.nan)')
+s=s.replace('No-record cells do not establish species absence or inadequate survey effort.','No-record cells do not establish species absence or inadequate survey effort. Metadata percentages for zero-record cells are retained as missing (NA), not set to zero.')
+p.write_text(s,encoding="utf-8")
+print("PATCHED", "missing-preserved" in s, 'pct=lambda x:(pd.to_numeric(x,errors="coerce")/den*100).clip(0,100)' in s)

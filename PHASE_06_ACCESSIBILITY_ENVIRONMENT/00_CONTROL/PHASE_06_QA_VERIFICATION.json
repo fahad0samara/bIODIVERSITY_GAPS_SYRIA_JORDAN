@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-11-26T06:13:13.350675+00:00",
+  "grid_rows": 2289,
+  "unique_cell_ids": 2289,
+  "gbif_record_sum": 78047,
+  "road_density_cells_nonzero": 2024,
+  "worldpop_valid_cells": 2260,
+  "osm_zip_integrity": "PASS",
+  "worldpop_crs": "EPSG:4326",
+  "phase01_baseline_files": 13,
+  "phase01_baseline_modified": 0,
+  "phase01_baseline_missing": 0,
+  "modified_files": [],
+  "missing_files": [],
+  "overall": "PASS"
+}

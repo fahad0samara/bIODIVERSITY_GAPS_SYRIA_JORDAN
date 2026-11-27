@@ -1,0 +1,239 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/5900846702",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:23.229127+00:00",
+  "data": {
+    "key": 5900846702,
+    "datasetKey": "4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+    "publishingOrgKey": "215fad6d-884d-4127-9635-fad209824cdf",
+    "networkKeys": [
+      "8e30b684-6a54-4aba-aa73-66201c2c736e"
+    ],
+    "installationKey": "19893c10-381e-4534-9bb8-6c37d03ad29e",
+    "hostingOrganizationKey": "3c5e4331-7f2f-4a8d-aa56-81ece7014fc8",
+    "publishingCountry": "AU",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-20T01:40:40.182+00:00",
+    "lastParsed": "2026-11-20T02:00:07.709+00:00",
+    "crawlId": 691,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "626WT",
+          "name": "Rutaceae Juss.",
+          "rank": "FAMILY",
+          "code": "BOTANICAL",
+          "authorship": "Juss.",
+          "formattedName": "<i>Rutaceae</i> Juss."
+        },
+        "acceptedUsage": {
+          "key": "626WT",
+          "name": "Rutaceae Juss.",
+          "rank": "FAMILY",
+          "code": "BOTANICAL",
+          "authorship": "Juss.",
+          "formattedName": "<i>Rutaceae</i> Juss."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "3ZY",
+            "name": "Sapindales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "626WT",
+            "name": "Rutaceae",
+            "rank": "FAMILY"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2396",
+          "name": "Rutaceae",
+          "rank": "FAMILY",
+          "code": "BOTANICAL",
+          "formattedName": "<i>Rutaceae</i>"
+        },
+        "acceptedUsage": {
+          "key": "2396",
+          "name": "Rutaceae",
+          "rank": "FAMILY",
+          "code": "BOTANICAL",
+          "formattedName": "<i>Rutaceae</i>"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "933",
+            "name": "Sapindales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "2396",
+            "name": "Rutaceae",
+            "rank": "FAMILY"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 2396,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 933,
+    "familyKey": 2396,
+    "acceptedTaxonKey": 2396,
+    "scientificName": "Rutaceae",
+    "acceptedScientificName": "Rutaceae",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Sapindales",
+    "family": "Rutaceae",
+    "taxonRank": "FAMILY",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "2025-10-06T00:00:00",
+    "decimalLatitude": 33.545833,
+    "decimalLongitude": 36.287778,
+    "coordinateUncertaintyInMeters": 10000.0,
+    "continent": "ASIA",
+    "stateProvince": "Dimashq",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "year": 1846,
+    "month": 6,
+    "eventDate": "1846-06",
+    "typeStatus": "Type",
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_CONCEPT_ID_NOT_FOUND"
+    ],
+    "modified": "2025-10-06T12:08:06.000+00:00",
+    "lastInterpreted": "2026-11-20T02:00:07.709+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "3386f68d-6349-4764-9d23-d755ec37512f"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "collectionKey": "7777d910-553a-45ac-b0e5-635261c1e992",
+    "isInCluster": false,
+    "recordedBy": "Boissier, P.E.",
+    "identifiedBy": "National Herbarium of Victoria (MEL)",
+    "preparations": "Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [
+      {
+        "type": "WIKIDATA",
+        "value": "http://www.wikidata.org/entity/Q34430"
+      }
+    ],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "OCEANIA",
+    "rightsHolder": "Royal Botanic Gardens Board",
+    "eventID": "979a6936-3306-41a7-b55c-663bb31f609b",
+    "institutionID": "https://scientific-collections.gbif.org/institution/70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "gbifID": "5900846702",
+    "http://unknown.org/typifiedName": "Haplophyllum sylvaticum",
+    "type": "PhysicalObject",
+    "catalogNumber": "MEL 2575364A",
+    "vernacularName": "Boronia",
+    "institutionCode": "MEL",
+    "taxonConceptID": "https://id.biodiversity.org.au/taxon/apni/51461748",
+    "identificationRemarks": "fide: Plants of the World Online, accessed 6 Oct 2025.",
+    "reproductiveCondition": "flowers",
+    "identifier": "3386f68d-6349-4764-9d23-d755ec37512f",
+    "recordNumber": "s.n.",
+    "nomenclaturalCode": "ICN",
+    "http://unknown.org/crawl_attempt": "691",
+    "http://unknown.org/taxonRankID": "5000",
+    "georeferenceProtocol": "Google Earth",
+    "verbatimSRS": "epsg:4326",
+    "locality": "Syria, in sylvaticis M.tis Cassii [=forests of Jabal Qasiyun].",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "verbatimLocality": "Syria, in sylvaticis M.tis Cassii [=forests of Jabal Qasiyun].",
+    "collectionCode": "MEL",
+    "occurrenceID": "3386f68d-6349-4764-9d23-d755ec37512f",
+    "previousIdentifications": "Haplophyllum sylvaticum Boiss., Haplophyllum sylvaticum Boiss.",
+    "locationID": "6007ce00-235e-46ce-b3be-32cb3f70b5a7",
+    "higherClassification": "Plantae | Viridaeplantae | Streptophyta | Embryophyta | Tracheophyta | Spermatophytina | Angiospermae | Magnoliopsida | Sapindales | Rutaceae | Haplophyllum | suaveolens",
+    "collectionID": "https://scientific-collections.gbif.org/collection/7777d910-553a-45ac-b0e5-635261c1e992",
+    "identificationID": "7bec8e40-621b-4f36-bfbc-9849904f126d"
+  }
+}

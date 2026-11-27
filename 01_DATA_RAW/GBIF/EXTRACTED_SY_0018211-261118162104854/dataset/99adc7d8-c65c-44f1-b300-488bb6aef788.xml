@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="99adc7d8-c65c-44f1-b300-488bb6aef788"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/vqct69</alternateIdentifier>
+        <alternateIdentifier>99adc7d8-c65c-44f1-b300-488bb6aef788</alternateIdentifier>
+        <alternateIdentifier>https://ipt.carnegiemnh.org/ipt/resource?r=cm_mammals</alternateIdentifier>
+        <title>Carnegie Museum of Natural History - Mammals</title>
+        <creator>
+            <individualName>
+                <givenName>Eleanor</givenName>
+                <surName>Hoeger</surName>
+            </individualName>
+            <organizationName>Carnegie Museum of Natural History</organizationName>
+            <positionName>Collection Manager</positionName>
+            <address>
+                <city>Pittsburgh</city>
+                <country>UNITED_STATES</country>
+            </address>
+            <electronicMailAddress>HoegerE@CarnegieMnh.Org</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Eleanor</givenName>
+                <surName>Hoeger</surName>
+            </individualName>
+            <organizationName>Carnegie Museum of Natural History</organizationName>
+            <positionName>Collection Manager</positionName>
+            <address>
+                <city>Pittsburgh</city>
+                <country>UNITED_STATES</country>
+            </address>
+            <electronicMailAddress>HoegerE@CarnegieMnh.Org</electronicMailAddress>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Valerie</givenName>
+                <surName>Warhol</surName>
+            </individualName>
+            <organizationName>Carnegie Museum of Natural History</organizationName>
+            <positionName>Informatics Assistant</positionName>
+            <address>
+                <city>Pittsburgh</city>
+                <country>UNITED_STATES</country>
+            </address>
+            <electronicMailAddress>WarholV@CarnegieMnh.Org</electronicMailAddress>
+            <role>PROGRAMMER</role>
+        </associatedParty>
+        <associatedParty>
+            <individualName>
+                <givenName>John</givenName>
+                <surName>Wible</surName>
+            </individualName>
+            <organizationName>Carnegie Museum of Natural History</organizationName>
+            <positionName>Curator</positionName>
+            <address>
+                <city>Pittsburgh</city>
+                <country>UNITED_STATES</country>
+            </address>
+            <electronicMailAddress>WibleJ@CarnegieMNH.Org</electronicMailAddress>
+            <role>CURATOR</role>
+        </associatedParty>
+        <pubDate>
+                2026-11-11
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>The Carnegie Museum of Natural History Section of Mammals contains almost 120,000 specimens, making it the eighth-largest collection of Recent mammals in the Western Hemisphere. The collection represents 25 mammalian orders and 143 families, with particular strengths in the mammals of Pennsylvania and the eastern Arctic, as well as significant holdings from Africa, the Americas, Europe, Asia, and Australia. In addition to skins and skeletal material, the collection includes extensive fluid-preserved specimens and frozen tissue samples that support genetic and evolutionary research.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://carnegiemnh.org/research/mammals/</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.carnegiemnh.org/ipt/archive.do?r=cm_mammals</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>The collection is global in scope, with an emphasis on North America, the New World Tropics, and Africa.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1850-01-01
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2022-01-01
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Mammals</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Mammalia</taxonRankValue>
+                    <commonName>Mammals</commonName>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unknown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Eleanor</givenName>
+                <surName>Hoeger</surName>
+            </individualName>
+            <organizationName>Carnegie Museum of Natural History</organizationName>
+            <positionName>Collection Manager</positionName>
+            <address>
+                <city>Pittsburgh</city>
+                <country>UNITED_STATES</country>
+            </address>
+            <electronicMailAddress>HoegerE@CarnegieMnh.Org</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:32Z</dateStamp>
+                <citation>Hoeger E (2026). Carnegie Museum of Natural History - Mammals. Version 1.3. Carnegie Museums. Occurrence dataset https://doi.org/10.15468/vqct69 accessed via GBIF.org on 2026-11-26.</citation>
+                <resourceLogoUrl>https://ipt.carnegiemnh.org/ipt/logo.do?r=cm_mammals</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

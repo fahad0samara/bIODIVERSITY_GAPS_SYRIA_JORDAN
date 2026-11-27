@@ -1,0 +1,164 @@
+[
+  {
+    "q": "Christiansen",
+    "endpoint": "https://api.repository.library.harvard.edu/v1/search",
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api.repository.library.harvard.edu\\', port=443): Max retries exceeded with url: /v1/search?q=Christiansen&query=Christiansen&search=Christiansen (Caused by NameResolutionError(\"HTTPSConnection(host=\\'api.repository.library.harvard.edu\\', port=443): Failed to resolve \\'api.repository.library.harvard.edu\\' ([Errno 11001] getaddrinfo failed)\"))'))"
+  },
+  {
+    "q": "Christiansen",
+    "endpoint": "https://api.repository.library.harvard.edu/search",
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api.repository.library.harvard.edu\\', port=443): Max retries exceeded with url: /search?q=Christiansen&query=Christiansen&search=Christiansen (Caused by NameResolutionError(\"HTTPSConnection(host=\\'api.repository.library.harvard.edu\\', port=443): Failed to resolve \\'api.repository.library.harvard.edu\\' ([Errno 11001] getaddrinfo failed)\"))'))"
+  },
+  {
+    "q": "Christiansen",
+    "endpoint": "https://hollisarchives.lib.harvard.edu/search",
+    "status": 202,
+    "bytes": 0,
+    "type": "text/html; charset=UTF-8",
+    "preview": ""
+  },
+  {
+    "q": "Christianson",
+    "endpoint": "https://api.repository.library.harvard.edu/v1/search",
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api.repository.library.harvard.edu\\', port=443): Max retries exceeded with url: /v1/search?q=Christianson&query=Christianson&search=Christianson (Caused by NameResolutionError(\"HTTPSConnection(host=\\'api.repository.library.harvard.edu\\', port=443): Failed to resolve \\'api.repository.library.harvard.edu\\' ([Errno 11001] getaddrinfo failed)\"))'))"
+  },
+  {
+    "q": "Christianson",
+    "endpoint": "https://api.repository.library.harvard.edu/search",
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api.repository.library.harvard.edu\\', port=443): Max retries exceeded with url: /search?q=Christianson&query=Christianson&search=Christianson (Caused by NameResolutionError(\"HTTPSConnection(host=\\'api.repository.library.harvard.edu\\', port=443): Failed to resolve \\'api.repository.library.harvard.edu\\' ([Errno 11001] getaddrinfo failed)\"))'))"
+  },
+  {
+    "q": "Christianson",
+    "endpoint": "https://hollisarchives.lib.harvard.edu/search",
+    "status": 202,
+    "bytes": 0,
+    "type": "text/html; charset=UTF-8",
+    "preview": ""
+  },
+  {
+    "q": "Keith Christianson",
+    "endpoint": "https://api.repository.library.harvard.edu/v1/search",
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api.repository.library.harvard.edu\\', port=443): Max retries exceeded with url: /v1/search?q=Keith+Christianson&query=Keith+Christianson&search=Keith+Christianson (Caused by NameResolutionError(\"HTTPSConnection(host=\\'api.repository.library.harvard.edu\\', port=443): Failed to resolve \\'api.repository.library.harvard.edu\\' ([Errno 11001] getaddrinfo failed)\"))'))"
+  },
+  {
+    "q": "Keith Christianson",
+    "endpoint": "https://api.repository.library.harvard.edu/search",
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api.repository.library.harvard.edu\\', port=443): Max retries exceeded with url: /search?q=Keith+Christianson&query=Keith+Christianson&search=Keith+Christianson (Caused by NameResolutionError(\"HTTPSConnection(host=\\'api.repository.library.harvard.edu\\', port=443): Failed to resolve \\'api.repository.library.harvard.edu\\' ([Errno 11001] getaddrinfo failed)\"))'))"
+  },
+  {
+    "q": "Keith Christianson",
+    "endpoint": "https://hollisarchives.lib.harvard.edu/search",
+    "status": 202,
+    "bytes": 0,
+    "type": "text/html; charset=UTF-8",
+    "preview": ""
+  },
+  {
+    "q": "Kenneth Christiansen",
+    "endpoint": "https://api.repository.library.harvard.edu/v1/search",
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api.repository.library.harvard.edu\\', port=443): Max retries exceeded with url: /v1/search?q=Kenneth+Christiansen&query=Kenneth+Christiansen&search=Kenneth+Christiansen (Caused by NameResolutionError(\"HTTPSConnection(host=\\'api.repository.library.harvard.edu\\', port=443): Failed to resolve \\'api.repository.library.harvard.edu\\' ([Errno 11001] getaddrinfo failed)\"))'))"
+  },
+  {
+    "q": "Kenneth Christiansen",
+    "endpoint": "https://api.repository.library.harvard.edu/search",
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api.repository.library.harvard.edu\\', port=443): Max retries exceeded with url: /search?q=Kenneth+Christiansen&query=Kenneth+Christiansen&search=Kenneth+Christiansen (Caused by NameResolutionError(\"HTTPSConnection(host=\\'api.repository.library.harvard.edu\\', port=443): Failed to resolve \\'api.repository.library.harvard.edu\\' ([Errno 11001] getaddrinfo failed)\"))'))"
+  },
+  {
+    "q": "Kenneth Christiansen",
+    "endpoint": "https://hollisarchives.lib.harvard.edu/search",
+    "status": 202,
+    "bytes": 0,
+    "type": "text/html; charset=UTF-8",
+    "preview": ""
+  },
+  {
+    "q": "K. Christiansen",
+    "endpoint": "https://api.repository.library.harvard.edu/v1/search",
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api.repository.library.harvard.edu\\', port=443): Max retries exceeded with url: /v1/search?q=K.+Christiansen&query=K.+Christiansen&search=K.+Christiansen (Caused by NameResolutionError(\"HTTPSConnection(host=\\'api.repository.library.harvard.edu\\', port=443): Failed to resolve \\'api.repository.library.harvard.edu\\' ([Errno 11001] getaddrinfo failed)\"))'))"
+  },
+  {
+    "q": "K. Christiansen",
+    "endpoint": "https://api.repository.library.harvard.edu/search",
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api.repository.library.harvard.edu\\', port=443): Max retries exceeded with url: /search?q=K.+Christiansen&query=K.+Christiansen&search=K.+Christiansen (Caused by NameResolutionError(\"HTTPSConnection(host=\\'api.repository.library.harvard.edu\\', port=443): Failed to resolve \\'api.repository.library.harvard.edu\\' ([Errno 11001] getaddrinfo failed)\"))'))"
+  },
+  {
+    "q": "K. Christiansen",
+    "endpoint": "https://hollisarchives.lib.harvard.edu/search",
+    "status": 202,
+    "bytes": 0,
+    "type": "text/html; charset=UTF-8",
+    "preview": ""
+  },
+  {
+    "q": "Bahr Ataibe",
+    "endpoint": "https://api.repository.library.harvard.edu/v1/search",
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api.repository.library.harvard.edu\\', port=443): Max retries exceeded with url: /v1/search?q=Bahr+Ataibe&query=Bahr+Ataibe&search=Bahr+Ataibe (Caused by NameResolutionError(\"HTTPSConnection(host=\\'api.repository.library.harvard.edu\\', port=443): Failed to resolve \\'api.repository.library.harvard.edu\\' ([Errno 11001] getaddrinfo failed)\"))'))"
+  },
+  {
+    "q": "Bahr Ataibe",
+    "endpoint": "https://api.repository.library.harvard.edu/search",
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api.repository.library.harvard.edu\\', port=443): Max retries exceeded with url: /search?q=Bahr+Ataibe&query=Bahr+Ataibe&search=Bahr+Ataibe (Caused by NameResolutionError(\"HTTPSConnection(host=\\'api.repository.library.harvard.edu\\', port=443): Failed to resolve \\'api.repository.library.harvard.edu\\' ([Errno 11001] getaddrinfo failed)\"))'))"
+  },
+  {
+    "q": "Bahr Ataibe",
+    "endpoint": "https://hollisarchives.lib.harvard.edu/search",
+    "status": 202,
+    "bytes": 0,
+    "type": "text/html; charset=UTF-8",
+    "preview": ""
+  },
+  {
+    "q": "Bahr Atibe",
+    "endpoint": "https://api.repository.library.harvard.edu/v1/search",
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api.repository.library.harvard.edu\\', port=443): Max retries exceeded with url: /v1/search?q=Bahr+Atibe&query=Bahr+Atibe&search=Bahr+Atibe (Caused by NameResolutionError(\"HTTPSConnection(host=\\'api.repository.library.harvard.edu\\', port=443): Failed to resolve \\'api.repository.library.harvard.edu\\' ([Errno 11001] getaddrinfo failed)\"))'))"
+  },
+  {
+    "q": "Bahr Atibe",
+    "endpoint": "https://api.repository.library.harvard.edu/search",
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api.repository.library.harvard.edu\\', port=443): Max retries exceeded with url: /search?q=Bahr+Atibe&query=Bahr+Atibe&search=Bahr+Atibe (Caused by NameResolutionError(\"HTTPSConnection(host=\\'api.repository.library.harvard.edu\\', port=443): Failed to resolve \\'api.repository.library.harvard.edu\\' ([Errno 11001] getaddrinfo failed)\"))'))"
+  },
+  {
+    "q": "Bahr Atibe",
+    "endpoint": "https://hollisarchives.lib.harvard.edu/search",
+    "status": 202,
+    "bytes": 0,
+    "type": "text/html; charset=UTF-8",
+    "preview": ""
+  },
+  {
+    "q": "135-c",
+    "endpoint": "https://api.repository.library.harvard.edu/v1/search",
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api.repository.library.harvard.edu\\', port=443): Max retries exceeded with url: /v1/search?q=135-c&query=135-c&search=135-c (Caused by NameResolutionError(\"HTTPSConnection(host=\\'api.repository.library.harvard.edu\\', port=443): Failed to resolve \\'api.repository.library.harvard.edu\\' ([Errno 11001] getaddrinfo failed)\"))'))"
+  },
+  {
+    "q": "135-c",
+    "endpoint": "https://api.repository.library.harvard.edu/search",
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api.repository.library.harvard.edu\\', port=443): Max retries exceeded with url: /search?q=135-c&query=135-c&search=135-c (Caused by NameResolutionError(\"HTTPSConnection(host=\\'api.repository.library.harvard.edu\\', port=443): Failed to resolve \\'api.repository.library.harvard.edu\\' ([Errno 11001] getaddrinfo failed)\"))'))"
+  },
+  {
+    "q": "135-c",
+    "endpoint": "https://hollisarchives.lib.harvard.edu/search",
+    "status": 202,
+    "bytes": 0,
+    "type": "text/html; charset=UTF-8",
+    "preview": ""
+  },
+  {
+    "q": "MCZ Ent 843621",
+    "endpoint": "https://api.repository.library.harvard.edu/v1/search",
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api.repository.library.harvard.edu\\', port=443): Max retries exceeded with url: /v1/search?q=MCZ+Ent+843621&query=MCZ+Ent+843621&search=MCZ+Ent+843621 (Caused by NameResolutionError(\"HTTPSConnection(host=\\'api.repository.library.harvard.edu\\', port=443): Failed to resolve \\'api.repository.library.harvard.edu\\' ([Errno 11001] getaddrinfo failed)\"))'))"
+  },
+  {
+    "q": "MCZ Ent 843621",
+    "endpoint": "https://api.repository.library.harvard.edu/search",
+    "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api.repository.library.harvard.edu\\', port=443): Max retries exceeded with url: /search?q=MCZ+Ent+843621&query=MCZ+Ent+843621&search=MCZ+Ent+843621 (Caused by NameResolutionError(\"HTTPSConnection(host=\\'api.repository.library.harvard.edu\\', port=443): Failed to resolve \\'api.repository.library.harvard.edu\\' ([Errno 11001] getaddrinfo failed)\"))'))"
+  },
+  {
+    "q": "MCZ Ent 843621",
+    "endpoint": "https://hollisarchives.lib.harvard.edu/search",
+    "status": 202,
+    "bytes": 0,
+    "type": "text/html; charset=UTF-8",
+    "preview": ""
+  }
+]

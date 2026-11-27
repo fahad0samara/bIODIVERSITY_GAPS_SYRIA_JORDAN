@@ -1,0 +1,353 @@
+{
+  "name": "Testudo graeca",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Testudo+graeca&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:37:53.573724+00:00",
+  "response": {
+    "usage": {
+      "key": "2441461",
+      "name": "Testudo graeca Linnaeus, 1758",
+      "canonicalName": "Testudo graeca",
+      "authorship": "Linnaeus, 1758",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Testudo",
+      "specificEpithet": "graeca",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Testudo</i> <i>graeca</i> Linnaeus, 1758"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "44",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "11418114",
+        "name": "Testudines",
+        "rank": "CLASS"
+      },
+      {
+        "key": "9618",
+        "name": "Testudinidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "2441658",
+        "name": "Testudo",
+        "rank": "GENUS"
+      },
+      {
+        "key": "2441461",
+        "name": "Testudo graeca",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; nextMatch=5",
+      "timeTaken": 3,
+      "alternatives": [
+        {
+          "usage": {
+            "key": "11696477",
+            "name": "Testudo gracea",
+            "canonicalName": "Testudo gracea",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "ACCEPTED",
+            "genericName": "Testudo",
+            "specificEpithet": "gracea",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Testudo</i> <i>gracea</i>"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11418114",
+              "name": "Testudines",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9618",
+              "name": "Testudinidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2441658",
+              "name": "Testudo",
+              "rank": "GENUS"
+            },
+            {
+              "key": "11696477",
+              "name": "Testudo gracea",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 93,
+            "note": "Similarity: name=95; authorship=0; classification=-2; rank=6; status=1; score=100",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": false
+        },
+        {
+          "usage": {
+            "key": "2441508",
+            "name": "Testudo graja Hermann, 1804",
+            "canonicalName": "Testudo graja",
+            "authorship": "Hermann, 1804",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Testudo",
+            "specificEpithet": "graja",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Testudo</i> <i>graja</i> Hermann, 1804"
+          },
+          "acceptedUsage": {
+            "key": "2441502",
+            "name": "Testudo marginata Schoepff, 1792",
+            "canonicalName": "Testudo marginata",
+            "authorship": "Schoepff, 1792",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Testudo",
+            "specificEpithet": "marginata",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Testudo</i> <i>marginata</i> Schoepff, 1792"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11418114",
+              "name": "Testudines",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9618",
+              "name": "Testudinidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2441658",
+              "name": "Testudo",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2441502",
+              "name": "Testudo marginata",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 90,
+            "note": "Similarity: name=90; authorship=0; classification=-2; rank=6; status=0; score=94",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true
+        },
+        {
+          "usage": {
+            "key": "9348032",
+            "name": "Testudo grandis Macarovici & Vancea, 1959",
+            "canonicalName": "Testudo grandis",
+            "authorship": "Macarovici & Vancea, 1959",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Testudo",
+            "specificEpithet": "grandis",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Testudo</i> <i>grandis</i> Macarovici & Vancea, 1959"
+          },
+          "acceptedUsage": {
+            "key": "5462",
+            "name": "Chelydridae",
+            "canonicalName": "Chelydridae",
+            "rank": "FAMILY",
+            "code": "ZOOLOGICAL",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Chelydridae</i>"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11418114",
+              "name": "Testudines",
+              "rank": "CLASS"
+            },
+            {
+              "key": "5462",
+              "name": "Chelydridae",
+              "rank": "FAMILY"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 90,
+            "note": "Similarity: name=90; authorship=0; classification=-2; rank=6; status=0; score=94",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true
+        },
+        {
+          "usage": {
+            "key": "5789436",
+            "name": "Testudo graii Duméril & Bibron, 1835",
+            "canonicalName": "Testudo graii",
+            "authorship": "Duméril & Bibron, 1835",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Testudo",
+            "specificEpithet": "graii",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Testudo</i> <i>graii</i> Duméril & Bibron, 1835"
+          },
+          "acceptedUsage": {
+            "key": "7696021",
+            "name": "Aldabrachelys gigantea (Schweigger, 1812)",
+            "canonicalName": "Aldabrachelys gigantea",
+            "authorship": "(Schweigger, 1812)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Aldabrachelys",
+            "specificEpithet": "gigantea",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Aldabrachelys</i> <i>gigantea</i> (Schweigger, 1812)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11418114",
+              "name": "Testudines",
+              "rank": "CLASS"
+            },
+            {
+              "key": "9618",
+              "name": "Testudinidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "2441821",
+              "name": "Aldabrachelys",
+              "rank": "GENUS"
+            },
+            {
+              "key": "7696021",
+              "name": "Aldabrachelys gigantea",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 9,
+            "note": "Similarity: name=5; authorship=0; classification=-2; rank=6; status=0; score=9",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true
+        }
+      ],
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 3,
+        "nameParse": 0,
+        "luceneMatch": 3
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "VULNERABLE",
+        "statusCode": "VU",
+        "sourceId": "21646"
+      }
+    ],
+    "synonym": false
+  }
+}

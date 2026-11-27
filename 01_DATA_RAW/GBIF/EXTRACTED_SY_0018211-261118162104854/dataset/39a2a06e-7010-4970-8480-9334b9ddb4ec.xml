@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="39a2a06e-7010-4970-8480-9334b9ddb4ec"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/27r6h6</alternateIdentifier>
+        <alternateIdentifier>306617</alternateIdentifier>
+        <alternateIdentifier>2C541122FFCA8C73F771B04AFF81FFF8</alternateIdentifier>
+        <title>A new species of Dropephylla Mulsant &amp; Rey, 1880 from northeastern Türkiye, and faunistic records of some species of Omaliini from Western Palaearctic Region (Coleoptera: Staphylinidae: Omaliinae)</title>
+        <creator>
+            <individualName>
+                <givenName>Alexey V.</givenName>
+                <surName>Shavrin</surName>
+            </individualName>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>plazi</surName>
+            </individualName>
+            <organizationName>Plazi</organizationName>
+        </metadataProvider>
+        <associatedParty>
+            <organizationName>Magnolia Press</organizationName>
+            <address>
+                <deliveryPoint>St. Lukes 1346</deliveryPoint>
+                <city>Auckland</city>
+                <country>NEW_ZEALAND</country>
+            </address>
+            <electronicMailAddress>magnolia@mapress.com</electronicMailAddress>
+            <onlineUrl>https://www.mapress.com/</onlineUrl>
+            <role>PUBLISHER</role>
+        </associatedParty>
+        <associatedParty>
+            <organizationName>Plazi</organizationName>
+            <address>
+                <city>Bern</city>
+                <country>SWITZERLAND</country>
+            </address>
+            <electronicMailAddress>info@plazi.org</electronicMailAddress>
+            <onlineUrl>https://plazi.org/</onlineUrl>
+            <role>DISTRIBUTOR</role>
+        </associatedParty>
+        <pubDate>
+                2024-12-05
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This dataset contains the digitized treatments in Plazi based on the original journal article Shavrin, Alexey V. (2024): A new species of Dropephylla Mulsant &amp; Rey, 1880 from northeastern Türkiye, and faunistic records of some species of Omaliini from Western Palaearctic Region (Coleoptera: Staphylinidae: Omaliinae). Zootaxa 5543 (4): 591-596, DOI: 10.11646/zootaxa.5543.4.6, URL: https://doi.org/10.11646/zootaxa.5543.4.6</para><para>Abstract</para><para>A new species of the genus Dropephylla Mulsant &amp; Rey, 1880 is described and illustrated: D. loebli sp. nov. (northeastern Türkiye, Kars). Besides that, new faunistic data for 16 species (Omaliini) from the Western Palaearctic Region are provided. The aedeagus of D. cretica Jászay &amp; Hlaváč, 2006 is illustrated. Several species are recorded from certain regions for the first time: D. caucasica (Kolenati, 1846) from Georgia, D. cretica from Türkiye and Lebanon, D. ioptera (Stephens, 1834) from Serbia, Phloeonomus (Phloeonomodes) minimus Erichson, 1839 from Ukraine, southwestern part of Russia and Türkiye, and Phyllodrepa floralis (Paykull, 1789) from Syria.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>new species</keyword>
+            <keyword>new records</keyword>
+            <keyword>Omaliini</keyword>
+            <keyword>taxonomy</keyword>
+            <keyword>Palaearctic Region</keyword>
+            <keyword>Dropephylla</keyword>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://tb.plazi.org/GgServer/summary/2C541122FFCA8C73F771B04AFF81FFF8</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://tb.plazi.org/GgServer/dwca/2C541122FFCA8C73F771B04AFF81FFF8.zip</url>
+            </online>
+        </distribution>
+        <contact>
+            <individualName>
+                <givenName>Guido</givenName>
+                <surName>Sautter</surName>
+            </individualName>
+            <electronicMailAddress>gsautter@gmail.com</electronicMailAddress>
+            <onlineUrl>http://plazi.org</onlineUrl>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:43:55Z</dateStamp>
+                <citation>Shavrin A V, plazi (2024). A new species of Dropephylla Mulsant &amp; Rey, 1880 from northeastern Türkiye, and faunistic records of some species of Omaliini from Western Palaearctic Region (Coleoptera: Staphylinidae: Omaliinae). Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.15468/27r6h6 accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

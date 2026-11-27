@@ -1,0 +1,444 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Bahrat Syria' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 21 - 30 of 24292</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Bahrat%20Syria&page=1'>1</a></li>
+      <li><a href='/fts/search?query=Bahrat%20Syria&page=2'>2</a></li>
+      <li class='active'><a href='#'>3</a></li>
+      <li><a href='/fts/search?query=Bahrat%20Syria&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahrat%20Syria&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahrat%20Syria&page=2430'>2430</a></li>
+      <li class='next'><a href='/fts/search?query=Bahrat%20Syria&page=4'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 21 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:KSG.LIBR:40549145?n=38' target='_blank'>Gunning for Syria Israeli leaders did not push the Bush Administration to put its crosshairs on S... 38</a></h3>
+        <!-- Score 6.067668914794922 -->
+        <div class='result_context' style='clear:both'> 
+
+Gunning for <b>Syria</b>
+
+Israeli leaders did not push the Bush Administration to put its crosshairs on
+<b>Syria</b> before March 2003, because they were too busy pushing for war against
+Iraq. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 22 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.GEN:29995339?n=94' target='_blank'>VOL. 8, No. 12 (DECEMBER, 1920). CLASSIFIED LIST OF MEMBERS. page VIII. 94</a></h3>
+        <!-- Score 6.067365646362305 -->
+        <div class='result_context' style='clear:both'>Mersina, Turkey. 
+Tarsus, » 
+Mersina, » 
+New-York. 
+Aintab, <b>Syria</b>. 
+Adana, Turkey. 
+Beirut, <b>Syria</b>. 
+Bagdad, Mesopotamia. 
+Roustchouk, Bulgaria 
+Alexandria, Egypt. 
+New York. 
+Beirut, <b>Syria</b>. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 23 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.GEN:29995333?n=94' target='_blank'>VOL. 8, No. 10 (OCTOBER, 1920). CLASSIFIED LIST OF MEMBERS. page VIII. 94</a></h3>
+        <!-- Score 6.067365646362305 -->
+        <div class='result_context' style='clear:both'>., Importer 
+Hindie, Elias, Importer . . . . . ~ ■ 
+-,o.chslrasser & Co., luiporters 
+Aleppo, <b>Syria</b>. 
+Salonika, Greece. 
+Aleppo, <b>Syria</b>. 
+Salonika, Greece. 
+Aintab, <b>Syria</b>. 
+New York. 
+Beirut, <b>Syria</b>. 
+Roustchouk, Bulgaria 
+Mersina, Turkey. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 24 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.GEN:29995331?n=94' target='_blank'>VOL. 8, No. 9 (SEPTEMBER, 1920). CLASSIFIED LIST OF MEMBERS. page VIII. 94</a></h3>
+        <!-- Score 6.067365646362305 -->
+        <div class='result_context' style='clear:both'>., Importers 
+Hassid, Joseph Abr., & Co., Importer 
+Hindie, Elias, Importer 
+Aleppo, <b>Syria</b>. 
+Salonika, Greece. 
+Aleppo, <b>Syria</b>. 
+Salonika, Greece. 
+Ainlab, <b>Syria</b>. 
+New York. 
+Beirut, <b>Syria</b>. 
+Roustchouk, Bulgaria. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 25 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:881273?n=24' target='_blank'>Miller, Lucius Hopkins. A study of the Syrian population of greater New York. [New York? : s.n., 1904?]. page 20. 24</a></h3>
+        <!-- Score 6.067365646362305 -->
+        <div class='result_context' style='clear:both'>South Lebanon 96. 1 
+Damascus 7&-7 
+Damascus 7&-7 
+South Lebanon 96. 1 
+North Lebanon 86.5 
+North Lebanon 86.5 
+Region of Tyre 73 • 1 
+Region of Tyre 73 • I 
+Beyrout 85.7 
+Beyrout 85.7 
+Cceio-<b>Syria</b> 73 
+Cceio-<b>Syria</b> 73 
+North <b>Syria</b> 80 
+North <b>Syria</b> 80 
+Unfortunately it is impossible to correct this table by a consideration of the 
+proportion of families from each district having children of school age. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 26 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:KSG.LIBR:40549145?n=78' target='_blank'>that “An Arab world without Saddam Hussein would enable many from this generation [leaders about ... 78</a></h3>
+        <!-- Score 6.0621232986450195 -->
+        <div class='result_context' style='clear:both'>Bombing Came from
+<b>Syria</b>,” Associated Press news release, August 21, 2003; “Israeli Envoy Links <b>Syria</b> to UN
+Blast, Stirs Flap,” Reuters news release, August 21, 2003. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 27 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:753505?n=187' target='_blank'>CHAPTER V. STATISTICAL APPENDIX. page 181. 187</a></h3>
+        <!-- Score 6.059068202972412 -->
+        <div class='result_context' style='clear:both'>Switzerland (Germ.) 1 1 
+Switzerland (Ital.) . . . Australia (Engl.) 1 1 
+Totals I 21 2 _. 23 | 
+40— <b>SYRIA</b> 
+<b>Syria</b> <b>Syria</b> 71 1 72 
+<b>Syria</b> Canada (French) 1 1 
+<b>Syria</b> Italy (South) 1 1 
+<b>Syria</b> Spain 1 1 M 
+Totals 74 1 75 w </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 28 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:10261558?n=483' target='_blank'>LC shelflist. G7420 Middle East - G7521 Arabia. Map Collection, Harvard University.  483</a></h3>
+        <!-- Score 6.0576605796813965 -->
+        <div class='result_context' style='clear:both'>﻿MAP-LC
+
+G	Geoprojects (U*K«) Ltd.
+
+7460	Map of the Syrian Arab Republic / •••
+
+1988	[1989]	(Card 2)
+
+•G4	Includes Index, col* ill», inset, and
+
+text»
+
+Indexed maps of Damascus and Aleppo,
+map of Palmyra, text, "Business guide,"
+and col» ill» on verso»
+
+1» <b>Syria</b>—Maps» 2» Damascus (<b>Syria</b>)
+—Maps» 3» Aleppo (<b>Syria</b>)—Maps» 4»
+Tadmur (<b>Syria</b>)—Maps» 1» Geoprojects
+(Firm) II» Oxford University Press»
+III» Title IV» Title: Geoprojects
+<b>Syria</b>»
+
+21 NOV 94 CSSH	HWTlsl 91-682131</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 29 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:881273?n=23' target='_blank'>Miller, Lucius Hopkins. A study of the Syrian population of greater New York. [New York? : s.n., 1904?]. page 19. 23</a></h3>
+        <!-- Score 6.053198337554932 -->
+        <div class='result_context' style='clear:both'> 
+' 
+Per Cent. 
+Beyrout 24.7 
+Damascus 27.7 
+North Lebanon 28 
+North <b>Syria</b> 29.6 
+Region of Tyre 30.8 
+South Lebanon 38.8 
+Coelo-<b>Syria</b> 44 
+//. — Cleanliness. 
+Per Cent. 
+North Lebanon 83 
+Region of Tyre 81 
+Beyrout 78 
+North <b>Syria</b>, Damascus. ...77 
+South Lebanon 69 
+Coelo-<b>Syria</b> 65 
+A Handsome Damascus Residence. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 30 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:RAD.SCHL:102061969?n=68' target='_blank'>Papers of Mildred Jefferson, 1947-2010. Political Campaigns and related, 1977-2009, undated. Newsletters. Political analysis and updates, 1977-2004. MC 696, folder 20.11-20.13. Schlesinger Library, Radcliffe Institute, Harvard University, Cambridge, Mass.  68</a></h3>
+        <!-- Score 6.052793979644775 -->
+        <div class='result_context' style='clear:both'>Mechanized divisions:
+<b>Syria</b>-3, Iraq-4, Jordan-2, Saudi
+Arabia-none, Egypt-5, Libya-
+none. Infantry divisions:
+<b>Syria</b>-none, Iraq-10, Jordan-none,
+Saudi Arabia-none, Egypt-3,
+Libya-none. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Bahrat%20Syria&page=1'>1</a></li>
+      <li><a href='/fts/search?query=Bahrat%20Syria&page=2'>2</a></li>
+      <li class='active'><a href='#'>3</a></li>
+      <li><a href='/fts/search?query=Bahrat%20Syria&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahrat%20Syria&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahrat%20Syria&page=2430'>2430</a></li>
+      <li class='next'><a href='/fts/search?query=Bahrat%20Syria&page=4'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

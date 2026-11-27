@@ -1,0 +1,27 @@
+{
+  "phase": 64,
+  "files": [
+    {
+      "path": "01_ANALYSIS\\input_hash_audit.json",
+      "sha256": "e3321ae501b9849d167980d2597b15be926dd40355b257e8b2bbb65f5109daf3",
+      "bytes": 2324
+    },
+    {
+      "path": "01_ANALYSIS\\phase64_review_matrix.csv",
+      "sha256": "ee2aeca79029dc5c9ac4ada172f0eb43c3fd8cb04c7f1883ba239bccdf09d37b",
+      "bytes": 1691
+    },
+    {
+      "path": "02_REPORTS\\PHASE_64_REPORT.md",
+      "sha256": "ebf3e34e01b3b6511a92ebb08e24ebdaa0bd6b36834431287a8aea11e0b6e370",
+      "bytes": 2462
+    },
+    {
+      "path": "02_REPORTS\\PHASE_64_SUMMARY.json",
+      "sha256": "8b78b322a5665dd329cc8c039fd60fd361da36e30bed26daa1f596cceabb80db",
+      "bytes": 481
+    }
+  ],
+  "failure_count": 0,
+  "created_utc": "2026-11-26T16:46:20.042367+00:00"
+}

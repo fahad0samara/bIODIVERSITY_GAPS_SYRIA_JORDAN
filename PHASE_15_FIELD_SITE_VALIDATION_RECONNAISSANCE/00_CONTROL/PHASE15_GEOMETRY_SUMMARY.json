@@ -1,0 +1,33 @@
+{
+  "candidate_count": 57,
+  "primary_count": 30,
+  "reserve_count": 27,
+  "valid_geometries": 57,
+  "geometry_review_flags": 0,
+  "boundary_clipped_candidates": 16,
+  "area_fraction_below_50pct": 16,
+  "csv_coordinate_centroid_over_100m": 0,
+  "representative_point_inside_all": true,
+  "all_permissions_unknown": true,
+  "all_safety_unknown": true,
+  "all_not_approved": true,
+  "median_road_density_km_per_100km2": 139.52616500076473,
+  "road_density_unknown": 0,
+  "habitat_review_basis": "Existing ESA WorldCover 2021 / Phase07 covariate attributes only; no current imagery or field verification.",
+  "access_review_basis": "Road density per hexagon from Phase06 OSM covariates; not road proximity, route connectivity, legal access, or safe access.",
+  "alternative_logic": "Other candidate sites with valid geometry and >=50% nominal area; same environmental stratum first, then same land-cover stratum; nearest centroid. Alternatives are logistical fallbacks, not ecological priorities.",
+  "phase13_manifest_pre": {
+    "manifest": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_13_SYRIA_PILOT_FIELD_DESIGN\\00_CONTROL\\PHASE_13_SHA256_MANIFEST.json",
+    "expected_files": 11,
+    "verified_files": 11,
+    "failed_files": [],
+    "all_pass": true
+  },
+  "phase14_manifest_pre": {
+    "manifest": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_14_STANDARDISED_FIELD_PROTOCOL\\00_CONTROL\\PHASE_14_SHA256_MANIFEST.json",
+    "expected_files": 12,
+    "verified_files": 12,
+    "failed_files": [],
+    "all_pass": true
+  }
+}

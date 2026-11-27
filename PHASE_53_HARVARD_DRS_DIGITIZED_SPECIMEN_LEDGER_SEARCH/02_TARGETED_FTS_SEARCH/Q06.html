@@ -1,0 +1,495 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Ataibe Syria' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 1 - 10 of 24289</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Ataibe%20Syria&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Ataibe%20Syria&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Ataibe%20Syria&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Ataibe%20Syria&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Ataibe%20Syria&page=2429'>2429</a></li>
+      <li class='next'><a href='/fts/search?query=Ataibe%20Syria&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 1 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:16948886?n=189' target='_blank'>Veröffentlichungen der Zoologischen Staatssammlung München. Bd.18 (1975-1976).  189</a></h3>
+        <!-- Score 11.840418815612793 -->
+        <div class='result_context' style='clear:both'>Nach den bisherigen zerstreuten Nachweisen (z. B. bei Alep, Damaskus, 
+Palmyra, Karyatein, Djeroud, <b>Ataibe</b>) eher in Syrien als im Berg- und 
+Waldgelande des Libanon zu erwarten. Fraglich ist die Subspecieszugeho- 
+rigkeit dieser Populationen. v. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 2 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:HLS.LIBR:106300042?n=196' target='_blank'>Henry Melvin Hart papers. Sales, circa 1927-1930. LAW MMC 101 Box 11, Folder 2, Harvard Law School Library, Historical &amp; Special Collections.  196</a></h3>
+        <!-- Score 9.696860313415527 -->
+        <div class='result_context' style='clear:both'>Sad wa |
+
+Lovee, There . a
+
+to Tiel... vn spt pnt
+
+| socoh Aecags <b>ataibed</b> . Duifl hid .
+
+ett >» dnspe Bb Le cast in LOC .
+
+freee Cl gt; &. . onid seod Loses air
+
+| Jeae Aacklo fins peed. Fregedt era,
+
+ie
+
+THER 04
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 3 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41381500?n=179' target='_blank'>Parchappe  Max. (Maximien)  1800-1866. Traité théorique et pratique de la folie : observations particulières et documens nécroscopiques. (1841).  179</a></h3>
+        <!-- Score 8.937602043151855 -->
+        <div class='result_context' style='clear:both'>Injection générale du cerveau, 
+
+1. 8. IX. X. XIV. 
+
+Homme. 4S. €élît><b>ataiB</b>*e. Officier retraité. 
+
+— 92 J. Pneumonie. 
+
+Exagération dans les idées; joie, contentement de soi. 
+Agitation excessive. Loquacité. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 4 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41381500?n=138' target='_blank'>Parchappe  Max. (Maximien)  1800-1866. Traité théorique et pratique de la folie : observations particulières et documens nécroscopiques. (1841).  138</a></h3>
+        <!-- Score 8.709371566772461 -->
+        <div class='result_context' style='clear:both'>Substance blanche de la cloison et de la voûte , 
+molle. 
+
+8. XVli. 20. 22. 
+
+A «9 JR.* 
+Homiine. 33. €cIII»<b>ataiB</b>*e. Clei*c de notaire. 
+
+Grand-père mort atteint 
+
+de démence sénile. 4925 J. Entérite. 
+
+Sœur morte aliénée. 
+
+Intelligence très faible. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 5 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41381500?n=135' target='_blank'>Parchappe  Max. (Maximien)  1800-1866. Traité théorique et pratique de la folie : observations particulières et documens nécroscopiques. (1841).  135</a></h3>
+        <!-- Score 8.518213272094727 -->
+        <div class='result_context' style='clear:both'>FOLIE CHRONIQUE. 117 
+
+Honiuie. 40. CéltS)<b>ataîB</b>>e. OEiiYB*ier. 
+
+— 3100 J. Péritonite clironique. 
+
+Ce malade ne parle pas ; son gardien ne lui a jamais 
+entendu proférer une parole. 11 marche bien , est solide 
+sur ses jambes. 11 crie souvent , il est méchant , il frappe 
+les malades ; une fois il a mordu son gardien ; il gâte. 
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 6 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41381500?n=255' target='_blank'>Parchappe  Max. (Maximien)  1800-1866. Traité théorique et pratique de la folie : observations particulières et documens nécroscopiques. (1841).  255</a></h3>
+        <!-- Score 8.287393569946289 -->
+        <div class='result_context' style='clear:both'>FOLIE PARALYTIQDK. 237 
+
+Femme. 99^ Célil><b>ataiB</b><e. Sei'vaute. 
+
+Départ de son frère à l'armée. 425 J. Marasme. 
+
+Quatre ans avant l'entrée , premier accès d'aliénation 
+mentale, guéri après plusieurs mois. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 7 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41381500?n=286' target='_blank'>Parchappe  Max. (Maximien)  1800-1866. Traité théorique et pratique de la folie : observations particulières et documens nécroscopiques. (1841).  286</a></h3>
+        <!-- Score 8.028081893920898 -->
+        <div class='result_context' style='clear:both'>Hypérémie considérable 
+des deux substances. 
+
+1. 8. IX. X. 12. 
+
+Femme, '^^t'.^ CéIil><b>ataiB</b>>e. ^ouicstlquc. 
+
+— 865 J. Gastro-entérite chronique. 
+
+Faiblesse des facultés intellectuelles. Délire roulant sur- 
+
+
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 8 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:10373054?n=174' target='_blank'>LIFE OF DECLAN. LIFE OF MOCHUDA. LIFE OF ST. MOCHUDA. page 132. 174</a></h3>
+        <!-- Score 7.677597522735596 -->
+        <div class='result_context' style='clear:both'>T)o bpor-CAigeA-o cpA Hlocwoa Ann pm on fig 7 6n bpobAl 
+Accoiccmne cum miteAccA Af An mbAite. Aguf tio gltiAip 
+THocu-oa gonA -6eifciot)<b>AtAib</b> .1. mop-feipeAp 7 cpi ptcro 7 
+occ cceAT); 7 An oipeAt) ceA-onA a tlAiCm Ap ha 
+nATitACAn. Agtif -oo ttA-oAp mofAn eile beo t>a -oeir-siobAlAitt 
+AfAnnAib eAXAriitA fiipeAnn iAp ttpAgAil ttAir-. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 9 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:30362087?n=134' target='_blank'>INDEX. page 118. 134</a></h3>
+        <!-- Score 6.405008316040039 -->
+        <div class='result_context' style='clear:both'>., v 
+Tattooing, among Fedaan, 8; among 
+gypsies, 9, 10; among Sbaa, 6, 7 
+Tehran, Darel-Funnu College found 
+by Nasir ed-Din Shah in, 33 
+Tell Aajaja (<b>Syria</b>), artificial mound 
+at, 8 
+Tell Abid (<b>Syria</b>), 9 
+Tell Abu Hatah (Iraq), graffiti photographed 
+at, 17; ruins visited on, 
+17; sherds collected at, 17 
+Tell Abu Jerade (<b>Syria</b>), artificial 
+mound at, 8 
+Tell Ahmar (<b>Syria</b>), artificial mound 
+at, 8 
+Tell Atchach (<b>Syria</b>), 8 
+Tell Bargouthiat (Iraq), 16 
+Tell Bedeiri (<b>Syria</b>), artificial mound 
+at, 8 
+Tell Berga (<b>Syria</b>), 8 
+Tell Brak (<b>Syria</b>), archaeological site 
+at, 8 
+Tell el-Aassafir (<b>Syria</b>), 8 
+Tell el-Dhabah (<b>Syria</b>), artificial 
+mound at, 8 
+Tell el-Hibr (Saudi Arabia), 12, 62; 
+excellent flint from, 63 
+Tell el-Morhaur (<b>Syria</b>), 9 
+Tell el-Mudawir (Iraq), sherds collected 
+on, 18 
+Tell el-Uhaimir (Iraq), ancient city 
+of Kish near, 16 
+Tell el-Wusta (<b>Syria</b>), pottery and 
+flint flakes found at, 6 
+Tell es-Shiha (<b>Syria</b>), 9 
+Tell es-Sus (Iraq), pottery collected 
+on, 14 
+Tell Frati (<b>Syria</b>), artificial mound 
+near, 8 
+Tell Halaf (<b>Syria</b>), ancient site at, 9 
+Tell Hariri (<b>Syria</b>), 10 
+Tell Hunta (<b>Syria</b>), archaeological site 
+at, 8 
+Tell Hussein (<b>Syria</b>), 8 
+Tell Mabtuh (<b>Syria</b>), 9 
+Tell Machaya (<b>Syria</b>), artificial mound 
+at, 8 
+Tell Magass (<b>Syria</b>), 8 
+Tell Marmar (<b>Syria</b>), Stone Age site 
+on, 10 
+Tell Mattarah (Iraq), pottery collected 
+on, 14 
+Tell Medkuk (<b>Syria</b>), 10 
+Tell Mejdal (<b>Syria</b>), archteological 
+site of, 9 
+Tell Ruhaimir (Iraq), sherds collected 
+on, 18 
+Tell Sallum Nida (<b>Syria</b>), artificial 
+mound at, 8 
+Tell Tabane (<b>Syria</b>), artificial mound 
+at, 8 
+Tell Tamr (<b>Syria</b>), Assyrian village 
+of, 8 
+Tell Tninir (<b>Syria</b>), artificial mound 
+at, 8 
+Tellul Alaiyan (Saudi Arabia), 61 
+Tellul el-Thlaa (Iraq), sherds collected 
+on, 18 
+Tell Umtariyeh (<b>Syria</b>), artificial 
+mound at, 8 
+Tell Wakafa (<b>Syria</b>), 8 
+Thaqa (Trucial Oman Coast), 56 
+Thench see Dhank 
+Thesiger, Wilfred, 47, 53, 58 
+Thomas, Bertram, 47, 53 
+Thomas, Mrs. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 10 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:2766296?n=1375' target='_blank'>3. Bd. ZWÖLFTER ABSCHNITT.  ÜBERBLICK ÜBER DIE GESCHICHTE DER  PROVINZ ARABIA. page 257. 1375</a></h3>
+        <!-- Score 6.325493335723877 -->
+        <div class='result_context' style='clear:both'>Hierocles. Conc. Constant. Georg. Cypr. 
+£' ■ ■ ' „ . — . . ..... 
+| <b>SYRIA</b> <b>SYRIA</b> COELE. <b>SYRIA</b>. <b>SYRIA</b> COELE. <b>SYRIA</b>. <b>SYRIA</b> PRIMA. <b>SYRIA</b> PRIMA. <b>SYRIA</b> I. <b>SYRIA</b> PRIMA. <b>SYRIA</b> I. 
+Da 
+j- PIERIA 
+g Sdefotst«. Seleucia Seleucia Seleucia Seleucia 2ei*4xiua ZeiefysM 
+Chalcidice 
+■£«&* Chalcis Chalcis Xäkue XaUis 
+Cyrrhestice q 
+• Be '? </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=Ataibe%20Syria&page=2'>2</a></li>
+      <li><a href='/fts/search?query=Ataibe%20Syria&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Ataibe%20Syria&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Ataibe%20Syria&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Ataibe%20Syria&page=2429'>2429</a></li>
+      <li class='next'><a href='/fts/search?query=Ataibe%20Syria&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

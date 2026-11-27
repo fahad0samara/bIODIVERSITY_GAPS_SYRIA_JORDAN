@@ -1,0 +1,13 @@
+{
+  "name": "BURTON_DRAKE_1872",
+  "url": "https://tile.loc.gov/storage-services/service/gdc/gdclccn/05/00/35/18/v1/05003518v1/05003518v1.pdf",
+  "status": 200,
+  "bytes": 23744949,
+  "content_type": "application/pdf",
+  "final_url": "https://tile.loc.gov/storage-services/service/gdc/gdclccn/05/00/35/18/v1/05003518v1/05003518v1.pdf",
+  "sha256": "3e21ae47a3b014a68d45ef23843b3a5628f82df2b7392813120c7b93160df9a6",
+  "saved_file": "01_PRIMARY_SOURCE_PDFS\\BURTON_DRAKE_1872.pdf",
+  "pdf_pages": 396,
+  "text_file": "03_TEXT_EXTRACTION\\BURTON_DRAKE_1872_FULL_TEXT.txt",
+  "extract_engine": "PyMuPDF"
+}

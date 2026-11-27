@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="6e2b3706-4e87-428d-a860-beae8ccfef9f"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/spmpkr</alternateIdentifier>
+        <alternateIdentifier>6e2b3706-4e87-428d-a860-beae8ccfef9f</alternateIdentifier>
+        <alternateIdentifier>http://91.151.189.38:8080/viript/resource.do?r=test_vovkor3</alternateIdentifier>
+        <title>Rye, Barley, Oats Genetic Resources. N.I.Vavilov Research Institute of Plant Industry, St. Petersburg</title>
+        <creator>
+            <individualName>
+                <givenName>Igor</givenName>
+                <surName>Loskutov</surName>
+            </individualName>
+            <organizationName>N.I.Vavilov Research Institute of Plant Industry</organizationName>
+            <positionName>phd</positionName>
+            <address>
+                <city>St. Petersburg</city>
+                <postalCode>190000</postalCode>
+                <country>RUSSIAN_FEDERATION</country>
+            </address>
+            <electronicMailAddress>i.loskutov@vir.nw.ru</electronicMailAddress>
+            <onlineUrl>http://vir.nw.ru</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Vladimir</givenName>
+                <surName>Korneev</surName>
+            </individualName>
+            <organizationName>N.I.Vavilov Research Institute of Plant Industry</organizationName>
+            <positionName>software programmer</positionName>
+            <address>
+                <city>St. Petersburg</city>
+                <postalCode>190000</postalCode>
+                <country>RUSSIAN_FEDERATION</country>
+            </address>
+            <electronicMailAddress>V.Korneev@vir.nw.ru</electronicMailAddress>
+        </metadataProvider>
+        <pubDate>
+                2015-03-12
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            Rye, Barley, Oats Genetic Resources N.I.Vavilov Research Institute of Plant Industry, St. Petersburg
+        </abstract>
+        <keywordSet>
+            <keyword>Barley</keyword>
+            <keyword>Rye</keyword>
+            <keyword>Oats Genetic Resources</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://orphans.gbif.org/fa6bdac4-51e2-4334-940c-ba6cdf6e1257/6e2b3706-4e87-428d-a860-beae8ccfef9f.zip</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Rye, Barley, Oats Genetic Resources</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-10.35</westBoundingCoordinate>
+                    <eastBoundingCoordinate>110.55</eastBoundingCoordinate>
+                    <northBoundingCoordinate>56.48</northBoundingCoordinate>
+                    <southBoundingCoordinate>24.98</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <taxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankValue></taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <contact>
+            <individualName>
+                <givenName>Igor</givenName>
+                <surName>Loskutov</surName>
+            </individualName>
+            <organizationName>N.I.Vavilov Research Institute of Plant Industry</organizationName>
+            <positionName>Head of Rye, Barley, Oats Genetic Resources dep.</positionName>
+        </contact>
+
+            <project >
+                <title>Rye, Barley, Oats Genetic Resources</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Igor</givenName>
+                    <surName>Loskutov</surName>
+                    </individualName>
+                    <role>ADMINISTRATIVE_POINT_OF_CONTACT</role>
+                </personnel>
+                <abstract>
+                    <para></para>
+                </abstract>
+                <funding>
+                    <para></para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:01Z</dateStamp>
+                <citation>Loskutov I, Korneev V (2015). Rye, Barley, Oats Genetic Resources. N.I.Vavilov Research Institute of Plant Industry, St. Petersburg. N. I. Vavilov Institute of Plant Genetic Resources (VIR). Occurrence dataset https://doi.org/10.15468/spmpkr accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="23b714b1-fae6-4074-bdd0-5e17ae3b5f11"  system="http://gbif.org" scope="system"
+xml:lang="pt">
+    <dataset>
+        <alternateIdentifier>10.15468/gdvlxf</alternateIdentifier>
+        <alternateIdentifier>https://ipt1.cria.org.br/ipt/resource?r=urm</alternateIdentifier>
+        <alternateIdentifier>23b714b1-fae6-4074-bdd0-5e17ae3b5f11</alternateIdentifier>
+        <alternateIdentifier>http://ipt1.cria.org.br/ipt/resource?r=urm</alternateIdentifier>
+        <title>URM - Herbário Pe. Camille Torrand</title>
+        <creator>
+            <individualName>
+                <givenName>Leonor</givenName>
+                <surName>Costa Maia</surName>
+            </individualName>
+            <organizationName>Universidade Federal de Pernambuco UFPE</organizationName>
+            <positionName>Curador</positionName>
+            <address>
+                <deliveryPoint>Herbário URM;Depto. de Micologia;Centro de Ciências Biológicas;Universidade Federal de Pernambuco</deliveryPoint>
+                <city>Recife</city>
+                <administrativeArea>Pernambuco</administrativeArea>
+                <postalCode>50670-420</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>leonorcmaia@gmail.com</electronicMailAddress>
+            <onlineUrl>http://inct.florabrasil.net/herbario-urm/</onlineUrl>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Tatiana</givenName>
+                <surName>Gibertoni</surName>
+            </individualName>
+            <organizationName>Universidade Federal de Pernambuco UFPE</organizationName>
+            <positionName>Curador</positionName>
+            <address>
+                <deliveryPoint>Herbário URM;Depto. de Micologia;Centro de Ciências Biológicas;Universidade Federal de Pernambuco</deliveryPoint>
+                <city>Recife</city>
+                <administrativeArea>Pernambuco</administrativeArea>
+                <postalCode>50670-420</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>tatiana.gibertoi@ufpe.br</electronicMailAddress>
+            <onlineUrl>http://inct.florabrasil.net/herbario-urm/</onlineUrl>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Leonor</givenName>
+                <surName>Costa Maia</surName>
+            </individualName>
+            <organizationName>Universidade Federal de Pernambuco UFPE</organizationName>
+            <positionName>Curador</positionName>
+            <address>
+                <deliveryPoint>Herbário URM;Depto. de Micologia;Centro de Ciências Biológicas;Universidade Federal de Pernambuco</deliveryPoint>
+                <city>Recife</city>
+                <administrativeArea>Pernambuco</administrativeArea>
+                <postalCode>50670-420</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>leonorcmaia@gmail.com</electronicMailAddress>
+            <onlineUrl>http://inct.florabrasil.net/herbario-urm/</onlineUrl>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Tatiana</givenName>
+                <surName>Gibertoni</surName>
+            </individualName>
+            <organizationName>Universidade Federal de Pernambuco UFPE</organizationName>
+            <positionName>Curador</positionName>
+            <address>
+                <deliveryPoint>Herbário URM;Depto. de Micologia;Centro de Ciências Biológicas;Universidade Federal de Pernambuco</deliveryPoint>
+                <city>Recife</city>
+                <administrativeArea>Pernambuco</administrativeArea>
+                <postalCode>50670-420</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>tatiana.gibertoi@ufpe.br</electronicMailAddress>
+            <onlineUrl>http://inct.florabrasil.net/herbario-urm/</onlineUrl>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <surName>speciesLink Network</surName>
+            </individualName>
+            <organizationName>Centro de Referência em Informação Ambiental, CRIA</organizationName>
+            <positionName>Network</positionName>
+            <address>
+                <deliveryPoint>Rua João Carlos do Amaral, 500, casa 01</deliveryPoint>
+                <city>Campinas</city>
+                <administrativeArea>São Paulo</administrativeArea>
+                <postalCode>13070-111</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <phone>+55 19 3288-0466</phone>
+            <electronicMailAddress>helpdesk@cria.org.br</electronicMailAddress>
+            <onlineUrl>https://specieslink.net</onlineUrl>
+            <role>CUSTODIAN_STEWARD</role>
+        </associatedParty>
+        <pubDate>
+                2026-11-09
+        </pubDate>
+        <language>PORTUGUESE</language>
+        <abstract>
+            <para>O Herbário Pe. Camille Torrend (URM) foi criado em 1954, sob a chefia do ilustre micologista Prof. Augusto Chaves Batista. No seu primeiro ano de funcionamento, o Herbário URM tinha 1141 exsicatas registradas. Cedo esse número foi aumentado, graças às doações feitas, entre outros, pelo Prof. Petrak (fungos da Áustria), pelas Universidades de Pavia e Universidade da Califórnia e pelo Instituto de Botânica da Universidade de Turku, Finlândia (Pucciniaceae). Entre os principais coletores nacionais, destacaram-se Bento Pickel, E.P. Heringer, Oswaldo Soares, Dárdano de Andrade Lima, Albino Vital e o próprio Prof. Augusto Chaves Batista. Dentre os importantes coletores internacionais, há de se ressaltar a colaboração dos seguintes cientistas: Pe. Camille Torrend, E. Petrak, Rolf Singer, J.L. Howard, G.W. Martin, T.H. MacBride, N. Harrington, J.P. Trace, J.A. von Arx, B. Cooke, R. Ciferri, K. Pirozinski, H. Johannes, e outros. Das principais coleções do Herbário URM, constam ainda duplicatas da Flora Santesson, Fungi Excicattii Fennici, Mycologicum Herbarum - Washington State College, Fungi of Oregon, Flora da Suécia, Herbarum Museu Botanica Upsaliensis, Fungi Bohemia, University of Toronto e Herbarium - Pennsilvania State College, entre outras. Atualmente, o Herbário URM possui mais de 90.000 registros, e a sua coleção de fungos herborizados é uma das maiores da América Latina, constando principalmente de amostras das regiões Norte e Nordeste do Brasil.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Fungus; Diversity of fungi</keyword>
+            <keywordThesaurus>n/a</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by-nc/4.0/legalcode"><citetitle>Creative Commons Attribution Non Commercial (CC-BY-NC) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution Non Commercial 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-NC-4.0.html</url>
+            <identifier>CC-BY-NC-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://specieslink.net/col/158</url>
+            </online>
+        </distribution>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt1.cria.org.br/ipt/archive.do?r=urm</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>Predominantemente Brasil</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-74</westBoundingCoordinate>
+                    <eastBoundingCoordinate>-30</eastBoundingCoordinate>
+                    <northBoundingCoordinate>5.27</northBoundingCoordinate>
+                    <southBoundingCoordinate>-33.75</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>Basidiomycota;Ascomycota; Zygomycota; Glomeromycota</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Fungi</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>monthly</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Leonor</givenName>
+                <surName>Costa Maia</surName>
+            </individualName>
+            <organizationName>Universidade Federal de Pernambuco UFPE</organizationName>
+            <positionName>Curador</positionName>
+            <address>
+                <deliveryPoint>Herbário URM;Depto. de Micologia;Centro de Ciências Biológicas;Universidade Federal de Pernambuco</deliveryPoint>
+                <city>Recife</city>
+                <administrativeArea>Pernambuco</administrativeArea>
+                <postalCode>50670-420</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>leonorcmaia@gmail.com</electronicMailAddress>
+            <onlineUrl>http://inct.florabrasil.net/herbario-urm/</onlineUrl>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Tatiana</givenName>
+                <surName>Gibertoni</surName>
+            </individualName>
+            <organizationName>Universidade Federal de Pernambuco UFPE</organizationName>
+            <positionName>Curador</positionName>
+            <address>
+                <deliveryPoint>Herbário URM;Depto. de Micologia;Centro de Ciências Biológicas;Universidade Federal de Pernambuco</deliveryPoint>
+                <city>Recife</city>
+                <administrativeArea>Pernambuco</administrativeArea>
+                <postalCode>50670-420</postalCode>
+                <country>BRAZIL</country>
+            </address>
+            <electronicMailAddress>tatiana.gibertoi@ufpe.br</electronicMailAddress>
+            <onlineUrl>http://inct.florabrasil.net/herbario-urm/</onlineUrl>
+        </contact>
+
+            <project >
+                <title>INCT - Herbário Virtual da Flora e dos Fungos</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Leonor</givenName>
+                    <surName>Costa Maia</surName>
+                    </individualName>
+                    <role>DISTRIBUTOR</role>
+                </personnel>
+                <abstract>
+                    <para>O Instituto Nacional de Ciência e Tecnologia, INCT - Herbário Virtual da Flora e dos Fungos, financiado pelo Conselho Nacional de Desenvolvimento Científico e Tecnológico, CNPq, visa prover à sociedade, ao poder público e à comunidade científica infraestrutura de dados de acesso público e aberto integrando informações de acervos dos herbários do país e repatriando dados sobre coletas realizadas em solo brasileiro depositadas no exterior</para>
+                </abstract>
+                <funding>
+                    <para>Conselho Nacional de Desenvolvimento Científico e Tecnológico, CNPq</para>
+                </funding>
+                <studyAreaDescription>
+                    <descriptor name="generic" citableClassificationSystem="false">
+                        <descriptorValue>Ocorrência de espécies de plantas e fungos no Brasil</descriptorValue>
+                    </descriptor>
+                </studyAreaDescription>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:21Z</dateStamp>
+                <citation identifier="https://specieslink.net/col/158">Costa Maia L, Gibertoni T (2026). URM - Herbário Pe. Camille Torrand. Version 1.147. Universidade Federal de Pernambuco. Occurrence dataset https://doi.org/10.15468/gdvlxf accessed via GBIF.org on 2026-11-26.</citation>
+                <resourceLogoUrl>http://ipt1.cria.org.br/ipt/logo.do?r=urm</resourceLogoUrl>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

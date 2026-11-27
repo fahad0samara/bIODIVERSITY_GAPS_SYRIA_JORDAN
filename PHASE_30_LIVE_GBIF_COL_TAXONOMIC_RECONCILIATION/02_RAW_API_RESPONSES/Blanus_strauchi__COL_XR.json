@@ -1,0 +1,226 @@
+{
+  "name": "Blanus strauchi",
+  "checklist": "COL_XR",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Blanus+strauchi&checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:37:52.267970+00:00",
+  "response": {
+    "usage": {
+      "key": "68MDT",
+      "name": "Blanus strauchi (Bedriaga, 1884)",
+      "canonicalName": "Blanus strauchi",
+      "authorship": "(Bedriaga, 1884)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Blanus",
+      "specificEpithet": "strauchi",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Blanus</i> <i>strauchi</i> (Bedriaga, 1884)"
+    },
+    "classification": [
+      {
+        "key": "CS5HF",
+        "name": "Eukaryota",
+        "rank": "DOMAIN"
+      },
+      {
+        "key": "N",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "CH2",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "8V4V3",
+        "name": "Vertebrata",
+        "rank": "SUBPHYLUM"
+      },
+      {
+        "key": "8V4V5",
+        "name": "Gnathostomata",
+        "rank": "INFRAPHYLUM"
+      },
+      {
+        "key": "8VVWB",
+        "name": "Osteichthyes",
+        "rank": "PARVPHYLUM"
+      },
+      {
+        "key": "9CK8W",
+        "name": "Tetrapoda",
+        "rank": "MEGACLASS"
+      },
+      {
+        "key": "RP",
+        "name": "Reptilia",
+        "rank": "CLASS"
+      },
+      {
+        "key": "45C",
+        "name": "Squamata",
+        "rank": "ORDER"
+      },
+      {
+        "key": "V7J8N",
+        "name": "Amphisbaenia",
+        "rank": "SUBORDER"
+      },
+      {
+        "key": "78J",
+        "name": "Blanidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "62FS7",
+        "name": "Blanus",
+        "rank": "GENUS"
+      },
+      {
+        "key": "68MDT",
+        "name": "Blanus strauchi",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; nextMatch=5",
+      "timeTaken": 8,
+      "alternatives": [
+        {
+          "usage": {
+            "key": "VRW8F",
+            "name": "Blaps strauchii Reiche, 1861",
+            "canonicalName": "Blaps strauchii",
+            "authorship": "Reiche, 1861",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "PROVISIONALLY_ACCEPTED",
+            "genericName": "Blaps",
+            "specificEpithet": "strauchii",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Blaps</i> <i>strauchii</i> Reiche, 1861"
+          },
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "RT",
+              "name": "Arthropoda",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "L2655",
+              "name": "Hexapoda",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "H6",
+              "name": "Insecta",
+              "rank": "CLASS"
+            },
+            {
+              "key": "C2L",
+              "name": "Coleoptera",
+              "rank": "ORDER"
+            },
+            {
+              "key": "DDHNW",
+              "name": "Polyphaga",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "KZYT4",
+              "name": "Cucujiformia",
+              "rank": "SERIES_ZOOLOGY"
+            },
+            {
+              "key": "KVWC5",
+              "name": "Tenebrionoidea",
+              "rank": "SUPERFAMILY"
+            },
+            {
+              "key": "KVV3T",
+              "name": "Tenebrionidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "DDMYD",
+              "name": "Blaptinae",
+              "rank": "SUBFAMILY"
+            },
+            {
+              "key": "DDN3Y",
+              "name": "Blaptini",
+              "rank": "TRIBE"
+            },
+            {
+              "key": "DDN46",
+              "name": "Blaptina",
+              "rank": "SUBTRIBE"
+            },
+            {
+              "key": "DDN48",
+              "name": "Blaps",
+              "rank": "GENUS"
+            },
+            {
+              "key": "VRW8F",
+              "name": "Blaps strauchii",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 64,
+            "note": "Similarity: name=65; authorship=0; classification=-2; rank=6; status=-5; score=64",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": false,
+          "left": 519819,
+          "right": 519884
+        }
+      ],
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 9,
+        "nameParse": 1,
+        "luceneMatch": 8
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "LEAST_CONCERN",
+        "statusCode": "LC",
+        "sourceId": "200115910"
+      }
+    ],
+    "synonym": false,
+    "left": 2402567,
+    "right": 2402569
+  }
+}

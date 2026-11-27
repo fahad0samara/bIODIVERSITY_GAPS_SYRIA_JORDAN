@@ -1,0 +1,36 @@
+{
+  "phase": "82",
+  "status": "PASS",
+  "pass": true,
+  "pdf_pages": 31,
+  "pdf_opens": true,
+  "pdf_bytes": 29123918,
+  "pdf_sha256": "5d37283e9974fc33578d3cd4b936b82bc41cbb0121e41a263c10ba42ab9ff16f",
+  "embedded_image_references": 38,
+  "atlas_figures_registered": 38,
+  "copied_maps_found_and_hash_checked": 38,
+  "all_copied_map_hashes_match": true,
+  "gpkg_integrity_check": "ok",
+  "gpkg_layers": [
+    [
+      "regional_10km_gbif_coverage",
+      "features",
+      6933
+    ]
+  ],
+  "gpkg_bytes": 1200128,
+  "extracted_text_chars": 24821,
+  "content_checks": {
+    "record_counts": true,
+    "coverage_percentages": true,
+    "source_concentration": true,
+    "GIS_projection": true,
+    "registered_syria_doi": true,
+    "peer_reviewed_literature": true,
+    "literature_doi": true,
+    "regional_literature": true,
+    "scientific_caveat": true,
+    "field_validation_limit": true
+  },
+  "previous_phases_modified": false
+}

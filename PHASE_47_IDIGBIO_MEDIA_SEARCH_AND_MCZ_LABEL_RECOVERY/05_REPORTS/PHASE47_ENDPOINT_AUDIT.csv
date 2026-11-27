@@ -1,0 +1,5 @@
+﻿endpoint_class,requests,http_200,http_410,other,result
+specimen_search,18,0,18,0,LEGACY_API_RETIRED
+media_search,24,0,24,0,LEGACY_API_RETIRED
+metadata_records,1,0,1,0,LEGACY_API_RETIRED
+metadata_mediarecords,1,0,1,0,LEGACY_API_RETIRED

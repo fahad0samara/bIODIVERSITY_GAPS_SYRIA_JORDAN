@@ -1,0 +1,6 @@
+stage,coverage,activity,instructions,acceptance_rule
+PRE_FIELD,All candidates,Reconnaissance,"Verify habitat, exact point, safe/legal access, permissions, route and alternatives.",No activation before checks pass.
+ROUND_1,Approved sites,Baseline survey,Use only approved modules; record actual effort and conditions.,Same protocol version across comparable sites.
+ROUND_2,Approved sites,Seasonal repeat,Repeat in contrasting ecologically relevant season.,Keep visit-level records separate.
+ROUND_3,Subset or all,Repeatability check,Repeat to assess detection variability and observer consistency.,No absence claim from a single non-detection.
+POST_FIELD,All visits,Data validation,"Validate coordinates, taxonomy, duplicates, effort, zero-detection and deviations.",Preserve raw data; log all corrections.

@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="7e5516b0-9bfc-45a9-9d94-5b66212a3baa"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/8x39q2</alternateIdentifier>
+        <alternateIdentifier>https://ipt.gbif.pl/resource?r=kor_acer_specimens</alternateIdentifier>
+        <alternateIdentifier>7e5516b0-9bfc-45a9-9d94-5b66212a3baa</alternateIdentifier>
+        <shortName>kor_acer_specimens</shortName>
+        <title>Acer L. specimens held in the KOR Herbarium of the Institute of Dendrology, Polish Academy of Sciences</title>
+        <creator>
+            <individualName>
+                <givenName>Karolina</givenName>
+                <surName>Sobierajska</surName>
+            </individualName>
+            <organizationName>Institute of Dendrology, Polish Academy of Sciences</organizationName>
+            <positionName>Head of Department of Scientific Information</positionName>
+            <address>
+                <deliveryPoint>Parkowa 5</deliveryPoint>
+                <city>Kórnik</city>
+                <administrativeArea>wielkopolskie</administrativeArea>
+                <postalCode>62-035</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>karsob@man.poznan.pl</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-7012-9756</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Dominik</givenName>
+                <surName>Tomaszewski</surName>
+            </individualName>
+            <organizationName>Institute of Dendrology, Polish Academy of Sciences</organizationName>
+            <positionName>Associate Professor</positionName>
+            <address>
+                <deliveryPoint>Parkowa 5</deliveryPoint>
+                <city>Kórnik</city>
+                <administrativeArea>wielkopolskie</administrativeArea>
+                <postalCode>62-035</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>dominito@man.poznan.pl</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-7768-5747</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Magdalena</givenName>
+                <surName>Terlecka</surName>
+            </individualName>
+            <organizationName>Institute of Dendrology, Polish Academy of Sciences</organizationName>
+            <address>
+                <deliveryPoint>Parkowa 5</deliveryPoint>
+                <city>Kórnik</city>
+                <administrativeArea>wielkopolskie</administrativeArea>
+                <postalCode>62-035</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>mterlecka@man.poznan.pl</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-1200-2612</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Agnieszka</givenName>
+                <surName>Bugaj-Nawrocka</surName>
+            </individualName>
+            <organizationName>University of Silesia in Katowice</organizationName>
+            <address>
+                <city>Katowice</city>
+                <administrativeArea>śląskie</administrativeArea>
+                <postalCode>40-007</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>agnieszka.bugaj-nawrocka@us.edu.pl</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0003-3484-3527</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Karolina</givenName>
+                <surName>Sobierajska</surName>
+            </individualName>
+            <organizationName>Institute of Dendrology, Polish Academy of Sciences</organizationName>
+            <positionName>Head of Department of Scientific Information</positionName>
+            <address>
+                <deliveryPoint>Parkowa 5</deliveryPoint>
+                <city>Kórnik</city>
+                <administrativeArea>wielkopolskie</administrativeArea>
+                <postalCode>62-035</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>karsob@man.poznan.pl</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-7012-9756</userId>
+        </metadataProvider>
+        <metadataProvider>
+            <individualName>
+                <givenName>Dominik</givenName>
+                <surName>Tomaszewski</surName>
+            </individualName>
+            <organizationName>Institute of Dendrology, Polish Academy of Sciences</organizationName>
+            <positionName>Associate Professor</positionName>
+            <address>
+                <deliveryPoint>Parkowa 5</deliveryPoint>
+                <city>Kórnik</city>
+                <administrativeArea>wielkopolskie</administrativeArea>
+                <postalCode>62-035</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>dominito@man.poznan.pl</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-7768-5747</userId>
+        </metadataProvider>
+        <pubDate>
+                2026-09-27
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            <para>This occurrence dataset contains digitised records of preserved specimens of Acer L. held in the Herbarium of the Institute of Dendrology, Polish Academy of Sciences (KOR). The present release represents the first published part of the KOR Acer collection and is intended to be expanded and updated as additional specimens are digitised and verified.The material was accumulated over time through field collecting and exchange with other herbaria and scientific institutions. It includes specimens collected at natural localities as well as cultivated specimens collected in botanical gardens and other living collections. Locality and collection-date information is derived primarily from specimen labels and may be incomplete for some records. The dataset does not originate from a single systematic survey and therefore does not provide uniform or complete geographic or temporal coverage. Its purpose is to make the KOR Acer holdings discoverable and reusable for taxonomic, floristic, biogeographic, historical and collection-based research.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>occurrence; preserved specimen; herbarium; Acer; Sapindaceae; woody plants; botanical collections; specimen digitisation; KOR; Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://ipt.gbif.pl/archive.do?r=kor_acer_specimens</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>The dataset has no single continuous geographic focus. Specimens with documented collection localities originate from geographically dispersed sites and include material collected at natural localities as well as cultivated material collected in botanical gardens and other living collections. Geographic information is based on specimen labels and is incomplete for some records. For cultivated specimens, the recorded locality represents the place where the preserved material was collected and should not automatically be interpreted as part of the taxon&apos;s native distribution.</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-81.229912</westBoundingCoordinate>
+                    <eastBoundingCoordinate>131.962977</eastBoundingCoordinate>
+                    <northBoundingCoordinate>59.96936</northBoundingCoordinate>
+                    <southBoundingCoordinate>27.399</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <temporalCoverage>
+                <rangeOfDates>
+                    <beginDate>
+                        <calendarDate>                1865-06-30
+</calendarDate>
+                    </beginDate>
+                    <endDate>
+                        <calendarDate>                2020-06-12
+</calendarDate>
+                    </endDate>
+                </rangeOfDates>
+            </temporalCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>The dataset covers preserved specimens assigned to the genus Acer L. (Sapindaceae). Records are published at the finest taxonomic rank supported by the determination associated with each specimen. General classification: Kingdom Plantae; Family Sapindaceae; Genus Acer L.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>Class</taxonRankName>
+                    <taxonRankValue>Magnoliopsida</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Family</taxonRankName>
+                    <taxonRankValue>Sapindaceae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Kingdom</taxonRankName>
+                    <taxonRankValue>Plantae</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Order</taxonRankName>
+                    <taxonRankValue>Sapindales</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>Phylum</taxonRankName>
+                    <taxonRankValue>Tracheophyta</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>unknown</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Karolina</givenName>
+                <surName>Sobierajska</surName>
+            </individualName>
+            <organizationName>Institute of Dendrology, Polish Academy of Sciences</organizationName>
+            <positionName>Head of Department of Scientific Information</positionName>
+            <address>
+                <deliveryPoint>Parkowa 5</deliveryPoint>
+                <city>Kórnik</city>
+                <administrativeArea>wielkopolskie</administrativeArea>
+                <postalCode>62-035</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>karsob@man.poznan.pl</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-7012-9756</userId>
+        </contact>
+        <contact>
+            <individualName>
+                <givenName>Dominik</givenName>
+                <surName>Tomaszewski</surName>
+            </individualName>
+            <organizationName>Institute of Dendrology, Polish Academy of Sciences</organizationName>
+            <positionName>Associate Professor</positionName>
+            <address>
+                <deliveryPoint>Parkowa 5</deliveryPoint>
+                <city>Kórnik</city>
+                <administrativeArea>wielkopolskie</administrativeArea>
+                <postalCode>62-035</postalCode>
+                <country>POLAND</country>
+            </address>
+            <electronicMailAddress>dominito@man.poznan.pl</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-7768-5747</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Data were compiled from field records. Geographic coordinates were standardised to the WGS84 system. Taxonomic names were harmonised, and authorship information was separated from scientific names. The dataset was structured according to Darwin Core standards and prepared for publication in GBIF.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>This resource is a taxonomic subset of a long-term scientific herbarium collection rather than the output of a single field study. It comprises Acer specimens held in KOR. The specimens were collected at different times and places by multiple collectors or were received through exchange with other herbaria. They originate from both natural localities and cultivated settings.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>The specimens were accumulated over time through field collecting by Institute staff and collaborators and through exchange with other herbaria and scientific institutions. Original collecting procedures varied and are documented only to the extent recorded on specimen labels or in associated collection documentation. Dataset preparation consisted of digitising label and curatorial information for the preserved specimens; no single standardised sampling design or collecting protocol applies to the dataset.</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>Species identification was verified by taxonomic experts. Geographic coordinates were checked for consistency and converted to decimal degrees when necessary. Data were standardised according to Darwin Core standards and validated prior to publication.</para>
+                </description>
+            </qualityControl>
+        </methods>
+
+            <project id="POPC.02.03.01-00-0029/17">
+                <title>European Union - European Regional Development Fund (ERDF) and state budget</title>
+                <personnel>
+                    <individualName>
+                    <givenName>Dominik</givenName>
+                    <surName>Tomaszewski</surName>
+                    </individualName>
+            <userId directory="https://orcid.org/">0000-0001-7768-5747</userId>
+                    <role>CURATOR</role>
+                </personnel>
+                <abstract>
+                    <para>A three-year project entitled Open Resources in the Digital Repository of Scientific Institutes (OZwRCIN) is carried out as part of the third competition under the Operational Programme Digital Poland for 2014-2020, Priority Axis II: E-administration and open government, Measure 2.3 Digital accessibility and usability of public sector information, Sub-measure 2.3.1 Digital access to public sector information from administrative and scientific resources. The total budget of the project is PLN 34 684 818 25, of which PLN 29 353 761,68 is co-financed by the EU budget.
+
+The Project sets out several objectives that can be reduced to a general statement about sharing, archiving and disseminating public sector information from science resources collected by 16 Project partners. The OZwRCIN specifically aims at providing new items on the Internet containing scientific content and data with a complete set of metadata, which until now were only available to a very inconsiderable group of researchers visiting the partners&apos; premises. These facilities document prior trends in disciplines represented by the Consortium members and serve further development of research.
+
+Currently, provided data sharing service is being upgraded in order to become more user-friendly and meet modern requirements, i.e., by removing technical inconveniences of the prior RCIN platform. In particular, it is significant to improve the searching mechanism in the database and presentation of results, as well as to adapt provided services to other identified users’ needs and persons with disabilities.
+
+At present, scientific content and data digitized by 16 OZwRCIN Project partners are made available openly, under free license, free of charge and with minimal barriers for their re-use, taking into account the needs of disabled users, enabling interoperability with domestic and foreign ICT systems.</para>
+                </abstract>
+                <funding>
+                    <para>European Union - European Regional Development Fund (ERDF) and state budget</para>
+                </funding>
+            </project>
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:35Z</dateStamp>
+                <citation>Sobierajska K, Tomaszewski D, Terlecka M, Bugaj-Nawrocka A (2026). Acer L. specimens held in the KOR Herbarium of the Institute of Dendrology, Polish Academy of Sciences. Version 1.2. Institute of Dendrology, Polish Academy of Sciences (ID PAN). Occurrence dataset https://doi.org/10.15468/8x39q2 accessed via GBIF.org on 2026-11-26.</citation>
+                <collection>
+                    
+                    
+                    <collectionName>Herbarium - Institute of Dendrology</collectionName>
+                </collection>
+                <specimenPreservationMethod>DRIED_AND_PRESSED</specimenPreservationMethod>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

@@ -1,0 +1,38 @@
+{
+  "catalogNumber": "543980",
+  "gbifID": "1065318026",
+  "retry_http_status": 200,
+  "occurrenceID": "MCZ:Ent:543980",
+  "locality": "Bahr Ataibe",
+  "verbatimLocality": "Bahr Ataibe; Syria",
+  "recordedBy": "Kenneth A. Christiansen",
+  "otherCatalogNumbers": "additional number=235 b",
+  "locationRemarks": "Bahrat-el-Atēbe near Dimashk is sugggested as a possible interpretation",
+  "coordinate": [
+    35.0,
+    38.0
+  ],
+  "coordinateUncertaintyInMeters": 462859.0,
+  "georeferenceProtocol": "GEOLocate",
+  "georeferenceVerificationStatus": "verified by MCZ collection",
+  "media_count": 1,
+  "media": [
+    {
+      "type": "StillImage",
+      "format": "image/jpeg",
+      "title": "MCZ:Ent:543980 Tetramorium caespitum",
+      "description": "MCZ-ENT00543980",
+      "publisher": "Museum of Comparative Zoology, Harvard University",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "rightsHolder": "© President and Fellows of Harvard College",
+      "identifier": "https://iiif.mcz.harvard.edu/iiif/3/256642/full/max/0/default.jpg"
+    }
+  ],
+  "adjudication": "Publisher metadata suggests Bahrat-el-Atēbe near Dimashk as a possible interpretation. This is not a confirmed label transcription, not an independently resolved locality, and not a basis for coordinate correction. Coordinate uncertainty is 462859 m; point at 35N,38E is not precise.",
+  "image_file": "MCZ_543980_1.jpg",
+  "image_sha256": "3ca7f2d7794ce5731c26b9242664c7715734a3a050b026243bec312b6aad6446",
+  "image_visual_review": "FULL_RESOLUTION_REVIEWED",
+  "direct_label_transcription": "Bahr Ataibe; 235-b",
+  "direct_label_interpretation": "The original museum image visibly links the locality text Bahr Ataibe and sub-number 235-b to catalogue number 00543980. This is direct label evidence for this catalogue record. It does not identify or equate the separate 135-c specimens.",
+  "downloaded_image_confirmed": true
+}

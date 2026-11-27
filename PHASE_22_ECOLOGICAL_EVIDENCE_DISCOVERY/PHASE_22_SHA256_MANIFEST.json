@@ -1,0 +1,83 @@
+{
+  "phase": 22,
+  "algorithm": "SHA-256",
+  "manifest_self_excluded": true,
+  "file_count": 15,
+  "files": [
+    {
+      "path": "00_CONTROL/finalize_phase22.py",
+      "bytes": 3162,
+      "sha256": "686b739a86ffe3657ed66b048ab591b5488426a50e663f8181c10b006ef1ad7a"
+    },
+    {
+      "path": "00_CONTROL/finalize_phase22_literature.py",
+      "bytes": 3539,
+      "sha256": "17267c7a47c2adee644db470cc1903e7a7476156dde6e6269a716882ec4359c7"
+    },
+    {
+      "path": "00_CONTROL/PHASE22_QA.json",
+      "bytes": 962,
+      "sha256": "bb08fb45c4e6dbaa7e50ede2ffbced074e2150aff6ac8edc812693b2fa705e9f"
+    },
+    {
+      "path": "00_CONTROL/refine_phase22_literature.py",
+      "bytes": 2847,
+      "sha256": "aaf0a1fdffa0536fbd1144f9520c71e2d503b199a335bf20a4467d489ee70dd2"
+    },
+    {
+      "path": "00_CONTROL/run_phase22.py",
+      "bytes": 16627,
+      "sha256": "b3a91f46bdb2107284621354d69426e9d70d51a2929fdf457937bf3a025ade2e"
+    },
+    {
+      "path": "01_TAXONOMY_REVIEW/PHASE22_TAXONOMIC_REVIEW_QUEUE.csv",
+      "bytes": 140713,
+      "sha256": "d6900ac714d923d210977bec7d7a96b6271be2e3d1274479f1ad8e741933ffc5"
+    },
+    {
+      "path": "02_SPECIES_PRIORITIZATION/PHASE22_ALL_SPECIES_LITERATURE_QUEUE.csv",
+      "bytes": 859435,
+      "sha256": "13f30ffa0e163b4f1eddc7785062825a962eb9e5fcc9a7dea9c014078226d50b"
+    },
+    {
+      "path": "02_SPECIES_PRIORITIZATION/PHASE22_FOCAL_SPECIES_40.csv",
+      "bytes": 18846,
+      "sha256": "70a6a34420d54d1c319531b0e7a0e5829528ee8ef6c859b3cc4675f1da8e7bf5"
+    },
+    {
+      "path": "03_LITERATURE_DISCOVERY/PHASE22_OPENALEX_LITERATURE_CANDIDATES.csv",
+      "bytes": 40608,
+      "sha256": "31b2dbbcca52d44505fa84b6a326dfd227d6cfd74ba40b62bfc974008bfd5fc7"
+    },
+    {
+      "path": "03_LITERATURE_DISCOVERY/PHASE22_OPENALEX_QUERY_LOG.csv",
+      "bytes": 5022,
+      "sha256": "3aa733c85a39e331926a7303d3464e4d87cfeecf5bfb107fe0285864624dcf62"
+    },
+    {
+      "path": "03_LITERATURE_DISCOVERY/PHASE22_OPENALEX_TITLE_SEARCH_CANDIDATES.csv",
+      "bytes": 69273,
+      "sha256": "874141db19339df9cc92da9813200d6e1a9f0374dab79e5cc6717dc5e0e43467"
+    },
+    {
+      "path": "03_LITERATURE_DISCOVERY/PHASE22_OPENALEX_TITLE_SEARCH_LOG.csv",
+      "bytes": 2881,
+      "sha256": "186362fb30b64b8d6eb29685769d0c389131703534bbc94fc5097539e20c4b72"
+    },
+    {
+      "path": "04_SOURCE_FRAMEWORK/PHASE22_AUTHORITATIVE_SOURCE_MATRIX.csv",
+      "bytes": 3446,
+      "sha256": "a73efd0d20607bdab32cafad7cff63ef791d27e7578d72e583bbf7131601522a"
+    },
+    {
+      "path": "05_REPORTS/PHASE22_SUMMARY.json",
+      "bytes": 1620,
+      "sha256": "17f5b45de8e33d8e3fca38cff6197a74d026f95ff2c0d3354e957a72373650e8"
+    },
+    {
+      "path": "05_REPORTS/PHASE_22_REPORT.md",
+      "bytes": 2333,
+      "sha256": "40906f88aa8b8f41faeb311cad0b501d7d79b03b998aa236c2da4e05f127def8"
+    }
+  ]
+}

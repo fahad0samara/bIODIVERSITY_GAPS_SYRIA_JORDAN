@@ -1,0 +1,9 @@
+variant,source,entity_type,interpretation,decision,precision_note
+Bahr Ataibe,entomological literature 1952/1953,lake environs,Bahrat-el-Atēbe near Dimashk suggested by Kment & Jindra,LIKELY_HISTORICAL_LAKE_MATCH,not precise specimen point
+Bahrat-el-Atēbe,Kment & Jindra 2005,historical lake name,explicit parenthetical interpretation of Bahr Ataibe,HIGH_NAME_MATCH_FOR_1952_PAPER,the paper itself retains question mark and 'env.'
+bahrat el-âtebe,Stübel/Guthe 1889,intermittent lake basin,historical cartographic spelling; outline based on Porter,HIGH_HISTORICAL_FEATURE_MATCH,seasonal basin; map outline provisional
+Bahr el Aateïbé,GeoNames alternate name,modern lake feature,GeoNames lake ID 162763,MODERN_GAZETTEER_ALIAS,point only
+Bahret el ‘Ateibe,GeoNames alternate name,modern lake feature,GeoNames lake ID 162763,MODERN_GAZETTEER_ALIAS,point only
+Buḩayrat al ‘Utaybah,GeoNames preferred feature name,modern intermittent lake,GeoNames ID 162763,MODERN_GAZETTEER_FEATURE,"33.52516,36.63128 gazetteer point"
+‘Utaybah / El Ateibe / Ateibeh,GeoNames alternate names,populated place,GeoNames ID 162764,DISTINCT_VILLAGE_FEATURE,"33.485064,36.608595 gazetteer point; not the lake"
+'Atêbe / Atabeh / 'Utaybah,Burton & Drake 1872,historical name debate,"northern basin named Atêbe by Wetzstein and Atabeh by Beke; Burton prefers Utaybah, also name of village on western plain",HISTORICAL_DISTINCTION,lake basin and village must not be conflated

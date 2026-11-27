@@ -1,0 +1,63 @@
+{
+  "phase": 20,
+  "algorithm": "SHA-256",
+  "manifest_self_excluded": true,
+  "file_count": 11,
+  "files": [
+    {
+      "path": "00_CONTROL/finalize_phase20.py",
+      "bytes": 3665,
+      "sha256": "568f66113af95f67ba107441b9f3b0940f11783eed857a744027d607d68a4cfe"
+    },
+    {
+      "path": "00_CONTROL/inspect_inputs.py",
+      "bytes": 432,
+      "sha256": "a692520dba1d438d085885d6aca45c314bcea7c4ac7076d406d096beeb3d4cc2"
+    },
+    {
+      "path": "00_CONTROL/inspect_manifests.py",
+      "bytes": 768,
+      "sha256": "b38d6317a9c950993174e0d763863148d1aba7ec5af62ddcfbf83de65bb578a7"
+    },
+    {
+      "path": "00_CONTROL/PHASE20_FINAL_QA.json",
+      "bytes": 753,
+      "sha256": "3cf23f77454f7e43153a46cf2759da7d549d500358defef8bb3e25baacac70d2"
+    },
+    {
+      "path": "00_CONTROL/run_phase20.py",
+      "bytes": 11652,
+      "sha256": "196be88d7aeaee3598309d43f8b7b5cd07c623b205560c559ee0e29cdecdb60a"
+    },
+    {
+      "path": "01_SPATIAL_LINKAGE/GBIF_OCCURRENCES_LINKED_TO_CANDIDATE_POLYGONS.csv",
+      "bytes": 1526217,
+      "sha256": "8f7732e07c90d8666640bb6fb16077c0d3d5327f8c2b952de00602f40d81a38a"
+    },
+    {
+      "path": "01_SPATIAL_LINKAGE/PHASE20_CANDIDATE_LINKAGE_SUMMARY.csv",
+      "bytes": 5555,
+      "sha256": "337070f87465269934b5e7625017a6ef247043c52f843da00aeba85db9510219"
+    },
+    {
+      "path": "02_SITE_TAXA/PHASE20_SPECIES_EVIDENCE_BY_CANDIDATE.csv",
+      "bytes": 758823,
+      "sha256": "e05e0d4fa4e52c2bcff8c78e1d3ea49601a16e08ee508b41990a3e88ff44b742"
+    },
+    {
+      "path": "03_QUALITY_FLAGS/PHASE20_TAXONOMIC_REVIEW_FLAGS.csv",
+      "bytes": 432624,
+      "sha256": "f6910cc2cea79395b8cd082feeb278bff0d60af7a42cf7f374cdfb2c24cd27db"
+    },
+    {
+      "path": "04_REPORTS/PHASE20_SUMMARY.json",
+      "bytes": 1078,
+      "sha256": "48ec77b24747361f4679a99cb58797b874fd6a8d0cb0d891f7b66d119ea19624"
+    },
+    {
+      "path": "04_REPORTS/PHASE_20_REPORT.md",
+      "bytes": 2002,
+      "sha256": "7a4b104c8b15695c8e874793b796f67b5fa65cbf53d0757912bb5840d5b92021"
+    }
+  ]
+}

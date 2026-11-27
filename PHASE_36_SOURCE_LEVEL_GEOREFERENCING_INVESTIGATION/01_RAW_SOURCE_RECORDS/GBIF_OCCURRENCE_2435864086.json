@@ -1,0 +1,277 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/2435864086",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:30.205908+00:00",
+  "data": {
+    "key": 2435864086,
+    "datasetKey": "4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+    "publishingOrgKey": "215fad6d-884d-4127-9635-fad209824cdf",
+    "networkKeys": [
+      "8e30b684-6a54-4aba-aa73-66201c2c736e"
+    ],
+    "installationKey": "19893c10-381e-4534-9bb8-6c37d03ad29e",
+    "hostingOrganizationKey": "3c5e4331-7f2f-4a8d-aa56-81ece7014fc8",
+    "publishingCountry": "AU",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-20T01:40:40.182+00:00",
+    "lastParsed": "2026-11-20T01:59:50.614+00:00",
+    "crawlId": 691,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "798TW",
+          "name": "Roemeria hybrida (L.) DC.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) DC.",
+          "genericName": "Roemeria",
+          "specificEpithet": "hybrida",
+          "formattedName": "<i>Roemeria</i> <i>hybrida</i> (L.) DC."
+        },
+        "acceptedUsage": {
+          "key": "798TW",
+          "name": "Roemeria hybrida (L.) DC.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) DC.",
+          "genericName": "Roemeria",
+          "specificEpithet": "hybrida",
+          "formattedName": "<i>Roemeria</i> <i>hybrida</i> (L.) DC."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "3XS",
+            "name": "Ranunculales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "DX3",
+            "name": "Papaveraceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "K3G",
+            "name": "Papaveroideae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "KVMB8",
+            "name": "Papavereae",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "6444W",
+            "name": "Roemeria",
+            "rank": "GENUS"
+          },
+          {
+            "key": "798TW",
+            "name": "Roemeria hybrida",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "7315023",
+          "name": "Roemeria hybrida (L.) DC.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) DC.",
+          "genericName": "Roemeria",
+          "specificEpithet": "hybrida",
+          "formattedName": "<i>Roemeria</i> <i>hybrida</i> (L.) DC."
+        },
+        "acceptedUsage": {
+          "key": "7315023",
+          "name": "Roemeria hybrida (L.) DC.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "(L.) DC.",
+          "genericName": "Roemeria",
+          "specificEpithet": "hybrida",
+          "formattedName": "<i>Roemeria</i> <i>hybrida</i> (L.) DC."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "399",
+            "name": "Ranunculales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "2422",
+            "name": "Papaveraceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2888427",
+            "name": "Roemeria",
+            "rank": "GENUS"
+          },
+          {
+            "key": "7315023",
+            "name": "Roemeria hybrida",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 7315023,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 399,
+    "familyKey": 2422,
+    "genusKey": 2888427,
+    "speciesKey": 7315023,
+    "acceptedTaxonKey": 7315023,
+    "scientificName": "Roemeria hybrida (L.) DC.",
+    "scientificNameAuthorship": "(L.) DC.",
+    "acceptedScientificName": "Roemeria hybrida (L.) DC.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Ranunculales",
+    "family": "Papaveraceae",
+    "genus": "Roemeria",
+    "species": "Roemeria hybrida",
+    "genericName": "Roemeria",
+    "specificEpithet": "hybrida",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 33.516667,
+    "decimalLongitude": 36.283333,
+    "coordinatePrecision": 0.0166666667,
+    "coordinateUncertaintyInMeters": 25000.0,
+    "continent": "ASIA",
+    "stateProvince": "Dimashq",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_CONCEPT_ID_NOT_FOUND"
+    ],
+    "modified": "2017-01-27T09:31:37.000+00:00",
+    "lastInterpreted": "2026-11-20T01:59:50.614+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "482de25e-2ae8-4828-94e4-4ad16a68acbe"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "collectionKey": "7777d910-553a-45ac-b0e5-635261c1e992",
+    "isInCluster": false,
+    "recordedBy": "Gaillardot, C.",
+    "preparations": "Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "OCEANIA",
+    "rightsHolder": "Royal Botanic Gardens Board",
+    "eventID": "a3c1cd4b-a65d-4e4e-87d7-34cec92215dd",
+    "institutionID": "https://scientific-collections.gbif.org/institution/70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "dynamicProperties": "{miscellaneousNotes: Apr. et Mais m. Dr Gaillardot pl. Syrie.}",
+    "gbifID": "2435864086",
+    "type": "PhysicalObject",
+    "catalogNumber": "MEL 2406085A",
+    "institutionCode": "MEL",
+    "taxonConceptID": "https://id.biodiversity.org.au/node/apni/2904569",
+    "reproductiveCondition": "flowers",
+    "identifier": "482de25e-2ae8-4828-94e4-4ad16a68acbe",
+    "georeferencedDate": "2017-01-06T14:22:06",
+    "recordNumber": "1521",
+    "nomenclaturalCode": "ICN",
+    "http://unknown.org/crawl_attempt": "691",
+    "http://unknown.org/taxonRankID": "7000",
+    "georeferenceProtocol": "GeoNames",
+    "verbatimSRS": "epsg:4326",
+    "locality": "Prope urbem Damascum [=Damascus].",
+    "verbatimCoordinateSystem": "degrees decimal minutes",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "verbatimLocality": "Prope urbem Damascum [=Damascus].",
+    "collectionCode": "MEL",
+    "occurrenceID": "482de25e-2ae8-4828-94e4-4ad16a68acbe",
+    "locationID": "351254d9-cef8-456b-a962-04f4f8a639a9",
+    "http://unknown.org/species": "Roemeria hybrida",
+    "occurrenceRemarks": "Apr. et Mais m. Dr Gaillardot pl. Syrie.",
+    "higherClassification": "Eukarya | Plantae | Viridaeplantae | Streptophyta | Embryophyta | Tracheophyta | Spermatophytina | Angiospermae | Magnoliopsida | Ranunculales | Papaveraceae | Roemeria",
+    "collectionID": "https://scientific-collections.gbif.org/collection/7777d910-553a-45ac-b0e5-635261c1e992",
+    "identificationID": "4fc5b6b4-c09a-46ef-95ca-51e3814446a6"
+  }
+}

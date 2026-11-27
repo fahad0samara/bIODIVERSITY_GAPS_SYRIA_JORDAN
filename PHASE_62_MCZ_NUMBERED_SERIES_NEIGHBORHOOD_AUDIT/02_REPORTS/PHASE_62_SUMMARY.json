@@ -1,0 +1,38 @@
+{
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "target_records": 6,
+  "same_collector_numbered_context_records": 18,
+  "unique_observed_number_tokens": [
+    "135-c",
+    "223",
+    "229.c",
+    "235-b",
+    "235-f",
+    "264-e"
+  ],
+  "counts_by_token": {
+    "235-b": 3,
+    "135-c": 6,
+    "264-e": 6,
+    "235-f": 1,
+    "223": 1,
+    "229.c": 1
+  },
+  "target_135c": {
+    "catalogue_numbers": [
+      "843621",
+      "843622",
+      "843623",
+      "843624",
+      "843625",
+      "843626"
+    ],
+    "event_id": "1590239",
+    "date": "unknown",
+    "verbatim_code": "135-c"
+  },
+  "interpretation": "The local extract confirms several other numbered locality labels attributed to the same structured collector string, including 235-f, 264-e, 223 and 229.c. They are separate events/localities. The data do not establish that 135-c belongs to one continuous numbered itinerary or date sequence.",
+  "no_external_access": true,
+  "no_contact_sent": true,
+  "no_upstream_changes": true
+}

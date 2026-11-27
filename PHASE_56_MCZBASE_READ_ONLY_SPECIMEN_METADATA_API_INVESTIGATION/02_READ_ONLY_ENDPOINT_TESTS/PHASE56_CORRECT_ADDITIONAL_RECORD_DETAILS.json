@@ -1,0 +1,727 @@
+[
+  {
+    "catalog_number": "839262",
+    "collection_object_id": "5901144",
+    "correct_internal_id_verified": true,
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 3873,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "d1c9132a83bc2559ec168de2d801d6d036ab1402b0b83e6a62ed594f0e2cd800",
+        "file": "MCZ_ENT_839262_getLocalityHTML.html",
+        "text": "Continent:\nAsia\nCountry:\nSyria\nSovereign Nation:\n[unknown]\nSpecimens with same Higher Geography\nSpecimens from the same Locality\nSpecimens from the same Collecting Event\nSpecific Locality:\nBahr attaibe\nVerbatim Locality:\nBahr Attaibe 235-b; Christianson Leg. Syria\nLocality Remarks:\nPotentially a mistranslation. Could be Bahr el-Taib Bahr=sea Taib=good. No town names exist in my search.\nCollecting Source:\nwild caught\nBegan Date / Ended Date:\n1700-01-01 / 2013-12-31\nVerbatim Date:\n[no verbatim date data]\nVerbatim Collectors:\nChristianson\nCollector:\nKeith Christianson",
+        "anchors": [
+          {
+            "text": "Specimens with same Higher Geography",
+            "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==Asia: Syria"
+          },
+          {
+            "text": "Specimens from the same Locality",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Bahr+attaibe%20(1335107)&searchId1=1335107"
+          },
+          {
+            "text": "Specimens from the same Collecting Event",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Bahr+attaibe%201700-01-01 / 2013-12-31%20(1586849)&searchId1=1586849"
+          },
+          {
+            "text": "Keith Christianson",
+            "href": "/agents/Agent.cfm?agent_id=24172"
+          }
+        ],
+        "linked_ids": {
+          "searchId1": "1586849",
+          "agent_id": "24172"
+        }
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+        "file": "MCZ_ENT_839262_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 0,
+            "documents": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "catalog_number": "839263",
+    "collection_object_id": "5901146",
+    "correct_internal_id_verified": true,
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 3873,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "d1c9132a83bc2559ec168de2d801d6d036ab1402b0b83e6a62ed594f0e2cd800",
+        "file": "MCZ_ENT_839263_getLocalityHTML.html",
+        "text": "Continent:\nAsia\nCountry:\nSyria\nSovereign Nation:\n[unknown]\nSpecimens with same Higher Geography\nSpecimens from the same Locality\nSpecimens from the same Collecting Event\nSpecific Locality:\nBahr attaibe\nVerbatim Locality:\nBahr Attaibe 235-b; Christianson Leg. Syria\nLocality Remarks:\nPotentially a mistranslation. Could be Bahr el-Taib Bahr=sea Taib=good. No town names exist in my search.\nCollecting Source:\nwild caught\nBegan Date / Ended Date:\n1700-01-01 / 2013-12-31\nVerbatim Date:\n[no verbatim date data]\nVerbatim Collectors:\nChristianson\nCollector:\nKeith Christianson",
+        "anchors": [
+          {
+            "text": "Specimens with same Higher Geography",
+            "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==Asia: Syria"
+          },
+          {
+            "text": "Specimens from the same Locality",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Bahr+attaibe%20(1335107)&searchId1=1335107"
+          },
+          {
+            "text": "Specimens from the same Collecting Event",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Bahr+attaibe%201700-01-01 / 2013-12-31%20(1586849)&searchId1=1586849"
+          },
+          {
+            "text": "Keith Christianson",
+            "href": "/agents/Agent.cfm?agent_id=24172"
+          }
+        ],
+        "linked_ids": {
+          "searchId1": "1586849",
+          "agent_id": "24172"
+        }
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+        "file": "MCZ_ENT_839263_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 0,
+            "documents": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "catalog_number": "839264",
+    "collection_object_id": "5901148",
+    "correct_internal_id_verified": true,
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 3873,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "d1c9132a83bc2559ec168de2d801d6d036ab1402b0b83e6a62ed594f0e2cd800",
+        "file": "MCZ_ENT_839264_getLocalityHTML.html",
+        "text": "Continent:\nAsia\nCountry:\nSyria\nSovereign Nation:\n[unknown]\nSpecimens with same Higher Geography\nSpecimens from the same Locality\nSpecimens from the same Collecting Event\nSpecific Locality:\nBahr attaibe\nVerbatim Locality:\nBahr Attaibe 235-b; Christianson Leg. Syria\nLocality Remarks:\nPotentially a mistranslation. Could be Bahr el-Taib Bahr=sea Taib=good. No town names exist in my search.\nCollecting Source:\nwild caught\nBegan Date / Ended Date:\n1700-01-01 / 2013-12-31\nVerbatim Date:\n[no verbatim date data]\nVerbatim Collectors:\nChristianson\nCollector:\nKeith Christianson",
+        "anchors": [
+          {
+            "text": "Specimens with same Higher Geography",
+            "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==Asia: Syria"
+          },
+          {
+            "text": "Specimens from the same Locality",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Bahr+attaibe%20(1335107)&searchId1=1335107"
+          },
+          {
+            "text": "Specimens from the same Collecting Event",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Bahr+attaibe%201700-01-01 / 2013-12-31%20(1586849)&searchId1=1586849"
+          },
+          {
+            "text": "Keith Christianson",
+            "href": "/agents/Agent.cfm?agent_id=24172"
+          }
+        ],
+        "linked_ids": {
+          "searchId1": "1586849",
+          "agent_id": "24172"
+        }
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+        "file": "MCZ_ENT_839264_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 0,
+            "documents": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "catalog_number": "843627",
+    "collection_object_id": "5930524",
+    "correct_internal_id_verified": true,
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 4059,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "dd30e3c846a7b0d22cd73701389073b7fe609b1f7d25fbdee82191d26a3a9820",
+        "file": "MCZ_ENT_843627_getLocalityHTML.html",
+        "text": "Continent:\nAsia\nCountry:\nLebanon\nState/Province:\nSouth Governorate\ndwc:highergeographyID:\nhttp://vocab.getty.edu/tgn/1001084\nSpecimens with same Higher Geography\nSpecimens from the same Locality\nSpecimens from the same Collecting Event\nSpecific Locality:\nNear Mouth of Litani River\nVerbatim Locality:\nLitani River nr. mouth VIII. 23. 53 264-e; Lebanon__K. Christiansen leg. 1953\nCollecting Source:\nwild caught\nCollected On:\n1953-08-23\nVerbatim Date:\nVIII. 23. 53\nVerbatim Collectors:\nK. Christiansen\nCollector:\nKeith Christianson",
+        "anchors": [
+          {
+            "text": "",
+            "href": "https://www.getty.edu/vow/TGNFullDisplay?find=&place=&nation=&english=Y&subjectid=1001084"
+          },
+          {
+            "text": "Specimens with same Higher Geography",
+            "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==Asia: Lebanon: South Governorate"
+          },
+          {
+            "text": "Specimens from the same Locality",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Near+Mouth+of+Litani+River%20(1336416)&searchId1=1336416"
+          },
+          {
+            "text": "Specimens from the same Collecting Event",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Near+Mouth+of+Litani+River%201953-08-23%20(1590240)&searchId1=1590240"
+          },
+          {
+            "text": "Keith Christianson",
+            "href": "/agents/Agent.cfm?agent_id=24172"
+          }
+        ],
+        "linked_ids": {
+          "searchId1": "1590240",
+          "agent_id": "24172"
+        }
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+        "file": "MCZ_ENT_843627_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 0,
+            "documents": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "catalog_number": "843628",
+    "collection_object_id": "5930526",
+    "correct_internal_id_verified": true,
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 4059,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "dd30e3c846a7b0d22cd73701389073b7fe609b1f7d25fbdee82191d26a3a9820",
+        "file": "MCZ_ENT_843628_getLocalityHTML.html",
+        "text": "Continent:\nAsia\nCountry:\nLebanon\nState/Province:\nSouth Governorate\ndwc:highergeographyID:\nhttp://vocab.getty.edu/tgn/1001084\nSpecimens with same Higher Geography\nSpecimens from the same Locality\nSpecimens from the same Collecting Event\nSpecific Locality:\nNear Mouth of Litani River\nVerbatim Locality:\nLitani River nr. mouth VIII. 23. 53 264-e; Lebanon__K. Christiansen leg. 1953\nCollecting Source:\nwild caught\nCollected On:\n1953-08-23\nVerbatim Date:\nVIII. 23. 53\nVerbatim Collectors:\nK. Christiansen\nCollector:\nKeith Christianson",
+        "anchors": [
+          {
+            "text": "",
+            "href": "https://www.getty.edu/vow/TGNFullDisplay?find=&place=&nation=&english=Y&subjectid=1001084"
+          },
+          {
+            "text": "Specimens with same Higher Geography",
+            "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==Asia: Lebanon: South Governorate"
+          },
+          {
+            "text": "Specimens from the same Locality",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Near+Mouth+of+Litani+River%20(1336416)&searchId1=1336416"
+          },
+          {
+            "text": "Specimens from the same Collecting Event",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Near+Mouth+of+Litani+River%201953-08-23%20(1590240)&searchId1=1590240"
+          },
+          {
+            "text": "Keith Christianson",
+            "href": "/agents/Agent.cfm?agent_id=24172"
+          }
+        ],
+        "linked_ids": {
+          "searchId1": "1590240",
+          "agent_id": "24172"
+        }
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+        "file": "MCZ_ENT_843628_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 0,
+            "documents": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "catalog_number": "843629",
+    "collection_object_id": "5930528",
+    "correct_internal_id_verified": true,
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 4059,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "dd30e3c846a7b0d22cd73701389073b7fe609b1f7d25fbdee82191d26a3a9820",
+        "file": "MCZ_ENT_843629_getLocalityHTML.html",
+        "text": "Continent:\nAsia\nCountry:\nLebanon\nState/Province:\nSouth Governorate\ndwc:highergeographyID:\nhttp://vocab.getty.edu/tgn/1001084\nSpecimens with same Higher Geography\nSpecimens from the same Locality\nSpecimens from the same Collecting Event\nSpecific Locality:\nNear Mouth of Litani River\nVerbatim Locality:\nLitani River nr. mouth VIII. 23. 53 264-e; Lebanon__K. Christiansen leg. 1953\nCollecting Source:\nwild caught\nCollected On:\n1953-08-23\nVerbatim Date:\nVIII. 23. 53\nVerbatim Collectors:\nK. Christiansen\nCollector:\nKeith Christianson",
+        "anchors": [
+          {
+            "text": "",
+            "href": "https://www.getty.edu/vow/TGNFullDisplay?find=&place=&nation=&english=Y&subjectid=1001084"
+          },
+          {
+            "text": "Specimens with same Higher Geography",
+            "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==Asia: Lebanon: South Governorate"
+          },
+          {
+            "text": "Specimens from the same Locality",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Near+Mouth+of+Litani+River%20(1336416)&searchId1=1336416"
+          },
+          {
+            "text": "Specimens from the same Collecting Event",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Near+Mouth+of+Litani+River%201953-08-23%20(1590240)&searchId1=1590240"
+          },
+          {
+            "text": "Keith Christianson",
+            "href": "/agents/Agent.cfm?agent_id=24172"
+          }
+        ],
+        "linked_ids": {
+          "searchId1": "1590240",
+          "agent_id": "24172"
+        }
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+        "file": "MCZ_ENT_843629_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 0,
+            "documents": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "catalog_number": "843630",
+    "collection_object_id": "5930530",
+    "correct_internal_id_verified": true,
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 4059,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "dd30e3c846a7b0d22cd73701389073b7fe609b1f7d25fbdee82191d26a3a9820",
+        "file": "MCZ_ENT_843630_getLocalityHTML.html",
+        "text": "Continent:\nAsia\nCountry:\nLebanon\nState/Province:\nSouth Governorate\ndwc:highergeographyID:\nhttp://vocab.getty.edu/tgn/1001084\nSpecimens with same Higher Geography\nSpecimens from the same Locality\nSpecimens from the same Collecting Event\nSpecific Locality:\nNear Mouth of Litani River\nVerbatim Locality:\nLitani River nr. mouth VIII. 23. 53 264-e; Lebanon__K. Christiansen leg. 1953\nCollecting Source:\nwild caught\nCollected On:\n1953-08-23\nVerbatim Date:\nVIII. 23. 53\nVerbatim Collectors:\nK. Christiansen\nCollector:\nKeith Christianson",
+        "anchors": [
+          {
+            "text": "",
+            "href": "https://www.getty.edu/vow/TGNFullDisplay?find=&place=&nation=&english=Y&subjectid=1001084"
+          },
+          {
+            "text": "Specimens with same Higher Geography",
+            "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==Asia: Lebanon: South Governorate"
+          },
+          {
+            "text": "Specimens from the same Locality",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Near+Mouth+of+Litani+River%20(1336416)&searchId1=1336416"
+          },
+          {
+            "text": "Specimens from the same Collecting Event",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Near+Mouth+of+Litani+River%201953-08-23%20(1590240)&searchId1=1590240"
+          },
+          {
+            "text": "Keith Christianson",
+            "href": "/agents/Agent.cfm?agent_id=24172"
+          }
+        ],
+        "linked_ids": {
+          "searchId1": "1590240",
+          "agent_id": "24172"
+        }
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+        "file": "MCZ_ENT_843630_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 0,
+            "documents": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "catalog_number": "843631",
+    "collection_object_id": "5930532",
+    "correct_internal_id_verified": true,
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 4059,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "dd30e3c846a7b0d22cd73701389073b7fe609b1f7d25fbdee82191d26a3a9820",
+        "file": "MCZ_ENT_843631_getLocalityHTML.html",
+        "text": "Continent:\nAsia\nCountry:\nLebanon\nState/Province:\nSouth Governorate\ndwc:highergeographyID:\nhttp://vocab.getty.edu/tgn/1001084\nSpecimens with same Higher Geography\nSpecimens from the same Locality\nSpecimens from the same Collecting Event\nSpecific Locality:\nNear Mouth of Litani River\nVerbatim Locality:\nLitani River nr. mouth VIII. 23. 53 264-e; Lebanon__K. Christiansen leg. 1953\nCollecting Source:\nwild caught\nCollected On:\n1953-08-23\nVerbatim Date:\nVIII. 23. 53\nVerbatim Collectors:\nK. Christiansen\nCollector:\nKeith Christianson",
+        "anchors": [
+          {
+            "text": "",
+            "href": "https://www.getty.edu/vow/TGNFullDisplay?find=&place=&nation=&english=Y&subjectid=1001084"
+          },
+          {
+            "text": "Specimens with same Higher Geography",
+            "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==Asia: Lebanon: South Governorate"
+          },
+          {
+            "text": "Specimens from the same Locality",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Near+Mouth+of+Litani+River%20(1336416)&searchId1=1336416"
+          },
+          {
+            "text": "Specimens from the same Collecting Event",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Near+Mouth+of+Litani+River%201953-08-23%20(1590240)&searchId1=1590240"
+          },
+          {
+            "text": "Keith Christianson",
+            "href": "/agents/Agent.cfm?agent_id=24172"
+          }
+        ],
+        "linked_ids": {
+          "searchId1": "1590240",
+          "agent_id": "24172"
+        }
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+        "file": "MCZ_ENT_843631_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 0,
+            "documents": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "catalog_number": "843632",
+    "collection_object_id": "5930534",
+    "correct_internal_id_verified": true,
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 4059,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "dd30e3c846a7b0d22cd73701389073b7fe609b1f7d25fbdee82191d26a3a9820",
+        "file": "MCZ_ENT_843632_getLocalityHTML.html",
+        "text": "Continent:\nAsia\nCountry:\nLebanon\nState/Province:\nSouth Governorate\ndwc:highergeographyID:\nhttp://vocab.getty.edu/tgn/1001084\nSpecimens with same Higher Geography\nSpecimens from the same Locality\nSpecimens from the same Collecting Event\nSpecific Locality:\nNear Mouth of Litani River\nVerbatim Locality:\nLitani River nr. mouth VIII. 23. 53 264-e; Lebanon__K. Christiansen leg. 1953\nCollecting Source:\nwild caught\nCollected On:\n1953-08-23\nVerbatim Date:\nVIII. 23. 53\nVerbatim Collectors:\nK. Christiansen\nCollector:\nKeith Christianson",
+        "anchors": [
+          {
+            "text": "",
+            "href": "https://www.getty.edu/vow/TGNFullDisplay?find=&place=&nation=&english=Y&subjectid=1001084"
+          },
+          {
+            "text": "Specimens with same Higher Geography",
+            "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==Asia: Lebanon: South Governorate"
+          },
+          {
+            "text": "Specimens from the same Locality",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Near+Mouth+of+Litani+River%20(1336416)&searchId1=1336416"
+          },
+          {
+            "text": "Specimens from the same Collecting Event",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Near+Mouth+of+Litani+River%201953-08-23%20(1590240)&searchId1=1590240"
+          },
+          {
+            "text": "Keith Christianson",
+            "href": "/agents/Agent.cfm?agent_id=24172"
+          }
+        ],
+        "linked_ids": {
+          "searchId1": "1590240",
+          "agent_id": "24172"
+        }
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+        "file": "MCZ_ENT_843632_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 0,
+            "documents": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "catalog_number": "843668",
+    "collection_object_id": "5930536",
+    "correct_internal_id_verified": true,
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 4074,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "962a75343917d32c331479bb93a70ab9ce964a5bccee701e816f072fabb52b9a",
+        "file": "MCZ_ENT_843668_getLocalityHTML.html",
+        "text": "Continent:\nAsia\nCountry:\nSyria\nState/Province:\nRif Dimashq Governorate\nSovereign Nation:\n[unknown]\nSpecimens with same Higher Geography\nSpecimens from the same Locality\nSpecimens from the same Collecting Event\nSpecific Locality:\nBehr Ataibe [Bahr al-Ataybah]\nVerbatim Locality:\nVic. Behr Ataibe IV.(7-10)53 DESERT #235-f ;Syria --- K. Christiansen leg. 1953\nHabitat Description:\ndesert\nCollecting Source:\nwild caught\nBegan Date / Ended Date:\n1953-04-07 / 1953-04-10\nVerbatim Date:\nIV.(7-10)53\nVerbatim Collectors:\nK. Christiansen\nCollector:\nKeith Christianson",
+        "anchors": [
+          {
+            "text": "Specimens with same Higher Geography",
+            "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==Asia: Syria: Rif Dimashq Governorate"
+          },
+          {
+            "text": "Specimens from the same Locality",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Behr+Ataibe+%5BBahr+al-Ataybah%5D%20(1336981)&searchId1=1336981"
+          },
+          {
+            "text": "Specimens from the same Collecting Event",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Behr+Ataibe+%5BBahr+al-Ataybah%5D%201953-04-07 / 1953-04-10%20(1591419)&searchId1=1591419"
+          },
+          {
+            "text": "Keith Christianson",
+            "href": "/agents/Agent.cfm?agent_id=24172"
+          }
+        ],
+        "linked_ids": {
+          "searchId1": "1591419",
+          "agent_id": "24172"
+        }
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+        "file": "MCZ_ENT_843668_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 0,
+            "documents": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "catalog_number": "843672",
+    "collection_object_id": "5930538",
+    "correct_internal_id_verified": true,
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 3808,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "383df1868051eb967730ca6583f84005ef7bb4589f70d605b66fa7571eb65915",
+        "file": "MCZ_ENT_843672_getLocalityHTML.html",
+        "text": "Continent:\nAsia\nCountry:\nLebanon\ndwc:highergeographyID:\nhttp://vocab.getty.edu/tgn/1000126\nSpecimens with same Higher Geography\nSpecimens from the same Locality\nSpecimens from the same Collecting Event\nSpecific Locality:\nAntelias River\nVerbatim Locality:\nAntilias Stream xi. 9. #223; Lebanon --- K. Christiansen leg. 1952\nCollecting Source:\nwild caught\nCollected On:\n1952-11-09\nVerbatim Date:\nxi. 9.1952\nVerbatim Collectors:\nK. Christiansen\nCollector:\nKeith Christianson",
+        "anchors": [
+          {
+            "text": "",
+            "href": "https://www.getty.edu/vow/TGNFullDisplay?find=&place=&nation=&english=Y&subjectid=1000126"
+          },
+          {
+            "text": "Specimens with same Higher Geography",
+            "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==Asia: Lebanon"
+          },
+          {
+            "text": "Specimens from the same Locality",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Antelias+River%20(1336982)&searchId1=1336982"
+          },
+          {
+            "text": "Specimens from the same Collecting Event",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Antelias+River%201952-11-09%20(1591423)&searchId1=1591423"
+          },
+          {
+            "text": "Keith Christianson",
+            "href": "/agents/Agent.cfm?agent_id=24172"
+          }
+        ],
+        "linked_ids": {
+          "searchId1": "1591423",
+          "agent_id": "24172"
+        }
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+        "file": "MCZ_ENT_843672_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 0,
+            "documents": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "catalog_number": "843673",
+    "collection_object_id": "5930540",
+    "correct_internal_id_verified": true,
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 4035,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "5569e9e0218a55759d735af70286c5e3db2225e9ae28138d0dceeaa95fd6a76f",
+        "file": "MCZ_ENT_843673_getLocalityHTML.html",
+        "text": "Continent:\nAsia\nCountry:\nLebanon\nState/Province:\nBeirut\ndwc:highergeographyID:\nhttp://vocab.getty.edu/tgn/1001148\nSpecimens with same Higher Geography\nSpecimens from the same Locality\nSpecimens from the same Collecting Event\nSpecific Locality:\nAmerican University Campus\nVerbatim Locality:\nAmer. Univ. Campus. Beirut III.1.53 229.c; Lebanon --- K. Christiansen leg. 1952\nCollecting Source:\nwild caught\nCollected On:\n1953-03-01\nVerbatim Date:\nIII.1.53\nVerbatim Collectors:\nK. Christiansen\nCollector:\nKeith Christianson",
+        "anchors": [
+          {
+            "text": "",
+            "href": "https://www.getty.edu/vow/TGNFullDisplay?find=&place=&nation=&english=Y&subjectid=1001148"
+          },
+          {
+            "text": "Specimens with same Higher Geography",
+            "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==Asia: Lebanon: Beirut"
+          },
+          {
+            "text": "Specimens from the same Locality",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=American+University+Campus%20(1336983)&searchId1=1336983"
+          },
+          {
+            "text": "Specimens from the same Collecting Event",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=American+University+Campus%201953-03-01%20(1591424)&searchId1=1591424"
+          },
+          {
+            "text": "Keith Christianson",
+            "href": "/agents/Agent.cfm?agent_id=24172"
+          }
+        ],
+        "linked_ids": {
+          "searchId1": "1591424",
+          "agent_id": "24172"
+        }
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "bf51c5c518d24011648cda684bd7a9358d9f6738fc29c27f151d6553a1e70bfe",
+        "file": "MCZ_ENT_843673_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 0,
+            "ledger": 0,
+            "documents": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "catalog_number": "543980",
+    "collection_object_id": "4126813",
+    "correct_internal_id_verified": true,
+    "details": [
+      {
+        "method": "getLocalityHTML",
+        "status": 200,
+        "bytes": 15429,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "79b7525c747f76508e747efda1d340a2a7aa73ced9e1b5db4250f6c265d978fd",
+        "file": "MCZ_ENT_543980_getLocalityHTML.html",
+        "text": "Continent:\nAsia\nCountry:\nSyria\nSovereign Nation:\nSyrian Arab Republic\nSpecimens with same Higher Geography\nSpecimens from the same Locality\nSpecimens from the same Collecting Event\nSpecific Locality:\nBahr Ataibe\nVerbatim Locality:\nBahr Ataibe; Syria\nLocality Remarks:\nBahrat-el-Atēbe near Dimashk is sugggested as a possible interpretation\nGeoreference:\n35.0000000°, 38.0000000°\n(Error radius: 462859m)\nBy:\nJeremy Kisala\non 2020-03-11 (Source: GEOLocate)\nDatum:\nWGS84\nCoordinates Entered As:\ndecimal degrees\nCollecting Source:\nwild caught\nBegan Date / Ended Date:\n1700-01-01 / 2013-12-31\nVerbatim Date:\n[no verbatim date data]\nCollector:\nKenneth A. Christiansen",
+        "anchors": [
+          {
+            "text": "Specimens with same Higher Geography",
+            "href": "/Specimens.cfm?execute=true&action=fixedSearch&higher_geog==Asia: Syria"
+          },
+          {
+            "text": "Specimens from the same Locality",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=LOCALITY%3ALOCALITY_LOCALITY_ID_PICK&searchText1=Bahr+Ataibe%20(1193178)&searchId1=1193178"
+          },
+          {
+            "text": "Specimens from the same Collecting Event",
+            "href": "/Specimens.cfm?execute=true&builderMaxRows=1&action=builderSearch&nestdepth1=0&field1=CATALOGED_ITEM%3ACATALOGED%20ITEM_COLLECTING_EVENT_ID&searchText1=Bahr+Ataibe%201700-01-01 / 2013-12-31%20(1289275)&searchId1=1289275"
+          },
+          {
+            "text": "Jeremy Kisala",
+            "href": "/agents/Agent.cfm?agent_id=112230"
+          },
+          {
+            "text": "Kenneth A. Christiansen",
+            "href": "/agents/Agent.cfm?agent_id=53750"
+          }
+        ],
+        "linked_ids": {
+          "searchId1": "1289275",
+          "agent_id": "53750"
+        }
+      },
+      {
+        "method": "getMediaCounts",
+        "status": 200,
+        "bytes": 38,
+        "content_type": "text/html;charset=UTF-8",
+        "sha256": "43fe67eac92e8bd59f5f8d3c9df2b7e2305882d1a071268756c91086d5327150",
+        "file": "MCZ_ENT_543980_getMediaCounts.json",
+        "parsed": [
+          {
+            "shows": 1,
+            "ledger": 0,
+            "documents": 0
+          }
+        ]
+      }
+    ]
+  }
+]

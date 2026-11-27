@@ -1,0 +1,22 @@
+{
+  "records_checked": 27,
+  "api_success": 26,
+  "records_with_media": 13,
+  "media_items": 18,
+  "images_downloaded": 18,
+  "download_failures": 0,
+  "label_named_media": [
+    {
+      "catalogNumber": "30876",
+      "title": "MCZ:Ent:30876 Aphaenogaster kervillei labels",
+      "description": "labels",
+      "local_file": "MCZ_30876_5.jpg"
+    },
+    {
+      "catalogNumber": "25539",
+      "title": "MCZ:Ich:25539 Rhodeus syriacus labels",
+      "description": "photograph  labels",
+      "local_file": "MCZ_25539_1.jpg"
+    }
+  ]
+}

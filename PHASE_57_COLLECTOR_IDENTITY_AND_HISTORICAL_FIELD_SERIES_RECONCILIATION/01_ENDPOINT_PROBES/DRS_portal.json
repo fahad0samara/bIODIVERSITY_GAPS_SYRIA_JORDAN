@@ -1,0 +1,5 @@
+{
+  "label": "DRS portal",
+  "url": "https://repository.library.harvard.edu",
+  "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'repository.library.harvard.edu\\', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host=\\'repository.library.harvard.edu\\', port=443): Failed to resolve \\'repository.library.harvard.edu\\' ([Errno 11001] getaddrinfo failed)\"))'))"
+}

@@ -1,0 +1,399 @@
+FUNCTION getSummaryHeaderHTML
+<cffunction name="getSummaryHeaderHTML" returntype="string" access="remote" returnformat="plain">
+<cfargument name="collection_object_id" type="string" required="yes">
+<cfargument name="refusal" type="struct" required="no">
+BODY:
+<cffunction name="getSummaryHeaderHTML" returntype="string" access="remote" returnformat="plain">
+	<cfargument name="collection_object_id" type="string" required="yes">
+	<cfargument name="refusal" type="struct" required="no">
+	
+	<cfset var COLLECTING_DATE_MARKER = "%%collectingDate%%">
+	<cfset var dateText = "">
+	<cfthread name="getSummaryHeaderThread" collection_object_id = "#arguments.collection_object_id#" dateMarker="#COLLECTING_DATE_MARKER#">
+		<cfoutput>
+			<cftry>
+				<cfif isdefined("session.roles") and listfindnocase(session.roles,"coldfusion_user")>
+					<cfset oneOfUs = 1>
+				<cfelse>
+					<cfset oneOfUs = 0>
+				</cfif>
+				<cfquery name="check" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#">
+					SELECT 
+						concatEncumbranceDetails(<cfqueryparam cfsqltype="CF_SQL_DECIMAL" value="#collection_object_id#">) encumbranceDetail
+					FROM DUAL
+				</cfquery>
+				<cfif oneOfUs EQ 0 AND Findnocase("mask record", check.encumbranceDetail)>
+					<cfthrow message="Record Masked">
+				</cfif>
+				<!--- Look up presence of an image from flat, may be stale, TODO make live --->
+				<cfquery name="iheader" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#">
+				 	SELECT 
+						imageurl
+					FROM
+						<cfif ucase(session.flatTableName) EQ "FLAT"> flat <cfelse> filtered_flat </cfif>
+					WHERE
+						collection_object_id = <cfqueryparam cfsqltype="CF_SQL_DECIMAL" value="#collection_object_id#">
+				</cfquery>
+				<!--- Lookup live data (with redactions as specified by encumbrances) as flat may be stale --->
+				<cfquery name="summary" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#">
+				 	SELECT DISTINCT
+						collection.institution_acronym,
+						collection.collection,
+						collection.collection_cde,
+						cataloged_item.collection_object_id as collection_object_id,
+						cataloged_item.cat_num,
+						collecting_event.verbatim_date,
+						collecting_event.began_date,
+						collecting_event.ended_date,
+						MCZBASE.GET_SCIENTIFIC_NAME_AUTHS_PL(cataloged_item.collection_object_id) as sci_name, 
+						MCZBASE.GET_SCIENTIFIC_NAME_PLAIN(cataloged_item.collection_object_id) as sci_name_no_auth, 
+						MCZBASE.get_pretty_date(collecting_event.verbatim_date,collecting_event.began_date,collecting_event.ended_date,1,0) as pretty_date,
+						MCZBASE.get_scientific_name_auths(cataloged_item.collection_object_id) as scienti
+========================================
+FUNCTION getLocalityHTML
+<cffunction name="getLocalityHTML" returntype="string" access="remote" returnformat="plain">
+<cfargument name="collection_object_id" type="string" required="yes">
+<cfargument name="twoThreeColumnClasses" type="string" required="yes">
+BODY:
+<cffunction name="getLocalityHTML" returntype="string" access="remote" returnformat="plain">
+	<cfargument name="collection_object_id" type="string" required="yes">
+	<cfargument name="twoThreeColumnClasses" type="string" required="yes">
+
+	<cfthread name="getLocalityThread">
+		<cfif isdefined("session.roles") and listfindnocase(session.roles,"coldfusion_user")>
+			<cfset oneOfUs = 1>
+		<cfelse>
+			<cfset oneOfUs = 0>
+		</cfif>
+		<!--- check for mask record, hide if mask record ---->
+		<cfquery name="check" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#">
+			SELECT 
+				concatEncumbranceDetails(<cfqueryparam cfsqltype="CF_SQL_DECIMAL" value="#collection_object_id#">) encumbranceDetail
+			FROM DUAL
+		</cfquery>
+		<cfif oneOfUs EQ 0 AND Findnocase("mask record", check.encumbranceDetail)>
+			<cfthrow message="Record Masked">
+		</cfif>
+		<cfoutput>
+			<cftry>
+				<cfset maskCoordinates = false>
+				<cfif oneOfUs EQ 0 AND Findnocase("mask locality", check.encumbranceDetail) >
+					<cfset maskCoordinates = true>
+				</cfif>
+				<cfquery name="loc_collevent"  datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#">
+					SELECT
+						collecting_event.collecting_event_id, 
+						locality.locality_id,
+						geog_auth_rec.geog_auth_rec_id,
+						collecting_event.collecting_time,
+						to_char(collecting_event.date_began_date,'yyyy-mm-dd') date_began_date,
+						to_char(collecting_event.date_ended_date,'yyyy-mm-dd') date_ended_date,
+						collecting_event.verbatim_date,
+						collecting_event.verbatim_collectors,
+						collecting_event.verbatim_field_numbers,
+						collecting_event.began_date,
+						collecting_event.ended_date,
+						collecting_event.startdayofyear,
+						collecting_event.enddayofyear,
+						<cfif maskCoordinates>
+							'[Masked]' as verbatim_locality,
+							'' as verbatimdepth,
+							'' as verbatimelevation,
+						<cfelse>
+							collecting_event.verbatim_locality,
+							collecting_event.verbatimdepth,
+							collecting_event.verbatimelevation,
+						</cfif>
+						collecting_event.coll_event_remarks,
+						collecting_event.valid_distribution_fg,
+						collecting_event.collecting_source,
+						collecting_event.collecting_method,
+						<cfif maskCoordinates>
+							'[Masked]' as  habitat_desc,
+							'' as verbatim_habitat,
+						<cfelse>
+							collecting_event.habitat_desc,
+							collecting_event.verbatim_habitat,
+						</cfif>
+						MCZBASE.get_agentnameoft
+========================================
+FUNCTION getMetaHTML
+<cffunction name="getMetaHTML" returntype="string" access="remote" returnformat="plain">
+<cfargument name="collection_object_id" type="string" required="yes">
+BODY:
+<cffunction name="getMetaHTML" returntype="string" access="remote" returnformat="plain">
+	<cfargument name="collection_object_id" type="string" required="yes">
+
+	<cfthread name="getMetadataThread">
+		<cfoutput>
+			<cftry>
+				<cfif not isdefined("collection_object_id") or not isnumeric(collection_object_id)>
+					<div class="error"> Improper call. Aborting..... </div>
+					<cfabort>
+				</cfif>
+				<cfif isdefined("session.roles") and listfindnocase(session.roles,"coldfusion_user")>
+					<cfset oneOfUs = 1>
+				<cfelse>
+					<cfset oneOfUs = 0>
+				</cfif>
+				<!--- check for mask record, hide if mask record ---->
+				<cfquery name="check" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#">
+					SELECT 
+						concatEncumbranceDetails(<cfqueryparam cfsqltype="CF_SQL_DECIMAL" value="#collection_object_id#">) encumbranceDetail
+					FROM DUAL
+				</cfquery>
+				<cfif oneOfUs EQ 0 AND Findnocase("mask record", check.encumbranceDetail)>
+					<cfthrow message="Record Masked">
+				</cfif>
+				<cfquery name="meta" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#">
+					SELECT
+						coll_object.coll_object_entered_date,
+						coll_object.last_edit_date,
+						coll_object.flags,
+						enteredPerson.agent_name EnteredBy,
+						editedPerson.agent_name EditedBy,
+						concatEncumbranceDetails(cataloged_item.collection_object_id) encumbranceDetail
+					FROM
+						cataloged_item
+						left join collection on cataloged_item.collection_id = collection.collection_id
+						left join coll_object on cataloged_item.collection_object_id = coll_object.collection_object_id
+						left join preferred_agent_name enteredPerson on coll_object.entered_person_id = enteredPerson.agent_id
+						left join preferred_agent_name editedPerson on coll_object.last_edited_person_id = editedPerson.agent_id
+					WHERE
+						cataloged_item.collection_object_id = <cfqueryparam value="#collection_object_id#" cfsqltype="CF_SQL_DECIMAL">
+				</cfquery>
+				<ul class="list-group">
+					<cfif isdefined("session.roles") and listfindnocase(session.roles,"coldfusion_user")>
+						<cfif #meta.EditedBy# is not "unknown" OR len(#meta.last_edit_date#) is not 0>
+							<li class="list-group-item pt-0 pb-1"> <span class="my-0 d-inline font-weight-lessbold">Entered By:</span> #meta.EnteredBy# on #dateformat(meta.coll_object_entered_date,"yyyy-mm-dd")# </li>
+							<li class="list-group-item pt-0 pb-1"><span class="my-0 d-in
+========================================
+FUNCTION getHistoryHTML
+<cffunction name="getHistoryHTML" access="remote" returntype="any" returnformat="plain">
+<cfargument name="collection_object_id" type="string" required="yes">
+BODY:
+<cffunction name="getHistoryHTML" access="remote" returntype="any" returnformat="plain">
+	<cfargument name="collection_object_id" type="string" required="yes">
+
+	<cfset tn = REReplace(CreateUUID(), "[-]", "", "all") >	
+	<cfthread name="getHistoryThread#tn#">
+		<cfoutput>
+			<cftry>
+				<cfquery name="itemDetails" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#">
+					SELECT
+						'cataloged item' part_name,
+						cat_num,
+						collection.collection,
+						MCZBASE.GET_SCIENTIFIC_NAME_AUTHS(collection_object_id) scientific_name
+					FROM
+						cataloged_item
+						join collection on cataloged_item.collection_id = collection.collection_id
+					WHERE
+						cataloged_item.collection_object_id = <cfqueryparam cfsqltype="CF_SQL_DECIMAL" value="#collection_object_id#">
+					UNION
+					SELECT 
+						part_name,
+						cat_num,
+						collection.collection,
+						MCZBASE.GET_SCIENTIFIC_NAME_AUTHS(cataloged_item.collection_object_id) scientific_name
+					FROM
+						cataloged_item
+						join collection on cataloged_item.collection_id = collection.collection_id
+						join specimen_part on cataloged_item.collection_object_id = specimen_part.derived_from_cat_item
+					WHERE
+						specimen_part.collection_object_id = <cfqueryparam cfsqltype="CF_SQL_DECIMAL" value="#collection_object_id#">
+				</cfquery>
+
+				<h2 class="h3">
+					#itemDetails.collection# #itemDetails.cat_num#
+					(#itemDetails.scientific_name#) #itemDetails.part_name#
+				</h2>
+				<cfquery name="cond" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#">
+					SELECT 
+						object_condition_id,
+						determined_agent_id,
+						MCZBASE.get_agentnameoftype(determined_agent_id) agent_name,
+						determined_date,
+						condition
+					FROM 
+						object_condition
+					WHERE
+						collection_object_id = <cfqueryparam cfsqltype="CF_SQL_DECIMAL" value="#collection_object_id#">
+					ORDER BY determined_date DESC
+				</cfquery>
+				<cfif cond.recordcount GT 0>
+					<h2 class="h3">Condition History</h3>
+					<table class="table px-1 w-100" >
+						<thead>
+						<tr>
+							<th>Determined By</th>
+							<th>Date</th>
+							<th>Condition</th>
+						</tr>
+						</thead>
+						<tbody>
+						<cfloop query="cond">
+							<cfset thisDate = #dateformat(determined_date,"yyyy-mm-dd")#>
+							<tr>
+								<td> 
+									<cfif len(determined_agent_id) GT 0 AND determined_agent_id NEQ "0">
+										<a href="/agents/Agent.cfm?agent_id=#
+========================================
+FUNCTION getMediaCounts
+<cffunction name="getMediaCounts" access="remote" returntype="any" returnformat="json">
+<cfargument name="collection_object_id" type="string" required="yes">
+BODY:
+<cffunction name="getMediaCounts" access="remote" returntype="any" returnformat="json">
+	<cfargument name="collection_object_id" type="string" required="yes">
+	<cfset data = ArrayNew(1)>
+	<cftry>
+		<!--- count media for cataloged item --->
+		<cfquery name="getCounts" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#">
+			SELECT
+				COUNT(CASE WHEN media_relations.media_relationship = 'shows cataloged_item' THEN media_id END) AS showsCount,
+				COUNT(CASE WHEN media_relations.media_relationship = 'ledger entry for cataloged_item' THEN media_id END) AS ledgerCount,
+				COUNT(CASE WHEN media_relations.media_relationship = 'documents cataloged_item' THEN media_id END) AS documentsCount
+			FROM
+				media_relations
+			WHERE
+				MCZBASE.is_media_encumbered(media_id) < 1 
+				AND related_primary_key = <cfqueryparam value="#arguments.collection_object_id#" cfsqltype="CF_SQL_DECIMAL">
+				AND media_relationship like '% cataloged_item'
+		</cfquery>
+		<cfset i=1>
+		<cfloop query="getCounts">
+			<cfset row = StructNew()>
+			<cfset row["shows"] = "#getCounts.showsCount#">
+			<cfset row["ledger"] = "#getCounts.ledgerCount#">
+			<cfset row["documents"] = "#getCounts.documentsCount#">
+			<cfset data[i]  = row>
+			<cfset i = i + 1>
+		</cfloop>
+	<cfcatch>
+		<cfif isDefined("cfcatch.queryError") ><cfset queryError=cfcatch.queryError><cfelse><cfset queryError = ''></cfif>
+		<cfset error_message = trim(cfcatch.message & " " & cfcatch.detail & " " & queryError) >
+		<cfset function_called = "#GetFunctionCalledName()#">
+		<cfscript> reportError(function_called="#function_called#",error_message="#error_message#");</cfscript>
+		<cfabort>
+	</cfcatch>
+	</cftry>
+	<cfreturn #serializeJSON(data)#>
+</cffunction>
+========================================
+FUNCTION getIdentifiersHTML
+<cffunction name="getIdentifiersHTML" returntype="string" access="remote" returnformat="plain">
+<cfargument name="collection_object_id" type="string" required="yes">
+BODY:
+<cffunction name="getIdentifiersHTML" returntype="string" access="remote" returnformat="plain">
+	<cfargument name="collection_object_id" type="string" required="yes">
+	<cfthread name="getIdentifiersThread">
+		<cfoutput>
+			<cftry>
+				<cfquery name="identifiers" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#">
+					SELECT distinct
+						collection.institution_acronym,
+						collection.collection, 
+						cataloged_item.cat_num, 
+						collection.guid_prefix, 
+						collection.web_link,
+						coll_object.flags
+					FROM 
+						cataloged_item 
+						join collection on collection.collection_id = cataloged_item.collection_id 
+						join coll_object on cataloged_item.collection_object_id = coll_object.collection_object_id
+					WHERE 
+						cataloged_item.collection_object_id = <cfqueryparam cfsqltype="CF_SQL_DECIMAL" value="#collection_object_id#">
+				</cfquery>
+				<!--- check for mixed collection --->
+				<cfquery name="checkMixed" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#">
+					SELECT 
+						COUNT(identification_id) AS mixedCollectionCount
+					FROM 
+						specimen_part
+						join identification on specimen_part.collection_object_id = identification.collection_object_id
+						join coll_object on specimen_part.collection_object_id = coll_object.collection_object_id
+					WHERE 
+						specimen_part.derived_from_cat_item = <cfqueryparam cfsqltype="CF_SQL_DECIMAL" value="#collection_object_id#">
+						AND 
+						coll_object.coll_object_type = 'SP'
+				</cfquery>
+				<cfif len(identifiers.cat_num) gt 0>
+					<ul class="list-group pl-0 py-1">
+						<li class="list-group-item py-0">
+								<span class="float-left font-weight-lessbold">Collection: </span>
+							<cfif len(identifiers.cat_num) gt 0>
+								<a class="pl-1 mb-0" href="#identifiers.web_link#"> #identifiers.collection# </a>
+							<cfelse>
+								<span class="float-left pl-1 mb-0"> #identifiers.collection#</span>
+							</cfif>
+						</li>
+						<li class="list-group-item py-0">
+								<span class="float-left font-weight-lessbold">Catalog Number: </span>
+								<span class="float-left pl-1 mb-0"> #identifiers.cat_num#</span>
+						</li>
+						<li class="list-group-item py-0">
+							<span class="float-left font-weight-lessbold">GUID: </span>
+							<span class="float-left pl-1 mb-0"><a href="https://mczbase.mcz.harvard.edu/guid/#identifiers.guid_prefix#:#identifiers.cat_num#">#identifiers.guid_pr
+========================================
+FUNCTION getTransactionsHTML
+<cffunction name="getTransactionsHTML" returntype="string" access="remote" returnformat="plain">
+<cfargument name="collection_object_id" type="string" required="yes">
+BODY:
+<cffunction name="getTransactionsHTML" returntype="string" access="remote" returnformat="plain">
+	<cfargument name="collection_object_id" type="string" required="yes">
+
+	<cfset variables.collection_object_id = arguments.collection_object_id>
+
+	<cfthread name="getTransactionsThread">
+		<cfoutput>
+			<cftry>
+				<cfif isdefined("session.roles") and listfindnocase(session.roles,"manage_transactions")>
+					<cfset hasManageTransactions = 1>
+				<cfelse>
+					<cfset hasManageTransactions = 0>
+				</cfif>	
+				<cfif isdefined("session.roles") and listfindnocase(session.roles,"coldfusion_user")>
+					<cfset oneOfUs = 1>
+				<cfelse>
+					<cfset oneOfUs = 0>
+				</cfif>
+				<cfquery name="getGuid" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#">
+					SELECT
+						flat.guid
+					FROM
+						<cfif ucase(#session.flatTableName#) EQ 'FLAT'>FLAT<cfelse>FILTERED_FLAT</cfif> flat
+					WHERE 
+						flat.collection_object_id = <cfqueryparam value="#collection_object_id#" cfsqltype="CF_SQL_DECIMAL">
+				</cfquery>
+	
+				<cfset hasContent = false>
+				<ul class="list-group pl-0 py-1">
+					<!--- Accession for the cataloged item, display internally only --->
+					<cfif hasManageTransactions is 1>
+						<cfquery name="checkAccn" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#">
+							SELECT
+								decode(trans.transaction_id, null, 0, 1) accnVpdVisible
+							FROM
+								cataloged_item
+								left join accn on cataloged_item.accn_id = accn.transaction_id
+								left join trans on accn.transaction_id = trans.transaction_id
+							WHERE 
+								cataloged_item.collection_object_id = <cfqueryparam value="#collection_object_id#" cfsqltype="CF_SQL_DECIMAL">
+						</cfquery>
+						<cfif checkAccn.accnVpdVisible EQ 1>
+							<cfquery name="lookupAccn" datasource="user_login" username="#session.dbuser#" password="#decrypt(session.epw,cookie.cfid)#">
+								SELECT
+									'visible' as visibility_to_user,
+									cataloged_item.accn_id,
+									cataloged_item.collection_cde catitem_coll_cde,
+									collection.collection_cde as accn_coll_cde,
+									accn.accn_number,
+									accn_type,
+									accn_status,
+									to_char(received_date,'yyyy-mm-dd') received_date,
+									concattransagent(trans.transaction_id,'received from') received_from
+								FROM
+									cataloged_item
+									left join accn on cataloged_item.accn_id =  accn.transaction_id
+									left join trans on
+========================================

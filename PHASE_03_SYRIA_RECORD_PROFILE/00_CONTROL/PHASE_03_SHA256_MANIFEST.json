@@ -1,0 +1,127 @@
+{
+  "created_utc": "2026-11-26T06:02:41.743250+00:00",
+  "scope": "Phase 03 profile artifacts and the exact Phase 02 in-country input dataset",
+  "files_count": 24,
+  "files": [
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\00_CONTROL\\build_phase03_manifest.py",
+      "bytes": 1273,
+      "sha256": "d5dd83314b396d4687e88cba6a7f0ae8c06075035fe1d134bd705c0014d1e1e9"
+    },
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\01_PROFILE\\BASISOFRECORD_PROFILE.csv",
+      "bytes": 196,
+      "sha256": "bcad662496deb057f87dc72d10af2a328b4e9ac266183231c83f924cf9687f8a"
+    },
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\01_PROFILE\\CLASS_PROFILE.csv",
+      "bytes": 1071,
+      "sha256": "7075df063afc50affc9d074843d95c0bba9127a5a0cae276f240507f91fea79a"
+    },
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\01_PROFILE\\DATASET_METADATA_ENRICHMENT_SUMMARY.json",
+      "bytes": 9860,
+      "sha256": "d0443211ba021adc46ce2b2128f6284578ff12e321e6aaade3f57525670165e5"
+    },
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\01_PROFILE\\enrich_dataset_metadata.py",
+      "bytes": 3500,
+      "sha256": "3438e9b2948b36f20ea498d643ba791bbc24e84a8094199e88762f158982bc1d"
+    },
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\01_PROFILE\\ENRICHED_DATASET_SOURCE_PROFILE.csv",
+      "bytes": 63100,
+      "sha256": "def2c72acb3125ed3bd9e58d25653e0922a44166385c761d7546e29ab040ceef"
+    },
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\01_PROFILE\\FAMILY_PROFILE.csv",
+      "bytes": 12288,
+      "sha256": "1d0a3161db44564a45c0225caa5002e8c6b1cb067a72f0e14c06eecc7df41db1"
+    },
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\01_PROFILE\\ISSUE_FLAG_PROFILE.csv",
+      "bytes": 1384,
+      "sha256": "5e5fd3b5333ff834f0206abe6ca9a71c9023ff06a8a2d5bfa78c75a1dd096afe"
+    },
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\01_PROFILE\\IUCNREDLISTCATEGORY_PROFILE.csv",
+      "bytes": 90,
+      "sha256": "3aed85bcac64d7285bd5042ac65013dff1beab1559f9028f3351f953d334fe84"
+    },
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\01_PROFILE\\KINGDOM_PROFILE.csv",
+      "bytes": 127,
+      "sha256": "766af3f28e6da2a6f16ed45214d07427bcb17a2a81ae57c7e224eecda3755dfb"
+    },
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\01_PROFILE\\LICENSE_PROFILE.csv",
+      "bytes": 66,
+      "sha256": "1f435b70b10e87e980c13e90eb875803c8552d9e908f9db5434355118d250982"
+    },
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\01_PROFILE\\ORDER_PROFILE.csv",
+      "bytes": 3839,
+      "sha256": "42bee34035e7e7b214384b9a0a987bef48ad06a33085d13194a5052ef9bee45f"
+    },
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\01_PROFILE\\PHYLUM_PROFILE.csv",
+      "bytes": 420,
+      "sha256": "a78868fc9623492eb0908f9d833cd277f054e6e5a511b8e1dadc588e3738c6c4"
+    },
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\01_PROFILE\\profile_syria_occurrences.py",
+      "bytes": 6919,
+      "sha256": "46f255a4d147f1561966f50d21f40248855263d6ba1df6753841813c698e0d31"
+    },
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\01_PROFILE\\PUBLISHINGCOUNTRY_PROFILE.csv",
+      "bytes": 267,
+      "sha256": "0565c95c17ac3ffbfa2b1044c54ed2411f4a3411ee146e7c84dc01ff1d6d7311"
+    },
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\01_PROFILE\\REPEATED_COORDINATE_PAIRS_5DP.csv",
+      "bytes": 532198,
+      "sha256": "83182be059812141717f68fed1479d71bc4c706f8e6471c54ee32fd8e467ac98"
+    },
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\01_PROFILE\\SYRIA_IN_COUNTRY_RECORD_PROFILE.json",
+      "bytes": 4319,
+      "sha256": "856b0cc62c587f681cbe95d14030d004025a7715ffb6e87287ff170a08ab0933"
+    },
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\01_PROFILE\\SYRIA_RECORD_PROFILE_REPORT.md",
+      "bytes": 1081,
+      "sha256": "d60e0c3565865693f78db41d9427bc05e345c3971810090afcfbde92ce14ebf7"
+    },
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\01_PROFILE\\TAXONRANK_PROFILE.csv",
+      "bytes": 151,
+      "sha256": "bff1981d019c3d6f7cf336128e2740542449ad78bea7aa19d3960e5a2952f2f2"
+    },
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\01_PROFILE\\TOP_DATASET_KEYS_SYRIA.csv",
+      "bytes": 16004,
+      "sha256": "fe5fbecf4eeaa6a07e03f2554962dfea51afc8b5f080ad628184c9117b1e64f7"
+    },
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\01_PROFILE\\TOP_DATASETS_SYRIA.csv",
+      "bytes": 4012,
+      "sha256": "a8fc73201eff6308e8596de6d440267cd48226e1ebd4e816c05ae95fcf48245c"
+    },
+    {
+      "path": "PHASE_03_SYRIA_RECORD_PROFILE\\PHASE_03_REPORT.md",
+      "bytes": 4848,
+      "sha256": "ab9d9d6ab8b0b341246a9779b468270e015978cfcddcfd7b5c1ff2b42cdcb210"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\02_COUNTRY_FILTERED\\GBIF_SYRIA_OCCURRENCES_POINT_IN_POLYGON.csv",
+      "bytes": 93302798,
+      "sha256": "3a31443bca0eec206f52dd118124d46d6294c6ab65ccdafaa700198bde60fcad"
+    },
+    {
+      "path": "PHASE_02_GBIF_SYRIA_VALIDATION\\02_COUNTRY_FILTERED\\COUNTRY_FILTER_MANIFEST.json",
+      "bytes": 1293,
+      "sha256": "b7799f6a1f47ee2d8098bf91185405d4b3b007a619e0ae397571b5288daf2132"
+    }
+  ]
+}

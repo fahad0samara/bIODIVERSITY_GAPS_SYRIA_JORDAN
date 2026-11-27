@@ -1,0 +1,280 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/912273667",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:47.182713+00:00",
+  "data": {
+    "key": 912273667,
+    "datasetKey": "cd6e21c8-9e8a-493a-8a76-fbf7862069e5",
+    "publishingOrgKey": "061b4f20-f241-11da-a328-b8a03c50a862",
+    "networkKeys": [
+      "17abcf75-2f1e-46dd-bf75-a5b21dd02655"
+    ],
+    "installationKey": "996e30f8-f762-11e1-a439-00145eb45e9a",
+    "hostingOrganizationKey": "061b4f20-f241-11da-a328-b8a03c50a862",
+    "publishingCountry": "GB",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-25T22:43:08.328+00:00",
+    "lastParsed": "2026-11-25T23:09:13.421+00:00",
+    "crawlId": 549,
+    "extensions": {
+      "http://rs.gbif.org/terms/1.0/Multimedia": [
+        {
+          "http://purl.org/dc/terms/format": "image/jpeg",
+          "http://purl.org/dc/terms/identifier": "https://d2jcv3kl45hlgi.cloudfront.net/807bbbcc491c00e435e0b28b09e83eef.jpg",
+          "http://purl.org/dc/terms/references": "http://specimens.kew.org/Herbarium/K000315860",
+          "http://purl.org/dc/terms/rightsHolder": "Royal Botanic Gardens, Kew",
+          "http://purl.org/dc/terms/license": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "55XNW",
+          "name": "Teucrium parviflorum Schreb.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Schreb.",
+          "genericName": "Teucrium",
+          "specificEpithet": "parviflorum",
+          "formattedName": "<i>Teucrium</i> <i>parviflorum</i> Schreb."
+        },
+        "acceptedUsage": {
+          "key": "55XNW",
+          "name": "Teucrium parviflorum Schreb.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Schreb.",
+          "genericName": "Teucrium",
+          "specificEpithet": "parviflorum",
+          "formattedName": "<i>Teucrium</i> <i>parviflorum</i> Schreb."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "3F4",
+            "name": "Lamiales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "PR82T",
+            "name": "Lamiaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "V5LVH",
+            "name": "Ajugoideae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "V5F4F",
+            "name": "Teucrieae",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "8W44L",
+            "name": "Teucrium",
+            "rank": "GENUS"
+          },
+          {
+            "key": "55XNW",
+            "name": "Teucrium parviflorum",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "3894628",
+          "name": "Teucrium parviflorum Schreb.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Schreb.",
+          "genericName": "Teucrium",
+          "specificEpithet": "parviflorum",
+          "formattedName": "<i>Teucrium</i> <i>parviflorum</i> Schreb."
+        },
+        "acceptedUsage": {
+          "key": "3894628",
+          "name": "Teucrium parviflorum Schreb.",
+          "rank": "SPECIES",
+          "code": "BOTANICAL",
+          "authorship": "Schreb.",
+          "genericName": "Teucrium",
+          "specificEpithet": "parviflorum",
+          "formattedName": "<i>Teucrium</i> <i>parviflorum</i> Schreb."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "408",
+            "name": "Lamiales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "2497",
+            "name": "Lamiaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2926895",
+            "name": "Teucrium",
+            "rank": "GENUS"
+          },
+          {
+            "key": "3894628",
+            "name": "Teucrium parviflorum",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 3894628,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 408,
+    "familyKey": 2497,
+    "genusKey": 2926895,
+    "speciesKey": 3894628,
+    "acceptedTaxonKey": 3894628,
+    "scientificName": "Teucrium parviflorum Schreb.",
+    "scientificNameAuthorship": "Schreb.",
+    "acceptedScientificName": "Teucrium parviflorum Schreb.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Lamiales",
+    "family": "Lamiaceae",
+    "genus": "Teucrium",
+    "species": "Teucrium parviflorum",
+    "genericName": "Teucrium",
+    "specificEpithet": "parviflorum",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 34.0,
+    "decimalLongitude": 36.5,
+    "coordinateUncertaintyInMeters": 60000.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.8_1",
+        "name": "Yabrud"
+      }
+    },
+    "year": 1864,
+    "month": 1,
+    "day": 1,
+    "eventDate": "1864-01-01T00:00",
+    "startDayOfYear": 1,
+    "endDayOfYear": 1,
+    "issues": [
+      "COORDINATE_ROUNDED",
+      "GEODETIC_DATUM_ASSUMED_WGS84",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "INSTITUTION_MATCH_FUZZY",
+      "INSTITUTION_COLLECTION_MISMATCH"
+    ],
+    "modified": "2025-12-16T06:45:13.430+00:00",
+    "lastInterpreted": "2026-11-25T23:09:13.421+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "K000315860"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "references": "http://specimens.kew.org/Herbarium/K000315860",
+        "license": "http://creativecommons.org/licenses/by/4.0/",
+        "rightsHolder": "Royal Botanic Gardens, Kew",
+        "identifier": "https://d2jcv3kl45hlgi.cloudfront.net/807bbbcc491c00e435e0b28b09e83eef.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "fa252605-26f6-426c-9892-94d071c2c77f",
+    "isInCluster": false,
+    "recordedBy": "Lowne, B.T.",
+    "identifiedBy": "Young, M.",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "recordNumber": "s.n.",
+    "identifier": "K000315860",
+    "catalogNumber": "K000315860",
+    "locationRemarks": "Anti Lebanon Range",
+    "http://unknown.org/crawl_attempt": "549",
+    "institutionCode": "K",
+    "georeferenceProtocol": "Gazetteer",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "Herbarium",
+    "gbifID": "912273667",
+    "occurrenceID": "http://specimens.kew.org/herbarium/K000315860",
+    "higherClassification": "Lamiaceae"
+  }
+}

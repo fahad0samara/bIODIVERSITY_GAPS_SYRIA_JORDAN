@@ -1,0 +1,26 @@
+{
+  "135c_records": 6,
+  "135c_taxonomic_label": "Monomorium Mayr, 1855 (genus level only in GBIF record)",
+  "235b_record": "MCZ Ent 543980; Tetramorium caespitum; direct image label reads Bahr Ataibe; 235-b",
+  "235c_publication": "Hoberlandt 1983; Patapius spinosus; 18 males + 27 females; 7-10 Apr 1953; K. Christiansen",
+  "catalogue_number_decisions": {
+    "135-c": "Preserve as verbatim occurrence locality suffix for MCZ Ent 843621-843626; not independently label-verified.",
+    "235-b": "Directly visible on MCZ Ent 543980 image; specimen taxon Tetramorium caespitum.",
+    "235-c": "Published Hoberlandt 1983 locality number for Patapius spinosus; separate taxon/source context."
+  },
+  "identity_resolution": "NOT_RESOLVED_FOR_135C",
+  "crosswalk_decision": "NO_EQUIVALENCE_ESTABLISHED; keep three number strings as separate evidence entities",
+  "reasoning": [
+    "235-b and 235-c differ by suffix and belong to different evidence objects.",
+    "The 1983 235-c literature series is Patapius spinosus (Hemiptera), not Tetramorium or Monomorium (Hymenoptera).",
+    "MCZ 543980 direct label only supports 235-b for that ant specimen.",
+    "Six 135-c records are Monomorium genus-level GBIF occurrence records; no source label image was exposed in prior API checks.",
+    "A shared collector name (K. Christiansen) and locality (Bahr Ataibe) cannot by themselves identify specimens or establish that number sequences are continuous."
+  ],
+  "no_changes": {
+    "coordinates": 0,
+    "candidate_reassignments": 0,
+    "priority_changes": 0,
+    "field_approvals": 0
+  }
+}

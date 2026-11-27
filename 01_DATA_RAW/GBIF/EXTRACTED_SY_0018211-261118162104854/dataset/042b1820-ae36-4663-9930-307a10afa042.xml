@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="042b1820-ae36-4663-9930-307a10afa042"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <alternateIdentifier>10.15468/nf4b3u</alternateIdentifier>
+        <alternateIdentifier>042b1820-ae36-4663-9930-307a10afa042</alternateIdentifier>
+        <alternateIdentifier>https://plantbank.gbif.cz/resource?r=herbarium_pra</alternateIdentifier>
+        <alternateIdentifier>38f351ef-1758-4f06-a081-7af2e9d897c3</alternateIdentifier>
+        <shortName>PRA</shortName>
+        <title>PRA herbarium dataset</title>
+        <creator>
+            <individualName>
+                <givenName>Jan</givenName>
+                <surName>Vondrák</surName>
+            </individualName>
+            <organizationName>Institute of Botany, Czech Academy of Sciences (IBOT-CAS)</organizationName>
+            <address>
+                <city>Průhonice</city>
+                <postalCode>25243</postalCode>
+                <country>CZECH_REPUBLIC</country>
+            </address>
+        </creator>
+        <pubDate>
+                2026-11-24
+        </pubDate>
+        <language>CZECH</language>
+        <abstract>
+            PRA - herbarium database
+        </abstract>
+        <keywordSet>
+            <keyword>Occurrence</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Specimen</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>This work is licensed under a <ulink url="http://creativecommons.org/licenses/by/4.0/legalcode"><citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle></ulink>.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Attribution 4.0 International</licenseName>
+            <url>https://spdx.org/licenses/CC-BY-4.0.html</url>
+            <identifier>CC-BY-4.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="download">https://plantbank.gbif.cz/archive.do?r=herbarium_pra</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>PRA herbarium specimen data</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>-180</westBoundingCoordinate>
+                    <eastBoundingCoordinate>180</eastBoundingCoordinate>
+                    <northBoundingCoordinate>90</northBoundingCoordinate>
+                    <southBoundingCoordinate>-90</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>continually</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Jan</givenName>
+                <surName>Vondrák</surName>
+            </individualName>
+            <organizationName>Institute of Botany, Czech Academy of Sciences (IBOT-CAS)</organizationName>
+            <address>
+                <city>Průhonice</city>
+                <postalCode>25243</postalCode>
+                <country>CZECH_REPUBLIC</country>
+            </address>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-11-26T05:44:00Z</dateStamp>
+                <citation>Vondrák J (2026). PRA herbarium dataset. Version 1.20. Institute of Botany of the Czech Academy of Sciences. Occurrence dataset https://doi.org/10.15468/nf4b3u accessed via GBIF.org on 2026-11-26.</citation>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

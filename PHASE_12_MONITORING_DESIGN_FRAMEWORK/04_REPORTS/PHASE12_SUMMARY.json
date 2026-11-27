@@ -1,0 +1,130 @@
+{
+  "status": "PASS_WITH_QUALIFICATIONS",
+  "cells": 2289,
+  "records": 78047,
+  "dimensions": {
+    "environmental_representation": {
+      "field": "environmental_gap_flag_pct",
+      "interpretation": "Binary no-record cell flag; not species absence.",
+      "valid_cells": 2289,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 100.0
+    },
+    "source_concentration": {
+      "field": "source_dominance_pct",
+      "interpretation": "Largest dataset share.",
+      "valid_cells": 1237,
+      "median": 57.142857142857146,
+      "min": 15.730337078651685,
+      "max": 100.0
+    },
+    "temporal_metadata": {
+      "field": "temporal_year_missing_pct",
+      "interpretation": "Missing event-year share.",
+      "valid_cells": 1237,
+      "median": 20.0,
+      "min": 0.0,
+      "max": 100.0
+    },
+    "coordinate_metadata": {
+      "field": "coordinate_uncertainty_missing_pct",
+      "interpretation": "Missing reported uncertainty; unknown precision.",
+      "valid_cells": 1237,
+      "median": 100.0,
+      "min": 0.0,
+      "max": 100.0
+    },
+    "taxonomic_documentation": {
+      "field": "taxonomic_documented_species_count",
+      "interpretation": "Unique documented species keys; not true richness.",
+      "valid_cells": 2289,
+      "median": 1.0,
+      "min": 0.0,
+      "max": 771.0
+    },
+    "accessibility_context": {
+      "field": "access_road_density_km_per_100km2",
+      "interpretation": "Road density as logistics context only.",
+      "valid_cells": 2289,
+      "median": 38.11108742697188,
+      "min": 0.0,
+      "max": 2038.750111488025
+    }
+  },
+  "scenarios": [
+    {
+      "scenario": "equal_weight_exploratory",
+      "weights": {
+        "environmental_gap": 1,
+        "source_concentration": 1,
+        "temporal_metadata_gap": 1,
+        "coordinate_metadata_gap": 1,
+        "accessibility_constraint": 1
+      },
+      "n_cells": 2289,
+      "top_decile_cells": 229,
+      "warning": "Exploratory sensitivity diagnostic only; not a validated field priority list."
+    },
+    {
+      "scenario": "environment_gap_emphasis",
+      "weights": {
+        "environmental_gap": 3,
+        "source_concentration": 1,
+        "temporal_metadata_gap": 1,
+        "coordinate_metadata_gap": 1,
+        "accessibility_constraint": 1
+      },
+      "n_cells": 2289,
+      "top_decile_cells": 229,
+      "warning": "Exploratory sensitivity diagnostic only; not a validated field priority list."
+    },
+    {
+      "scenario": "metadata_gap_emphasis",
+      "weights": {
+        "environmental_gap": 1,
+        "source_concentration": 1,
+        "temporal_metadata_gap": 2,
+        "coordinate_metadata_gap": 2,
+        "accessibility_constraint": 1
+      },
+      "n_cells": 2289,
+      "top_decile_cells": 229,
+      "warning": "Exploratory sensitivity diagnostic only; not a validated field priority list."
+    }
+  ],
+  "scenario_rank_spearman": {
+    "equal_weight_exploratory_exploratory_rank": {
+      "equal_weight_exploratory_exploratory_rank": 1.0,
+      "environment_gap_emphasis_exploratory_rank": 0.9815,
+      "metadata_gap_emphasis_exploratory_rank": 0.9731
+    },
+    "environment_gap_emphasis_exploratory_rank": {
+      "equal_weight_exploratory_exploratory_rank": 0.9815,
+      "environment_gap_emphasis_exploratory_rank": 1.0,
+      "metadata_gap_emphasis_exploratory_rank": 0.9499
+    },
+    "metadata_gap_emphasis_exploratory_rank": {
+      "equal_weight_exploratory_exploratory_rank": 0.9731,
+      "environment_gap_emphasis_exploratory_rank": 0.9499,
+      "metadata_gap_emphasis_exploratory_rank": 1.0
+    }
+  },
+  "maps": [
+    "MAP01_ENVIRONMENTAL_NO_RECORD_CELLS.png",
+    "MAP02_SOURCE_DOMINANCE.png",
+    "MAP03_EVENT_YEAR_MISSINGNESS.png",
+    "MAP04_COORDINATE_UNCERTAINTY_MISSINGNESS.png",
+    "MAP05_ROAD_ACCESSIBILITY_CONTEXT.png",
+    "MAP06_DOCUMENTED_TAXONOMIC_BREADTH.png"
+  ],
+  "limitations": [
+    "Syria-only 78,047-record analytical subset, not the complete live GBIF total.",
+    "No-record cells do not establish species absence or inadequate survey effort. Metadata percentages for zero-record cells are retained as missing (NA), not set to zero.",
+    "Missing coordinate uncertainty means unknown, not inaccurate.",
+    "Road density is not access permission, safety, cost or ecological value.",
+    "Species keys measure documented breadth, not true richness.",
+    "Scenario ranks are unvalidated sensitivity diagnostics, not final field priorities.",
+    "Jordan bulk acquisition remains pending."
+  ]
+}

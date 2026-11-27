@@ -1,0 +1,486 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='"135-c" Syria' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 1 - 10 of 25106</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=%22135-c%22%20Syria&page=2'>2</a></li>
+      <li><a href='/fts/search?query=%22135-c%22%20Syria&page=3'>3</a></li>
+      <li><a href='/fts/search?query=%22135-c%22%20Syria&page=4'>4</a></li>
+      <li><a href='/fts/search?query=%22135-c%22%20Syria&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=%22135-c%22%20Syria&page=2511'>2511</a></li>
+      <li class='next'><a href='/fts/search?query=%22135-c%22%20Syria&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 1 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:30362087?n=134' target='_blank'>INDEX. page 118. 134</a></h3>
+        <!-- Score 6.404504776000977 -->
+        <div class='result_context' style='clear:both'>., v 
+Tattooing, among Fedaan, 8; among 
+gypsies, 9, 10; among Sbaa, 6, 7 
+Tehran, Darel-Funnu College found 
+by Nasir ed-Din Shah in, 33 
+Tell Aajaja (<b>Syria</b>), artificial mound 
+at, 8 
+Tell Abid (<b>Syria</b>), 9 
+Tell Abu Hatah (Iraq), graffiti photographed 
+at, 17; ruins visited on, 
+17; sherds collected at, 17 
+Tell Abu Jerade (<b>Syria</b>), artificial 
+mound at, 8 
+Tell Ahmar (<b>Syria</b>), artificial mound 
+at, 8 
+Tell Atchach (<b>Syria</b>), 8 
+Tell Bargouthiat (Iraq), 16 
+Tell Bedeiri (<b>Syria</b>), artificial mound 
+at, 8 
+Tell Berga (<b>Syria</b>), 8 
+Tell Brak (<b>Syria</b>), archaeological site 
+at, 8 
+Tell el-Aassafir (<b>Syria</b>), 8 
+Tell el-Dhabah (<b>Syria</b>), artificial 
+mound at, 8 
+Tell el-Hibr (Saudi Arabia), 12, 62; 
+excellent flint from, 63 
+Tell el-Morhaur (<b>Syria</b>), 9 
+Tell el-Mudawir (Iraq), sherds collected 
+on, 18 
+Tell el-Uhaimir (Iraq), ancient city 
+of Kish near, 16 
+Tell el-Wusta (<b>Syria</b>), pottery and 
+flint flakes found at, 6 
+Tell es-Shiha (<b>Syria</b>), 9 
+Tell es-Sus (Iraq), pottery collected 
+on, 14 
+Tell Frati (<b>Syria</b>), artificial mound 
+near, 8 
+Tell Halaf (<b>Syria</b>), ancient site at, 9 
+Tell Hariri (<b>Syria</b>), 10 
+Tell Hunta (<b>Syria</b>), archaeological site 
+at, 8 
+Tell Hussein (<b>Syria</b>), 8 
+Tell Mabtuh (<b>Syria</b>), 9 
+Tell Machaya (<b>Syria</b>), artificial mound 
+at, 8 
+Tell Magass (<b>Syria</b>), 8 
+Tell Marmar (<b>Syria</b>), Stone Age site 
+on, 10 
+Tell Mattarah (Iraq), pottery collected 
+on, 14 
+Tell Medkuk (<b>Syria</b>), 10 
+Tell Mejdal (<b>Syria</b>), archteological 
+site of, 9 
+Tell Ruhaimir (Iraq), sherds collected 
+on, 18 
+Tell Sallum Nida (<b>Syria</b>), artificial 
+mound at, 8 
+Tell Tabane (<b>Syria</b>), artificial mound 
+at, 8 
+Tell Tamr (<b>Syria</b>), Assyrian village 
+of, 8 
+Tell Tninir (<b>Syria</b>), artificial mound 
+at, 8 
+Tellul Alaiyan (Saudi Arabia), 61 
+Tellul el-Thlaa (Iraq), sherds collected 
+on, 18 
+Tell Umtariyeh (<b>Syria</b>), artificial 
+mound at, 8 
+Tell Wakafa (<b>Syria</b>), 8 
+Thaqa (Trucial Oman Coast), 56 
+Thench see Dhank 
+Thesiger, Wilfred, 47, 53, 58 
+Thomas, Bertram, 47, 53 
+Thomas, Mrs. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 2 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:2766296?n=1375' target='_blank'>3. Bd. ZWÖLFTER ABSCHNITT.  ÜBERBLICK ÜBER DIE GESCHICHTE DER  PROVINZ ARABIA. page 257. 1375</a></h3>
+        <!-- Score 6.3252272605896 -->
+        <div class='result_context' style='clear:both'>Hierocles. Conc. Constant. Georg. Cypr. 
+£' ■ ■ ' „ . — . . ..... 
+| <b>SYRIA</b> <b>SYRIA</b> COELE. <b>SYRIA</b>. <b>SYRIA</b> COELE. <b>SYRIA</b>. <b>SYRIA</b> PRIMA. <b>SYRIA</b> PRIMA. <b>SYRIA</b> I. <b>SYRIA</b> PRIMA. <b>SYRIA</b> I. 
+Da 
+j- PIERIA 
+g Sdefotst«. Seleucia Seleucia Seleucia Seleucia 2ei*4xiua ZeiefysM 
+Chalcidice 
+■£«&* Chalcis Chalcis Xäkue XaUis 
+Cyrrhestice q 
+• Be '? </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 3 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:KSG.LIBR:40549145?n=80' target='_blank'>197 DeYoung, “U.S. Toughens Stance.” There was a story in Ha’aretz (“NY Congressman Says Will Pus... 80</a></h3>
+        <!-- Score 6.227578163146973 -->
+        <div class='result_context' style='clear:both'>Petersburg Times, November 3, 2002; Salhani, “The <b>Syria</b> Accountability Act”; Stephen
+Zunes, “Bush Has Clear Run at <b>Syria</b>,” Asia Times Online, March 2, 2005.
+
+202 Two articles that appeared in the Forward after Baghdad fell describe the driving
+forces behind the new U.S. policy toward <b>Syria</b>. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 4 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:KSG.LIBR:40549145?n=79' target='_blank'>198 Syria had been in the Lobby’s gunsights well before 9/11. In fact, Syria, not Iraq, was the m... 79</a></h3>
+        <!-- Score 6.181751251220703 -->
+        <div class='result_context' style='clear:both'> 
+
+ 
+
+198 <b>Syria</b> had been in the Lobby’s gunsights well before 9/11. In fact, <b>Syria</b>, not Iraq, was
+the main target in the “Clean Break” study that Feith, Perle, and Wurmser wrote for
+Netanyahu in 1996. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 5 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:10261558?n=479' target='_blank'>LC shelflist. G7420 Middle East - G7521 Arabia. Map Collection, Harvard University.  479</a></h3>
+        <!-- Score 6.165981292724609 -->
+        <div class='result_context' style='clear:both'>﻿Geoprojects (Firm)
+
+Syrian Arab Sepublic* ••• clSSO*
+
+(Card 2)
+
+!• <b>Syria</b>—Maps« 2« Damascus (<b>Syria</b>)
+—Maps* 3« Tadmur (<b>Syria</b>)—Maps* 4«
+Aleppo (<b>Syria</b>)—Maps* I* Oxford
+University Press* II* Title: The
+Oxford map of <b>Syria</b>*
+
+^jr:
+
+21 NCV 94 CSSH	HWTlsl 81-692688</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 6 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.GEN:29995349?n=90' target='_blank'>VOL. 9, No. 4 (APRIL, 1921). CLASSIFIED LIST OF MEMBERS American Chamber of Commerce for the Levant. page VIII. 90</a></h3>
+        <!-- Score 6.13739538192749 -->
+        <div class='result_context' style='clear:both'>Aleppo, <b>Syria</b>. 
+Trebizond, Turkey. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 7 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:17501187?n=394' target='_blank'>Münchner koleopterologische Zeitschrift. Bd.2 (1904-1906).  394</a></h3>
+        <!-- Score 6.132657051086426 -->
+        <div class='result_context' style='clear:both'>Lagune (Dr. v. Woerz und 
+Mocz.). Verbreitungsgebiet: Eur. mer., <b>Syria</b>, Algeria. 
+
+7. Äpion (Äsjndajnon) radiohis Kirb. : 1 Ex. (cf). Val de Ropa (Mocz.). 
+Verbreitungsgebiet: Eur., Algeria, <b>Syria</b>, Azoren. 
+
+8. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 8 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:11928044?n=138' target='_blank'>Modern Egypt and Thebes : being a description of Egypt; including the information required for travellers in that county / by Sir Gardner Wilkinson, F.R.S., M.R.S.L., F.R.G.S., &amp;c. &amp;c., author of &#034;Manners and customs of the ancient Egyptians&#034; ; with woodcuts and a map. v.1. SECTION I. page 111. 138</a></h3>
+        <!-- Score 6.1186347007751465 -->
+        <div class='result_context' style='clear:both'>lonian Islands and Greece - 25 
+India, <b>Syria</b>, and Egypt - 27 
+England and Gibraltar - 29 
+lonian Island's andl „ 
+Greece - ) " Se P*- 9 
+England and Gibraltar - 12 
+England and Marseilles - 13 
+lonian Islands and Greece - 25 
+India, <b>Syria</b>, and Egypt - 27 
+England and Gibraltar Oct. 2 
+England and Gibraltar - 12 
+lonian Islands and Greece - 13 
+England and Marseilles - 13 
+lonian Islands and Greece - 25 
+India, <b>Syria</b>, and Egypt - 27 
+England, Lisbon, Cadiz, and") OI 
+Gibraltar . </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 9 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.GEN:29995336?n=94' target='_blank'>VOL. 8, No. 11 (NOVEMBER, 1920). CLASSIFIED LIST OF MEMBERS. page VIII. 94</a></h3>
+        <!-- Score 6.1057047843933105 -->
+        <div class='result_context' style='clear:both'>., Importer 
+Hindie, Elias, Importer - . 
+Hochstrasser & Co., Importers 
+Aleppo, <b>Syria</b>. 
+Salonika, Greece. 
+Aleppo, <b>Syria</b>. 
+Salonika, Greece. 
+A'intab, <b>Syria</b>. 
+New York. 
+Beirut, <b>Syria</b>. 
+Roustchouk, Bulgaria. 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 10 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HBS.Baker.GEN:29995341?n=98' target='_blank'>VOL. 9, No. 1 (JANUARY, 1921) . CLASSIFIED LIST OF MEMBERS American Chamber of Commerce for the Levant. page VIII. 98</a></h3>
+        <!-- Score 6.1057047843933105 -->
+        <div class='result_context' style='clear:both'>
+VIII 
+LEVANT TRADE REVIEW 
+Copper 
+Chammah, Sialiou Y., Imp.. 
+Juda & Salmona, Importers. 
+Aleppo, <b>Syria</b>. 
+Saloniki, Greece. 
+Aleppo, <b>Syria</b>. 
+Saloniki, Greece. 
+Ai'ntab, <b>Syria</b>. 
+Marcopoli, Joseph, Importers 
+Navaro, Isaac J., Importer . 
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li class='active'><a href='#'>1</a></li>
+      <li><a href='/fts/search?query=%22135-c%22%20Syria&page=2'>2</a></li>
+      <li><a href='/fts/search?query=%22135-c%22%20Syria&page=3'>3</a></li>
+      <li><a href='/fts/search?query=%22135-c%22%20Syria&page=4'>4</a></li>
+      <li><a href='/fts/search?query=%22135-c%22%20Syria&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=%22135-c%22%20Syria&page=2511'>2511</a></li>
+      <li class='next'><a href='/fts/search?query=%22135-c%22%20Syria&page=2'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>

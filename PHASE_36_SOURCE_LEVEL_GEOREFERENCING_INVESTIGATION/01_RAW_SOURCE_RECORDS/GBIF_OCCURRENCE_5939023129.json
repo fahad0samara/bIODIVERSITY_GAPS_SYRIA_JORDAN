@@ -1,0 +1,309 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/5939023129",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:49.009253+00:00",
+  "data": {
+    "key": 5939023129,
+    "datasetKey": "fb9863f4-68cf-4e90-bc4d-2b15bdebf889",
+    "publishingOrgKey": "9661d20d-86b6-4485-8948-f3c86b022fa7",
+    "installationKey": "f9638210-5569-4af5-87a9-8a43a6d68793",
+    "hostingOrganizationKey": "23e067c0-a255-11da-beae-b8a03c50a862",
+    "publishingCountry": "CH",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-26T10:55:36.303+00:00",
+    "lastParsed": "2026-11-26T11:03:13.386+00:00",
+    "crawlId": 63,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/MeasurementOrFact": [
+        {
+          "http://rs.tdwg.org/dwc/terms/occurrenceID": "ETHZ-ENT0318788"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "lifeStage": "Adult",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "8MK85",
+          "name": "Carabus hemprichii damascenus Lapouge, 1925",
+          "rank": "SUBSPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Lapouge, 1925",
+          "genericName": "Carabus",
+          "specificEpithet": "hemprichii",
+          "infraspecificEpithet": "damascenus",
+          "formattedName": "<i>Carabus</i> <i>hemprichii</i> <i>damascenus</i> Lapouge, 1925"
+        },
+        "acceptedUsage": {
+          "key": "8MK85",
+          "name": "Carabus hemprichii damascenus Lapouge, 1925",
+          "rank": "SUBSPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Lapouge, 1925",
+          "genericName": "Carabus",
+          "specificEpithet": "hemprichii",
+          "infraspecificEpithet": "damascenus",
+          "formattedName": "<i>Carabus</i> <i>hemprichii</i> <i>damascenus</i> Lapouge, 1925"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "C2L",
+            "name": "Coleoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "DDH7R",
+            "name": "Adephaga",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "8KTL7",
+            "name": "Carabidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "8KTNH",
+            "name": "Carabinae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "8KTT7",
+            "name": "Carabini",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "8LTMH",
+            "name": "Carabina",
+            "rank": "SUBTRIBE"
+          },
+          {
+            "key": "8KVGQ",
+            "name": "Carabus",
+            "rank": "GENUS"
+          },
+          {
+            "key": "8LTQV",
+            "name": "Lamprostus",
+            "rank": "SUBGENUS"
+          },
+          {
+            "key": "68YV2",
+            "name": "Carabus hemprichii",
+            "rank": "SPECIES"
+          },
+          {
+            "key": "8MK85",
+            "name": "Carabus hemprichii damascenus",
+            "rank": "SUBSPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "8828773",
+          "name": "Carabus hemprichii damascenus Lapouge, 1925",
+          "rank": "SUBSPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Lapouge, 1925",
+          "genericName": "Carabus",
+          "specificEpithet": "hemprichii",
+          "infraspecificEpithet": "damascenus",
+          "formattedName": "<i>Carabus</i> <i>hemprichii</i> <i>damascenus</i> Lapouge, 1925"
+        },
+        "acceptedUsage": {
+          "key": "8828773",
+          "name": "Carabus hemprichii damascenus Lapouge, 1925",
+          "rank": "SUBSPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "Lapouge, 1925",
+          "genericName": "Carabus",
+          "specificEpithet": "hemprichii",
+          "infraspecificEpithet": "damascenus",
+          "formattedName": "<i>Carabus</i> <i>hemprichii</i> <i>damascenus</i> Lapouge, 1925"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1470",
+            "name": "Coleoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "3792",
+            "name": "Carabidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "1036775",
+            "name": "Carabus",
+            "rank": "GENUS"
+          },
+          {
+            "key": "7620665",
+            "name": "Carabus hemprichii",
+            "rank": "SPECIES"
+          },
+          {
+            "key": "8828773",
+            "name": "Carabus hemprichii damascenus",
+            "rank": "SUBSPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 8828773,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 1470,
+    "familyKey": 3792,
+    "genusKey": 1036775,
+    "speciesKey": 7620665,
+    "acceptedTaxonKey": 8828773,
+    "scientificName": "Carabus hemprichii damascenus Lapouge, 1925",
+    "scientificNameAuthorship": "Lapouge, 1925",
+    "acceptedScientificName": "Carabus hemprichii damascenus Lapouge, 1925",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Coleoptera",
+    "family": "Carabidae",
+    "genus": "Carabus",
+    "species": "Carabus hemprichii",
+    "genericName": "Carabus",
+    "specificEpithet": "hemprichii",
+    "infraspecificEpithet": "damascenus",
+    "taxonRank": "SUBSPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "2024-01-01T00:00:00",
+    "decimalLatitude": 33.511024,
+    "decimalLongitude": 36.284786,
+    "coordinateUncertaintyInMeters": 7500.0,
+    "continent": "ASIA",
+    "stateProvince": "Damascus Governorate",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "year": 1936,
+    "month": 5,
+    "eventDate": "1936-05-03/1936-05-06",
+    "startDayOfYear": 124,
+    "endDayOfYear": 127,
+    "typeStatus": "NotAType",
+    "issues": [
+      "TAXON_ID_NOT_FOUND"
+    ],
+    "lastInterpreted": "2026-11-26T11:03:13.386+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "ETHZ-ENT0318788"
+      }
+    ],
+    "media": [
+      {
+        "type": "StillImage",
+        "format": "image/jpeg",
+        "identifier": "https://nahima.ethz.ch/api/v1/eas/download/1005702/413902eefe144e6252991a0eae410361a28df7b20a1c9cc924b26c376d26a599/original.jpg"
+      }
+    ],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "adee7883-8290-4050-b643-8e2816f92e9a",
+    "collectionKey": "489ba4bd-178f-4f72-8873-46e31ede8268",
+    "isInCluster": true,
+    "datasetID": "fb9863f4-68cf-4e90-bc4d-2b15bdebf889",
+    "recordedBy": "Vsetecka, Dr.",
+    "identifiedBy": "Tomas Lackner",
+    "preparations": "pinned",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "ETHZ-ENT0318788",
+    "institutionID": "adee7883-8290-4050-b643-8e2816f92e9a",
+    "verbatimEventDate": "3.-6.V.36",
+    "http://unknown.org/crawl_attempt": "63",
+    "locality": "Damaskus",
+    "associatedReferences": "https://www.nahima.ethz.ch/#/detail/8b3bc7cc-9a8f-489a-a945-5010f315b1cf",
+    "municipality": "Assad Addein Neighborhood",
+    "collectionCode": "ETHZ-ENT",
+    "verbatimLocality": "Syr. : Damas.",
+    "gbifID": "5939023129",
+    "occurrenceID": "ETHZ-ENT0318788",
+    "taxonID": "8828773",
+    "verbatimIdentification": "Carabus hemprichii damascenus Lapouge, 1925",
+    "catalogNumber": "ETHZ-ENT0318788",
+    "institutionCode": "ETHZ",
+    "collectionID": "489ba4bd-178f-4f72-8873-46e31ede8268"
+  }
+}

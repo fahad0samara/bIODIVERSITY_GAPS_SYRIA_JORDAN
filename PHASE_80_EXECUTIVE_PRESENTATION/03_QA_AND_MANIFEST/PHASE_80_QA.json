@@ -1,0 +1,91 @@
+{
+  "phase": "80",
+  "name": "Executive presentation",
+  "status": "PASS",
+  "pass": true,
+  "presentation": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_80_EXECUTIVE_PRESENTATION\\01_PRESENTATION\\SYRIA_JORDAN_BIODIVERSITY_EXECUTIVE_BRIEFING_AR.pptx",
+  "slides": 13,
+  "embedded_images": 11,
+  "pptx_zip_test": "PASS",
+  "pptx_bytes": 8322800,
+  "source_figures_verified": 11,
+  "source_checks": [
+    {
+      "figure": 1,
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\04_MAPS\\SYRIA_GBIF_10KM_HEX_RECORD_COVERAGE.png",
+      "sha256": "0c8234405864c34f391e8532f9c186becda46e6949644556c9b0c87bda88ff44",
+      "verified": true
+    },
+    {
+      "figure": 4,
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\04_MAPS\\SYRIA_GBIF_10KM_HEX_SOURCE_DOMINANCE.png",
+      "sha256": "95326c481fb3de3044b1343cf1f8fcf0b09ea6149f4c02a4c3165ca5693e70cb",
+      "verified": true
+    },
+    {
+      "figure": 24,
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_13_SYRIA_PILOT_FIELD_DESIGN\\03_MAPS\\SYRIA_PILOT_STRATIFIED_CANDIDATES.png",
+      "sha256": "e483c8deef98a9b400e68398a99d81bbc7c5a3707742795c5e38e5920e461dd9",
+      "verified": true
+    },
+    {
+      "figure": 30,
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_73_JORDAN_SPATIAL_VALIDATION_AND_GRID\\03_MAPS\\JORDAN_GBIF_10KM_HEX_RECORD_COVERAGE.png",
+      "sha256": "2f64cffc0000742e6ceba7d6d9dad92bf8663ce3bea88654ae4f3929c538d6a3",
+      "verified": true
+    },
+    {
+      "figure": 32,
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_76_JORDAN_ENVIRONMENTAL_REPRESENTATION\\04_MAPS\\JORDAN_DOMINANT_LANDCOVER.png",
+      "sha256": "386e891d194ab50e335edda1120460278f7ec1c6dc329a4a9691254ca98a413b",
+      "verified": true
+    },
+    {
+      "figure": 33,
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_76_JORDAN_ENVIRONMENTAL_REPRESENTATION\\04_MAPS\\JORDAN_MEAN_ELEVATION.png",
+      "sha256": "7d567578ab496ef4a2b3a1a81a69ccfebb06086b1fceadfaad729d4fc40b326e",
+      "verified": true
+    },
+    {
+      "figure": 34,
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_76_JORDAN_ENVIRONMENTAL_REPRESENTATION\\04_MAPS\\JORDAN_ENVIRONMENTAL_RECORD_COVERAGE.png",
+      "sha256": "3ebd0bc6642b2114627ece6b1fe4371888fcbbed797edf2a7808549e6938527b",
+      "verified": true
+    },
+    {
+      "figure": 35,
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_77_JORDAN_DESKTOP_MONITORING_CANDIDATE_DESIGN\\03_MAPS\\JORDAN_PILOT_STRATIFIED_CANDIDATES.png",
+      "sha256": "f48162a4ded8a4f53145908ab0b32d376c53525c09b79556641d8675cae96316",
+      "verified": true
+    },
+    {
+      "figure": 36,
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_75_SYRIA_JORDAN_COMPARATIVE_COVERAGE_SYNTHESIS\\03_REGIONAL_MAPS\\SYRIA_JORDAN_REGIONAL_GBIF_RECORD_COVERAGE.png",
+      "sha256": "68678a89fc674cd6744d575e7447ebdcffb1bc35468225e07ccef82f862a4960",
+      "verified": true
+    },
+    {
+      "figure": 37,
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_75_SYRIA_JORDAN_COMPARATIVE_COVERAGE_SYNTHESIS\\03_REGIONAL_MAPS\\SYRIA_JORDAN_REGIONAL_BINARY_OBSERVATION_FOOTPRINT.png",
+      "sha256": "7054ea2fe26fd2e46f6c12ceacf51568f3b550ddc21892bfe28ef0caf5623ecf",
+      "verified": true
+    },
+    {
+      "figure": 38,
+      "path": "C:\\Users\\fahad\\Documents\\BIODIVERSITY_GAPS_SYRIA_JORDAN\\PHASE_75_SYRIA_JORDAN_COMPARATIVE_COVERAGE_SYNTHESIS\\03_REGIONAL_MAPS\\SYRIA_JORDAN_CELL_COVERAGE_COMPARISON.png",
+      "sha256": "4038226d1eae834d3a8073c15dab6d828b7dc28ec7397069053f812496b50426",
+      "verified": true
+    }
+  ],
+  "source_phase78_untouched": true,
+  "source_phase79_untouched": true,
+  "language": "Arabic",
+  "format": "16:9 PowerPoint",
+  "scientific_guardrails": [
+    "record coverage is not true richness or abundance",
+    "no-record cells are not confirmed absences",
+    "candidate cells are not approved field sites",
+    "Jordan source is an API snapshot, not a registered GBIF download"
+  ],
+  "created_local": "2026-11-26T20:35:51"
+}

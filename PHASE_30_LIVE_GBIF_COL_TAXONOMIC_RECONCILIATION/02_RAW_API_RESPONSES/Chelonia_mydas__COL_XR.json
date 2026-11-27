@@ -1,0 +1,364 @@
+{
+  "name": "Chelonia mydas",
+  "checklist": "COL_XR",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Chelonia+mydas&checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:37:54.014024+00:00",
+  "response": {
+    "usage": {
+      "key": "TVGD",
+      "name": "Chelonia mydas (Linnaeus, 1758)",
+      "canonicalName": "Chelonia mydas",
+      "authorship": "(Linnaeus, 1758)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Chelonia",
+      "specificEpithet": "mydas",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Chelonia</i> <i>mydas</i> (Linnaeus, 1758)"
+    },
+    "classification": [
+      {
+        "key": "CS5HF",
+        "name": "Eukaryota",
+        "rank": "DOMAIN"
+      },
+      {
+        "key": "N",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "CH2",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "8V4V3",
+        "name": "Vertebrata",
+        "rank": "SUBPHYLUM"
+      },
+      {
+        "key": "8V4V5",
+        "name": "Gnathostomata",
+        "rank": "INFRAPHYLUM"
+      },
+      {
+        "key": "8VVWB",
+        "name": "Osteichthyes",
+        "rank": "PARVPHYLUM"
+      },
+      {
+        "key": "9CK8W",
+        "name": "Tetrapoda",
+        "rank": "MEGACLASS"
+      },
+      {
+        "key": "RP",
+        "name": "Reptilia",
+        "rank": "CLASS"
+      },
+      {
+        "key": "477",
+        "name": "Testudines",
+        "rank": "ORDER"
+      },
+      {
+        "key": "87BW5",
+        "name": "Cryptodira",
+        "rank": "SUBORDER"
+      },
+      {
+        "key": "87BWH",
+        "name": "Chelonioidea",
+        "rank": "SUPERFAMILY"
+      },
+      {
+        "key": "83J",
+        "name": "Cheloniidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "3MPC",
+        "name": "Chelonia",
+        "rank": "GENUS"
+      },
+      {
+        "key": "TVGD",
+        "name": "Chelonia mydas",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 97,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; nextMatch=0",
+      "timeTaken": 8,
+      "alternatives": [
+        {
+          "usage": {
+            "key": "8SJ3S",
+            "name": "Chelonia mydas (Wallin, 2001)",
+            "canonicalName": "Chelonia mydas",
+            "authorship": "(Wallin, 2001)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Chelonia",
+            "specificEpithet": "mydas",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Chelonia</i> <i>mydas</i> (Wallin, 2001)"
+          },
+          "acceptedUsage": {
+            "key": "45TDR",
+            "name": "Natator depressus (Garman, 1880)",
+            "canonicalName": "Natator depressus",
+            "authorship": "(Garman, 1880)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Natator",
+            "specificEpithet": "depressus",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Natator</i> <i>depressus</i> (Garman, 1880)"
+          },
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "9CK8W",
+              "name": "Tetrapoda",
+              "rank": "MEGACLASS"
+            },
+            {
+              "key": "RP",
+              "name": "Reptilia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "477",
+              "name": "Testudines",
+              "rank": "ORDER"
+            },
+            {
+              "key": "87BW5",
+              "name": "Cryptodira",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "87BWH",
+              "name": "Chelonioidea",
+              "rank": "SUPERFAMILY"
+            },
+            {
+              "key": "83J",
+              "name": "Cheloniidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "5XTG",
+              "name": "Natator",
+              "rank": "GENUS"
+            },
+            {
+              "key": "45TDR",
+              "name": "Natator depressus",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "EXACT",
+            "confidence": 97,
+            "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=0; score=114",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "environments": [
+            "MARINE"
+          ],
+          "synonym": true,
+          "left": 2425652,
+          "right": 2425653
+        },
+        {
+          "usage": {
+            "key": "87WF3",
+            "name": "Chelonia midas Bocage, 1866",
+            "canonicalName": "Chelonia midas",
+            "authorship": "Bocage, 1866",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Chelonia",
+            "specificEpithet": "midas",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Chelonia</i> <i>midas</i> Bocage, 1866"
+          },
+          "acceptedUsage": {
+            "key": "TVGD",
+            "name": "Chelonia mydas (Linnaeus, 1758)",
+            "canonicalName": "Chelonia mydas",
+            "authorship": "(Linnaeus, 1758)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Chelonia",
+            "specificEpithet": "mydas",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Chelonia</i> <i>mydas</i> (Linnaeus, 1758)"
+          },
+          "classification": [
+            {
+              "key": "CS5HF",
+              "name": "Eukaryota",
+              "rank": "DOMAIN"
+            },
+            {
+              "key": "N",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "CH2",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "8V4V3",
+              "name": "Vertebrata",
+              "rank": "SUBPHYLUM"
+            },
+            {
+              "key": "8V4V5",
+              "name": "Gnathostomata",
+              "rank": "INFRAPHYLUM"
+            },
+            {
+              "key": "8VVWB",
+              "name": "Osteichthyes",
+              "rank": "PARVPHYLUM"
+            },
+            {
+              "key": "9CK8W",
+              "name": "Tetrapoda",
+              "rank": "MEGACLASS"
+            },
+            {
+              "key": "RP",
+              "name": "Reptilia",
+              "rank": "CLASS"
+            },
+            {
+              "key": "477",
+              "name": "Testudines",
+              "rank": "ORDER"
+            },
+            {
+              "key": "87BW5",
+              "name": "Cryptodira",
+              "rank": "SUBORDER"
+            },
+            {
+              "key": "87BWH",
+              "name": "Chelonioidea",
+              "rank": "SUPERFAMILY"
+            },
+            {
+              "key": "83J",
+              "name": "Cheloniidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "3MPC",
+              "name": "Chelonia",
+              "rank": "GENUS"
+            },
+            {
+              "key": "TVGD",
+              "name": "Chelonia mydas",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "VARIANT",
+            "confidence": 94,
+            "note": "Similarity: name=100; authorship=0; classification=-2; rank=6; status=0; score=104",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "environments": [
+            "MARINE"
+          ],
+          "synonym": true,
+          "left": 2425626,
+          "right": 2425629
+        }
+      ],
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 9,
+        "nameParse": 1,
+        "luceneMatch": 8
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "LEAST_CONCERN",
+        "statusCode": "LC",
+        "sourceId": "4615"
+      }
+    ],
+    "environments": [
+      "MARINE"
+    ],
+    "synonym": false,
+    "left": 2425626,
+    "right": 2425629
+  }
+}

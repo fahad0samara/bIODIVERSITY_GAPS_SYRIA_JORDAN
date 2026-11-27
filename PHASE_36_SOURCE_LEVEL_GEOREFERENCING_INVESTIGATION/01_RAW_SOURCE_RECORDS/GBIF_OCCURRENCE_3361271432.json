@@ -1,0 +1,264 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/3361271432",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:31:21.644060+00:00",
+  "data": {
+    "key": 3361271432,
+    "datasetKey": "4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4",
+    "publishingOrgKey": "215fad6d-884d-4127-9635-fad209824cdf",
+    "networkKeys": [
+      "8e30b684-6a54-4aba-aa73-66201c2c736e"
+    ],
+    "installationKey": "19893c10-381e-4534-9bb8-6c37d03ad29e",
+    "hostingOrganizationKey": "3c5e4331-7f2f-4a8d-aa56-81ece7014fc8",
+    "publishingCountry": "AU",
+    "protocol": "DWC_ARCHIVE",
+    "lastCrawled": "2026-11-20T01:40:40.182+00:00",
+    "lastParsed": "2026-11-20T01:59:53.528+00:00",
+    "crawlId": 691,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "occurrenceStatus": "DETECTED",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "6443K",
+          "name": "Rochelia Rchb.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "Rchb.",
+          "formattedName": "<i>Rochelia</i> Rchb."
+        },
+        "acceptedUsage": {
+          "key": "6443K",
+          "name": "Rochelia Rchb.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "Rchb.",
+          "formattedName": "<i>Rochelia</i> Rchb."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "P",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CMQ8S",
+            "name": "Pteridobiotina",
+            "rank": "SUBKINGDOM"
+          },
+          {
+            "key": "TP",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "MG",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "TW",
+            "name": "Boraginales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "622G7",
+            "name": "Boraginaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "7NDYV",
+            "name": "Cynoglossoideae",
+            "rank": "SUBFAMILY"
+          },
+          {
+            "key": "KVQKS",
+            "name": "Rochelieae",
+            "rank": "TRIBE"
+          },
+          {
+            "key": "KV8QZ",
+            "name": "Eritrichiinae",
+            "rank": "SUBTRIBE"
+          },
+          {
+            "key": "6443K",
+            "name": "Rochelia",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "5428392",
+          "name": "Rochelia Rchb.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "Rchb.",
+          "formattedName": "<i>Rochelia</i> Rchb."
+        },
+        "acceptedUsage": {
+          "key": "5428392",
+          "name": "Rochelia Rchb.",
+          "rank": "GENUS",
+          "code": "BOTANICAL",
+          "authorship": "Rchb.",
+          "formattedName": "<i>Rochelia</i> Rchb."
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "6",
+            "name": "Plantae",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "7707728",
+            "name": "Tracheophyta",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "220",
+            "name": "Magnoliopsida",
+            "rank": "CLASS"
+          },
+          {
+            "key": "7226464",
+            "name": "Boraginales",
+            "rank": "ORDER"
+          },
+          {
+            "key": "2498",
+            "name": "Boraginaceae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "5428392",
+            "name": "Rochelia",
+            "rank": "GENUS"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": [
+          "TAXON_CONCEPT_ID_NOT_FOUND"
+        ]
+      }
+    },
+    "taxonKey": 5428392,
+    "kingdomKey": 6,
+    "phylumKey": 7707728,
+    "classKey": 220,
+    "orderKey": 7226464,
+    "familyKey": 2498,
+    "genusKey": 5428392,
+    "acceptedTaxonKey": 5428392,
+    "scientificName": "Rochelia Rchb.",
+    "scientificNameAuthorship": "Rchb.",
+    "acceptedScientificName": "Rochelia Rchb.",
+    "kingdom": "Plantae",
+    "phylum": "Tracheophyta",
+    "order": "Boraginales",
+    "family": "Boraginaceae",
+    "genus": "Rochelia",
+    "taxonRank": "GENUS",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "dateIdentified": "2021-06-18T00:00:00",
+    "decimalLatitude": 33.5,
+    "decimalLongitude": 36.25,
+    "coordinatePrecision": 0.0166666667,
+    "coordinateUncertaintyInMeters": 10000.0,
+    "continent": "ASIA",
+    "stateProvince": "Dimashq",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "year": 1856,
+    "month": 4,
+    "day": 3,
+    "eventDate": "1856-04-03",
+    "startDayOfYear": 94,
+    "endDayOfYear": 94,
+    "issues": [
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "TAXON_CONCEPT_ID_NOT_FOUND"
+    ],
+    "modified": "2021-06-18T12:03:44.000+00:00",
+    "lastInterpreted": "2026-11-20T01:59:53.528+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "6d2e2834-697a-4b1c-9972-da27448f5123"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "collectionKey": "7777d910-553a-45ac-b0e5-635261c1e992",
+    "isInCluster": false,
+    "recordedBy": "Gaillardot, C.",
+    "identifiedBy": "Macheda, D.R.",
+    "preparations": "Sheet",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Magnoliopsida",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "OCEANIA",
+    "rightsHolder": "Royal Botanic Gardens Board",
+    "eventID": "f5bbff9d-db89-4211-8214-045068d9657e",
+    "institutionID": "https://scientific-collections.gbif.org/institution/70fbf720-63a3-4e3c-b844-ee96091880e0",
+    "gbifID": "3361271432",
+    "type": "PhysicalObject",
+    "catalogNumber": "MEL 2504394A",
+    "institutionCode": "MEL",
+    "taxonConceptID": "https://id.biodiversity.org.au/name/apni/61399",
+    "reproductiveCondition": "flowers",
+    "identifier": "6d2e2834-697a-4b1c-9972-da27448f5123",
+    "recordNumber": "2068",
+    "nomenclaturalCode": "ICN",
+    "http://unknown.org/crawl_attempt": "691",
+    "http://unknown.org/taxonRankID": "6000",
+    "georeferenceProtocol": "GeoNames",
+    "verbatimSRS": "epsg:4326",
+    "locality": "Route de Damas à Mezzè [=Damascus and Al Mazzah]. Calas [?] en face du Boustan el Doneidar.",
+    "verbatimCoordinateSystem": "degrees decimal minutes",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "verbatimLocality": "Route de Damas à Mezzè [=Damascus and Al Mazzah]. Calas [?] en face du Boustan el Doneidar.",
+    "collectionCode": "MEL",
+    "occurrenceID": "6d2e2834-697a-4b1c-9972-da27448f5123",
+    "locationID": "e1729858-22c3-442b-8f91-17bcac4959e7",
+    "higherClassification": "Eukarya | Plantae | Viridaeplantae | Streptophyta | Embryophyta | Tracheophyta | Spermatophytina | Angiospermae | Magnoliopsida | Boraginales | Boraginaceae | Rochelia",
+    "collectionID": "https://scientific-collections.gbif.org/collection/7777d910-553a-45ac-b0e5-635261c1e992",
+    "identificationID": "03acb55b-3128-4f0a-9eda-a27337af5db6"
+  }
+}

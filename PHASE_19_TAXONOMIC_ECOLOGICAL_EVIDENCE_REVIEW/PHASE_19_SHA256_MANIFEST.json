@@ -1,0 +1,83 @@
+{
+  "phase": 19,
+  "algorithm": "SHA-256",
+  "manifest_self_excluded": true,
+  "file_count": 15,
+  "files": [
+    {
+      "path": "00_CONTROL/finalize_phase19.py",
+      "bytes": 6042,
+      "sha256": "55eca34362bad8a3986c6a918ac62b84aefbb573f0aabe8c3d9c943aca99e6ba"
+    },
+    {
+      "path": "00_CONTROL/patch_report.py",
+      "bytes": 293,
+      "sha256": "4634e7ba635700105eb895f15babdc814d0e9a16b67f7126ef7d76c9819b2507"
+    },
+    {
+      "path": "00_CONTROL/PHASE19_FINAL_QA.json",
+      "bytes": 513,
+      "sha256": "464d14167fb7f5437daecd05396cfd732e971c579b9910537fcaac7ee0860dae"
+    },
+    {
+      "path": "00_CONTROL/run_phase19.py",
+      "bytes": 8195,
+      "sha256": "186a2118e2e22339e919e6f343becc29e9d230e356b8b281fea079e62ecdb1bc"
+    },
+    {
+      "path": "01_TAXONOMIC_PROFILE/GBIF_IUCN_CATEGORY_FIELD_COUNTS.csv",
+      "bytes": 270,
+      "sha256": "2992d734c4491da3690d2210c66e28cfdfe9e315c5a0783b234cb4938233b5a0"
+    },
+    {
+      "path": "01_TAXONOMIC_PROFILE/RECORDS_BY_BASIS_OF_RECORD.csv",
+      "bytes": 215,
+      "sha256": "b0ae08edf995e9cd874ee4fdcd65c869af5c82fdea89634e485f2fc4a93d945e"
+    },
+    {
+      "path": "01_TAXONOMIC_PROFILE/RECORDS_BY_DATASET.csv",
+      "bytes": 11148,
+      "sha256": "ac76b72d82373b80ec6bb59f8af7ef1a7d0994037f3718e6f34fffa3e246b7a8"
+    },
+    {
+      "path": "01_TAXONOMIC_PROFILE/RECORDS_BY_FAMILY.csv",
+      "bytes": 12303,
+      "sha256": "7936d04c1d976cd0b64662ac8ee4a59f386e86a6f6e70579665ec7beae905e54"
+    },
+    {
+      "path": "01_TAXONOMIC_PROFILE/RECORDS_BY_KINGDOM.csv",
+      "bytes": 140,
+      "sha256": "3290e4be160b1ea1af46e2a2582000cfc4163a35965390ef38fcce97d43f9a04"
+    },
+    {
+      "path": "01_TAXONOMIC_PROFILE/RECORDS_BY_TAXON_RANK.csv",
+      "bytes": 166,
+      "sha256": "9a415d478758881b0ca2ca2f78c778081d805a2f77055508ee65d6bc2589f5a1"
+    },
+    {
+      "path": "01_TAXONOMIC_PROFILE/UNIQUE_SPECIES_LEVEL_TAXA.csv",
+      "bytes": 1008512,
+      "sha256": "5989dfc9aa828120784c4791969e6e06a23703f6857df87eefee7df8944aad84"
+    },
+    {
+      "path": "02_TAXONOMIC_ISSUES/TAXONOMIC_STATUS_AND_ISSUE_COUNTS.csv",
+      "bytes": 1093,
+      "sha256": "f3ec63a032f65675728cad9839c8dc9055048e1ffad446a9188e2aee65e74072"
+    },
+    {
+      "path": "03_CANDIDATE_TAXON_LINKAGE/PHASE19_CANDIDATE_TAXONOMIC_CONTEXT.csv",
+      "bytes": 6367,
+      "sha256": "fbe77b0b18e5d461eaca0e36ec103104c022c327d83a59ece40933c10bded724"
+    },
+    {
+      "path": "04_REPORTS/PHASE19_SUMMARY.json",
+      "bytes": 1524,
+      "sha256": "f6e1c8b17419f88f0828fa487f7942ae31fa1afd70df0c37a92d6f685d8c4669"
+    },
+    {
+      "path": "04_REPORTS/PHASE_19_REPORT.md",
+      "bytes": 2187,
+      "sha256": "64554dea9225efe531809c89f15ed86ef99ddfd47e0a05cc11236bb58e7a4d8c"
+    }
+  ]
+}

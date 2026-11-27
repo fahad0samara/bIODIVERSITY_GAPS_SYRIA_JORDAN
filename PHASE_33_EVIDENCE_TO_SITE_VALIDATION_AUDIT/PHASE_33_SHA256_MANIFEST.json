@@ -1,0 +1,63 @@
+{
+  "phase": 33,
+  "algorithm": "SHA-256",
+  "manifest_self_excluded": true,
+  "file_count": 11,
+  "files": [
+    {
+      "path": "00_CONTROL/inspect_inputs.py",
+      "bytes": 1164,
+      "sha256": "33610477a6f4168bf6c72f046eb7ca6275077e320b48175dd7eecfdf41f09c48"
+    },
+    {
+      "path": "00_CONTROL/run_phase33.py",
+      "bytes": 15613,
+      "sha256": "bdee1c559af78e6f6f5a4f5e5557c85dbc911a4863c6da2741104d3bf76c445f"
+    },
+    {
+      "path": "00_CONTROL/verify_phase33.py",
+      "bytes": 3469,
+      "sha256": "1035685adc5ee53498582aea31fffab160be3bf6f57cb4d26c5ba4ec6bbf46ef"
+    },
+    {
+      "path": "01_SITE_EVIDENCE_AUDIT/PHASE33_57_SITE_EVIDENCE_LEDGER.csv",
+      "bytes": 19258,
+      "sha256": "70ad8ad9b3e2ab3fa883359d4025e2379f10107c0118614e437a443898c6caf3"
+    },
+    {
+      "path": "02_SOURCE_CLAIM_AUDIT/PHASE33_SOURCE_CLAIM_TO_SITE_LINK_AUDIT.csv",
+      "bytes": 20255,
+      "sha256": "ff500072a6eec9e07a827fc2f867adcbf96f2c31ba5cb5f885cbd522872505b2"
+    },
+    {
+      "path": "03_GBIF_RECORD_QUALITY/PHASE33_GBIF_OCCURRENCE_QUALITY_FLAGS.csv",
+      "bytes": 2607066,
+      "sha256": "f5759bbb2896d5b00a9ce62d9013f5ae86c0170f7479934401b3b76b68e79837"
+    },
+    {
+      "path": "03_GBIF_RECORD_QUALITY/PHASE33_GLOBAL_GBIF_QUALITY_SUMMARY.json",
+      "bytes": 770,
+      "sha256": "36f64f334342fc68639472d813a83192ac0f16ccdb6fd42250b856a8e08b60a0"
+    },
+    {
+      "path": "04_REPORTS/PHASE33_FINAL_QA.json",
+      "bytes": 920,
+      "sha256": "255bf28d58f44fcada3cd5f98dc4a728cf99c5ddaeb5b1a325dc3981daaa6ef8"
+    },
+    {
+      "path": "04_REPORTS/PHASE33_SUMMARY.json",
+      "bytes": 1381,
+      "sha256": "9be242fcd45a65b9e119ac8559ffcd875a616e3726bd4d8137bb32b0313566d2"
+    },
+    {
+      "path": "04_REPORTS/PHASE33_UPSTREAM_MANIFEST_AUDIT.json",
+      "bytes": 990,
+      "sha256": "bb76e6dc5d17a9494fd21e76c8692ddc5adf416bf595d18607b0010c38066fb8"
+    },
+    {
+      "path": "04_REPORTS/PHASE_33_REPORT.md",
+      "bytes": 2328,
+      "sha256": "80599843306641389eced7958772bf859bc7e01cdc05f60cbafe72a25ac5b5c1"
+    }
+  ]
+}

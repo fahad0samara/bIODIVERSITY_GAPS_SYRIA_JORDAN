@@ -1,0 +1,34 @@
+{
+  "phase": 38,
+  "status": "PASS_WITH_SCOPE_LIMITATIONS",
+  "upstream_manifests": 9,
+  "upstream_files_declared": 727,
+  "upstream_hash_failures": 0,
+  "source_record_counts": {
+    "NTNU_INVERTEBRATES": 99,
+    "NTNU_BIRD": 1,
+    "RBINS": 17,
+    "HARVARD_MCZ_GBIF_METADATA_ONLY": 27
+  },
+  "ntnu_invertebrate_archive_rows": 99,
+  "ntnu_invertebrate_candidate_distribution": {
+    "SY-P13-013": 89,
+    "SY-P13-022": 10
+  },
+  "ntnu_bird_rows": 1,
+  "rbins_backend_rows": 17,
+  "rbins_no_publisher_coordinates": 17,
+  "harvard_mcz_gbif_metadata_rows": 27,
+  "harvard_phase37_http403_urls": 17,
+  "harvard_bahr_ataibe_rows": 17,
+  "harvard_damascus_locality_rows": 7,
+  "candidate_sites_reviewed": 57,
+  "sites_with_any_focal_legacy_link": 2,
+  "publisher_verified_precise_site_locality_links": 0,
+  "unreturned_ids_preserved": 4,
+  "coordinate_corrections": 0,
+  "candidate_reassignments": 0,
+  "priority_changes": 0,
+  "field_approvals": 0,
+  "interpretation": "Legacy Phase20 intersections remain raw technical links. NTNU source uncertainty is 100km; RBINS museum payloads have no coordinates; Harvard records remain GBIF metadata only after direct page 403; Bahr Ataibe is contextual literature evidence only."
+}

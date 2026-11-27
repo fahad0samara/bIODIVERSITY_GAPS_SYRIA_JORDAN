@@ -1,0 +1,279 @@
+{
+  "url": "https://mczbase.mcz.harvard.edu/MediaSearch.cfm",
+  "status": 200,
+  "final_url": "https://mczbase.mcz.harvard.edu/MediaSearch.cfm",
+  "content_type": "text/html;charset=UTF-8",
+  "bytes": 23322,
+  "forms": [
+    {
+      "action": "/login.cfm",
+      "method": "post",
+      "id": null,
+      "inputs": [
+        {
+          "tag": "input",
+          "name": "action",
+          "type": "hidden",
+          "value": "signIn",
+          "id": null
+        },
+        {
+          "tag": "input",
+          "name": "mode",
+          "type": "hidden",
+          "value": "",
+          "id": null
+        },
+        {
+          "tag": "input",
+          "name": "gotopage",
+          "type": "hidden",
+          "value": "/MediaSearch.cfm",
+          "id": null
+        },
+        {
+          "tag": "input",
+          "name": "username",
+          "type": "text",
+          "value": null,
+          "id": null
+        },
+        {
+          "tag": "input",
+          "name": "password",
+          "type": "password",
+          "value": null,
+          "id": null
+        },
+        {
+          "tag": "input",
+          "name": null,
+          "type": "submit",
+          "value": "Log In",
+          "id": null
+        },
+        {
+          "tag": "input",
+          "name": null,
+          "type": "button",
+          "value": "Create Account",
+          "id": null
+        }
+      ]
+    },
+    {
+      "action": "",
+      "method": "post",
+      "id": null,
+      "inputs": [
+        {
+          "tag": "input",
+          "name": "action",
+          "type": "hidden",
+          "value": "search",
+          "id": null
+        },
+        {
+          "tag": "input",
+          "name": "srchType",
+          "type": "hidden",
+          "value": "key",
+          "id": null
+        },
+        {
+          "tag": "input",
+          "name": "keyword",
+          "type": "text",
+          "value": null,
+          "id": "keyword"
+        },
+        {
+          "tag": "input",
+          "name": "kwType",
+          "type": "radio",
+          "value": "any",
+          "id": null
+        },
+        {
+          "tag": "input",
+          "name": "kwType",
+          "type": "radio",
+          "value": "all",
+          "id": null
+        },
+        {
+          "tag": "input",
+          "name": "kwType",
+          "type": "radio",
+          "value": "phrase",
+          "id": null
+        },
+        {
+          "tag": "input",
+          "name": "media_uri",
+          "type": "text",
+          "value": null,
+          "id": "media_uri"
+        },
+        {
+          "tag": "input",
+          "name": "tag",
+          "type": "checkbox",
+          "value": "1",
+          "id": "tag"
+        },
+        {
+          "tag": "select",
+          "name": "mime_type",
+          "type": null,
+          "value": null,
+          "id": "mime_type"
+        },
+        {
+          "tag": "select",
+          "name": "media_type",
+          "type": null,
+          "value": null,
+          "id": "media_type"
+        },
+        {
+          "tag": "input",
+          "name": null,
+          "type": "submit",
+          "value": "Search",
+          "id": null
+        },
+        {
+          "tag": "input",
+          "name": null,
+          "type": "reset",
+          "value": "Reset Form",
+          "id": null
+        }
+      ]
+    },
+    {
+      "action": "",
+      "method": "post",
+      "id": null,
+      "inputs": [
+        {
+          "tag": "input",
+          "name": "action",
+          "type": "hidden",
+          "value": "search",
+          "id": null
+        },
+        {
+          "tag": "input",
+          "name": "srchType",
+          "type": "hidden",
+          "value": "full",
+          "id": null
+        },
+        {
+          "tag": "input",
+          "name": "number_of_relations",
+          "type": "hidden",
+          "value": "1",
+          "id": "number_of_relations"
+        },
+        {
+          "tag": "input",
+          "name": "number_of_labels",
+          "type": "hidden",
+          "value": "1",
+          "id": "number_of_labels"
+        },
+        {
+          "tag": "input",
+          "name": "media_uri",
+          "type": "text",
+          "value": null,
+          "id": "media_uri"
+        },
+        {
+          "tag": "select",
+          "name": "mime_type",
+          "type": null,
+          "value": null,
+          "id": "mime_type"
+        },
+        {
+          "tag": "select",
+          "name": "media_type",
+          "type": null,
+          "value": null,
+          "id": "media_type"
+        },
+        {
+          "tag": "select",
+          "name": "relationship__1",
+          "type": null,
+          "value": null,
+          "id": "relationship__1"
+        },
+        {
+          "tag": "input",
+          "name": "related_value__1",
+          "type": "text",
+          "value": null,
+          "id": "related_value__1"
+        },
+        {
+          "tag": "input",
+          "name": "related_id__1",
+          "type": "hidden",
+          "value": null,
+          "id": "related_id__1"
+        },
+        {
+          "tag": "select",
+          "name": "label__1",
+          "type": null,
+          "value": null,
+          "id": "label__1"
+        },
+        {
+          "tag": "input",
+          "name": "label_value__1",
+          "type": "text",
+          "value": null,
+          "id": "label_value__1"
+        },
+        {
+          "tag": "input",
+          "name": null,
+          "type": "submit",
+          "value": "Search",
+          "id": null
+        },
+        {
+          "tag": "input",
+          "name": null,
+          "type": "reset",
+          "value": "Reset Form",
+          "id": null
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "href": "/SpecimenSearch.cfm",
+      "text": "Specimens (old)"
+    },
+    {
+      "href": "/media/findMedia.cfm",
+      "text": "Media"
+    },
+    {
+      "href": "/MediaSearch.cfm",
+      "text": "Media (old)"
+    },
+    {
+      "href": "/specimens/viewSpecimenSearchMetadata.cfm?action=search&execute=true&method=getcf_spec_search_cols&access_role=PUBLIC",
+      "text": "Specimen Search Builder Help"
+    }
+  ]
+}

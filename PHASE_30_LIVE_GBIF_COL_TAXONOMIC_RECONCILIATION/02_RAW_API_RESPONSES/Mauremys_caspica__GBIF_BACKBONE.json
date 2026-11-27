@@ -1,0 +1,153 @@
+{
+  "name": "Mauremys caspica",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Mauremys+caspica&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:37:55.270108+00:00",
+  "response": {
+    "usage": {
+      "key": "2443374",
+      "name": "Mauremys caspica (Gmelin, 1774)",
+      "canonicalName": "Mauremys caspica",
+      "authorship": "(Gmelin, 1774)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Mauremys",
+      "specificEpithet": "caspica",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Mauremys</i> <i>caspica</i> (Gmelin, 1774)"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "44",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "11418114",
+        "name": "Testudines",
+        "rank": "CLASS"
+      },
+      {
+        "key": "5463",
+        "name": "Geoemydidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "9245902",
+        "name": "Mauremys",
+        "rank": "GENUS"
+      },
+      {
+        "key": "2443374",
+        "name": "Mauremys caspica",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 97,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; nextMatch=0",
+      "timeTaken": 9,
+      "alternatives": [
+        {
+          "usage": {
+            "key": "11345305",
+            "name": "Mauremys caspica Mcdowell, 1964",
+            "canonicalName": "Mauremys caspica",
+            "authorship": "Mcdowell, 1964",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "status": "SYNONYM",
+            "genericName": "Mauremys",
+            "specificEpithet": "caspica",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Mauremys</i> <i>caspica</i> Mcdowell, 1964"
+          },
+          "acceptedUsage": {
+            "key": "2443374",
+            "name": "Mauremys caspica (Gmelin, 1774)",
+            "canonicalName": "Mauremys caspica",
+            "authorship": "(Gmelin, 1774)",
+            "rank": "SPECIES",
+            "code": "ZOOLOGICAL",
+            "genericName": "Mauremys",
+            "specificEpithet": "caspica",
+            "type": "SCIENTIFIC",
+            "formattedName": "<i>Mauremys</i> <i>caspica</i> (Gmelin, 1774)"
+          },
+          "classification": [
+            {
+              "key": "1",
+              "name": "Animalia",
+              "rank": "KINGDOM"
+            },
+            {
+              "key": "44",
+              "name": "Chordata",
+              "rank": "PHYLUM"
+            },
+            {
+              "key": "11418114",
+              "name": "Testudines",
+              "rank": "CLASS"
+            },
+            {
+              "key": "5463",
+              "name": "Geoemydidae",
+              "rank": "FAMILY"
+            },
+            {
+              "key": "9245902",
+              "name": "Mauremys",
+              "rank": "GENUS"
+            },
+            {
+              "key": "2443374",
+              "name": "Mauremys caspica",
+              "rank": "SPECIES"
+            }
+          ],
+          "diagnostics": {
+            "matchType": "EXACT",
+            "confidence": 97,
+            "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=0; score=114",
+            "timeTaken": 0
+          },
+          "additionalStatus": [
+            {
+              "clbDatasetKey": "53131",
+              "datasetAlias": "IUCN",
+              "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+              "status": "NOT_EVALUATED",
+              "statusCode": "NE"
+            }
+          ],
+          "synonym": true
+        }
+      ],
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 10,
+        "nameParse": 1,
+        "luceneMatch": 9
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "NOT_EVALUATED",
+        "statusCode": "NE"
+      }
+    ],
+    "synonym": false
+  }
+}

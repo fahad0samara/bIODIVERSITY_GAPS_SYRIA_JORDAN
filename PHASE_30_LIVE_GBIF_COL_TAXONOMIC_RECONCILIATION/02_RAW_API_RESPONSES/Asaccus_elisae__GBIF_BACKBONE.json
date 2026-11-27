@@ -1,0 +1,77 @@
+{
+  "name": "Asaccus elisae",
+  "checklist": "GBIF_BACKBONE",
+  "url": "https://api.gbif.org/v2/species/match?scientificName=Asaccus+elisae&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&verbose=true",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T10:37:56.135280+00:00",
+  "response": {
+    "usage": {
+      "key": "2447277",
+      "name": "Asaccus elisae (Werner, 1895)",
+      "canonicalName": "Asaccus elisae",
+      "authorship": "(Werner, 1895)",
+      "rank": "SPECIES",
+      "code": "ZOOLOGICAL",
+      "status": "ACCEPTED",
+      "genericName": "Asaccus",
+      "specificEpithet": "elisae",
+      "type": "SCIENTIFIC",
+      "formattedName": "<i>Asaccus</i> <i>elisae</i> (Werner, 1895)"
+    },
+    "classification": [
+      {
+        "key": "1",
+        "name": "Animalia",
+        "rank": "KINGDOM"
+      },
+      {
+        "key": "44",
+        "name": "Chordata",
+        "rank": "PHYLUM"
+      },
+      {
+        "key": "11592253",
+        "name": "Squamata",
+        "rank": "CLASS"
+      },
+      {
+        "key": "5789853",
+        "name": "Phyllodactylidae",
+        "rank": "FAMILY"
+      },
+      {
+        "key": "2447276",
+        "name": "Asaccus",
+        "rank": "GENUS"
+      },
+      {
+        "key": "2447277",
+        "name": "Asaccus elisae",
+        "rank": "SPECIES"
+      }
+    ],
+    "diagnostics": {
+      "matchType": "EXACT",
+      "confidence": 99,
+      "note": "Similarity: name=110; authorship=0; classification=-2; rank=6; status=1; score=115; singleMatch=5",
+      "timeTaken": 6,
+      "timings": {
+        "nameNRank": 0,
+        "sciNameMatch": 6,
+        "nameParse": 0,
+        "luceneMatch": 6
+      }
+    },
+    "additionalStatus": [
+      {
+        "clbDatasetKey": "53131",
+        "datasetAlias": "IUCN",
+        "datasetKey": "19491596-35ae-4a91-9a98-85cf505f1bd3",
+        "status": "LEAST_CONCERN",
+        "statusCode": "LC",
+        "sourceId": "164739"
+      }
+    ],
+    "synonym": false
+  }
+}

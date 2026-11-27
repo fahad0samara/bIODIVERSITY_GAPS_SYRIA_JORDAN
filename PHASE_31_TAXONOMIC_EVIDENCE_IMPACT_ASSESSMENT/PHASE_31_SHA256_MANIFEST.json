@@ -1,0 +1,68 @@
+{
+  "phase": 31,
+  "algorithm": "SHA-256",
+  "manifest_self_excluded": true,
+  "file_count": 12,
+  "files": [
+    {
+      "path": "00_CONTROL/patch_phase31.py",
+      "bytes": 276,
+      "sha256": "0a7826b7b74c8e1fa8b7f08792db1df2163f25f297b7189969da0473f6a591d9"
+    },
+    {
+      "path": "00_CONTROL/patch_phase31b.py",
+      "bytes": 440,
+      "sha256": "80f1da96e3ff839051f788edb7c49ec4b51a82b6a5c871eb1fd7bc49d9630500"
+    },
+    {
+      "path": "00_CONTROL/run_phase31.py",
+      "bytes": 14358,
+      "sha256": "335c2f3e5c3f262d7e7d48fb07c3593f52cdbaed6feabd191443dd468f42827c"
+    },
+    {
+      "path": "00_CONTROL/verify_phase31.py",
+      "bytes": 3707,
+      "sha256": "e2f92a746bf6e68795f8d213149bb97a5047dd52649bb614582dffabe905484d"
+    },
+    {
+      "path": "01_SOURCE_IMPACT/PHASE31_SOURCE_TAXON_IMPACT_REGISTER.csv",
+      "bytes": 19855,
+      "sha256": "bad5d714f83966cc53c409d0eddeea3824a43078832ab9bea1637d4be2586045"
+    },
+    {
+      "path": "02_SITE_LINK_IMPACT/PHASE31_CANDIDATE_SITE_IMPACT_SUMMARY.csv",
+      "bytes": 9907,
+      "sha256": "5618bd3d4bac3630b428942935a7a3e8a0a0fa8513440fc042b5034474fa934d"
+    },
+    {
+      "path": "02_SITE_LINK_IMPACT/PHASE31_EXISTING_SITE_LINK_IMPACT.csv",
+      "bytes": 19768,
+      "sha256": "ff19e5ab7fd694a58485e898e902da9d2776522ddaff01e60b95e94dcda28c13"
+    },
+    {
+      "path": "03_COUNTRY_SCOPE_AUDIT/PHASE31_CROSS_COUNTRY_EVIDENCE_GUARDRAILS.csv",
+      "bytes": 8489,
+      "sha256": "14ba0808594bb2126b462f85057c2c8cf3dde09b113ab26fe5b24f6c3b23e8fc"
+    },
+    {
+      "path": "04_REPORTS/PHASE31_FINAL_QA.json",
+      "bytes": 1394,
+      "sha256": "2607fd0390ca146704f7a79e8cde6300670af352df490a8b534ed4f6dc1daeae"
+    },
+    {
+      "path": "04_REPORTS/PHASE31_SUMMARY.json",
+      "bytes": 1753,
+      "sha256": "0d2336e0bc252fb046d1b05b7de15576be731de05c7770c74b94a20f788254f3"
+    },
+    {
+      "path": "04_REPORTS/PHASE31_UPSTREAM_MANIFEST_AUDIT.json",
+      "bytes": 1193,
+      "sha256": "8b3aa91a1425cbb66b32341291ad5299a80b6dddb36d39e750e7f2c1b68d93b0"
+    },
+    {
+      "path": "04_REPORTS/PHASE_31_REPORT.md",
+      "bytes": 1918,
+      "sha256": "1d42a27f57c85bbc5094177cd46da67043725080e0be4e2f8e623c0d303bc838"
+    }
+  ]
+}

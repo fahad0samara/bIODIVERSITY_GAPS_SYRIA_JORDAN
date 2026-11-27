@@ -1,0 +1,310 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/863118734",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:27.073120+00:00",
+  "data": {
+    "key": 863118734,
+    "datasetKey": "4bfac3ea-8763-4f4b-a71a-76a6f5f243d3",
+    "publishingOrgKey": "b4640710-8e03-11d8-b956-b8a03c50a862",
+    "networkKeys": [
+      "68e8e67a-43e6-44a3-8817-dc0e6b70f973",
+      "99d66b6c-9087-452f-a9d4-f15f2c2d0e7e"
+    ],
+    "installationKey": "b0f5183c-5ed0-47f4-b75f-65e0c1036cb5",
+    "hostingOrganizationKey": "b4640710-8e03-11d8-b956-b8a03c50a862",
+    "publishingCountry": "US",
+    "protocol": "EML",
+    "lastCrawled": "2026-10-31T18:54:24.430+00:00",
+    "lastParsed": "2026-11-05T14:16:23.561+00:00",
+    "crawlId": 745,
+    "extensions": {
+      "http://rs.tdwg.org/dwc/terms/Identification": [
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Aphanius mento ?",
+          "http://rs.tdwg.org/dwc/terms/identificationQualifier": "?",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "revised taxonomy",
+          "http://rs.tdwg.org/dwc/terms/identifiedBy": "Karsten E. Hartel",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "3173097",
+          "http://rs.tdwg.org/dwc/terms/dateIdentified": "2016-06-23",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "cypris=mento plus known range"
+        },
+        {
+          "http://rs.tdwg.org/dwc/terms/scientificName": "Cyprinodon cypris",
+          "http://rs.tdwg.org/dwc/terms/identificationVerificationStatus": "migration",
+          "http://rs.tdwg.org/dwc/terms/identifiedBy": "Ledger",
+          "http://rs.tdwg.org/dwc/terms/identificationID": "813236",
+          "http://rs.tdwg.org/dwc/terms/identificationRemarks": "[MUSE DETERMINER: Ledger]"
+        }
+      ]
+    },
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "individualCount": 1,
+    "occurrenceStatus": "DETECTED",
+    "lifeStage": "Adult",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "FB63",
+          "name": "Aphanius mento (Heckel, 1843)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Heckel, 1843)",
+          "genericName": "Aphanius",
+          "specificEpithet": "mento",
+          "formattedName": "<i>Aphanius</i> <i>mento</i> (Heckel, 1843)"
+        },
+        "acceptedUsage": {
+          "key": "D559Q",
+          "name": "Paraphanius mento (Heckel, 1843)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Heckel, 1843)",
+          "genericName": "Paraphanius",
+          "specificEpithet": "mento",
+          "formattedName": "<i>Paraphanius</i> <i>mento</i> (Heckel, 1843)"
+        },
+        "taxonomicStatus": "SYNONYM",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "CH2",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "8V4V3",
+            "name": "Vertebrata",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "8V4V5",
+            "name": "Gnathostomata",
+            "rank": "INFRAPHYLUM"
+          },
+          {
+            "key": "8VVWB",
+            "name": "Osteichthyes",
+            "rank": "PARVPHYLUM"
+          },
+          {
+            "key": "8VR36",
+            "name": "Actinopterygii",
+            "rank": "GIGACLASS"
+          },
+          {
+            "key": "KTWM8",
+            "name": "Actinopteri",
+            "rank": "SUPERCLASS"
+          },
+          {
+            "key": "8V4VD",
+            "name": "Teleostei",
+            "rank": "CLASS"
+          },
+          {
+            "key": "335",
+            "name": "Cyprinodontiformes",
+            "rank": "ORDER"
+          },
+          {
+            "key": "D558Q",
+            "name": "Aphaniidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "D559P",
+            "name": "Paraphanius",
+            "rank": "GENUS"
+          },
+          {
+            "key": "D559Q",
+            "name": "Paraphanius mento",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "2348056",
+          "name": "Aphanius mento (Heckel, 1843)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Heckel, 1843)",
+          "genericName": "Aphanius",
+          "specificEpithet": "mento",
+          "formattedName": "<i>Aphanius</i> <i>mento</i> (Heckel, 1843)"
+        },
+        "acceptedUsage": {
+          "key": "2348056",
+          "name": "Aphanius mento (Heckel, 1843)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Heckel, 1843)",
+          "genericName": "Aphanius",
+          "specificEpithet": "mento",
+          "formattedName": "<i>Aphanius</i> <i>mento</i> (Heckel, 1843)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "44",
+            "name": "Chordata",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "547",
+            "name": "Cyprinodontiformes",
+            "rank": "ORDER"
+          },
+          {
+            "key": "7656",
+            "name": "Cyprinodontidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "2348038",
+            "name": "Aphanius",
+            "rank": "GENUS"
+          },
+          {
+            "key": "2348056",
+            "name": "Aphanius mento",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "LC",
+        "issues": []
+      }
+    },
+    "taxonKey": 2348056,
+    "kingdomKey": 1,
+    "phylumKey": 44,
+    "orderKey": 547,
+    "familyKey": 7656,
+    "genusKey": 2348038,
+    "speciesKey": 2348056,
+    "acceptedTaxonKey": 2348056,
+    "scientificName": "Aphanius mento (Heckel, 1843)",
+    "scientificNameAuthorship": "(Heckel, 1843)",
+    "acceptedScientificName": "Aphanius mento (Heckel, 1843)",
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "order": "Cyprinodontiformes",
+    "family": "Cyprinodontidae",
+    "genus": "Aphanius",
+    "species": "Aphanius mento",
+    "genericName": "Aphanius",
+    "specificEpithet": "mento",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "LC",
+    "dateIdentified": "2016-06-23T00:00:00",
+    "decimalLatitude": 33.5129,
+    "decimalLongitude": 36.30052,
+    "coordinatePrecision": 1e-05,
+    "coordinateUncertaintyInMeters": 7089.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.13_1",
+        "name": "Rif Dimashq"
+      },
+      "level2": {
+        "gid": "SYR.13.6_1",
+        "name": "Markaz Rif Dimashq"
+      }
+    },
+    "higherGeography": "Asia: Syria",
+    "georeferencedBy": "beniorkino",
+    "year": 1877,
+    "month": 4,
+    "day": 7,
+    "eventDate": "1877-04-07",
+    "startDayOfYear": 97,
+    "endDayOfYear": 97,
+    "issues": [
+      "INSTITUTION_MATCH_FUZZY",
+      "COLLECTION_MATCH_FUZZY"
+    ],
+    "modified": "2024-12-20T20:02:32.000+00:00",
+    "lastInterpreted": "2026-11-05T14:16:23.561+00:00",
+    "references": "http://mczbase.mcz.harvard.edu/guid/MCZ:Ich:25609",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "MCZ:Ich:25609"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "1cfca87c-083e-4d67-8e60-cb7d311f6058",
+    "collectionKey": "9cb8dc80-5285-4d5b-aaf2-19dedc15929a",
+    "isInCluster": false,
+    "otherCatalogNumbers": "field number=Z25609|group number=343",
+    "identifiedBy": "Karsten E. Hartel",
+    "preparations": "whole animal (alcohol)",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [
+      {
+        "type": "OTHER",
+        "value": "http://viaf.org/viaf/75669566"
+      }
+    ],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "NORTH_AMERICA",
+    "rightsHolder": "President and Fellows of Harvard College",
+    "habitat": "[SALINITY: M]",
+    "institutionID": "b4640710-8e03-11d8-b956-b8a03c50a862",
+    "dynamicProperties": "{\"age class\":\"adult\"}",
+    "fieldNumber": "Z25609",
+    "gbifID": "863118734",
+    "catalogNumber": "25609",
+    "institutionCode": "MCZ",
+    "identificationRemarks": "Alternate ID tag in bottle reads ' Aphianus cypris '. Currently stored under Cyprinodon cypris (ADW 2008);Donor: Lyons Museum leg",
+    "identifier": "MCZ:Ich:25609",
+    "nomenclaturalCode": "ICZN",
+    "verbatimEventDate": "7/4/1877-7/4/1877",
+    "http://unknown.org/crawl_attempt": "746",
+    "georeferenceProtocol": "MaNIS/HerpNET/ORNIS Georeferencing Guidelines",
+    "georeferenceVerificationStatus": "unverified",
+    "georeferenceRemarks": "Coordinates at Damascus.",
+    "locality": "Lac du Damas [= Lake at Damascas or Lake Damascas]",
+    "verbatimCoordinateSystem": "decimal degrees",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "verbatimLocality": "Lac du Damas [= Lake at Damascas or Lake Damascas]",
+    "collectionCode": "Ich",
+    "occurrenceID": "MCZ:Ich:25609",
+    "disposition": "in collection",
+    "ownerInstitutionCode": "Museum of Comparative Zoology, Harvard University",
+    "occurrenceRemarks": "age class: adult",
+    "higherClassification": "Animalia Chordata Craniata Acanthopterygii Gnathostomata Osteichthyes Neopterygii Actinopterygii Cyprinodontiformes Cyprinodontoidei Cyprinodontidae Aphanius mento",
+    "georeferenceSources": "unknown"
+  }
+}

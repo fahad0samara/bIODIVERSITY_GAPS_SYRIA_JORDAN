@@ -1,0 +1,263 @@
+{
+  "url": "https://api.gbif.org/v1/occurrence/1809457471",
+  "http_status": 200,
+  "retrieved_utc": "2026-11-26T11:32:06.436458+00:00",
+  "data": {
+    "key": 1809457471,
+    "datasetKey": "1bec5de3-758c-4ed2-ab13-1597601ad07a",
+    "publishingOrgKey": "a8144f37-5ff7-4137-9400-94b5b2ea4ec4",
+    "networkKeys": [
+      "17abcf75-2f1e-46dd-bf75-a5b21dd02655",
+      "379a0de5-f377-4661-9a30-33dd844e7b9a"
+    ],
+    "installationKey": "c4e83f8a-f24c-4573-a197-f085ca242917",
+    "hostingOrganizationKey": "64795dcb-ad74-41b3-95e5-cc52ba754776",
+    "publishingCountry": "NO",
+    "protocol": "EML",
+    "lastCrawled": "2026-11-25T12:03:20.916+00:00",
+    "lastParsed": "2026-11-25T12:08:09.005+00:00",
+    "crawlId": 2376,
+    "extensions": {},
+    "basisOfRecord": "PRESERVED_SPECIMEN",
+    "individualCount": 2,
+    "occurrenceStatus": "DETECTED",
+    "sex": "Indeterminate",
+    "classifications": {
+      "7ddf754f-d193-4cc9-b351-99906754a03b": {
+        "usage": {
+          "key": "3S4DN",
+          "name": "Lamprodila gloriosa (Marseul, 1865)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Marseul, 1865)",
+          "genericName": "Lamprodila",
+          "specificEpithet": "gloriosa",
+          "formattedName": "<i>Lamprodila</i> <i>gloriosa</i> (Marseul, 1865)"
+        },
+        "acceptedUsage": {
+          "key": "3S4DN",
+          "name": "Lamprodila gloriosa (Marseul, 1865)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Marseul, 1865)",
+          "genericName": "Lamprodila",
+          "specificEpithet": "gloriosa",
+          "formattedName": "<i>Lamprodila</i> <i>gloriosa</i> (Marseul, 1865)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "CS5HF",
+            "name": "Eukaryota",
+            "rank": "DOMAIN"
+          },
+          {
+            "key": "N",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "RT",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "L2655",
+            "name": "Hexapoda",
+            "rank": "SUBPHYLUM"
+          },
+          {
+            "key": "H6",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "C2L",
+            "name": "Coleoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "DDHNW",
+            "name": "Polyphaga",
+            "rank": "SUBORDER"
+          },
+          {
+            "key": "L233D",
+            "name": "Elateriformia",
+            "rank": "SERIES_ZOOLOGY"
+          },
+          {
+            "key": "KTZZW",
+            "name": "Buprestoidea",
+            "rank": "SUPERFAMILY"
+          },
+          {
+            "key": "622HZ",
+            "name": "Buprestidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "62XGZ",
+            "name": "Lamprodila",
+            "rank": "GENUS"
+          },
+          {
+            "key": "3S4DN",
+            "name": "Lamprodila gloriosa",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      },
+      "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c": {
+        "usage": {
+          "key": "9278899",
+          "name": "Lamprodila gloriosa (Marseul, 1865)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Marseul, 1865)",
+          "genericName": "Lamprodila",
+          "specificEpithet": "gloriosa",
+          "formattedName": "<i>Lamprodila</i> <i>gloriosa</i> (Marseul, 1865)"
+        },
+        "acceptedUsage": {
+          "key": "9278899",
+          "name": "Lamprodila gloriosa (Marseul, 1865)",
+          "rank": "SPECIES",
+          "code": "ZOOLOGICAL",
+          "authorship": "(Marseul, 1865)",
+          "genericName": "Lamprodila",
+          "specificEpithet": "gloriosa",
+          "formattedName": "<i>Lamprodila</i> <i>gloriosa</i> (Marseul, 1865)"
+        },
+        "taxonomicStatus": "ACCEPTED",
+        "classification": [
+          {
+            "key": "1",
+            "name": "Animalia",
+            "rank": "KINGDOM"
+          },
+          {
+            "key": "54",
+            "name": "Arthropoda",
+            "rank": "PHYLUM"
+          },
+          {
+            "key": "216",
+            "name": "Insecta",
+            "rank": "CLASS"
+          },
+          {
+            "key": "1470",
+            "name": "Coleoptera",
+            "rank": "ORDER"
+          },
+          {
+            "key": "3789",
+            "name": "Buprestidae",
+            "rank": "FAMILY"
+          },
+          {
+            "key": "3260813",
+            "name": "Lamprodila",
+            "rank": "GENUS"
+          },
+          {
+            "key": "9278899",
+            "name": "Lamprodila gloriosa",
+            "rank": "SPECIES"
+          }
+        ],
+        "iucnRedListCategoryCode": "NE",
+        "issues": []
+      }
+    },
+    "taxonKey": 9278899,
+    "kingdomKey": 1,
+    "phylumKey": 54,
+    "classKey": 216,
+    "orderKey": 1470,
+    "familyKey": 3789,
+    "genusKey": 3260813,
+    "speciesKey": 9278899,
+    "acceptedTaxonKey": 9278899,
+    "scientificName": "Lamprodila gloriosa (Marseul, 1865)",
+    "scientificNameAuthorship": "(Marseul, 1865)",
+    "acceptedScientificName": "Lamprodila gloriosa (Marseul, 1865)",
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "order": "Coleoptera",
+    "family": "Buprestidae",
+    "genus": "Lamprodila",
+    "species": "Lamprodila gloriosa",
+    "genericName": "Lamprodila",
+    "specificEpithet": "gloriosa",
+    "taxonRank": "SPECIES",
+    "taxonomicStatus": "ACCEPTED",
+    "iucnRedListCategory": "NE",
+    "decimalLatitude": 35.0,
+    "decimalLongitude": 38.0,
+    "coordinateUncertaintyInMeters": 100000.0,
+    "continent": "ASIA",
+    "gadm": {
+      "level0": {
+        "gid": "SYR",
+        "name": "Syria"
+      },
+      "level1": {
+        "gid": "SYR.8_1",
+        "name": "Hamah"
+      },
+      "level2": {
+        "gid": "SYR.8.5_1",
+        "name": "Salamiyah"
+      }
+    },
+    "distanceFromCentroidInMeters": 0.0,
+    "issues": [
+      "COUNTRY_DERIVED_FROM_COORDINATES",
+      "CONTINENT_DERIVED_FROM_COORDINATES",
+      "OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT",
+      "INSTITUTION_MATCH_FUZZY",
+      "INSTITUTION_COLLECTION_MISMATCH"
+    ],
+    "modified": "2012-10-08T00:00:00.000+00:00",
+    "lastInterpreted": "2026-11-25T12:08:09.005+00:00",
+    "license": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "isSequenced": false,
+    "identifiers": [
+      {
+        "identifier": "urn:uuid:5D255CE5-87C7-43C4-93E9-3CDDD1113C05"
+      }
+    ],
+    "media": [],
+    "facts": [],
+    "relations": [],
+    "institutionKey": "aa1e5367-c95e-493f-88cc-a34ccfbf4b36",
+    "isInCluster": false,
+    "datasetName": "Utenlandsk samling (Coleoptera)",
+    "recordedBy": "Anon",
+    "identifiedBy": "Anon",
+    "preparations": "Pinned",
+    "dnaSequenceID": [],
+    "nucleotideSequence": [],
+    "geodeticDatum": "WGS84",
+    "class": "Insecta",
+    "countryCode": "SY",
+    "recordedByIDs": [],
+    "identifiedByIDs": [],
+    "gbifRegion": "ASIA",
+    "country": "Syrian Arab Republic",
+    "publishedByGbifRegion": "EUROPE",
+    "identifier": "urn:uuid:5D255CE5-87C7-43C4-93E9-3CDDD1113C05",
+    "catalogNumber": "DRY-131468",
+    "http://unknown.org/crawl_attempt": "2376",
+    "institutionCode": "NTNU-VM",
+    "http://unknown.org/allowCoordinatesFlipping": "true",
+    "collectionCode": "TI",
+    "materialSampleID": "5d255ce5-87c7-43c4-93e9-3cddd1113c05",
+    "gbifID": "1809457471",
+    "occurrenceID": "urn:uuid:5D255CE5-87C7-43C4-93E9-3CDDD1113C05"
+  }
+}

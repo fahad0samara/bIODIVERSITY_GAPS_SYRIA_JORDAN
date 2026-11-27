@@ -1,0 +1,486 @@
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+ 
+ 
+
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='description' content='Full Text Search for Harvard Library Technology Services'>
+<title>FTS Search</title>
+
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+  <!-- Bootstrap -->
+  <link href='css/bootstrap.min.css' rel='stylesheet'>
+
+  <!-- FTS Styles -->
+  <link href="css/styles_fts.css" rel="stylesheet" type="text/css"/>
+
+  <!-- style>
+  .ui-autocomplete-loading {
+    background: white url("images/ui-anim_basic_16x16.gif") right center no-repeat;
+  }
+  </style> -->
+  
+  <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+<body>
+
+<!-- Begin main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+<div id="main-wrapper">
+
+<div class="skipnav">
+  <a class="sr-only sr-only-focusable" href="#main-content">Skip to search form</a>
+</div>
+
+<!-- HEADER BEGIN -->
+<header id="header" class="logo-container">
+  <div class="main-banner col-md-8">
+    <h1><a href="/fts/search" title="New Search"><span class="title">FULL TEXT</span>&nbsp;<span class="subtitle">Search</span></a></h1>
+  </div>
+  <div id="logo" class="library-logo col-md-4">
+    <a href="http://library.harvard.edu/"
+       title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+  </div>
+</header>
+<!-- HEADER END -->
+
+
+
+
+  
+<script>
+$( function() {
+    $( "#q0" ).autocomplete({
+      source: "suggest",
+      minLength: 2,
+      delay: 300
+    });
+} );
+</script>
+
+<!-- MAIN CONTENT BEGIN -->
+<main id="main-content" class='container-fluid'>
+
+  <!-- search form start -->
+  <div class='search row'>
+    <div class='col-md-1 col-sm-offset-1 form-group form-inline'>
+      <p>&nbsp;</p>
+    </div>
+    <div class='col-md-10 form-group form-inline'>
+      <form id='searchForm' accept-charset='utf-8'>
+      <fieldset>
+      <legend>Full text search provides keyword searching of all documents available through the 
+             Harvard Library Viewer. These operators can be used between search terms: 
+             <code>and</code> (default), <code>or</code>, <code>not</code>, <code>near</code>.
+             For more information, see <a id='legendary-help' href='/fts/help'>FTS Help</a>.</legend>
+
+      <input type='text' class='search-input' id='q0' name='query' 
+             placeholder='Enter search terms' 
+             value='Bahrat-el-Atebe' autofocus autocomplete="off">
+
+      <input id='fts-search-btn' class='search-btn' type='submit' value='Search'>
+      </fieldset>
+      </form>
+    </div>
+  </div>
+
+  <!-- search form end -->
+  
+  
+  
+  
+  
+  
+
+  <!-- search summary start -->
+  <div id='summary' class='summary row col-sm-12'>
+    
+      
+      <h2 class='results_head'>RESULTS: 11 - 20 of 774075</h2>
+      
+      
+    
+  </div>
+  <!-- search summary end -->
+  
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=1'>1</a></li>
+      <li class='active'><a href='#'>2</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=77408'>77408</a></li>
+      <li class='next'><a href='/fts/search?query=Bahrat-el-Atebe&page=3'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+
+  <!-- Current page -->
+  <div id='searchresults' class='row search-results col-sm-12'>
+    
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 11 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:883229?n=18' target='_blank'>PARTE I. ISTRUZIONI AGLI EMIGRANTI. CAPITOLO I. Della legge italiana sull&#039; emigrazione. page 10. 18</a></h3>
+        <!-- Score 7.954336643218994 -->
+        <div class='result_context' style='clear:both'>Commissariato dell' emigrazione in 
+Boma. 
+§ '■'>■ — Quali documenti 
+deve <b>atebe</b> l' emigrante. 
+Il passaporto. — Per tutti coloro che emigrano 
+in paesi di America, o in altri paesi posti di là 
+dall' Oceano, è obbligatorio il passaporto per 
+1' estero. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 12 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41401514?n=344' target='_blank'>S. R. (Samuel Richter). Sinceri Renati Sämtliche Philosophisch- und Chymische Schrifften  als: I. Die wahrhaffte und vollkommene Bereitung des Philosophischen Steins  &amp;c. II. Theo-Philosophia Theoretico-Practica  oder der wahre Grund Göttlicher und natürlicher Erkänntniss &amp;c. III. Goldene Qvelle der Natur und Kunst  bestehend in lauter Experimentis und chymischen Handgriffen &amp;c. (1741).  344</a></h3>
+        <!-- Score 7.954336643218994 -->
+        <div class='result_context' style='clear:both'>>en£icfet^tt>ek, unö 3)öerau(J 
+
+fern geflirnr en un5 iglcmenttfl^en Weit , in iSt> 
+
+fiem bepfammctt concentriret woröen» KPfe 
+
+ergefcf^affen: tt>te er gefallen: Un6 un'e 
+
+ihm <ine en^fger <b>Ätebe</b> wie&ev auf^ 
+
+gc^oljfen twröen. 
+
+^!^!DJ 6jten ^^[agemercF i|l un^ nun ferner ju,, 
+#5^ Betrachten Der 53}enf(;5f ^^^ ^^^ 4te Cen- - 
+^^^^ trum , oDer baö Centrum Centrorum , in 
+xoilc$^m dlle^ i)pirent)et, unDSmigfeitunöSeit in 
+eine^ gebracht morgen. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 13 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FHCL:40942774?n=79' target='_blank'>United States, District Court (Massachusetts), United States, National Archives and Records Administration. Tallulah Morgan et al. vs James W. Hennigan et al. Case File, 1972 - 1995. Box 101, Folder 3 (document # 3185T), 12/20/1979-12/20/1979, NARA ID#99293814, National Archives at Boston. Digitized in partnership with Harvard Library.  79</a></h3>
+        <!-- Score 7.921243190765381 -->
+        <div class='result_context' style='clear:both'>., BAYONNE, N.J. 07002
+
+10
+
+11
+
+13
+
+14
+
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+
+25
+
+AZ Fhe}
+
+Miss Playter's question, the question of future closings is
+
+ 
+
+ 
+
+78
+
+I am very sensitive to the equity issue about the
+Fenwick area needing a new elementary school, but I am also
+sensitive to the fact that you are leaving excess capacity
+in the South Boston end of that district, that I see no
+indication where it would be closed contiguous with a school
+on the Fenwick side, so we don't increase our surplusage
+within that district back up again, so is there another
+school or sets-- or a school or a number of schools intending
+to be closed contiguous with the opening of that new school
+in the Winthrop-Fenwick area of the <b>atebe</b> es
+
+» DR. BREEDEN : The immediate replacement for the
+
+4
+
+Winthrop and Fenwick, and, as I indicated in response to
+
+bied to. that sito the enrollments and to the linkages that are
+niiaoise in the: areas;
+
+MR. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 14 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:RAD.SCHL:102932404?n=3' target='_blank'>Papers of Katharine Butler Hathaway, 1911-1956. &#034;Expense of Spirit,&#034; undated. SC 2, folder 21. Schlesinger Library, Radcliffe Institute, Harvard University, Cambridge, Mass.  3</a></h3>
+        <!-- Score 7.794450759887695 -->
+        <div class='result_context' style='clear:both'>A feather of wood smoke issued
+fran the brick chimney and rose straight in the blue air.
+
+Rhoda Burnham came out of the kitchen door of the house,
+and <b>atebe</b> blinking in the dazzling sunlight. Its warmth made
+her eyelids heavy and drew her out into the air. The air was
+
+filled with the voluptuous tenderness of the sun's new heat.
+
+ 
+ </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 15 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:41401514?n=457' target='_blank'>S. R. (Samuel Richter). Sinceri Renati Sämtliche Philosophisch- und Chymische Schrifften  als: I. Die wahrhaffte und vollkommene Bereitung des Philosophischen Steins  &amp;c. II. Theo-Philosophia Theoretico-Practica  oder der wahre Grund Göttlicher und natürlicher Erkänntniss &amp;c. III. Goldene Qvelle der Natur und Kunst  bestehend in lauter Experimentis und chymischen Handgriffen &amp;c. (1741).  457</a></h3>
+        <!-- Score 7.6716532707214355 -->
+        <div class='result_context' style='clear:both'>gel, bie @d)6pffimg/ bie Qßert^eifung be^ Chaos, 
+ben giebe?@aamen , ober 5lu^flug ber brepen Prin- 
+cipien, <b>atebe</b>^ 8id&t^, geueröunb©eifle^, bieSlb^^ 
+fd^eibung ttß Siebet ^©aamen^ in \)ielerlep gor^ 
+men. SBieba^emige^ort^leifd^n^orben/ unb 
+ben inn)enbigen®lan| feines ^errli(|)en gid^t^ mit 
+fo einer bienflba^ren Äleibung menfd&lid^en ^kU 
+iä)tß beberf et t)at , n^ie er ftetig unter ben @(|rifl|t* 
+©ele^rten unb ^^arifdern gett)anbelt, unb t)iele 
+?</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 16 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/URN-3:RAD.SCHL:106731876?n=151' target='_blank'>Delta Sigma Theta Sorority, Boston Alumnae Chapter Records. Printed Materials. Jabberwock program, 1951. MC 654, folder 8.8. Schlesinger Library, Radcliffe Institute, Harvard University, Cambridge, Mass.  151</a></h3>
+        <!-- Score 7.568986415863037 -->
+        <div class='result_context' style='clear:both'>pS CORA RAR AACHEN AR AAR IR HS IR ASAE HCH AI HNC AE PR NA 3
+sojeloioisiiolbbioioloisiciopisiioiasiEiolell Solo
+
+desk ese serve steaterte ste rte este state ste ste ste sve stato ste ste <b>atebe</b> st te seed
+ofeleiuioioioioioivivinibiolbioiviuibibibisiolaiololoialolulelaiafolelol
+
+Compliments of
+
+REP. WILLIAM GLYNN
+WARD 9
+
+Compliments of
+
+FRANCIS TAYLOR
+ARRANGING AND COPY
+VOICE COACHING
+ORIGINAL MATERIAL
+PIANO — VIOLIN — THEORY
+
+Studio: 202 Dartmouth St., Copley Sq.
+
+</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 17 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HLS.LIBR:12374969?n=35' target='_blank'>Phillipine Yearbook of International Law. Volume VII. 1981. Manila: The Philippine Society of International Law, c1969-. Harvard Law School Library. p. 27. 35</a></h3>
+        <!-- Score 6.593533515930176 -->
+        <div class='result_context' style='clear:both'>Forsythe, "1974 Diplomatic Conference on Humanitarian Law: Some
+Observations," American Journal of International Law, vol. 69 (1975).
+12 Much of the dependency literature deals with the colonial legacy; see also
+M. <b>Bahrat</b> Brown, After Imperialism. A good case study is Girnberg and Hesnick,
+Colonial Development and Economic Study (1975).
+1' See T. Becker and M. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 18 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:40566050?n=22' target='_blank'>Mense  Carl Anton  1861-. Handbuch der Tropenkrankheiten. Bd.1.  22</a></h3>
+        <!-- Score 6.587411880493164 -->
+        <div class='result_context' style='clear:both'>Es seien deshalb hier nur die neuesten und wichtigeren Publikationen auf- 
+geführt : 
+
+<b>Bahrat</b> Hine, E., A well marked case of Ainhum. Lancet 1895. S. 218. 
+DE Brun, Contribution nouvelle ä l'etude de la question de l'ainhum. </div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 19 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:HMS.Count:39492117?n=83' target='_blank'>Kolb  J. N. Bromatologie oder Uebersicht der bekanntesten Nahrungsmittel der Bewohner der verschiedenen Welttheile : naturhistorisch und mit Hinweisung auf ihren di‰t‰tischen und pharmakodynamischen Werth entworfen in drei Theilen. 1.  83</a></h3>
+        <!-- Score 6.340346336364746 -->
+        <div class='result_context' style='clear:both'>agen:^ unb 5)armfafern, in einseinen 
+^'rant1)eiten beS ^arnfi)|lemö , in f)artndrfigen 93er(lDpfungen^ 
+in gid)tif^cn Reiben, befonberS bei ^grojjer XrocEen^eit bct 
+S^armfidc^e unb eigner @mp|inbli*fe(t berfelben, unb M 
+:l^rampf unb SSleifolifen I)at man ben tf)ierifd)en d^ttm einen 
+p()armafobi)namif^en SBertl) suerf'annt, biefe einjelnen gdUe 
+fe^en inbeß eine forgfdltig gen)dl)lte J^eilpflege t)orauS^ nn\> 
+fann in ber 2lnn)enbung ber gette nur üon jenen mitberen 
+^cttaxm bes Xf)ierrcid)jeS bie <b>atebe</b> fei;n , bie nac^trdgli^ aii^ 
+ge()anbe(t iDerben follen. 
+
+. ; 2) Sleujerlid)» — SaS 3vinbertatg tt)irb in einselnen 
+gdflen als du^erli^es Heilmittel angemenbet, unb i)at fid) als 
+folc^es bemdt)rt gefunben» 5(aein für ft^ anaenjcnbet, ijl es 
+ein por5iiglicl)eS ?</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+    <div class='recordrow row'>
+      <div class='col-sm-1 result-counter'>&nbsp; <!-- 20 --></div>
+      <div class='col-sm-11'>
+        <h3><a class='record-title' href='https://nrs.harvard.edu/urn-3:FMUS.MCZ:14852079?n=299' target='_blank'>Fischwaid. Allgemeine Fischerei-Zeitung. Jahrg.8 (1883).  299</a></h3>
+        <!-- Score 6.014889717102051 -->
+        <div class='result_context' style='clear:both'>. : 
+
+„'3:eid)foreIIen, bie an 5-teifd)met)t qe>DÖl)nt finb unb aucb boriäfirige 33rut füttere 
+
+lä) mit @rfülg mit bem Präparate be§ ^eirn 2out§ ®oo§ in ^eibelberg. 
+
+Sd) <b>ätebe</b> beu ^Sejug be§ gultcrS öon biefer i^irma ber ©elbftbereiluug üor, ha 
+
+basfelbe gut getrorfuet, eine längere ^tufbetoabrung geftattet unb immer fiifd) ju 
+
+baben ift." 
+
+33ei ber juugften tbierauSfiettung in Hamburg irurbe biefe§ ^Futtermittel prämiirt. 
+
+3u bem üou 1 bis 6 bertd}netcu 9f{eiug.ir)inue ift im ungemeinen barauf auf= 
+
+merffam §u machen, ba^ berfeibe mit jebem Pfennig, um mcldje ba§ llilogramm l?</div>
+        
+        <br>
+      </div>
+    </div>
+    
+    
+   
+   </div>
+  <!-- end search results -->
+  <br>
+    <!-- pagination start -->
+  <div id='paging' class='paging row col-sm-12'>
+    <ul class='pagination'>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=1'>1</a></li>
+      <li class='active'><a href='#'>2</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=3'>3</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=4'>4</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=5'>5</a></li>
+      <li><a href='#' style='pointer-events: none;'>...</a></li>
+      <li><a href='/fts/search?query=Bahrat-el-Atebe&page=77408'>77408</a></li>
+      <li class='next'><a href='/fts/search?query=Bahrat-el-Atebe&page=3'>Next <span aria-hidden='true'>→</span></a></li>
+    </ul>
+  </div>
+  <!-- pagination end -->
+
+</main>
+<!-- MAIN CONTENT END -->
+  <script>
+  function selectQuery() {
+      document.getElementById('q0').select();
+  }
+  if (document.readyState === 'loading') {
+      document.addEventListener( 'DOMContentLoaded', selectQuery );
+  }
+  else {
+      selectQuery();
+  }
+  </script>
+ 
+ 
+
+
+<!-- FOOTER BEGIN -->
+<footer class="footer panel-footer">
+  <div class="row">
+    <div class="col-md-4">
+      <a id='feedbackLink' href='http://nrs.harvard.edu/urn-3:hul.ois:drshelp' target='_blank'>Send Feedback</a> |
+      <a id='helpLink' href='help' target='_blank'>Help</a> 
+    </div>
+    <div class="col-md-4">
+      <a id='harvardLibraryLink' href="http://library.harvard.edu/" 
+         title="Harvard Library"><img alt="Harvard Library Logo" src="assets/hl_logo.svg"/></a>
+    </div>
+    <div class="col-md-4">
+      <p>&copy;2019 President and Fellows of Harvard College</p>
+    </div>
+  </div>
+</footer>
+<!-- FOOTER END -->
+
+</div>
+<!-- End main wrapper - used to pin footer to bottom of view port, for smaller 
+     pages, or bottom of content otherwise. -->
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins)
+<script src='js/jquery-1.11.3.min.js'></script> -->
+
+<!-- Include all compiled plugins (below), or include individual files as needed --> 
+<script src='js/bootstrap.js'></script>
+<!-- <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script> -->
+</body>
+</html>
